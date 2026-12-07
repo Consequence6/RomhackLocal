@@ -9323,17 +9323,6 @@
       "border_height": 2,
       "border_width": 2,
       "layout_version": "frlg"
-    },
-    {
-      "id": "LAYOUT_SOLIS_TOWN",
-      "name": "SolisTown_Layout",
-      "width": 55,
-      "height": 21,
-      "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
-      "border_filepath": "data/layouts/SolisTown/border.bin",
-      "blockdata_filepath": "data/layouts/SolisTown/map.bin",
-      "layout_version": "emerald"
     }
   ]
 }
