@@ -6,6 +6,7 @@
 #include "battle_message.h"
 #include "battle_tent.h"
 #include "battle_factory.h"
+#include "battle_pike.h"
 #include "bg.h"
 #include "contest.h"
 #include "contest_effect.h"
