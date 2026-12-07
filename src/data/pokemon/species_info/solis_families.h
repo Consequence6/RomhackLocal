@@ -160,7 +160,7 @@
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_MAGNETIC_DOMINION, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_GRAY,
-        .speciesName = _("Beldent"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_BELDENT,
+        .speciesName = _("Grapbel"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_BELDENT,
         .categoryName = _("Solis"), .height = 10, .weight = 200,
         .description = COMPOUND_STRING("A Pokemon native to Solis."),
         .pokemonScale = 256, .trainerScale = 256,
