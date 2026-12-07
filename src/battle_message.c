@@ -195,7 +195,7 @@ static const u8 sText_OvergrowthContinues[] = _("Overgrowth covers the battlefie
 
 const u8 *const gBattleStringsTable[STRINGID_COUNT] =
 {
-    [STRINGID_MAGNETICDOMINIONACTIVATES] = COMPOUND_STRING("{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} twisted space!"),
+    [STRINGID_MAGNETICDOMINIONACTIVATES] = COMPOUND_STRING("{B_SCR_NAME_WITH_PREFIX}'s Magnetic Dominion twisted space!"),
     [STRINGID_OVERGROWTH_STARTED] = sText_OvergrowthStarted,
     [STRINGID_OVERGROWTH_ENDED] = sText_OvergrowthEnded,
     [STRINGID_OVERGROWTH_CONTINUES] = sText_OvergrowthContinues,

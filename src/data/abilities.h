@@ -374,7 +374,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_PRESSURE] =
     {
         .name = _("Pressure"),
-        .description = COMPOUND_STRING("Extra PP cost; repeated attacks weaken."),
+        .description = COMPOUND_STRING("Extra PP cost; repeat attacks weaken."),
         .aiRating = 5,
     },
 

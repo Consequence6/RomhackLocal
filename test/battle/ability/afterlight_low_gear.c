@@ -74,14 +74,28 @@ SINGLE_BATTLE_TEST("Afterlight Low Gear: a protected target still counts as usin
     }
 }
 
-SINGLE_BATTLE_TEST("Afterlight Low Gear: two-turn moves boost on the attack turn only")
+SINGLE_BATTLE_TEST("Afterlight Low Gear: two-turn moves boost on the attack turn only", s16 damage)
 {
+    enum Ability ability;
+    PARAMETRIZE { ability = ABILITY_LOW_GEAR; }
+    PARAMETRIZE { ability = ABILITY_NONE; }
+
     GIVEN {
-        PLAYER(SPECIES_BELDENT) { Ability(ABILITY_LOW_GEAR); }
+        PLAYER(SPECIES_BELDENT) { Ability(ability); }
         OPPONENT(SPECIES_WOBBUFFET) { HP(1000); MaxHP(1000); }
-    } WHEN { TURN { MOVE(player,MOVE_DIG); } TURN { MOVE(player,MOVE_DIG); } }
-    THEN {
-        EXPECT_EQ(player->statStages[STAT_ATK],DEFAULT_STAT_STAGE+1);
-        EXPECT_EQ(player->statStages[STAT_SPEED],DEFAULT_STAT_STAGE-1);
+    } WHEN {
+        TURN { MOVE(player, MOVE_DIG); }
+        TURN { SKIP_TURN(player); }
+    } SCENE {
+        HP_BAR(opponent, captureDamage: &results[i].damage);
+    } THEN {
+        EXPECT_EQ(player->statStages[STAT_ATK],
+                  DEFAULT_STAT_STAGE + (ability == ABILITY_LOW_GEAR));
+        EXPECT_EQ(player->statStages[STAT_SPEED],
+                  DEFAULT_STAT_STAGE - (ability == ABILITY_LOW_GEAR));
+    } FINALLY {
+        // Dig must use the same Attack on its hit turn. Low Gear boosts only
+        // after that attack, never on the charge turn or before damage.
+        EXPECT_EQ(results[0].damage, results[1].damage);
     }
 }
