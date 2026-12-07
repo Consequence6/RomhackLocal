@@ -121,6 +121,7 @@ static bool32 HandleEndTurnWeatherDamage(enum BattlerId battler)
 
     switch (currBattleWeather)
     {
+    case BATTLE_WEATHER_OVERGROWTH:
     case BATTLE_WEATHER_FOG:
     case BATTLE_WEATHER_STRONG_WINDS:
         break;
