@@ -277,7 +277,9 @@ s32 SolisAbilityEffect(enum AbilityEffect event, enum BattlerId battler, enum Ab
         {
             gFieldStatuses |= STATUS_FIELD_TRICK_ROOM;
             gFieldTimers.trickRoomTimer = 5;
-            return 0;
+            gBattlerAbility = gBattleScripting.battler = battler;
+            BattleScriptCall(BattleScript_MagneticDominionActivates);
+            return 1;
         }
         if (ability == ABILITY_PREMONITION && IsBattlerAlive(foe))
             return StatEffect(battler, battler, gBattleMons[foe].attack >= gBattleMons[foe].spAttack ? STAT_DEF : STAT_SPDEF, 1);

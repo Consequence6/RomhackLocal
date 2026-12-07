@@ -8939,7 +8939,7 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DUNOSIS
+SPECIES_BELDENT
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -8960,7 +8960,7 @@ SPECIES_PIFLET
 Level: 18
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
-SPECIES_SILTSEER
+SPECIES_FERROCITY
 Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
@@ -8981,7 +8981,7 @@ SPECIES_PIFLET
 Level: 29
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-SPECIES_SILTSEER
+SPECIES_FERROCITY
 Level: 31
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
@@ -8994,7 +8994,7 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
-SPECIES_BELDENT
+SPECIES_NIPLUP
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -9015,7 +9015,7 @@ Lombre
 Level: 18
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
-SPECIES_FERROCITY
+SPECIES_SHIVERGEIST
 Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
@@ -9036,7 +9036,7 @@ Lombre
 Level: 29
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-SPECIES_FERROCITY
+SPECIES_SHIVERGEIST
 Level: 31
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
@@ -9049,7 +9049,7 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_NIPLUP
+SPECIES_DUNOSIS
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -9070,7 +9070,7 @@ SPECIES_PUMIMP
 Level: 18
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
-SPECIES_SHIVERGEIST
+SPECIES_SILTSEER
 Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
@@ -9091,7 +9091,7 @@ SPECIES_PUMIMP
 Level: 29
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-SPECIES_SHIVERGEIST
+SPECIES_SILTSEER
 Level: 31
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
@@ -9104,7 +9104,7 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DUNOSIS
+SPECIES_BELDENT
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -9125,7 +9125,7 @@ SPECIES_PUMIMP
 Level: 18
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
-SPECIES_SILTSEER
+SPECIES_FERROCITY
 Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
@@ -9146,7 +9146,7 @@ Lombre
 Level: 29
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-SPECIES_SILTSEER
+SPECIES_FERROCITY
 Level: 31
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
@@ -9159,7 +9159,7 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_BELDENT
+SPECIES_NIPLUP
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -9180,7 +9180,7 @@ Lombre
 Level: 18
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
-SPECIES_FERROCITY
+SPECIES_SHIVERGEIST
 Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
@@ -9201,7 +9201,7 @@ Lombre
 Level: 29
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-SPECIES_FERROCITY
+SPECIES_SHIVERGEIST
 Level: 31
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
@@ -9214,7 +9214,7 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_NIPLUP
+SPECIES_DUNOSIS
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -9235,7 +9235,7 @@ SPECIES_PUMIMP
 Level: 18
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
-SPECIES_SHIVERGEIST
+SPECIES_SILTSEER
 Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
@@ -9256,7 +9256,7 @@ SPECIES_PUMIMP
 Level: 29
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-SPECIES_SHIVERGEIST
+SPECIES_SILTSEER
 Level: 31
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
@@ -10281,7 +10281,7 @@ Lotad
 Level: 13
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
-SPECIES_BELDENT
+SPECIES_NIPLUP
 Level: 15
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
@@ -10298,7 +10298,7 @@ SPECIES_PIFLET
 Level: 13
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
-SPECIES_DUNOSIS
+SPECIES_BELDENT
 Level: 15
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
@@ -10405,7 +10405,7 @@ SPECIES_PUMIMP
 Level: 13
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
-SPECIES_NIPLUP
+SPECIES_DUNOSIS
 Level: 15
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
@@ -10422,7 +10422,7 @@ SPECIES_PIFLET
 Level: 13
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
-SPECIES_DUNOSIS
+SPECIES_BELDENT
 Level: 15
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
@@ -11606,7 +11606,7 @@ SPECIES_MAGPILLAGE
 Level: 32
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-SPECIES_SILTSEER
+SPECIES_FERROCITY
 Level: 34
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
@@ -11631,7 +11631,7 @@ SPECIES_LOMBRE
 Level: 32
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-SPECIES_FERROCITY
+SPECIES_SHIVERGEIST
 Level: 34
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
@@ -11656,7 +11656,7 @@ SPECIES_PUMIMP
 Level: 32
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-SPECIES_SHIVERGEIST
+SPECIES_SILTSEER
 Level: 34
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
@@ -11681,7 +11681,7 @@ SPECIES_MAGPILLAGE
 Level: 32
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-SPECIES_SILTSEER
+SPECIES_FERROCITY
 Level: 34
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
@@ -11706,7 +11706,7 @@ SPECIES_LOMBRE
 Level: 32
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-SPECIES_FERROCITY
+SPECIES_SHIVERGEIST
 Level: 34
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
@@ -11731,7 +11731,7 @@ SPECIES_PUMIMP
 Level: 32
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-SPECIES_SHIVERGEIST
+SPECIES_SILTSEER
 Level: 34
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
@@ -13430,7 +13430,7 @@ Lotad
 Level: 13
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
-SPECIES_BELDENT
+SPECIES_NIPLUP
 Level: 15
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
@@ -13447,7 +13447,7 @@ SPECIES_PUMIMP
 Level: 13
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
-SPECIES_NIPLUP
+SPECIES_DUNOSIS
 Level: 15
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
