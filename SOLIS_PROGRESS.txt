@@ -1,0 +1,9 @@
+Solis map import v0.1
+
+Recovered original 55 x 21 tile map from the supplied Pokemon Test.gba. Original map block data and border preserved. General and Petalburg metatiles and collision attributes are byte-identical to Expansion 1.17.2. Added standalone SolisTown map and layout; vanilla opening unchanged.
+
+Design: small starting village; gym on a rise; access through a cave with strong Pokemon.
+
+Not yet implemented: cave warps, gym interior, houses, encounters, opening events, region naming, route connections. Map name display disabled until its own region section is assigned.
+
+Build verification blocked: ARM compiler unavailable in this environment. No playable ROM produced.

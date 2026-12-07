@@ -1,0 +1,397 @@
+#include "global.h"
+#include "solis_abilities.h"
+#include "battle_controllers.h"
+#include "battle_ai_record.h"
+#include "battle_scripts.h"
+#include "battle_script_commands.h"
+#include "battle_move_resolution.h"
+#include "battle_stat_change.h"
+#include "pokemon.h"
+#include "item.h"
+#include "random.h"
+#include "constants/abilities.h"
+#include "constants/battle_move_resolution.h"
+#include "constants/battle_end_turn.h"
+
+bool32 SolisOpposingAbility(enum BattlerId battler, enum Ability ability)
+{
+    for (u32 i = 0; i < gBattlersCount; i++)
+        if (!IsBattlerAlly(i, battler) && IsBattlerAlive(i) && GetBattlerAbility(i) == ability)
+            return TRUE;
+    return FALSE;
+}
+
+// State belongs to the active battler. Pickup's one use belongs to the party
+// slot, so switching cannot reset it. None of this extends the save format.
+void SolisLeave(enum BattlerId battler)
+{
+    memset(&gBattleStruct->solis[battler], 0, sizeof(gBattleStruct->solis[battler]));
+    gBattleStruct->solis[battler].enteredTurn = gBattleTurnCounter;
+    for (u32 i = 0; i < gBattlersCount; i++)
+    {
+        if (gBattleStruct->solis[i].telepathyTarget == battler)
+            gBattleStruct->solis[i].telepathyReady = FALSE;
+        if (gBattleStruct->solis[i].stickySource == battler)
+            gBattleStruct->solis[i].stickyUntil = 0;
+        // Pressure starts afresh against a new deployment; Torrent belongs to its user.
+        if (!IsBattlerAlly(i, battler))
+            gBattleStruct->solis[i].pressureReset = TRUE;
+    }
+}
+
+static void SyncStatus(enum BattlerId battler)
+{
+    SetMonData(GetBattlerMon(battler), MON_DATA_STATUS, &gBattleMons[battler].status1);
+    BtlController_EmitStatusIconUpdate(battler, B_COMM_TO_CONTROLLER, gBattleMons[battler].status1);
+    MarkBattlerForControllerExec(battler);
+}
+
+void SolisBeginMove(enum BattlerId battler, enum Move move)
+{
+    struct SolisAbilityState *s = &gBattleStruct->solis[battler];
+    s->eventMask = 0;
+    gBattleStruct->solis[GetOppositeBattler(battler)].eventMask = 0;
+    s->currentMove = move;
+    s->repeatDamage = !s->pressureReset && s->hasPreviousMove && s->previousMove == move && s->lastActionTurn + 1 == gBattleTurnCounter;
+    if (s->lastActionTurn != gBattleTurnCounter || !s->hasPreviousMove)
+    {
+        if (!IsBattleMoveStatus(move) && GetMoveType(move) == TYPE_WATER)
+        {
+            if (!s->hasPreviousMove || GetMoveType(s->previousMove) != TYPE_WATER || s->lastActionTurn + 1 != gBattleTurnCounter)
+                s->waterStreak = 0;
+            else if (s->waterStreak < 65535)
+                s->waterStreak++;
+        }
+        else
+            s->waterStreak = 0;
+    }
+    if (GetBattlerAbility(battler) == ABILITY_SYNCHRONIZE && gBattleMons[battler].status1)
+    {
+        TryDeactivateSleepClause(battler, gBattlerPartyIndexes[battler]);
+        gBattleMons[battler].status1 = 0;
+        gBattleMons[battler].volatiles.nightmare = FALSE;
+        SyncStatus(battler);
+    }
+}
+
+void SolisFinishMove(enum BattlerId attacker, enum BattlerId target, enum Move move)
+{
+    struct SolisAbilityState *s = &gBattleStruct->solis[attacker];
+    s->previousMove = move;
+    s->hasPreviousMove = !gBattleStruct->unableToUseMove;
+    s->lastActionTurn = gBattleTurnCounter;
+    s->pressureReset = FALSE;
+    if (s->telepathyReady && s->telepathyTarget == target && IsBattlerTurnDamaged(target, EXCLUDING_SUBSTITUTES))
+        s->telepathyReady = FALSE;
+}
+
+u32 SolisModifyPower(struct DamageContext *ctx, u32 power)
+{
+    struct SolisAbilityState *s = &gBattleStruct->solis[ctx->battlerAtk];
+    u64 result = power;
+    if (ctx->isSelfInflicted) return power;
+    if (ctx->abilities[ctx->battlerAtk] == ABILITY_TORRENT && ctx->moveType == TYPE_WATER)
+        result = result * (5u + s->waterStreak) / 5u;
+    if (ctx->abilities[ctx->battlerAtk] == ABILITY_TELEPATHY && s->telepathyReady && s->telepathyTarget == ctx->battlerDef)
+        result = result * 13 / 10;
+    if (ctx->abilities[ctx->battlerAtk] == ABILITY_FLOWER_VEIL && MoveHasAdditionalEffect(ctx->move, MOVE_EFFECT_ABSORB))
+        result = result * 13 / 10;
+    if (ctx->abilities[ctx->battlerDef] == ABILITY_PRESSURE && s->repeatDamage)
+        result /= 2;
+    // Saturate at the engine's numeric boundary, not a designed streak cap.
+    return max(1, min(result, 0xFFFFFFFFu));
+}
+
+u32 SolisModifySpeed(enum BattlerId battler, enum Ability ability, u32 speed, u32 weather)
+{
+    if (ability == ABILITY_EARLY_BIRD && gBattleStruct->solis[battler].enteredTurn == gBattleTurnCounter)
+        speed = speed * 3 / 2;
+    if (ability == ABILITY_RAIN_DISH)
+        speed = (weather & B_WEATHER_RAIN) ? speed * 3 / 4 : speed * 3 / 2;
+    if (ability != ABILITY_MAGMA_ARMOR && ability != ABILITY_LIMBER && weather & B_WEATHER_OVERGROWTH && !IS_BATTLER_OF_TYPE(battler, TYPE_GRASS))
+        speed = speed * 3 / 4;
+    return max(1, speed);
+}
+
+bool32 SolisStickyActive(enum BattlerId battler)
+{
+    struct SolisAbilityState *s = &gBattleStruct->solis[battler];
+    return s->stickyUntil != 0 && s->stickyUntil >= gBattleTurnCounter
+        && IsBattlerAlive(s->stickySource) && GetBattlerAbility(s->stickySource) == ABILITY_STICKY_HOLD;
+}
+
+s32 SolisModifyPriority(enum BattlerId battler, enum Ability ability, enum Move move, s32 priority)
+{
+    enum BattlerId foe = GetOppositeBattler(battler);
+    if (IsBattlerAlive(foe) && GetBattlerAbility(foe) == ABILITY_OWN_TEMPO && priority > 0)
+        priority = 0;
+    if (IsBattleMoveStatus(move) && SolisStickyActive(battler))
+        priority--;
+    return priority;
+}
+
+void SolisDelaySwitches(void)
+{
+    // Stable partition: items retain their precedence, then moves, then manual
+    // switches facing Suction Cups. U-turn/Volt Switch are still move actions.
+    for (s32 i = gBattlersCount - 2; i >= 0; i--)
+    {
+        enum BattlerId b = gBattlerByTurnOrder[i];
+        enum BattlerId foe = GetOppositeBattler(b);
+        if (gActionsByTurnOrder[i] != B_ACTION_SWITCH || !IsBattlerAlive(foe) || GetBattlerAbility(foe) != ABILITY_SUCTION_CUPS)
+            continue;
+        for (u32 j = i; j + 1 < gBattlersCount; j++)
+        {
+            enum BattlerId next = gBattlerByTurnOrder[j + 1];
+            u8 action = gActionsByTurnOrder[j + 1];
+            gBattlerByTurnOrder[j] = next;
+            gActionsByTurnOrder[j] = action;
+            gBattlerByTurnOrder[j + 1] = b;
+            gActionsByTurnOrder[j + 1] = B_ACTION_SWITCH;
+        }
+    }
+}
+
+static bool32 StatEffect(enum BattlerId owner, enum BattlerId target, enum Stat stat, s32 stages)
+{
+    if (!IsBattlerAlive(target)) return FALSE;
+    gEffectBattler = gBattlerAbility = owner;
+    SetStatChange(target, stat, stages);
+    BattleScriptCall(BattleScript_AbilityStatChange);
+    return TRUE;
+}
+
+static bool32 Retaliate(enum BattlerId owner, enum BattlerId attacker)
+{
+    if (!IsBattlerAlive(attacker) || GetBattlerAbility(attacker) == ABILITY_MAGIC_GUARD) return FALSE;
+    gBattlerAbility = owner;
+    PREPARE_ABILITY_BUFFER(gBattleTextBuff1, GetBattlerAbility(owner));
+    SetPassiveDamageAmount(attacker, max(1, GetNonDynamaxMaxHP(attacker) / 8));
+    BattleScriptCall(BattleScript_RoughSkinActivates);
+    return TRUE;
+}
+
+static bool32 StatusEffect(enum BattlerId owner, enum BattlerId target, enum MoveEffect effect)
+{
+    if (!IsBattlerAlive(target)) return FALSE;
+    if (!CanSetNonVolatileStatus(owner, target, GetBattlerAbility(owner), GetBattlerAbility(target), effect, CHECK_TRIGGER)) return FALSE;
+    gEffectBattler = target;
+    gBattleScripting.battler = owner;
+    gBattleScripting.moveEffect = effect;
+    PREPARE_ABILITY_BUFFER(gBattleTextBuff1, GetBattlerAbility(owner));
+    BattleScriptCall(BattleScript_AbilityStatusEffect);
+    return TRUE;
+}
+
+static bool32 HealSelf(enum BattlerId battler, u32 divisor)
+{
+    if (IsBattlerAtMaxHp(battler) || gBattleMons[battler].volatiles.healBlockTimer) return FALSE;
+    gBattlerAttacker = gBattlerAbility = battler;
+    SetHealAmount(battler, max(1, GetNonDynamaxMaxHP(battler) / divisor));
+    BattleScriptCall(BattleScript_AbilityHpHeal);
+    return TRUE;
+}
+
+bool32 SolisTryInclement(enum BattlerId battler, enum Move move)
+{
+    enum BattleWeather weather;
+    if (GetBattlerAbility(battler) != ABILITY_INCLEMENT || gBattleStruct->solis[battler].inclementUsed || IsBattleMoveStatus(move)) return FALSE;
+    switch (GetMoveType(move))
+    {
+    case TYPE_FIRE: weather = BATTLE_WEATHER_SUN; break;
+    case TYPE_WATER: weather = BATTLE_WEATHER_RAIN; break;
+    case TYPE_ICE: weather = GetConfig(B_SNOW_WARNING) >= GEN_9 ? BATTLE_WEATHER_SNOW : BATTLE_WEATHER_HAIL; break;
+    case TYPE_ROCK: weather = BATTLE_WEATHER_SANDSTORM; break;
+    case TYPE_GRASS: weather = BATTLE_WEATHER_OVERGROWTH; break;
+    default: return FALSE;
+    }
+    gBattleStruct->solis[battler].inclementUsed = TRUE;
+    if (TryChangeBattleWeather(battler, weather, ABILITY_INCLEMENT) != WEATHER_FAILURE_SUCCESS) return FALSE;
+    gBattlerAbility = gBattleScripting.battler = battler;
+    gLastUsedAbility = ABILITY_INCLEMENT;
+    RecordAbilityBattle(battler, ABILITY_INCLEMENT);
+    BattleScriptCall(BattleScript_WeatherAbilityActivates);
+    return TRUE;
+}
+
+void SolisRememberConsumedItem(enum BattlerId battler, enum Item item)
+{
+    u32 trainer = GetBattlerTrainer(battler), slot = gBattlerPartyIndexes[battler];
+    if (!gBattleStruct->solisPickupUsed[trainer][slot] && GetBattlerAbility(battler) == ABILITY_PICKUP)
+    {
+        gBattleStruct->solisPickupItem[trainer][slot] = item;
+        gBattleStruct->solisPickupTurn[trainer][slot] = gBattleTurnCounter
+            + (gBattleStruct->eventState.endTurn > ENDTURN_ORDER && gBattleStruct->eventState.endTurn < ENDTURN_COUNT ? 1 : 2);
+    }
+}
+
+s32 SolisAbilityEffect(enum AbilityEffect event, enum BattlerId battler, enum Ability ability, enum Move move, bool32 trigger)
+{
+    enum BattlerId atk = gBattlerAttacker, def = gBattlerTarget;
+    struct SolisAbilityState *s = &gBattleStruct->solis[battler];
+    enum BattlerId foe = GetOppositeBattler(battler);
+    bool32 contact = IsMoveMakingContact(atk, def, GetBattlerAbility(atk), GetBattlerHoldEffect(atk), move);
+    bool32 hit = IsBattlerTurnDamaged(def, EXCLUDING_SUBSTITUTES);
+    if (event == ABILITYEFFECT_ON_SWITCHIN && trigger)
+    {
+        if (ability == ABILITY_OVERGROW)
+        {
+            if (TryChangeBattleWeather(battler, BATTLE_WEATHER_OVERGROWTH, ability) != WEATHER_FAILURE_SUCCESS) return 0;
+            gBattlerAbility = gBattleScripting.battler = battler;
+            BattleScriptCall(BattleScript_WeatherAbilityActivates);
+            return 1;
+        }
+        if (ability == ABILITY_LIGHT_METAL) return StatEffect(battler, battler, STAT_SPEED, 1);
+        if (ability == ABILITY_CUTE_CHARM && IsBattlerAlive(foe))
+        {
+            if (GetBattlerAbility(foe) == ABILITY_OBLIVIOUS) return 0;
+            return StatEffect(battler, foe, STAT_SPATK, -1);
+        }
+        if (ability == ABILITY_ILLUMINATE && IsBattlerAlive(foe)) return StatEffect(battler, foe, STAT_EVASION, -1);
+    }
+    if (event == ABILITYEFFECT_ENDTURN && IsBattlerAlive(battler))
+    {
+        if (ability == ABILITY_LEAF_GUARD)
+            return (GetWeather() & B_WEATHER_SUN) ? HealSelf(battler, 8) : 0;
+        if (ability == ABILITY_STENCH)
+            return RandomPercentage(RNG_STENCH, 30) ? StatusEffect(battler, foe, MOVE_EFFECT_TOXIC) : 0;
+        if (ability == ABILITY_HEALER)
+        {
+            struct Pokemon *party = GetBattlerParty(battler);
+            for (u32 i = 0; i < PARTY_SIZE; i++)
+            {
+                u32 zero = 0;
+                if (!GetMonData(&party[i], MON_DATA_HP) || !GetMonData(&party[i], MON_DATA_STATUS) || !RandomPercentage(RNG_HEALER, 30)) continue;
+                SetMonData(&party[i], MON_DATA_STATUS, &zero);
+                for (u32 b = 0; b < gBattlersCount; b++)
+                    if (IsBattlerAlly(b, battler) && gBattlerPartyIndexes[b] == i)
+                    {
+                        TryDeactivateSleepClause(b, i);
+                        gBattleMons[b].status1 = 0;
+                        gBattleMons[b].volatiles.nightmare = FALSE;
+                        SyncStatus(b);
+                    }
+            }
+            return 0;
+        }
+        if (ability == ABILITY_PICKUP)
+        {
+            u32 trainer = GetBattlerTrainer(battler), slot = gBattlerPartyIndexes[battler];
+            if (!gBattleStruct->solisPickupUsed[trainer][slot] && gBattleMons[battler].item == ITEM_NONE
+             && gBattleStruct->solisPickupItem[trainer][slot] != ITEM_NONE && gBattleTurnCounter >= gBattleStruct->solisPickupTurn[trainer][slot])
+            {
+                enum Item item = gBattleStruct->solisPickupItem[trainer][slot];
+                gBattleStruct->solisPickupUsed[trainer][slot] = TRUE;
+                gBattleMons[battler].item = item;
+                SetMonData(GetBattlerMon(battler), MON_DATA_HELD_ITEM, &item);
+                BtlController_EmitSetMonData(battler, B_COMM_TO_CONTROLLER, REQUEST_HELDITEM_BATTLE, 0, sizeof(item), &item);
+                MarkBattlerForControllerExec(battler);
+                return 0;
+            }
+            return -1; // retain ordinary Pickup behavior as well
+        }
+    }
+    if (event == ABILITYEFFECT_MOVE_END)
+    {
+        if (ability != ABILITY_HYPER_CUTTER && ability != ABILITY_BIG_PECKS
+         && ability != ABILITY_TELEPATHY && ability != ABILITY_WHITE_SMOKE
+         && ability != ABILITY_SAND_STREAM && ability != ABILITY_SNOW_CLOAK
+         && ability != ABILITY_LIQUID_OOZE && ability != ABILITY_ANGER_POINT
+         && ability != ABILITY_CUTE_CHARM && ability != ABILITY_PICKPOCKET)
+            return -1;
+        if (ability == ABILITY_ANGER_POINT && gSpecialStatuses[battler].criticalHit)
+            return -1; // Preserve the original max-Attack trigger.
+        if (s->eventMask & 1) return 0;
+        s->eventMask |= 1;
+        if (hit && IsBattlerAlive(battler))
+        {
+            if (ability == ABILITY_BIG_PECKS && contact) return StatEffect(battler,battler,STAT_DEF,1);
+            if (ability == ABILITY_TELEPATHY && !contact) { s->telepathyReady=TRUE;s->telepathyTarget=atk;return 0; }
+            if ((ability == ABILITY_WHITE_SMOKE || (ability == ABILITY_SAND_STREAM && GetWeather() & B_WEATHER_SANDSTORM)) && !contact) return Retaliate(battler,atk);
+            if (ability == ABILITY_SNOW_CLOAK && !contact && GetWeather() & B_WEATHER_ICY_ANY) return StatEffect(battler,atk,STAT_SPEED,-1);
+            if (ability == ABILITY_LIQUID_OOZE && contact && RandomPercentage(RNG_POISON_TOUCH,30)) return StatusEffect(battler,atk,MOVE_EFFECT_POISON);
+            if (ability == ABILITY_ANGER_POINT && !gSpecialStatuses[battler].criticalHit && IsBattlerTurnDamaged(battler,EXCLUDING_SUBSTITUTES))
+            {
+                struct DamageContext ctx = {0};
+                ctx.battlerAtk=atk;ctx.battlerDef=battler;ctx.move=ctx.chosenMove=ctx.baseMove=move;ctx.moveType=GetBattleMoveType(move);
+                for(u32 i=0;i<gBattlersCount;i++){ctx.abilities[i]=GetBattlerAbility(i);ctx.holdEffects[i]=GetBattlerHoldEffect(i);}
+                if(CalcTypeEffectivenessMultiplier(&ctx)>=UQ_4_12(2.0))return StatEffect(battler,battler,STAT_ATK,1);
+            }
+        }
+        if (ability == ABILITY_CUTE_CHARM || ability == ABILITY_SNOW_CLOAK || ability == ABILITY_TELEPATHY || ability == ABILITY_PICKPOCKET) return 0;
+    }
+    if (event == ABILITYEFFECT_MOVE_END_ATTACKER)
+    {
+        if (ability != ABILITY_PLUS && ability != ABILITY_SOUNDPROOF && ability != ABILITY_SUPER_LUCK
+         && ability != ABILITY_DAMP && ability != ABILITY_SWARM && ability != ABILITY_STICKY_HOLD
+         && ability != ABILITY_PICKPOCKET && ability != ABILITY_STENCH)
+            return -1;
+        if (s->eventMask & 2) return 0;
+        // A later hit can be the first critical hit of a multi-hit move.
+        if (ability != ABILITY_SUPER_LUCK || gSpecialStatuses[def].criticalHit)
+            s->eventMask |= 2;
+        bool32 success = !gBattleStruct->unableToUseMove && (!IsBattlerUnaffectedByMove(def) || ability == ABILITY_SOUNDPROOF);
+        if (ability == ABILITY_STENCH) return 0; // no original flinch proc
+        if (success && IsBattlerAlive(battler))
+        {
+            if (ability == ABILITY_PLUS && IsBattleMoveStatus(move)
+             && (!s->plusUsed || s->plusTurn != gBattleTurnCounter))
+            {
+                s->plusUsed=TRUE;s->plusTurn=gBattleTurnCounter;
+                return StatEffect(battler,battler,STAT_SPATK,1);
+            }
+            if (ability == ABILITY_SOUNDPROOF && IsSoundMove(move))
+            {
+                static const enum Stat stats[]={STAT_DEF,STAT_SPDEF,STAT_SPATK};
+                return StatEffect(battler,battler,stats[RandomUniform(RNG_MOODY_INCREASE,0,2)],1);
+            }
+            if (ability == ABILITY_SUPER_LUCK && gSpecialStatuses[def].criticalHit)
+            {
+                static const enum Stat stats[]={STAT_ATK,STAT_DEF,STAT_SPATK,STAT_SPDEF,STAT_SPEED};
+                return StatEffect(battler,battler,stats[RandomUniform(RNG_MOODY_INCREASE,0,4)],2);
+            }
+            if (hit && IsBattlerAlive(def))
+            {
+                if (ability == ABILITY_DAMP && GetBattleMoveType(move)==TYPE_WATER)return StatEffect(battler,def,STAT_SPEED,-1);
+                if (ability == ABILITY_SWARM && GetBattleMoveType(move)==TYPE_BUG)gBattleStruct->solis[def].swarmTurns=3;
+                if (ability == ABILITY_STICKY_HOLD && contact){gBattleStruct->solis[def].stickySource=battler;gBattleStruct->solis[def].stickyUntil=gBattleTurnCounter+1;}
+                if (ability == ABILITY_PICKPOCKET && gBattleMons[battler].item==ITEM_NONE && gBattleMons[def].item!=ITEM_NONE
+                 && GetBattlerAbility(def)!=ABILITY_STICKY_HOLD && CanStealItem(battler,def,gBattleMons[def].item) && !GetBattlerPartyState(def)->isKnockedOff)
+                {
+                    StealTargetItem(battler,def,ITEM_NONE,FALSE);
+                    gBattlerAbility=battler;gEffectBattler=def;
+                    BattleScriptCall(BattleScript_MagicianActivates);return 1;
+                }
+            }
+        }
+    }
+    return -1;
+}
+
+bool32 SolisEndTurnInfestation(enum BattlerId battler)
+{
+    if (!gBattleStruct->solis[battler].swarmTurns) return FALSE;
+    gBattleStruct->solis[battler].swarmTurns--;
+    if (!IsBattlerAlive(battler) || GetBattlerAbility(battler)==ABILITY_MAGIC_GUARD) return FALSE;
+    gBattlerAttacker=battler;
+    gBattlerAbility=GetOppositeBattler(battler);
+    SetPassiveDamageAmount(battler,max(1,GetNonDynamaxMaxHP(battler)/8));
+    BattleScriptCall(BattleScript_SolisInfestation);
+    return TRUE;
+}
+
+// Separate phase: catches self-targeting setup moves without displacing Plus.
+bool32 SolisFoeStatusReaction(enum BattlerId attacker, enum Move move)
+{
+    enum BattlerId owner=GetOppositeBattler(attacker);
+    if (!IsBattlerAlive(owner) || GetBattlerAbility(owner)!=ABILITY_HYPER_CUTTER
+     || !IsBattleMoveStatus(move) || gBattleStruct->unableToUseMove)
+        return FALSE;
+    for (u32 i=0;i<GetMoveAdditionalEffectCount(move);i++)
+    {
+        enum MoveEffect effect=GetMoveAdditionalEffectById(move,i)->moveEffect;
+        if (effect==STAT_CHANGE_EFFECT_PLUS || effect==STAT_CHANGE_EFFECT_MINUS)
+            return RandomPercentage(RNG_STATIC,50) ? StatusEffect(owner,attacker,MOVE_EFFECT_PARALYSIS) : FALSE;
+    }
+    return FALSE;
+}

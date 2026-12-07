@@ -1,0 +1,3648 @@
+[
+  {
+    "species": "SPECIES_PIKIPEK",
+    "old": [
+      "KEEN_EYE",
+      "SKILL_LINK",
+      "PICKUP"
+    ],
+    "new": [
+      "SKILL_LINK",
+      "NONE",
+      "PICKUP"
+    ]
+  },
+  {
+    "species": "SPECIES_TRUMBEAK",
+    "old": [
+      "KEEN_EYE",
+      "SKILL_LINK",
+      "PICKUP"
+    ],
+    "new": [
+      "SKILL_LINK",
+      "NONE",
+      "PICKUP"
+    ]
+  },
+  {
+    "species": "SPECIES_TOUCANNON",
+    "old": [
+      "KEEN_EYE",
+      "SKILL_LINK",
+      "SHEER_FORCE"
+    ],
+    "new": [
+      "SKILL_LINK",
+      "NONE",
+      "SHEER_FORCE"
+    ]
+  },
+  {
+    "species": "SPECIES_ROCKRUFF",
+    "old": [
+      "KEEN_EYE",
+      "VITAL_SPIRIT",
+      "STEADFAST"
+    ],
+    "new": [
+      "VITAL_SPIRIT",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_LYCANROC_MIDDAY",
+    "old": [
+      "KEEN_EYE",
+      "SAND_RUSH",
+      "STEADFAST"
+    ],
+    "new": [
+      "SAND_RUSH",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_LYCANROC_MIDNIGHT",
+    "old": [
+      "KEEN_EYE",
+      "VITAL_SPIRIT",
+      "NO_GUARD"
+    ],
+    "new": [
+      "VITAL_SPIRIT",
+      "NONE",
+      "NO_GUARD"
+    ]
+  },
+  {
+    "species": "SPECIES_WIMPOD",
+    "old": [
+      "WIMP_OUT",
+      "NONE",
+      "NONE"
+    ],
+    "unresolved": "No surviving approved ability; retain until replacement is designed."
+  },
+  {
+    "species": "SPECIES_GOLISOPOD",
+    "old": [
+      "EMERGENCY_EXIT",
+      "NONE",
+      "NONE"
+    ],
+    "unresolved": "No surviving approved ability; retain until replacement is designed."
+  },
+  {
+    "species": "SPECIES_SANDYGAST",
+    "old": [
+      "WATER_COMPACTION",
+      "NONE",
+      "SAND_VEIL"
+    ],
+    "new": [
+      "WATER_COMPACTION",
+      "NONE",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_PALOSSAND",
+    "old": [
+      "WATER_COMPACTION",
+      "NONE",
+      "SAND_VEIL"
+    ],
+    "new": [
+      "WATER_COMPACTION",
+      "NONE",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_TURTONATOR",
+    "old": [
+      "SHELL_ARMOR",
+      "NONE",
+      "NONE"
+    ],
+    "new": [
+      "BATTLE_ARMOR",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_PIDGEY",
+    "old": [
+      "KEEN_EYE",
+      "TANGLED_FEET",
+      "BIG_PECKS"
+    ],
+    "new": [
+      "BIG_PECKS",
+      "NONE",
+      "BIG_PECKS"
+    ]
+  },
+  {
+    "species": "SPECIES_PIDGEY",
+    "old": [
+      "KEEN_EYE",
+      "NONE",
+      "BIG_PECKS"
+    ],
+    "new": [
+      "BIG_PECKS",
+      "NONE",
+      "BIG_PECKS"
+    ]
+  },
+  {
+    "species": "SPECIES_PIDGEOTTO",
+    "old": [
+      "KEEN_EYE",
+      "TANGLED_FEET",
+      "BIG_PECKS"
+    ],
+    "new": [
+      "BIG_PECKS",
+      "NONE",
+      "BIG_PECKS"
+    ]
+  },
+  {
+    "species": "SPECIES_PIDGEOTTO",
+    "old": [
+      "KEEN_EYE",
+      "NONE",
+      "BIG_PECKS"
+    ],
+    "new": [
+      "BIG_PECKS",
+      "NONE",
+      "BIG_PECKS"
+    ]
+  },
+  {
+    "species": "SPECIES_PIDGEOT",
+    "old": [
+      "KEEN_EYE",
+      "TANGLED_FEET",
+      "BIG_PECKS"
+    ],
+    "new": [
+      "BIG_PECKS",
+      "NONE",
+      "BIG_PECKS"
+    ]
+  },
+  {
+    "species": "SPECIES_PIDGEOT",
+    "old": [
+      "KEEN_EYE",
+      "NONE",
+      "BIG_PECKS"
+    ],
+    "new": [
+      "BIG_PECKS",
+      "NONE",
+      "BIG_PECKS"
+    ]
+  },
+  {
+    "species": "SPECIES_SPEAROW",
+    "old": [
+      "KEEN_EYE",
+      "NONE",
+      "SNIPER"
+    ],
+    "new": [
+      "SNIPER",
+      "NONE",
+      "SNIPER"
+    ]
+  },
+  {
+    "species": "SPECIES_FEAROW",
+    "old": [
+      "KEEN_EYE",
+      "NONE",
+      "SNIPER"
+    ],
+    "new": [
+      "SNIPER",
+      "NONE",
+      "SNIPER"
+    ]
+  },
+  {
+    "species": "SPECIES_SANDSHREW",
+    "old": [
+      "SAND_VEIL",
+      "NONE",
+      "SAND_RUSH"
+    ],
+    "new": [
+      "SAND_STREAM",
+      "NONE",
+      "SAND_RUSH"
+    ]
+  },
+  {
+    "species": "SPECIES_SANDSLASH",
+    "old": [
+      "SAND_VEIL",
+      "NONE",
+      "SAND_RUSH"
+    ],
+    "new": [
+      "SAND_STREAM",
+      "NONE",
+      "SAND_RUSH"
+    ]
+  },
+  {
+    "species": "SPECIES_WIGGLYTUFF",
+    "old": [
+      "CUTE_CHARM",
+      "COMPETITIVE",
+      "FRISK"
+    ],
+    "new": [
+      "CUTE_CHARM",
+      "COMPETITIVE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_WIGGLYTUFF",
+    "old": [
+      "CUTE_CHARM",
+      "NONE",
+      "FRISK"
+    ],
+    "new": [
+      "CUTE_CHARM",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_DIGLETT",
+    "old": [
+      "SAND_VEIL",
+      "ARENA_TRAP",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "SAND_STREAM",
+      "ARENA_TRAP",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_DUGTRIO",
+    "old": [
+      "SAND_VEIL",
+      "ARENA_TRAP",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "SAND_STREAM",
+      "ARENA_TRAP",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_DIGLETT_ALOLA",
+    "old": [
+      "SAND_VEIL",
+      "TANGLING_HAIR",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "SAND_STREAM",
+      "TANGLING_HAIR",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_DUGTRIO_ALOLA",
+    "old": [
+      "SAND_VEIL",
+      "TANGLING_HAIR",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "SAND_STREAM",
+      "TANGLING_HAIR",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_MEOWTH_ALOLA",
+    "old": [
+      "PICKUP",
+      "TECHNICIAN",
+      "RATTLED"
+    ],
+    "new": [
+      "PICKUP",
+      "TECHNICIAN",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_PERSIAN_ALOLA",
+    "old": [
+      "FUR_COAT",
+      "TECHNICIAN",
+      "RATTLED"
+    ],
+    "new": [
+      "FUR_COAT",
+      "TECHNICIAN",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_MACHOP",
+    "old": [
+      "GUTS",
+      "NO_GUARD",
+      "STEADFAST"
+    ],
+    "new": [
+      "GUTS",
+      "NO_GUARD",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_MACHOP",
+    "old": [
+      "GUTS",
+      "NONE",
+      "STEADFAST"
+    ],
+    "new": [
+      "GUTS",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_MACHOKE",
+    "old": [
+      "GUTS",
+      "NO_GUARD",
+      "STEADFAST"
+    ],
+    "new": [
+      "GUTS",
+      "NO_GUARD",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_MACHOKE",
+    "old": [
+      "GUTS",
+      "NONE",
+      "STEADFAST"
+    ],
+    "new": [
+      "GUTS",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_MACHAMP",
+    "old": [
+      "GUTS",
+      "NO_GUARD",
+      "STEADFAST"
+    ],
+    "new": [
+      "GUTS",
+      "NO_GUARD",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_MACHAMP",
+    "old": [
+      "GUTS",
+      "NONE",
+      "STEADFAST"
+    ],
+    "new": [
+      "GUTS",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_MACHAMP_GMAX",
+    "old": [
+      "GUTS",
+      "NO_GUARD",
+      "STEADFAST"
+    ],
+    "new": [
+      "GUTS",
+      "NO_GUARD",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_MACHAMP_GMAX",
+    "old": [
+      "GUTS",
+      "NONE",
+      "STEADFAST"
+    ],
+    "new": [
+      "GUTS",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_GEODUDE",
+    "old": [
+      "ROCK_HEAD",
+      "STURDY",
+      "SAND_VEIL"
+    ],
+    "new": [
+      "ROCK_HEAD",
+      "STURDY",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_GRAVELER",
+    "old": [
+      "ROCK_HEAD",
+      "STURDY",
+      "SAND_VEIL"
+    ],
+    "new": [
+      "ROCK_HEAD",
+      "STURDY",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_GOLEM",
+    "old": [
+      "ROCK_HEAD",
+      "STURDY",
+      "SAND_VEIL"
+    ],
+    "new": [
+      "ROCK_HEAD",
+      "STURDY",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_SLOWBRO_MEGA",
+    "old": [
+      "SHELL_ARMOR",
+      "SHELL_ARMOR",
+      "SHELL_ARMOR"
+    ],
+    "new": [
+      "BATTLE_ARMOR",
+      "NONE",
+      "BATTLE_ARMOR"
+    ]
+  },
+  {
+    "species": "SPECIES_FARFETCHD",
+    "old": [
+      "KEEN_EYE",
+      "INNER_FOCUS",
+      "DEFIANT"
+    ],
+    "new": [
+      "INNER_FOCUS",
+      "NONE",
+      "DEFIANT"
+    ]
+  },
+  {
+    "species": "SPECIES_FARFETCHD_GALAR",
+    "old": [
+      "STEADFAST",
+      "NONE",
+      "SCRAPPY"
+    ],
+    "new": [
+      "SCRAPPY",
+      "NONE",
+      "SCRAPPY"
+    ]
+  },
+  {
+    "species": "SPECIES_SIRFETCHD",
+    "old": [
+      "STEADFAST",
+      "NONE",
+      "SCRAPPY"
+    ],
+    "new": [
+      "SCRAPPY",
+      "NONE",
+      "SCRAPPY"
+    ]
+  },
+  {
+    "species": "SPECIES_DODUO",
+    "old": [
+      "RUN_AWAY",
+      "EARLY_BIRD",
+      "TANGLED_FEET"
+    ],
+    "new": [
+      "RUN_AWAY",
+      "EARLY_BIRD",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_DODRIO",
+    "old": [
+      "RUN_AWAY",
+      "EARLY_BIRD",
+      "TANGLED_FEET"
+    ],
+    "new": [
+      "RUN_AWAY",
+      "EARLY_BIRD",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_SHELLDER",
+    "old": [
+      "SHELL_ARMOR",
+      "SKILL_LINK",
+      "OVERCOAT"
+    ],
+    "new": [
+      "BATTLE_ARMOR",
+      "SKILL_LINK",
+      "OVERCOAT"
+    ]
+  },
+  {
+    "species": "SPECIES_SHELLDER",
+    "old": [
+      "SHELL_ARMOR",
+      "NONE",
+      "OVERCOAT"
+    ],
+    "new": [
+      "BATTLE_ARMOR",
+      "NONE",
+      "OVERCOAT"
+    ]
+  },
+  {
+    "species": "SPECIES_CLOYSTER",
+    "old": [
+      "SHELL_ARMOR",
+      "SKILL_LINK",
+      "OVERCOAT"
+    ],
+    "new": [
+      "BATTLE_ARMOR",
+      "SKILL_LINK",
+      "OVERCOAT"
+    ]
+  },
+  {
+    "species": "SPECIES_CLOYSTER",
+    "old": [
+      "SHELL_ARMOR",
+      "NONE",
+      "OVERCOAT"
+    ],
+    "new": [
+      "BATTLE_ARMOR",
+      "NONE",
+      "OVERCOAT"
+    ]
+  },
+  {
+    "species": "SPECIES_STEELIX_MEGA",
+    "old": [
+      "SAND_FORCE",
+      "SAND_FORCE",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "SAND_STREAM",
+      "NONE",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_DROWZEE",
+    "old": [
+      "INSOMNIA",
+      "FOREWARN",
+      "INNER_FOCUS"
+    ],
+    "new": [
+      "FOREWARN",
+      "NONE",
+      "INNER_FOCUS"
+    ]
+  },
+  {
+    "species": "SPECIES_DROWZEE",
+    "old": [
+      "INSOMNIA",
+      "NONE",
+      "INNER_FOCUS"
+    ],
+    "new": [
+      "INNER_FOCUS",
+      "NONE",
+      "INNER_FOCUS"
+    ]
+  },
+  {
+    "species": "SPECIES_HYPNO",
+    "old": [
+      "INSOMNIA",
+      "FOREWARN",
+      "INNER_FOCUS"
+    ],
+    "new": [
+      "FOREWARN",
+      "NONE",
+      "INNER_FOCUS"
+    ]
+  },
+  {
+    "species": "SPECIES_HYPNO",
+    "old": [
+      "INSOMNIA",
+      "NONE",
+      "INNER_FOCUS"
+    ],
+    "new": [
+      "INNER_FOCUS",
+      "NONE",
+      "INNER_FOCUS"
+    ]
+  },
+  {
+    "species": "SPECIES_KRABBY",
+    "old": [
+      "HYPER_CUTTER",
+      "SHELL_ARMOR",
+      "SHEER_FORCE"
+    ],
+    "new": [
+      "HYPER_CUTTER",
+      "BATTLE_ARMOR",
+      "SHEER_FORCE"
+    ]
+  },
+  {
+    "species": "SPECIES_KINGLER",
+    "old": [
+      "HYPER_CUTTER",
+      "SHELL_ARMOR",
+      "SHEER_FORCE"
+    ],
+    "new": [
+      "HYPER_CUTTER",
+      "BATTLE_ARMOR",
+      "SHEER_FORCE"
+    ]
+  },
+  {
+    "species": "SPECIES_KINGLER_GMAX",
+    "old": [
+      "HYPER_CUTTER",
+      "SHELL_ARMOR",
+      "SHEER_FORCE"
+    ],
+    "new": [
+      "HYPER_CUTTER",
+      "BATTLE_ARMOR",
+      "SHEER_FORCE"
+    ]
+  },
+  {
+    "species": "SPECIES_EXEGGUTOR_ALOLA",
+    "old": [
+      "FRISK",
+      "NONE",
+      "HARVEST"
+    ],
+    "new": [
+      "HARVEST",
+      "NONE",
+      "HARVEST"
+    ]
+  },
+  {
+    "species": "SPECIES_TYROGUE",
+    "old": [
+      "GUTS",
+      "STEADFAST",
+      "VITAL_SPIRIT"
+    ],
+    "new": [
+      "GUTS",
+      "NONE",
+      "VITAL_SPIRIT"
+    ]
+  },
+  {
+    "species": "SPECIES_HITMONCHAN",
+    "old": [
+      "KEEN_EYE",
+      "IRON_FIST",
+      "INNER_FOCUS"
+    ],
+    "new": [
+      "IRON_FIST",
+      "NONE",
+      "INNER_FOCUS"
+    ]
+  },
+  {
+    "species": "SPECIES_HITMONCHAN",
+    "old": [
+      "KEEN_EYE",
+      "NONE",
+      "INNER_FOCUS"
+    ],
+    "new": [
+      "INNER_FOCUS",
+      "NONE",
+      "INNER_FOCUS"
+    ]
+  },
+  {
+    "species": "SPECIES_HITMONTOP",
+    "old": [
+      "INTIMIDATE",
+      "TECHNICIAN",
+      "STEADFAST"
+    ],
+    "new": [
+      "INTIMIDATE",
+      "TECHNICIAN",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_HITMONTOP",
+    "old": [
+      "INTIMIDATE",
+      "NONE",
+      "STEADFAST"
+    ],
+    "new": [
+      "INTIMIDATE",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_GOLDEEN",
+    "old": [
+      "SWIFT_SWIM",
+      "WATER_VEIL",
+      "LIGHTNING_ROD"
+    ],
+    "new": [
+      "SWIFT_SWIM",
+      "DRIZZLE",
+      "LIGHTNING_ROD"
+    ]
+  },
+  {
+    "species": "SPECIES_SEAKING",
+    "old": [
+      "SWIFT_SWIM",
+      "WATER_VEIL",
+      "LIGHTNING_ROD"
+    ],
+    "new": [
+      "SWIFT_SWIM",
+      "DRIZZLE",
+      "LIGHTNING_ROD"
+    ]
+  },
+  {
+    "species": "SPECIES_MR_RIME",
+    "old": [
+      "TANGLED_FEET",
+      "SCREEN_CLEANER",
+      "ICE_BODY"
+    ],
+    "new": [
+      "SCREEN_CLEANER",
+      "NONE",
+      "ICE_BODY"
+    ]
+  },
+  {
+    "species": "SPECIES_SCYTHER",
+    "old": [
+      "SWARM",
+      "TECHNICIAN",
+      "STEADFAST"
+    ],
+    "new": [
+      "SWARM",
+      "TECHNICIAN",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_SCYTHER",
+    "old": [
+      "SWARM",
+      "NONE",
+      "STEADFAST"
+    ],
+    "new": [
+      "SWARM",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_MAGIKARP",
+    "old": [
+      "SWIFT_SWIM",
+      "NONE",
+      "RATTLED"
+    ],
+    "new": [
+      "SWIFT_SWIM",
+      "NONE",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_LAPRAS",
+    "old": [
+      "WATER_ABSORB",
+      "SHELL_ARMOR",
+      "HYDRATION"
+    ],
+    "new": [
+      "WATER_ABSORB",
+      "BATTLE_ARMOR",
+      "HYDRATION"
+    ]
+  },
+  {
+    "species": "SPECIES_LAPRAS_GMAX",
+    "old": [
+      "WATER_ABSORB",
+      "SHELL_ARMOR",
+      "HYDRATION"
+    ],
+    "new": [
+      "WATER_ABSORB",
+      "BATTLE_ARMOR",
+      "HYDRATION"
+    ]
+  },
+  {
+    "species": "SPECIES_JOLTEON",
+    "old": [
+      "VOLT_ABSORB",
+      "VOLT_ABSORB",
+      "QUICK_FEET"
+    ],
+    "new": [
+      "VOLT_ABSORB",
+      "NONE",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_OMANYTE",
+    "old": [
+      "SWIFT_SWIM",
+      "SHELL_ARMOR",
+      "WEAK_ARMOR"
+    ],
+    "new": [
+      "SWIFT_SWIM",
+      "BATTLE_ARMOR",
+      "WEAK_ARMOR"
+    ]
+  },
+  {
+    "species": "SPECIES_OMASTAR",
+    "old": [
+      "SWIFT_SWIM",
+      "SHELL_ARMOR",
+      "WEAK_ARMOR"
+    ],
+    "new": [
+      "SWIFT_SWIM",
+      "BATTLE_ARMOR",
+      "WEAK_ARMOR"
+    ]
+  },
+  {
+    "species": "SPECIES_MEWTWO_MEGA_X",
+    "old": [
+      "STEADFAST",
+      "STEADFAST",
+      "STEADFAST"
+    ],
+    "unresolved": "No surviving approved ability; retain until replacement is designed."
+  },
+  {
+    "species": "SPECIES_MEWTWO_MEGA_Y",
+    "old": [
+      "INSOMNIA",
+      "INSOMNIA",
+      "INSOMNIA"
+    ],
+    "unresolved": "No surviving approved ability; retain until replacement is designed."
+  },
+  {
+    "species": "SPECIES_TURTWIG",
+    "old": [
+      "OVERGROW",
+      "NONE",
+      "SHELL_ARMOR"
+    ],
+    "new": [
+      "OVERGROW",
+      "NONE",
+      "BATTLE_ARMOR"
+    ]
+  },
+  {
+    "species": "SPECIES_GROTLE",
+    "old": [
+      "OVERGROW",
+      "NONE",
+      "SHELL_ARMOR"
+    ],
+    "new": [
+      "OVERGROW",
+      "NONE",
+      "BATTLE_ARMOR"
+    ]
+  },
+  {
+    "species": "SPECIES_TORTERRA",
+    "old": [
+      "OVERGROW",
+      "NONE",
+      "SHELL_ARMOR"
+    ],
+    "new": [
+      "OVERGROW",
+      "NONE",
+      "BATTLE_ARMOR"
+    ]
+  },
+  {
+    "species": "SPECIES_STARLY",
+    "old": [
+      "KEEN_EYE",
+      "NONE",
+      "RECKLESS"
+    ],
+    "new": [
+      "RECKLESS",
+      "NONE",
+      "RECKLESS"
+    ]
+  },
+  {
+    "species": "SPECIES_STARLY",
+    "old": [
+      "KEEN_EYE",
+      "NONE",
+      "NONE"
+    ],
+    "unresolved": "No surviving approved ability; retain until replacement is designed."
+  },
+  {
+    "species": "SPECIES_BUIZEL",
+    "old": [
+      "SWIFT_SWIM",
+      "NONE",
+      "WATER_VEIL"
+    ],
+    "new": [
+      "SWIFT_SWIM",
+      "NONE",
+      "DRIZZLE"
+    ]
+  },
+  {
+    "species": "SPECIES_FLOATZEL",
+    "old": [
+      "SWIFT_SWIM",
+      "NONE",
+      "WATER_VEIL"
+    ],
+    "new": [
+      "SWIFT_SWIM",
+      "NONE",
+      "DRIZZLE"
+    ]
+  },
+  {
+    "species": "SPECIES_SHELLOS_WEST",
+    "old": [
+      "STICKY_HOLD",
+      "STORM_DRAIN",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "STICKY_HOLD",
+      "STORM_DRAIN",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_SHELLOS_EAST",
+    "old": [
+      "STICKY_HOLD",
+      "STORM_DRAIN",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "STICKY_HOLD",
+      "STORM_DRAIN",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_GASTRODON_WEST",
+    "old": [
+      "STICKY_HOLD",
+      "STORM_DRAIN",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "STICKY_HOLD",
+      "STORM_DRAIN",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_GASTRODON_EAST",
+    "old": [
+      "STICKY_HOLD",
+      "STORM_DRAIN",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "STICKY_HOLD",
+      "STORM_DRAIN",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_GLAMEOW",
+    "old": [
+      "LIMBER",
+      "OWN_TEMPO",
+      "KEEN_EYE"
+    ],
+    "new": [
+      "LIMBER",
+      "OWN_TEMPO",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_STUNKY",
+    "old": [
+      "STENCH",
+      "AFTERMATH",
+      "KEEN_EYE"
+    ],
+    "new": [
+      "STENCH",
+      "AFTERMATH",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_SKUNTANK",
+    "old": [
+      "STENCH",
+      "AFTERMATH",
+      "KEEN_EYE"
+    ],
+    "new": [
+      "STENCH",
+      "AFTERMATH",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_CHATOT",
+    "old": [
+      "KEEN_EYE",
+      "TANGLED_FEET",
+      "BIG_PECKS"
+    ],
+    "new": [
+      "BIG_PECKS",
+      "NONE",
+      "BIG_PECKS"
+    ]
+  },
+  {
+    "species": "SPECIES_GIBLE",
+    "old": [
+      "SAND_VEIL",
+      "NONE",
+      "ROUGH_SKIN"
+    ],
+    "new": [
+      "SAND_STREAM",
+      "NONE",
+      "ROUGH_SKIN"
+    ]
+  },
+  {
+    "species": "SPECIES_GABITE",
+    "old": [
+      "SAND_VEIL",
+      "NONE",
+      "ROUGH_SKIN"
+    ],
+    "new": [
+      "SAND_STREAM",
+      "NONE",
+      "ROUGH_SKIN"
+    ]
+  },
+  {
+    "species": "SPECIES_GARCHOMP",
+    "old": [
+      "SAND_VEIL",
+      "NONE",
+      "ROUGH_SKIN"
+    ],
+    "new": [
+      "SAND_STREAM",
+      "NONE",
+      "ROUGH_SKIN"
+    ]
+  },
+  {
+    "species": "SPECIES_GARCHOMP_MEGA",
+    "old": [
+      "SAND_FORCE",
+      "SAND_FORCE",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "SAND_STREAM",
+      "NONE",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_RIOLU",
+    "old": [
+      "STEADFAST",
+      "INNER_FOCUS",
+      "PRANKSTER"
+    ],
+    "new": [
+      "INNER_FOCUS",
+      "NONE",
+      "PRANKSTER"
+    ]
+  },
+  {
+    "species": "SPECIES_LUCARIO",
+    "old": [
+      "STEADFAST",
+      "INNER_FOCUS",
+      "JUSTIFIED"
+    ],
+    "new": [
+      "INNER_FOCUS",
+      "NONE",
+      "JUSTIFIED"
+    ]
+  },
+  {
+    "species": "SPECIES_HIPPOPOTAS",
+    "old": [
+      "SAND_STREAM",
+      "NONE",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "SAND_STREAM",
+      "NONE",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_HIPPOWDON",
+    "old": [
+      "SAND_STREAM",
+      "NONE",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "SAND_STREAM",
+      "NONE",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_SKORUPI",
+    "old": [
+      "BATTLE_ARMOR",
+      "SNIPER",
+      "KEEN_EYE"
+    ],
+    "new": [
+      "BATTLE_ARMOR",
+      "SNIPER",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_DRAPION",
+    "old": [
+      "BATTLE_ARMOR",
+      "SNIPER",
+      "KEEN_EYE"
+    ],
+    "new": [
+      "BATTLE_ARMOR",
+      "SNIPER",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_FINNEON",
+    "old": [
+      "SWIFT_SWIM",
+      "STORM_DRAIN",
+      "WATER_VEIL"
+    ],
+    "new": [
+      "SWIFT_SWIM",
+      "STORM_DRAIN",
+      "DRIZZLE"
+    ]
+  },
+  {
+    "species": "SPECIES_LUMINEON",
+    "old": [
+      "SWIFT_SWIM",
+      "STORM_DRAIN",
+      "WATER_VEIL"
+    ],
+    "new": [
+      "SWIFT_SWIM",
+      "STORM_DRAIN",
+      "DRIZZLE"
+    ]
+  },
+  {
+    "species": "SPECIES_OSHAWOTT",
+    "old": [
+      "TORRENT",
+      "NONE",
+      "SHELL_ARMOR"
+    ],
+    "new": [
+      "TORRENT",
+      "NONE",
+      "BATTLE_ARMOR"
+    ]
+  },
+  {
+    "species": "SPECIES_DEWOTT",
+    "old": [
+      "TORRENT",
+      "NONE",
+      "SHELL_ARMOR"
+    ],
+    "new": [
+      "TORRENT",
+      "NONE",
+      "BATTLE_ARMOR"
+    ]
+  },
+  {
+    "species": "SPECIES_SAMUROTT",
+    "old": [
+      "TORRENT",
+      "NONE",
+      "SHELL_ARMOR"
+    ],
+    "new": [
+      "TORRENT",
+      "NONE",
+      "BATTLE_ARMOR"
+    ]
+  },
+  {
+    "species": "SPECIES_PATRAT",
+    "old": [
+      "RUN_AWAY",
+      "KEEN_EYE",
+      "ANALYTIC"
+    ],
+    "new": [
+      "RUN_AWAY",
+      "NONE",
+      "ANALYTIC"
+    ]
+  },
+  {
+    "species": "SPECIES_WATCHOG",
+    "old": [
+      "ILLUMINATE",
+      "KEEN_EYE",
+      "ANALYTIC"
+    ],
+    "new": [
+      "ILLUMINATE",
+      "NONE",
+      "ANALYTIC"
+    ]
+  },
+  {
+    "species": "SPECIES_ROGGENROLA",
+    "old": [
+      "STURDY",
+      "WEAK_ARMOR",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "STURDY",
+      "WEAK_ARMOR",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_ROGGENROLA",
+    "old": [
+      "STURDY",
+      "NONE",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "STURDY",
+      "NONE",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_BOLDORE",
+    "old": [
+      "STURDY",
+      "WEAK_ARMOR",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "STURDY",
+      "WEAK_ARMOR",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_BOLDORE",
+    "old": [
+      "STURDY",
+      "NONE",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "STURDY",
+      "NONE",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_GIGALITH",
+    "old": [
+      "STURDY",
+      "SAND_STREAM",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "STURDY",
+      "SAND_STREAM",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_GIGALITH",
+    "old": [
+      "STURDY",
+      "NONE",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "STURDY",
+      "NONE",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_DRILBUR",
+    "old": [
+      "SAND_RUSH",
+      "SAND_FORCE",
+      "MOLD_BREAKER"
+    ],
+    "new": [
+      "SAND_RUSH",
+      "SAND_STREAM",
+      "MOLD_BREAKER"
+    ]
+  },
+  {
+    "species": "SPECIES_EXCADRILL",
+    "old": [
+      "SAND_RUSH",
+      "SAND_FORCE",
+      "MOLD_BREAKER"
+    ],
+    "new": [
+      "SAND_RUSH",
+      "SAND_STREAM",
+      "MOLD_BREAKER"
+    ]
+  },
+  {
+    "species": "SPECIES_VENIPEDE",
+    "old": [
+      "POISON_POINT",
+      "SWARM",
+      "QUICK_FEET"
+    ],
+    "new": [
+      "POISON_POINT",
+      "SWARM",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_WHIRLIPEDE",
+    "old": [
+      "POISON_POINT",
+      "SWARM",
+      "QUICK_FEET"
+    ],
+    "new": [
+      "POISON_POINT",
+      "SWARM",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_SCOLIPEDE",
+    "old": [
+      "POISON_POINT",
+      "SWARM",
+      "QUICK_FEET"
+    ],
+    "new": [
+      "POISON_POINT",
+      "SWARM",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_SCOLIPEDE_MEGA",
+    "old": [
+      "SHELL_ARMOR",
+      "SHELL_ARMOR",
+      "SHELL_ARMOR"
+    ],
+    "new": [
+      "BATTLE_ARMOR",
+      "NONE",
+      "BATTLE_ARMOR"
+    ]
+  },
+  {
+    "species": "SPECIES_BASCULIN_WHITE_STRIPED",
+    "old": [
+      "RATTLED",
+      "ADAPTABILITY",
+      "MOLD_BREAKER"
+    ],
+    "new": [
+      "RUN_AWAY",
+      "ADAPTABILITY",
+      "MOLD_BREAKER"
+    ]
+  },
+  {
+    "species": "SPECIES_DWEBBLE",
+    "old": [
+      "STURDY",
+      "SHELL_ARMOR",
+      "WEAK_ARMOR"
+    ],
+    "new": [
+      "STURDY",
+      "BATTLE_ARMOR",
+      "WEAK_ARMOR"
+    ]
+  },
+  {
+    "species": "SPECIES_CRUSTLE",
+    "old": [
+      "STURDY",
+      "SHELL_ARMOR",
+      "WEAK_ARMOR"
+    ],
+    "new": [
+      "STURDY",
+      "BATTLE_ARMOR",
+      "WEAK_ARMOR"
+    ]
+  },
+  {
+    "species": "SPECIES_GOTHITA",
+    "old": [
+      "FRISK",
+      "COMPETITIVE",
+      "SHADOW_TAG"
+    ],
+    "new": [
+      "COMPETITIVE",
+      "NONE",
+      "SHADOW_TAG"
+    ]
+  },
+  {
+    "species": "SPECIES_GOTHITA",
+    "old": [
+      "FRISK",
+      "NONE",
+      "SHADOW_TAG"
+    ],
+    "new": [
+      "SHADOW_TAG",
+      "NONE",
+      "SHADOW_TAG"
+    ]
+  },
+  {
+    "species": "SPECIES_GOTHORITA",
+    "old": [
+      "FRISK",
+      "COMPETITIVE",
+      "SHADOW_TAG"
+    ],
+    "new": [
+      "COMPETITIVE",
+      "NONE",
+      "SHADOW_TAG"
+    ]
+  },
+  {
+    "species": "SPECIES_GOTHORITA",
+    "old": [
+      "FRISK",
+      "NONE",
+      "SHADOW_TAG"
+    ],
+    "new": [
+      "SHADOW_TAG",
+      "NONE",
+      "SHADOW_TAG"
+    ]
+  },
+  {
+    "species": "SPECIES_GOTHITELLE",
+    "old": [
+      "FRISK",
+      "COMPETITIVE",
+      "SHADOW_TAG"
+    ],
+    "new": [
+      "COMPETITIVE",
+      "NONE",
+      "SHADOW_TAG"
+    ]
+  },
+  {
+    "species": "SPECIES_GOTHITELLE",
+    "old": [
+      "FRISK",
+      "NONE",
+      "SHADOW_TAG"
+    ],
+    "new": [
+      "SHADOW_TAG",
+      "NONE",
+      "SHADOW_TAG"
+    ]
+  },
+  {
+    "species": "SPECIES_DUCKLETT",
+    "old": [
+      "KEEN_EYE",
+      "BIG_PECKS",
+      "HYDRATION"
+    ],
+    "new": [
+      "BIG_PECKS",
+      "NONE",
+      "HYDRATION"
+    ]
+  },
+  {
+    "species": "SPECIES_SWANNA",
+    "old": [
+      "KEEN_EYE",
+      "BIG_PECKS",
+      "HYDRATION"
+    ],
+    "new": [
+      "BIG_PECKS",
+      "NONE",
+      "HYDRATION"
+    ]
+  },
+  {
+    "species": "SPECIES_ESCAVALIER",
+    "old": [
+      "SWARM",
+      "SHELL_ARMOR",
+      "OVERCOAT"
+    ],
+    "new": [
+      "SWARM",
+      "BATTLE_ARMOR",
+      "OVERCOAT"
+    ]
+  },
+  {
+    "species": "SPECIES_CUBCHOO",
+    "old": [
+      "SNOW_CLOAK",
+      "SLUSH_RUSH",
+      "RATTLED"
+    ],
+    "new": [
+      "SNOW_CLOAK",
+      "SLUSH_RUSH",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_CUBCHOO",
+    "old": [
+      "SNOW_CLOAK",
+      "NONE",
+      "RATTLED"
+    ],
+    "new": [
+      "SNOW_CLOAK",
+      "NONE",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_SHELMET",
+    "old": [
+      "HYDRATION",
+      "SHELL_ARMOR",
+      "OVERCOAT"
+    ],
+    "new": [
+      "HYDRATION",
+      "BATTLE_ARMOR",
+      "OVERCOAT"
+    ]
+  },
+  {
+    "species": "SPECIES_STUNFISK",
+    "old": [
+      "STATIC",
+      "LIMBER",
+      "SAND_VEIL"
+    ],
+    "new": [
+      "STATIC",
+      "LIMBER",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_RUFFLET",
+    "old": [
+      "KEEN_EYE",
+      "SHEER_FORCE",
+      "HUSTLE"
+    ],
+    "new": [
+      "SHEER_FORCE",
+      "NONE",
+      "HUSTLE"
+    ]
+  },
+  {
+    "species": "SPECIES_BRAVIARY",
+    "old": [
+      "KEEN_EYE",
+      "SHEER_FORCE",
+      "DEFIANT"
+    ],
+    "new": [
+      "SHEER_FORCE",
+      "NONE",
+      "DEFIANT"
+    ]
+  },
+  {
+    "species": "SPECIES_BRAVIARY_HISUI",
+    "old": [
+      "KEEN_EYE",
+      "SHEER_FORCE",
+      "TINTED_LENS"
+    ],
+    "new": [
+      "SHEER_FORCE",
+      "NONE",
+      "TINTED_LENS"
+    ]
+  },
+  {
+    "species": "SPECIES_LANDORUS_INCARNATE",
+    "old": [
+      "SAND_FORCE",
+      "NONE",
+      "SHEER_FORCE"
+    ],
+    "new": [
+      "SAND_STREAM",
+      "NONE",
+      "SHEER_FORCE"
+    ]
+  },
+  {
+    "species": "SPECIES_POOCHYENA",
+    "old": [
+      "RUN_AWAY",
+      "QUICK_FEET",
+      "RATTLED"
+    ],
+    "new": [
+      "RUN_AWAY",
+      "NONE",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_POOCHYENA",
+    "old": [
+      "RUN_AWAY",
+      "NONE",
+      "RATTLED"
+    ],
+    "new": [
+      "RUN_AWAY",
+      "NONE",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_MIGHTYENA",
+    "old": [
+      "INTIMIDATE",
+      "QUICK_FEET",
+      "MOXIE"
+    ],
+    "new": [
+      "INTIMIDATE",
+      "RUN_AWAY",
+      "MOXIE"
+    ]
+  },
+  {
+    "species": "SPECIES_ZIGZAGOON",
+    "old": [
+      "PICKUP",
+      "GLUTTONY",
+      "QUICK_FEET"
+    ],
+    "new": [
+      "PICKUP",
+      "GLUTTONY",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_ZIGZAGOON",
+    "old": [
+      "PICKUP",
+      "NONE",
+      "QUICK_FEET"
+    ],
+    "new": [
+      "PICKUP",
+      "NONE",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_LINOONE",
+    "old": [
+      "PICKUP",
+      "GLUTTONY",
+      "QUICK_FEET"
+    ],
+    "new": [
+      "PICKUP",
+      "GLUTTONY",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_LINOONE",
+    "old": [
+      "PICKUP",
+      "NONE",
+      "QUICK_FEET"
+    ],
+    "new": [
+      "PICKUP",
+      "NONE",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_ZIGZAGOON_GALAR",
+    "old": [
+      "PICKUP",
+      "GLUTTONY",
+      "QUICK_FEET"
+    ],
+    "new": [
+      "PICKUP",
+      "GLUTTONY",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_LINOONE_GALAR",
+    "old": [
+      "PICKUP",
+      "GLUTTONY",
+      "QUICK_FEET"
+    ],
+    "new": [
+      "PICKUP",
+      "GLUTTONY",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_WINGULL",
+    "old": [
+      "KEEN_EYE",
+      "HYDRATION",
+      "RAIN_DISH"
+    ],
+    "new": [
+      "HYDRATION",
+      "NONE",
+      "RAIN_DISH"
+    ]
+  },
+  {
+    "species": "SPECIES_WINGULL",
+    "old": [
+      "KEEN_EYE",
+      "NONE",
+      "RAIN_DISH"
+    ],
+    "new": [
+      "RAIN_DISH",
+      "NONE",
+      "RAIN_DISH"
+    ]
+  },
+  {
+    "species": "SPECIES_PELIPPER",
+    "old": [
+      "KEEN_EYE",
+      "DRIZZLE",
+      "RAIN_DISH"
+    ],
+    "new": [
+      "DRIZZLE",
+      "NONE",
+      "RAIN_DISH"
+    ]
+  },
+  {
+    "species": "SPECIES_PELIPPER",
+    "old": [
+      "KEEN_EYE",
+      "NONE",
+      "RAIN_DISH"
+    ],
+    "new": [
+      "RAIN_DISH",
+      "NONE",
+      "RAIN_DISH"
+    ]
+  },
+  {
+    "species": "SPECIES_GALLADE",
+    "old": [
+      "STEADFAST",
+      "SHARPNESS",
+      "JUSTIFIED"
+    ],
+    "new": [
+      "SHARPNESS",
+      "NONE",
+      "JUSTIFIED"
+    ]
+  },
+  {
+    "species": "SPECIES_GALLADE",
+    "old": [
+      "STEADFAST",
+      "NONE",
+      "JUSTIFIED"
+    ],
+    "new": [
+      "JUSTIFIED",
+      "NONE",
+      "JUSTIFIED"
+    ]
+  },
+  {
+    "species": "SPECIES_SHROOMISH",
+    "old": [
+      "EFFECT_SPORE",
+      "POISON_HEAL",
+      "QUICK_FEET"
+    ],
+    "new": [
+      "EFFECT_SPORE",
+      "POISON_HEAL",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_SHROOMISH",
+    "old": [
+      "EFFECT_SPORE",
+      "NONE",
+      "QUICK_FEET"
+    ],
+    "new": [
+      "EFFECT_SPORE",
+      "NONE",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_WHISMUR",
+    "old": [
+      "SOUNDPROOF",
+      "NONE",
+      "RATTLED"
+    ],
+    "new": [
+      "SOUNDPROOF",
+      "NONE",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_NOSEPASS",
+    "old": [
+      "STURDY",
+      "MAGNET_PULL",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "STURDY",
+      "MAGNET_PULL",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_PROBOPASS",
+    "old": [
+      "STURDY",
+      "MAGNET_PULL",
+      "SAND_FORCE"
+    ],
+    "new": [
+      "STURDY",
+      "MAGNET_PULL",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_SABLEYE",
+    "old": [
+      "KEEN_EYE",
+      "STALL",
+      "PRANKSTER"
+    ],
+    "new": [
+      "STALL",
+      "NONE",
+      "PRANKSTER"
+    ]
+  },
+  {
+    "species": "SPECIES_SABLEYE",
+    "old": [
+      "KEEN_EYE",
+      "NONE",
+      "PRANKSTER"
+    ],
+    "new": [
+      "PRANKSTER",
+      "NONE",
+      "PRANKSTER"
+    ]
+  },
+  {
+    "species": "SPECIES_WAILMER",
+    "old": [
+      "WATER_VEIL",
+      "OBLIVIOUS",
+      "PRESSURE"
+    ],
+    "new": [
+      "DRIZZLE",
+      "OBLIVIOUS",
+      "PRESSURE"
+    ]
+  },
+  {
+    "species": "SPECIES_WAILORD",
+    "old": [
+      "WATER_VEIL",
+      "OBLIVIOUS",
+      "PRESSURE"
+    ],
+    "new": [
+      "DRIZZLE",
+      "OBLIVIOUS",
+      "PRESSURE"
+    ]
+  },
+  {
+    "species": "SPECIES_TORKOAL",
+    "old": [
+      "WHITE_SMOKE",
+      "DROUGHT",
+      "SHELL_ARMOR"
+    ],
+    "new": [
+      "WHITE_SMOKE",
+      "DROUGHT",
+      "BATTLE_ARMOR"
+    ]
+  },
+  {
+    "species": "SPECIES_TORKOAL",
+    "old": [
+      "WHITE_SMOKE",
+      "NONE",
+      "SHELL_ARMOR"
+    ],
+    "new": [
+      "WHITE_SMOKE",
+      "NONE",
+      "BATTLE_ARMOR"
+    ]
+  },
+  {
+    "species": "SPECIES_SPINDA",
+    "old": [
+      "OWN_TEMPO",
+      "TANGLED_FEET",
+      "CONTRARY"
+    ],
+    "new": [
+      "OWN_TEMPO",
+      "NONE",
+      "CONTRARY"
+    ]
+  },
+  {
+    "species": "SPECIES_CACNEA",
+    "old": [
+      "SAND_VEIL",
+      "NONE",
+      "WATER_ABSORB"
+    ],
+    "new": [
+      "SAND_STREAM",
+      "NONE",
+      "WATER_ABSORB"
+    ]
+  },
+  {
+    "species": "SPECIES_CACTURNE",
+    "old": [
+      "SAND_VEIL",
+      "NONE",
+      "WATER_ABSORB"
+    ],
+    "new": [
+      "SAND_STREAM",
+      "NONE",
+      "WATER_ABSORB"
+    ]
+  },
+  {
+    "species": "SPECIES_CORPHISH",
+    "old": [
+      "HYPER_CUTTER",
+      "SHELL_ARMOR",
+      "ADAPTABILITY"
+    ],
+    "new": [
+      "HYPER_CUTTER",
+      "BATTLE_ARMOR",
+      "ADAPTABILITY"
+    ]
+  },
+  {
+    "species": "SPECIES_CRAWDAUNT",
+    "old": [
+      "HYPER_CUTTER",
+      "SHELL_ARMOR",
+      "ADAPTABILITY"
+    ],
+    "new": [
+      "HYPER_CUTTER",
+      "BATTLE_ARMOR",
+      "ADAPTABILITY"
+    ]
+  },
+  {
+    "species": "SPECIES_CASTFORM_NORMAL",
+    "old": [
+      "FORECAST",
+      "NONE",
+      "NONE"
+    ],
+    "new": [
+      "FORECAST",
+      "NONE",
+      "CLOUD_NINE"
+    ]
+  },
+  {
+    "species": "SPECIES_CASTFORM_SUNNY",
+    "old": [
+      "FORECAST",
+      "NONE",
+      "NONE"
+    ],
+    "new": [
+      "FORECAST",
+      "NONE",
+      "CLOUD_NINE"
+    ]
+  },
+  {
+    "species": "SPECIES_CASTFORM_RAINY",
+    "old": [
+      "FORECAST",
+      "NONE",
+      "NONE"
+    ],
+    "new": [
+      "FORECAST",
+      "NONE",
+      "CLOUD_NINE"
+    ]
+  },
+  {
+    "species": "SPECIES_CASTFORM_SNOWY",
+    "old": [
+      "FORECAST",
+      "NONE",
+      "NONE"
+    ],
+    "new": [
+      "FORECAST",
+      "NONE",
+      "CLOUD_NINE"
+    ]
+  },
+  {
+    "species": "SPECIES_SHUPPET",
+    "old": [
+      "INSOMNIA",
+      "FRISK",
+      "CURSED_BODY"
+    ],
+    "new": [
+      "CURSED_BODY",
+      "NONE",
+      "CURSED_BODY"
+    ]
+  },
+  {
+    "species": "SPECIES_SHUPPET",
+    "old": [
+      "INSOMNIA",
+      "NONE",
+      "CURSED_BODY"
+    ],
+    "new": [
+      "CURSED_BODY",
+      "NONE",
+      "CURSED_BODY"
+    ]
+  },
+  {
+    "species": "SPECIES_BANETTE",
+    "old": [
+      "INSOMNIA",
+      "FRISK",
+      "CURSED_BODY"
+    ],
+    "new": [
+      "CURSED_BODY",
+      "NONE",
+      "CURSED_BODY"
+    ]
+  },
+  {
+    "species": "SPECIES_BANETTE",
+    "old": [
+      "INSOMNIA",
+      "NONE",
+      "CURSED_BODY"
+    ],
+    "new": [
+      "CURSED_BODY",
+      "NONE",
+      "CURSED_BODY"
+    ]
+  },
+  {
+    "species": "SPECIES_DUSKULL",
+    "old": [
+      "LEVITATE",
+      "NONE",
+      "FRISK"
+    ],
+    "new": [
+      "LEVITATE",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_DUSCLOPS",
+    "old": [
+      "PRESSURE",
+      "NONE",
+      "FRISK"
+    ],
+    "new": [
+      "PRESSURE",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_DUSKNOIR",
+    "old": [
+      "PRESSURE",
+      "NONE",
+      "FRISK"
+    ],
+    "new": [
+      "PRESSURE",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_CLAMPERL",
+    "old": [
+      "SHELL_ARMOR",
+      "NONE",
+      "RATTLED"
+    ],
+    "new": [
+      "BATTLE_ARMOR",
+      "NONE",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_HUNTAIL",
+    "old": [
+      "SWIFT_SWIM",
+      "NONE",
+      "WATER_VEIL"
+    ],
+    "new": [
+      "SWIFT_SWIM",
+      "NONE",
+      "DRIZZLE"
+    ]
+  },
+  {
+    "species": "SPECIES_TAROUNTULA",
+    "old": [
+      "INSOMNIA",
+      "NONE",
+      "STAKEOUT"
+    ],
+    "new": [
+      "STAKEOUT",
+      "NONE",
+      "STAKEOUT"
+    ]
+  },
+  {
+    "species": "SPECIES_SPIDOPS",
+    "old": [
+      "INSOMNIA",
+      "NONE",
+      "STAKEOUT"
+    ],
+    "new": [
+      "STAKEOUT",
+      "NONE",
+      "STAKEOUT"
+    ]
+  },
+  {
+    "species": "SPECIES_MAUSHOLD_THREE",
+    "old": [
+      "FRIEND_GUARD",
+      "CHEEK_POUCH",
+      "TECHNICIAN"
+    ],
+    "new": [
+      "FRIEND_GUARD",
+      "GLUTTONY",
+      "TECHNICIAN"
+    ]
+  },
+  {
+    "species": "SPECIES_MAUSHOLD_FOUR",
+    "old": [
+      "FRIEND_GUARD",
+      "CHEEK_POUCH",
+      "TECHNICIAN"
+    ],
+    "new": [
+      "FRIEND_GUARD",
+      "GLUTTONY",
+      "TECHNICIAN"
+    ]
+  },
+  {
+    "species": "SPECIES_TOEDSCOOL",
+    "old": [
+      "MYCELIUM_MIGHT",
+      "NONE",
+      "NONE"
+    ],
+    "new": [
+      "OVERGROW",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_TOEDSCRUEL",
+    "old": [
+      "MYCELIUM_MIGHT",
+      "NONE",
+      "NONE"
+    ],
+    "new": [
+      "OVERGROW",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_KLAWF",
+    "old": [
+      "ANGER_SHELL",
+      "SHELL_ARMOR",
+      "REGENERATOR"
+    ],
+    "new": [
+      "ANGER_SHELL",
+      "BATTLE_ARMOR",
+      "REGENERATOR"
+    ]
+  },
+  {
+    "species": "SPECIES_CAPSAKID",
+    "old": [
+      "CHLOROPHYLL",
+      "INSOMNIA",
+      "KLUTZ"
+    ],
+    "new": [
+      "CHLOROPHYLL",
+      "NONE",
+      "KLUTZ"
+    ]
+  },
+  {
+    "species": "SPECIES_SCOVILLAIN",
+    "old": [
+      "CHLOROPHYLL",
+      "INSOMNIA",
+      "MOODY"
+    ],
+    "new": [
+      "CHLOROPHYLL",
+      "NONE",
+      "MOODY"
+    ]
+  },
+  {
+    "species": "SPECIES_FLITTLE",
+    "old": [
+      "ANTICIPATION",
+      "FRISK",
+      "SPEED_BOOST"
+    ],
+    "new": [
+      "ANTICIPATION",
+      "NONE",
+      "SPEED_BOOST"
+    ]
+  },
+  {
+    "species": "SPECIES_ESPATHRA",
+    "old": [
+      "OPPORTUNIST",
+      "FRISK",
+      "SPEED_BOOST"
+    ],
+    "new": [
+      "OPPORTUNIST",
+      "NONE",
+      "SPEED_BOOST"
+    ]
+  },
+  {
+    "species": "SPECIES_WIGLETT",
+    "old": [
+      "GOOEY",
+      "RATTLED",
+      "SAND_VEIL"
+    ],
+    "new": [
+      "GOOEY",
+      "RUN_AWAY",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_WUGTRIO",
+    "old": [
+      "GOOEY",
+      "RATTLED",
+      "SAND_VEIL"
+    ],
+    "new": [
+      "GOOEY",
+      "RUN_AWAY",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_BOMBIRDIER",
+    "old": [
+      "BIG_PECKS",
+      "KEEN_EYE",
+      "ROCKY_PAYLOAD"
+    ],
+    "new": [
+      "BIG_PECKS",
+      "NONE",
+      "ROCKY_PAYLOAD"
+    ]
+  },
+  {
+    "species": "SPECIES_FINIZEN",
+    "old": [
+      "WATER_VEIL",
+      "NONE",
+      "NONE"
+    ],
+    "new": [
+      "DRIZZLE",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_ORTHWORM",
+    "old": [
+      "EARTH_EATER",
+      "NONE",
+      "SAND_VEIL"
+    ],
+    "new": [
+      "EARTH_EATER",
+      "NONE",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_FLAMIGO",
+    "old": [
+      "SCRAPPY",
+      "TANGLED_FEET",
+      "COSTAR"
+    ],
+    "new": [
+      "SCRAPPY",
+      "NONE",
+      "COSTAR"
+    ]
+  },
+  {
+    "species": "SPECIES_DONDOZO",
+    "old": [
+      "UNAWARE",
+      "OBLIVIOUS",
+      "WATER_VEIL"
+    ],
+    "new": [
+      "UNAWARE",
+      "OBLIVIOUS",
+      "DRIZZLE"
+    ]
+  },
+  {
+    "species": "SPECIES_GIMMIGHOUL_CHEST",
+    "old": [
+      "RATTLED",
+      "NONE",
+      "NONE"
+    ],
+    "new": [
+      "RUN_AWAY",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_MUNKIDORI",
+    "old": [
+      "TOXIC_CHAIN",
+      "NONE",
+      "FRISK"
+    ],
+    "new": [
+      "TOXIC_CHAIN",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_SKWOVET",
+    "old": [
+      "CHEEK_POUCH",
+      "NONE",
+      "GLUTTONY"
+    ],
+    "new": [
+      "GLUTTONY",
+      "NONE",
+      "GLUTTONY"
+    ]
+  },
+  {
+    "species": "SPECIES_GREEDENT",
+    "old": [
+      "CHEEK_POUCH",
+      "NONE",
+      "GLUTTONY"
+    ],
+    "new": [
+      "GLUTTONY",
+      "NONE",
+      "GLUTTONY"
+    ]
+  },
+  {
+    "species": "SPECIES_ROOKIDEE",
+    "old": [
+      "KEEN_EYE",
+      "UNNERVE",
+      "BIG_PECKS"
+    ],
+    "new": [
+      "UNNERVE",
+      "NONE",
+      "BIG_PECKS"
+    ]
+  },
+  {
+    "species": "SPECIES_CORVISQUIRE",
+    "old": [
+      "KEEN_EYE",
+      "UNNERVE",
+      "BIG_PECKS"
+    ],
+    "new": [
+      "UNNERVE",
+      "NONE",
+      "BIG_PECKS"
+    ]
+  },
+  {
+    "species": "SPECIES_ORBEETLE",
+    "old": [
+      "SWARM",
+      "FRISK",
+      "TELEPATHY"
+    ],
+    "new": [
+      "SWARM",
+      "NONE",
+      "TELEPATHY"
+    ]
+  },
+  {
+    "species": "SPECIES_ORBEETLE_GMAX",
+    "old": [
+      "SWARM",
+      "FRISK",
+      "TELEPATHY"
+    ],
+    "new": [
+      "SWARM",
+      "NONE",
+      "TELEPATHY"
+    ]
+  },
+  {
+    "species": "SPECIES_DUBWOOL",
+    "old": [
+      "FLUFFY",
+      "STEADFAST",
+      "BULLETPROOF"
+    ],
+    "new": [
+      "FLUFFY",
+      "NONE",
+      "BULLETPROOF"
+    ]
+  },
+  {
+    "species": "SPECIES_CHEWTLE",
+    "old": [
+      "STRONG_JAW",
+      "SHELL_ARMOR",
+      "SWIFT_SWIM"
+    ],
+    "new": [
+      "STRONG_JAW",
+      "BATTLE_ARMOR",
+      "SWIFT_SWIM"
+    ]
+  },
+  {
+    "species": "SPECIES_DREDNAW",
+    "old": [
+      "STRONG_JAW",
+      "SHELL_ARMOR",
+      "SWIFT_SWIM"
+    ],
+    "new": [
+      "STRONG_JAW",
+      "BATTLE_ARMOR",
+      "SWIFT_SWIM"
+    ]
+  },
+  {
+    "species": "SPECIES_DREDNAW_GMAX",
+    "old": [
+      "STRONG_JAW",
+      "SHELL_ARMOR",
+      "SWIFT_SWIM"
+    ],
+    "new": [
+      "STRONG_JAW",
+      "BATTLE_ARMOR",
+      "SWIFT_SWIM"
+    ]
+  },
+  {
+    "species": "SPECIES_YAMPER",
+    "old": [
+      "BALL_FETCH",
+      "NONE",
+      "RATTLED"
+    ],
+    "new": [
+      "BALL_FETCH",
+      "NONE",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_SILICOBRA",
+    "old": [
+      "SAND_SPIT",
+      "SHED_SKIN",
+      "SAND_VEIL"
+    ],
+    "new": [
+      "SAND_STREAM",
+      "SHED_SKIN",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_SANDACONDA",
+    "old": [
+      "SAND_SPIT",
+      "SHED_SKIN",
+      "SAND_VEIL"
+    ],
+    "new": [
+      "SAND_STREAM",
+      "SHED_SKIN",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_SANDACONDA_GMAX",
+    "old": [
+      "SAND_SPIT",
+      "SHED_SKIN",
+      "SAND_VEIL"
+    ],
+    "new": [
+      "SAND_STREAM",
+      "SHED_SKIN",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_TOXEL",
+    "old": [
+      "RATTLED",
+      "STATIC",
+      "KLUTZ"
+    ],
+    "new": [
+      "RUN_AWAY",
+      "STATIC",
+      "KLUTZ"
+    ]
+  },
+  {
+    "species": "SPECIES_IMPIDIMP",
+    "old": [
+      "PRANKSTER",
+      "FRISK",
+      "PICKPOCKET"
+    ],
+    "new": [
+      "PRANKSTER",
+      "NONE",
+      "PICKPOCKET"
+    ]
+  },
+  {
+    "species": "SPECIES_MORGREM",
+    "old": [
+      "PRANKSTER",
+      "FRISK",
+      "PICKPOCKET"
+    ],
+    "new": [
+      "PRANKSTER",
+      "NONE",
+      "PICKPOCKET"
+    ]
+  },
+  {
+    "species": "SPECIES_GRIMMSNARL",
+    "old": [
+      "PRANKSTER",
+      "FRISK",
+      "PICKPOCKET"
+    ],
+    "new": [
+      "PRANKSTER",
+      "NONE",
+      "PICKPOCKET"
+    ]
+  },
+  {
+    "species": "SPECIES_GRIMMSNARL_GMAX",
+    "old": [
+      "PRANKSTER",
+      "FRISK",
+      "PICKPOCKET"
+    ],
+    "new": [
+      "PRANKSTER",
+      "NONE",
+      "PICKPOCKET"
+    ]
+  },
+  {
+    "species": "SPECIES_TYPHLOSION_HISUI",
+    "old": [
+      "BLAZE",
+      "NONE",
+      "FRISK"
+    ],
+    "new": [
+      "BLAZE",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_SENTRET",
+    "old": [
+      "RUN_AWAY",
+      "KEEN_EYE",
+      "FRISK"
+    ],
+    "new": [
+      "RUN_AWAY",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_FURRET",
+    "old": [
+      "RUN_AWAY",
+      "KEEN_EYE",
+      "FRISK"
+    ],
+    "new": [
+      "RUN_AWAY",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_HOOTHOOT",
+    "old": [
+      "INSOMNIA",
+      "KEEN_EYE",
+      "TINTED_LENS"
+    ],
+    "new": [
+      "TINTED_LENS",
+      "NONE",
+      "TINTED_LENS"
+    ]
+  },
+  {
+    "species": "SPECIES_NOCTOWL",
+    "old": [
+      "INSOMNIA",
+      "KEEN_EYE",
+      "TINTED_LENS"
+    ],
+    "new": [
+      "TINTED_LENS",
+      "NONE",
+      "TINTED_LENS"
+    ]
+  },
+  {
+    "species": "SPECIES_LEDYBA",
+    "old": [
+      "SWARM",
+      "EARLY_BIRD",
+      "RATTLED"
+    ],
+    "new": [
+      "SWARM",
+      "EARLY_BIRD",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_SPINARAK",
+    "old": [
+      "SWARM",
+      "INSOMNIA",
+      "SNIPER"
+    ],
+    "new": [
+      "SWARM",
+      "NONE",
+      "SNIPER"
+    ]
+  },
+  {
+    "species": "SPECIES_ARIADOS",
+    "old": [
+      "SWARM",
+      "INSOMNIA",
+      "SNIPER"
+    ],
+    "new": [
+      "SWARM",
+      "NONE",
+      "SNIPER"
+    ]
+  },
+  {
+    "species": "SPECIES_BONSLY",
+    "old": [
+      "STURDY",
+      "ROCK_HEAD",
+      "RATTLED"
+    ],
+    "new": [
+      "STURDY",
+      "ROCK_HEAD",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_SUDOWOODO",
+    "old": [
+      "STURDY",
+      "ROCK_HEAD",
+      "RATTLED"
+    ],
+    "new": [
+      "STURDY",
+      "ROCK_HEAD",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_YANMA",
+    "old": [
+      "SPEED_BOOST",
+      "COMPOUND_EYES",
+      "FRISK"
+    ],
+    "new": [
+      "SPEED_BOOST",
+      "COMPOUND_EYES",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_YANMEGA",
+    "old": [
+      "SPEED_BOOST",
+      "TINTED_LENS",
+      "FRISK"
+    ],
+    "new": [
+      "SPEED_BOOST",
+      "TINTED_LENS",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_MURKROW",
+    "old": [
+      "INSOMNIA",
+      "SUPER_LUCK",
+      "PRANKSTER"
+    ],
+    "new": [
+      "SUPER_LUCK",
+      "NONE",
+      "PRANKSTER"
+    ]
+  },
+  {
+    "species": "SPECIES_MURKROW",
+    "old": [
+      "INSOMNIA",
+      "NONE",
+      "PRANKSTER"
+    ],
+    "new": [
+      "PRANKSTER",
+      "NONE",
+      "PRANKSTER"
+    ]
+  },
+  {
+    "species": "SPECIES_HONCHKROW",
+    "old": [
+      "INSOMNIA",
+      "SUPER_LUCK",
+      "MOXIE"
+    ],
+    "new": [
+      "SUPER_LUCK",
+      "NONE",
+      "MOXIE"
+    ]
+  },
+  {
+    "species": "SPECIES_DUNSPARCE",
+    "old": [
+      "SERENE_GRACE",
+      "RUN_AWAY",
+      "RATTLED"
+    ],
+    "new": [
+      "SERENE_GRACE",
+      "RUN_AWAY",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_DUDUNSPARCE_TWO_SEGMENT",
+    "old": [
+      "SERENE_GRACE",
+      "RUN_AWAY",
+      "RATTLED"
+    ],
+    "new": [
+      "SERENE_GRACE",
+      "RUN_AWAY",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_DUDUNSPARCE_THREE_SEGMENT",
+    "old": [
+      "SERENE_GRACE",
+      "RUN_AWAY",
+      "RATTLED"
+    ],
+    "new": [
+      "SERENE_GRACE",
+      "RUN_AWAY",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_GLIGAR",
+    "old": [
+      "HYPER_CUTTER",
+      "SAND_VEIL",
+      "IMMUNITY"
+    ],
+    "new": [
+      "HYPER_CUTTER",
+      "SAND_STREAM",
+      "IMMUNITY"
+    ]
+  },
+  {
+    "species": "SPECIES_GLISCOR",
+    "old": [
+      "HYPER_CUTTER",
+      "SAND_VEIL",
+      "POISON_HEAL"
+    ],
+    "new": [
+      "HYPER_CUTTER",
+      "SAND_STREAM",
+      "POISON_HEAL"
+    ]
+  },
+  {
+    "species": "SPECIES_SNUBBULL",
+    "old": [
+      "INTIMIDATE",
+      "RUN_AWAY",
+      "RATTLED"
+    ],
+    "new": [
+      "INTIMIDATE",
+      "RUN_AWAY",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_GRANBULL",
+    "old": [
+      "INTIMIDATE",
+      "QUICK_FEET",
+      "RATTLED"
+    ],
+    "new": [
+      "INTIMIDATE",
+      "RUN_AWAY",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_GRANBULL",
+    "old": [
+      "INTIMIDATE",
+      "NONE",
+      "RATTLED"
+    ],
+    "new": [
+      "INTIMIDATE",
+      "NONE",
+      "RUN_AWAY"
+    ]
+  },
+  {
+    "species": "SPECIES_SNEASEL",
+    "old": [
+      "INNER_FOCUS",
+      "KEEN_EYE",
+      "PICKPOCKET"
+    ],
+    "new": [
+      "INNER_FOCUS",
+      "NONE",
+      "PICKPOCKET"
+    ]
+  },
+  {
+    "species": "SPECIES_SNEASEL_HISUI",
+    "old": [
+      "INNER_FOCUS",
+      "KEEN_EYE",
+      "PICKPOCKET"
+    ],
+    "new": [
+      "INNER_FOCUS",
+      "NONE",
+      "PICKPOCKET"
+    ]
+  },
+  {
+    "species": "SPECIES_TEDDIURSA",
+    "old": [
+      "PICKUP",
+      "QUICK_FEET",
+      "HONEY_GATHER"
+    ],
+    "new": [
+      "PICKUP",
+      "RUN_AWAY",
+      "HONEY_GATHER"
+    ]
+  },
+  {
+    "species": "SPECIES_URSARING",
+    "old": [
+      "GUTS",
+      "QUICK_FEET",
+      "UNNERVE"
+    ],
+    "new": [
+      "GUTS",
+      "RUN_AWAY",
+      "UNNERVE"
+    ]
+  },
+  {
+    "species": "SPECIES_DELIBIRD",
+    "old": [
+      "VITAL_SPIRIT",
+      "HUSTLE",
+      "INSOMNIA"
+    ],
+    "new": [
+      "VITAL_SPIRIT",
+      "HUSTLE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_MANTYKE",
+    "old": [
+      "SWIFT_SWIM",
+      "WATER_ABSORB",
+      "WATER_VEIL"
+    ],
+    "new": [
+      "SWIFT_SWIM",
+      "WATER_ABSORB",
+      "DRIZZLE"
+    ]
+  },
+  {
+    "species": "SPECIES_MANTINE",
+    "old": [
+      "SWIFT_SWIM",
+      "WATER_ABSORB",
+      "WATER_VEIL"
+    ],
+    "new": [
+      "SWIFT_SWIM",
+      "WATER_ABSORB",
+      "DRIZZLE"
+    ]
+  },
+  {
+    "species": "SPECIES_SKARMORY",
+    "old": [
+      "KEEN_EYE",
+      "STURDY",
+      "WEAK_ARMOR"
+    ],
+    "new": [
+      "STURDY",
+      "NONE",
+      "WEAK_ARMOR"
+    ]
+  },
+  {
+    "species": "SPECIES_PHANPY",
+    "old": [
+      "PICKUP",
+      "NONE",
+      "SAND_VEIL"
+    ],
+    "new": [
+      "PICKUP",
+      "NONE",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_DONPHAN",
+    "old": [
+      "STURDY",
+      "NONE",
+      "SAND_VEIL"
+    ],
+    "new": [
+      "STURDY",
+      "NONE",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_STANTLER",
+    "old": [
+      "INTIMIDATE",
+      "FRISK",
+      "SAP_SIPPER"
+    ],
+    "new": [
+      "INTIMIDATE",
+      "NONE",
+      "SAP_SIPPER"
+    ]
+  },
+  {
+    "species": "SPECIES_WYRDEER",
+    "old": [
+      "INTIMIDATE",
+      "FRISK",
+      "SAP_SIPPER"
+    ],
+    "new": [
+      "INTIMIDATE",
+      "NONE",
+      "SAP_SIPPER"
+    ]
+  },
+  {
+    "species": "SPECIES_LARVITAR",
+    "old": [
+      "GUTS",
+      "NONE",
+      "SAND_VEIL"
+    ],
+    "new": [
+      "GUTS",
+      "NONE",
+      "SAND_STREAM"
+    ]
+  },
+  {
+    "species": "SPECIES_BUNNELBY",
+    "old": [
+      "PICKUP",
+      "CHEEK_POUCH",
+      "HUGE_POWER"
+    ],
+    "new": [
+      "PICKUP",
+      "GLUTTONY",
+      "HUGE_POWER"
+    ]
+  },
+  {
+    "species": "SPECIES_DIGGERSBY",
+    "old": [
+      "PICKUP",
+      "CHEEK_POUCH",
+      "HUGE_POWER"
+    ],
+    "new": [
+      "PICKUP",
+      "GLUTTONY",
+      "HUGE_POWER"
+    ]
+  },
+  {
+    "species": "SPECIES_ESPURR",
+    "old": [
+      "KEEN_EYE",
+      "INFILTRATOR",
+      "OWN_TEMPO"
+    ],
+    "new": [
+      "INFILTRATOR",
+      "NONE",
+      "OWN_TEMPO"
+    ]
+  },
+  {
+    "species": "SPECIES_MEOWSTIC_M",
+    "old": [
+      "KEEN_EYE",
+      "INFILTRATOR",
+      "PRANKSTER"
+    ],
+    "new": [
+      "INFILTRATOR",
+      "NONE",
+      "PRANKSTER"
+    ]
+  },
+  {
+    "species": "SPECIES_MEOWSTIC_F",
+    "old": [
+      "KEEN_EYE",
+      "INFILTRATOR",
+      "COMPETITIVE"
+    ],
+    "new": [
+      "INFILTRATOR",
+      "NONE",
+      "COMPETITIVE"
+    ]
+  },
+  {
+    "species": "SPECIES_HELIOPTILE",
+    "old": [
+      "DRY_SKIN",
+      "SAND_VEIL",
+      "SOLAR_POWER"
+    ],
+    "new": [
+      "DRY_SKIN",
+      "SAND_STREAM",
+      "SOLAR_POWER"
+    ]
+  },
+  {
+    "species": "SPECIES_HELIOLISK",
+    "old": [
+      "DRY_SKIN",
+      "SAND_VEIL",
+      "SOLAR_POWER"
+    ],
+    "new": [
+      "DRY_SKIN",
+      "SAND_STREAM",
+      "SOLAR_POWER"
+    ]
+  },
+  {
+    "species": "SPECIES_DEDENNE",
+    "old": [
+      "CHEEK_POUCH",
+      "PICKUP",
+      "PLUS"
+    ],
+    "new": [
+      "GLUTTONY",
+      "PICKUP",
+      "PLUS"
+    ]
+  },
+  {
+    "species": "SPECIES_SLIGGOO_HISUI",
+    "old": [
+      "SAP_SIPPER",
+      "SHELL_ARMOR",
+      "GOOEY"
+    ],
+    "new": [
+      "SAP_SIPPER",
+      "BATTLE_ARMOR",
+      "GOOEY"
+    ]
+  },
+  {
+    "species": "SPECIES_GOODRA_HISUI",
+    "old": [
+      "SAP_SIPPER",
+      "SHELL_ARMOR",
+      "GOOEY"
+    ],
+    "new": [
+      "SAP_SIPPER",
+      "BATTLE_ARMOR",
+      "GOOEY"
+    ]
+  },
+  {
+    "species": "SPECIES_PHANTUMP",
+    "old": [
+      "NATURAL_CURE",
+      "FRISK",
+      "HARVEST"
+    ],
+    "new": [
+      "NATURAL_CURE",
+      "NONE",
+      "HARVEST"
+    ]
+  },
+  {
+    "species": "SPECIES_TREVENANT",
+    "old": [
+      "NATURAL_CURE",
+      "FRISK",
+      "HARVEST"
+    ],
+    "new": [
+      "NATURAL_CURE",
+      "NONE",
+      "HARVEST"
+    ]
+  },
+  {
+    "species": "SPECIES_PUMPKABOO_AVERAGE",
+    "old": [
+      "PICKUP",
+      "FRISK",
+      "INSOMNIA"
+    ],
+    "new": [
+      "PICKUP",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_PUMPKABOO_SMALL",
+    "old": [
+      "PICKUP",
+      "FRISK",
+      "INSOMNIA"
+    ],
+    "new": [
+      "PICKUP",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_PUMPKABOO_LARGE",
+    "old": [
+      "PICKUP",
+      "FRISK",
+      "INSOMNIA"
+    ],
+    "new": [
+      "PICKUP",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_PUMPKABOO_SUPER",
+    "old": [
+      "PICKUP",
+      "FRISK",
+      "INSOMNIA"
+    ],
+    "new": [
+      "PICKUP",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_GOURGEIST_AVERAGE",
+    "old": [
+      "PICKUP",
+      "FRISK",
+      "INSOMNIA"
+    ],
+    "new": [
+      "PICKUP",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_GOURGEIST_SMALL",
+    "old": [
+      "PICKUP",
+      "FRISK",
+      "INSOMNIA"
+    ],
+    "new": [
+      "PICKUP",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_GOURGEIST_LARGE",
+    "old": [
+      "PICKUP",
+      "FRISK",
+      "INSOMNIA"
+    ],
+    "new": [
+      "PICKUP",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_GOURGEIST_SUPER",
+    "old": [
+      "PICKUP",
+      "FRISK",
+      "INSOMNIA"
+    ],
+    "new": [
+      "PICKUP",
+      "NONE",
+      "NONE"
+    ]
+  },
+  {
+    "species": "SPECIES_NOIBAT",
+    "old": [
+      "FRISK",
+      "INFILTRATOR",
+      "TELEPATHY"
+    ],
+    "new": [
+      "INFILTRATOR",
+      "NONE",
+      "TELEPATHY"
+    ]
+  },
+  {
+    "species": "SPECIES_NOIVERN",
+    "old": [
+      "FRISK",
+      "INFILTRATOR",
+      "TELEPATHY"
+    ],
+    "new": [
+      "INFILTRATOR",
+      "NONE",
+      "TELEPATHY"
+    ]
+  }
+]
