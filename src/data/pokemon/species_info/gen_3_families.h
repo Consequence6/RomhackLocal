@@ -9557,7 +9557,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .pokemonOffset = -5,
         .trainerScale = 256,
         .trainerOffset = 0,
-        .frontPic = gMonFrontPic_SolisCastformSandy,
+        .frontPic = gMonFrontPic_AfterlightCastformSandy,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
         #if !P_GBA_STYLE_SPECIES_GFX
@@ -9573,13 +9573,13 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         #endif
         .frontAnimId = ANIM_H_SLIDE_WOBBLE,
         .enemyMonElevation = 16,
-        .backPic = gMonBackPic_SolisCastformSandy,
+        .backPic = gMonBackPic_AfterlightCastformSandy,
         .backPicSize = MON_COORDS_SIZE(64, 64),
         .backPicYOffset = 0,
         .backAnimId = BACK_ANIM_CONVEX_DOUBLE_ARC,
-        .palette = gMonPalette_SolisCastformSandy,
-        .shinyPalette = gMonShinyPalette_SolisCastformSandy,
-        .iconSprite = gMonIcon_SolisCastformSandy,
+        .palette = gMonPalette_AfterlightCastformSandy,
+        .shinyPalette = gMonShinyPalette_AfterlightCastformSandy,
+        .iconSprite = gMonIcon_AfterlightCastformSandy,
         .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(1, 10, SHADOW_SIZE_S)
@@ -9637,7 +9637,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .pokemonOffset = -5,
         .trainerScale = 256,
         .trainerOffset = 0,
-        .frontPic = gMonFrontPic_SolisCastformOvergrown,
+        .frontPic = gMonFrontPic_AfterlightCastformOvergrown,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
         #if !P_GBA_STYLE_SPECIES_GFX
@@ -9653,13 +9653,13 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         #endif
         .frontAnimId = ANIM_H_SLIDE_WOBBLE,
         .enemyMonElevation = 16,
-        .backPic = gMonBackPic_SolisCastformOvergrown,
+        .backPic = gMonBackPic_AfterlightCastformOvergrown,
         .backPicSize = MON_COORDS_SIZE(64, 64),
         .backPicYOffset = 0,
         .backAnimId = BACK_ANIM_CONVEX_DOUBLE_ARC,
-        .palette = gMonPalette_SolisCastformOvergrown,
-        .shinyPalette = gMonShinyPalette_SolisCastformOvergrown,
-        .iconSprite = gMonIcon_SolisCastformOvergrown,
+        .palette = gMonPalette_AfterlightCastformOvergrown,
+        .shinyPalette = gMonShinyPalette_AfterlightCastformOvergrown,
+        .iconSprite = gMonIcon_AfterlightCastformOvergrown,
         .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(1, 10, SHADOW_SIZE_S)

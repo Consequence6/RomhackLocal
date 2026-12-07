@@ -14516,7 +14516,7 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_OldKey,
     },
 
-    [ITEM_SOLIS_TRAINING_KIT] =
+    [ITEM_AFTERLIGHT_TRAINING_KIT] =
     {
         .name = ITEM_NAME("Training Kit"),
         .price = 0,

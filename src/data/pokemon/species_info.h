@@ -160,7 +160,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
     #include "species_info/gen_8_families.h"
     #include "species_info/gen_9_families.h"
 
-    #include "species_info/solis_families.h"
+    #include "species_info/afterlight_families.h"
 
     [SPECIES_EGG] =
     {

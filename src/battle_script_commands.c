@@ -1,5 +1,5 @@
 #include "global.h"
-#include "solis_abilities.h"
+#include "afterlight_abilities.h"
 #include "battle.h"
 #include "battle_hold_effects.h"
 #include "battle_message.h"
@@ -3307,7 +3307,7 @@ static void Cmd_switchinanim(void)
 
 bool32 CanBattlerSwitch(enum BattlerId battler)
 {
-    if (IsBattlerAlive(battler) && SolisStickyActive(battler)
+    if (IsBattlerAlive(battler) && AfterlightStickyActive(battler)
      && GetBattlerAbility(battler) != ABILITY_UNRESTRAINED
      && GetBattlerHoldEffect(battler) != HOLD_EFFECT_SHED_SHELL)
         return FALSE;
@@ -4412,7 +4412,7 @@ static void Cmd_removeitem(void)
     if (GetMoveEffect(gCurrentMove) != EFFECT_KNOCK_OFF
      && GetMoveEffect(gCurrentMove) != EFFECT_CORROSIVE_GAS
      && gBattleStruct->flungItem != FLUNG_ITEM_REMOVED)
-        SolisRememberConsumedItem(battler, itemId);
+        AfterlightRememberConsumedItem(battler, itemId);
 
     // Popped Air Balloon cannot be restored by ordinary Recycle.
     // Corroded items cannot be restored either.
@@ -4946,8 +4946,8 @@ static bool32 DefogClearHazards(enum BattleSide side, bool32 clear)
     return FALSE;
 }
 
-// Solis: Ice Spinner removes entry hazards only, on both sides.
-bool32 TrySolisIceSpinnerClear(void)
+// Afterlight: Ice Spinner removes entry hazards only, on both sides.
+bool32 TryAfterlightIceSpinnerClear(void)
 {
     for (u32 side = 0; side < NUM_BATTLE_SIDES; side++)
     {

@@ -1,6 +1,6 @@
-Solis map import v0.1
+Afterlight map import v0.1
 
-Recovered original 55 x 21 tile map from the supplied Pokemon Test.gba. Original map block data and border preserved. General and Petalburg metatiles and collision attributes are byte-identical to Expansion 1.17.2. Added standalone SolisTown map and layout; vanilla opening unchanged.
+Recovered original 55 x 21 tile map from the supplied Pokemon Test.gba. Original map block data and border preserved. General and Petalburg metatiles and collision attributes are byte-identical to Expansion 1.17.2. Added standalone AfterlightTown map and layout; vanilla opening unchanged.
 
 Design: small starting village; gym on a rise; access through a cave with strong Pokemon.
 

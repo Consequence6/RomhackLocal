@@ -1,5 +1,5 @@
 #include "global.h"
-#include "solis_abilities.h"
+#include "afterlight_abilities.h"
 #include "battle.h"
 #include "battle_anim.h"
 #include "battle_anim_scripts.h"
@@ -608,7 +608,7 @@ void HandleAction_UseMove(void)
 
 void HandleAction_Switch(void)
 {
-    if (SolisStickyActive(gBattlerByTurnOrder[gCurrentTurnActionNumber]) && GetBattlerAbility(gBattlerByTurnOrder[gCurrentTurnActionNumber]) != ABILITY_UNRESTRAINED
+    if (AfterlightStickyActive(gBattlerByTurnOrder[gCurrentTurnActionNumber]) && GetBattlerAbility(gBattlerByTurnOrder[gCurrentTurnActionNumber]) != ABILITY_UNRESTRAINED
      && GetBattlerHoldEffect(gBattlerByTurnOrder[gCurrentTurnActionNumber]) != HOLD_EFFECT_SHED_SHELL)
     {
         gCurrentActionFuncId = B_ACTION_FINISHED;
@@ -3084,11 +3084,11 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
 
     moveType = GetBattleMoveType(move);
 
-    s32 solisEffect = SolisAbilityEffect(caseID, battler, gLastUsedAbility, move, shouldAbilityTrigger);
-    if (solisEffect >= 0)
+    s32 afterlightEffect = AfterlightAbilityEffect(caseID, battler, gLastUsedAbility, move, shouldAbilityTrigger);
+    if (afterlightEffect >= 0)
     {
-        if (solisEffect) RecordAbilityBattle(battler, gLastUsedAbility);
-        return solisEffect;
+        if (afterlightEffect) RecordAbilityBattle(battler, gLastUsedAbility);
+        return afterlightEffect;
     }
 
     switch (caseID)
@@ -5024,7 +5024,7 @@ u32 IsAbilityPreventingEscape(enum BattlerId battler)
 bool32 CanBattlerEscape(enum BattlerId battler) // no ability check
 {
     if (GetBattlerAbility(battler) == ABILITY_UNRESTRAINED) return TRUE;
-    if (SolisStickyActive(battler)) return FALSE;
+    if (AfterlightStickyActive(battler)) return FALSE;
     if (gBattleStruct->battlerState[battler].commanderSpecies != SPECIES_NONE)
         return FALSE;
     else if (GetConfig(B_GHOSTS_ESCAPE) >= GEN_6 && IS_BATTLER_OF_TYPE(battler, TYPE_GHOST))
@@ -5763,7 +5763,7 @@ enum HoldEffect GetBattlerHoldEffectInternal(enum BattlerId battler, enum Abilit
     if (gBattleMons[battler].volatiles.embargoTimer
      || gFieldStatuses & STATUS_FIELD_MAGIC_ROOM
      || (ability == ABILITY_KLUTZ && !gBattleMons[battler].volatiles.gastroAcid)
-     || (ability != ABILITY_NONE && SolisOpposingAbility(battler, ABILITY_KLUTZ)))
+     || (ability != ABILITY_NONE && AfterlightOpposingAbility(battler, ABILITY_KLUTZ)))
     {
         if (gBattleMons[battler].item == ITEM_ENIGMA_BERRY_E_READER)
             holdEffect = gEnigmaBerries[battler].holdEffect;
@@ -6815,7 +6815,7 @@ static inline u32 CalcMoveBasePowerAfterModifiers(struct DamageContext *ctx)
         return 60;
     }
 
-    return SolisModifyPower(ctx, uq4_12_multiply_by_int_half_down(modifier, basePower));
+    return AfterlightModifyPower(ctx, uq4_12_multiply_by_int_half_down(modifier, basePower));
 }
 
 static bool32 IsRuinStatusActive(u32 fieldEffect)

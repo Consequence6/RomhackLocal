@@ -1,5 +1,5 @@
 #include "global.h"
-#include "solis_abilities.h"
+#include "afterlight_abilities.h"
 #include "battle.h"
 #include "battle_scripts.h"
 #include "battle_util.h"
@@ -238,7 +238,7 @@ bool32 CanAnyStatChange(struct BattleCalcValues *cv, struct StatChange *st)
             if (st->stage < 0 && CanDecreaseStat(cv, st) == STAT_CHANGE_DIDNT_WORK)
                 continue;
 
-            if (st->stage > 0 && SolisOpposingAbility(cv->battlerDef, ABILITY_UNNERVE))
+            if (st->stage > 0 && AfterlightOpposingAbility(cv->battlerDef, ABILITY_UNNERVE))
                 continue;
             canAnyStatChange = TRUE;
         }
@@ -374,7 +374,7 @@ static enum StatChangeResult DecreaseStat(struct BattleCalcValues *cv, struct St
 
 static enum StatChangeResult IncreaseStat(struct BattleCalcValues *cv, struct StatChange *st)
 {
-    if (SolisOpposingAbility(cv->battlerDef, ABILITY_UNNERVE))
+    if (AfterlightOpposingAbility(cv->battlerDef, ABILITY_UNNERVE))
         return STAT_CHANGE_DIDNT_WORK;
     u32 currStage = gBattleMons[cv->battlerDef].statStages[st->stat];
     bool32 isMaxStage = st->stage >= 12;
@@ -1044,7 +1044,7 @@ static void MarkStatsAsDone(struct StatChange *st, enum Stat stat)
 // The speed boost case should be removed from here but would currently create a regression. Usage now only limited to ai
 bool32 CanStatChange(struct BattleCalcValues *cv, struct StatChange *st)
 {
-    if (st->stage > 0 && SolisOpposingAbility(cv->battlerDef, ABILITY_UNNERVE))
+    if (st->stage > 0 && AfterlightOpposingAbility(cv->battlerDef, ABILITY_UNNERVE))
         return FALSE;
     if (st->stage < 0)
     {

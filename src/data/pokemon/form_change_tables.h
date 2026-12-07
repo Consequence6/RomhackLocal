@@ -2186,7 +2186,7 @@ static const struct FormChange sTerapagosFormChangeTable[] =
 #undef WHEN_LEARNED
 #undef WHEN_FORGOTTEN
 
-static const struct FormChange sSolisThrallethystFormChangeTable[] = {
+static const struct FormChange sAfterlightThrallethystFormChangeTable[] = {
     {FORM_CHANGE_BATTLE_HP_PERCENT_SEND_OUT, SPECIES_THRALLETHYST, ABILITY_UNSHACKLED, HP_HIGHER_THAN, 50},
     {FORM_CHANGE_BATTLE_HP_PERCENT_SEND_OUT, SPECIES_THRALLETHYST_UNBOUND, ABILITY_UNSHACKLED, HP_LOWER_EQ_THAN, 50},
     {FORM_CHANGE_BATTLE_HP_PERCENT_TURN_END, SPECIES_THRALLETHYST, ABILITY_UNSHACKLED, HP_HIGHER_THAN, 50},
@@ -2196,7 +2196,7 @@ static const struct FormChange sSolisThrallethystFormChangeTable[] = {
     {FORM_CHANGE_TERMINATOR}
 };
 
-static const struct FormChange sSolisMajeteorFormChangeTable[] = {
+static const struct FormChange sAfterlightMajeteorFormChangeTable[] = {
     {FORM_CHANGE_BATTLE_HP_PERCENT_SEND_OUT, SPECIES_MAJETEOR, ABILITY_SHIELDS_DOWN, HP_HIGHER_THAN, 50},
     {FORM_CHANGE_BATTLE_HP_PERCENT_SEND_OUT, SPECIES_MAJETEOR_CORE, ABILITY_SHIELDS_DOWN, HP_LOWER_EQ_THAN, 50},
     {FORM_CHANGE_BATTLE_HP_PERCENT_TURN_END, SPECIES_MAJETEOR, ABILITY_SHIELDS_DOWN, HP_HIGHER_THAN, 50},
@@ -2206,7 +2206,7 @@ static const struct FormChange sSolisMajeteorFormChangeTable[] = {
     {FORM_CHANGE_TERMINATOR}
 };
 
-static const struct FormChange sSolisDjinolithFormChangeTable[] = {
+static const struct FormChange sAfterlightDjinolithFormChangeTable[] = {
     {FORM_CHANGE_BATTLE_WEATHER, SPECIES_DJINOLITH_MANIFEST, B_WEATHER_SUN, ABILITY_SHIFTING_SANDS},
     {FORM_CHANGE_BATTLE_WEATHER, SPECIES_DJINOLITH, B_WEATHER_SANDSTORM, ABILITY_SHIFTING_SANDS},
     {FORM_CHANGE_BATTLE_WEATHER, SPECIES_DJINOLITH, B_WEATHER_NONE, ABILITY_SHIFTING_SANDS},
@@ -2216,7 +2216,7 @@ static const struct FormChange sSolisDjinolithFormChangeTable[] = {
     {FORM_CHANGE_TERMINATOR}
 };
 
-static const struct FormChange sSolisTempraformFormChangeTable[] = {
+static const struct FormChange sAfterlightTempraformFormChangeTable[] = {
     {FORM_CHANGE_BATTLE_WEATHER, SPECIES_TEMPRAFORM_SUNNY, B_WEATHER_SUN, ABILITY_INCLEMENT},
     {FORM_CHANGE_BATTLE_WEATHER, SPECIES_TEMPRAFORM_RAINY, B_WEATHER_RAIN, ABILITY_INCLEMENT},
     {FORM_CHANGE_BATTLE_WEATHER, SPECIES_TEMPRAFORM_SNOWY, B_WEATHER_ICY_ANY, ABILITY_INCLEMENT},

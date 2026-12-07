@@ -1,5 +1,5 @@
 #include "global.h"
-#include "solis_abilities.h"
+#include "afterlight_abilities.h"
 #include "battle.h"
 #include "battle_arena.h"
 #include "battle_environment.h"
@@ -52,7 +52,7 @@ static bool32 CutThirdOfHp(enum BattlerId battler);
 
 static enum CancelerResult CancelerClearFlags(struct BattleCalcValues *cv)
 {
-    SolisBeginMove(cv->battlerAtk, cv->move);
+    AfterlightBeginMove(cv->battlerAtk, cv->move);
     gBattleMons[cv->battlerAtk].volatiles.grudge = FALSE;
     gBattleMons[cv->battlerAtk].volatiles.glaiveRush = FALSE;
     gBattleStruct->eventState.atkCancelerBattler = 0;
@@ -638,7 +638,7 @@ static enum CancelerResult CancelerThaw(struct BattleCalcValues *cv)
 
 static enum CancelerResult CancelerStanceChangeTwo(struct BattleCalcValues *cv)
 {
-    if (SolisTryInclement(cv->battlerAtk, cv->move))
+    if (AfterlightTryInclement(cv->battlerAtk, cv->move))
         return CANCELER_RESULT_RUN_SCRIPT;
     if (B_STANCE_CHANGE_FAIL >= GEN_7 && gChosenMove == cv->move && TryFormChangeBeforeMove())
         return CANCELER_RESULT_RUN_SCRIPT_AND_INCREMENT;
@@ -3472,8 +3472,8 @@ static enum MoveEndResult MoveEndAbilitiesAttacker(struct BattleCalcValues *cv)
 {
     enum MoveEndResult result = MOVEEND_RESULT_CONTINUE;
 
-    if (gBattleStruct->solis[cv->battlerAtk].telepathyTarget == cv->battlerDef && IsBattlerTurnDamaged(cv->battlerDef, EXCLUDING_SUBSTITUTES))
-        gBattleStruct->solis[cv->battlerAtk].telepathyReady = FALSE;
+    if (gBattleStruct->afterlight[cv->battlerAtk].telepathyTarget == cv->battlerDef && IsBattlerTurnDamaged(cv->battlerDef, EXCLUDING_SUBSTITUTES))
+        gBattleStruct->afterlight[cv->battlerAtk].telepathyReady = FALSE;
 
     if (AbilityBattleEffects(ABILITYEFFECT_MOVE_END_ATTACKER, cv->battlerAtk, 0, 0, TRUE))
         result = MOVEEND_RESULT_RUN_SCRIPT;
@@ -3482,10 +3482,10 @@ static enum MoveEndResult MoveEndAbilitiesAttacker(struct BattleCalcValues *cv)
     return result;
 }
 
-static enum MoveEndResult MoveEndSolisReaction(struct BattleCalcValues *cv)
+static enum MoveEndResult MoveEndAfterlightReaction(struct BattleCalcValues *cv)
 {
     gBattleScripting.moveendState++;
-    return SolisFoeStatusReaction(cv->battlerAtk, cv->move) ? MOVEEND_RESULT_RUN_SCRIPT : MOVEEND_RESULT_CONTINUE;
+    return AfterlightFoeStatusReaction(cv->battlerAtk, cv->move) ? MOVEEND_RESULT_RUN_SCRIPT : MOVEEND_RESULT_CONTINUE;
 }
 
 static enum MoveEndResult MoveEndQueueDancer(struct BattleCalcValues *cv)
@@ -3765,7 +3765,7 @@ static enum MoveEndResult MoveEndFaintBlock(struct BattleCalcValues *cv)
 
 static enum MoveEndResult MoveEndUpdateLastMoves(struct BattleCalcValues *cv)
 {
-    SolisFinishMove(cv->battlerAtk, cv->battlerDef, cv->move);
+    AfterlightFinishMove(cv->battlerAtk, cv->battlerDef, cv->move);
     if (!IsOnPlayerSide(cv->battlerAtk))
         UpdateStallMons(cv);
 
@@ -4005,10 +4005,10 @@ static enum MoveEndResult MoveEndHpThresholdItemsTarget(struct BattleCalcValues 
     return result;
 }
 
-static enum MoveEndResult MoveEndSolisLowGear(struct BattleCalcValues *cv)
+static enum MoveEndResult MoveEndAfterlightLowGear(struct BattleCalcValues *cv)
 {
     gBattleScripting.moveendState++;
-    return SolisTryLowGear(cv->battlerAtk, cv->move) ? MOVEEND_RESULT_RUN_SCRIPT : MOVEEND_RESULT_CONTINUE;
+    return AfterlightTryLowGear(cv->battlerAtk, cv->move) ? MOVEEND_RESULT_RUN_SCRIPT : MOVEEND_RESULT_CONTINUE;
 }
 
 static enum MoveEndResult MoveEndMultihitMove(struct BattleCalcValues *cv)
@@ -4270,7 +4270,7 @@ static enum MoveEndResult MoveEndMoveBlock(struct BattleCalcValues *cv)
                 }
 
                 if (cv->abilities[cv->battlerAtk] == ABILITY_TREASURE_HOARD && IsBattlerAlive(cv->battlerAtk)
-                    && !SolisOpposingAbility(cv->battlerAtk, ABILITY_UNNERVE))
+                    && !AfterlightOpposingAbility(cv->battlerAtk, ABILITY_UNNERVE))
                 {
                     gBattleMons[cv->battlerAtk].statStages[STAT_DEF] = min(MAX_STAT_STAGE, gBattleMons[cv->battlerAtk].statStages[STAT_DEF] + 1);
                     gBattleMons[cv->battlerAtk].statStages[STAT_SPDEF] = min(MAX_STAT_STAGE, gBattleMons[cv->battlerAtk].statStages[STAT_SPDEF] + 1);
@@ -4847,7 +4847,7 @@ static enum MoveEndResult MoveEndHitEscape(struct BattleCalcValues *cv)
 
 static enum MoveEndResult MoveEndPickpocket(struct BattleCalcValues *cv)
 {
-    // Solis Pickpocket activates for the attacker, in MoveEndAbilitiesAttacker.
+    // Afterlight Pickpocket activates for the attacker, in MoveEndAbilitiesAttacker.
     gBattleScripting.moveendState++;
     return MOVEEND_RESULT_CONTINUE;
 }
@@ -4903,7 +4903,7 @@ static enum MoveEndResult MoveEndThirdMoveBlock(struct BattleCalcValues *cv)
                 break;
 
             // Do not advance this move-end state until every hazard is removed.
-            if (TrySolisIceSpinnerClear())
+            if (TryAfterlightIceSpinnerClear())
                 return MOVEEND_RESULT_RUN_SCRIPT;
         }
         break;
@@ -5248,7 +5248,7 @@ static enum MoveEndResult (*const sMoveEndHandlers[])(struct BattleCalcValues *c
     [MOVEEND_RESIST_BERRY_MESSAGE] = MoveEndResistBerryMessage,
     [MOVEEND_FORM_CHANGE_ON_HIT] = MoveEndFormChangeOnHit,
     [MOVEEND_ABILITIES_ATTACKER] = MoveEndAbilitiesAttacker,
-    [MOVEEND_SOLIS_STATUS_REACTION] = MoveEndSolisReaction,
+    [MOVEEND_AFTERLIGHT_STATUS_REACTION] = MoveEndAfterlightReaction,
     [MOVEEND_QUEUE_DANCER] = MoveEndQueueDancer,
     [MOVEEND_STATUS_IMMUNITY_ABILITIES] = MoveEndStatusImmunityAbilities,
     [MOVEEND_ATTACKER_INVISIBLE] = MoveEndAttackerInvisible,
@@ -5265,7 +5265,7 @@ static enum MoveEndResult (*const sMoveEndHandlers[])(struct BattleCalcValues *c
     [MOVEEND_BOUNCED_MOVE] = MoveEndBouncedMove,
     [MOVEEND_HP_THRESHOLD_ITEMS_TARGET] = MoveEndHpThresholdItemsTarget,
     [MOVEEND_MULTIHIT_MOVE] = MoveEndMultihitMove,
-    [MOVEEND_SOLIS_LOW_GEAR] = MoveEndSolisLowGear,
+    [MOVEEND_AFTERLIGHT_LOW_GEAR] = MoveEndAfterlightLowGear,
     [MOVEEND_DEFROST] = MoveEndDefrost,
     [MOVEEND_MOVE_BLOCK_RECOIL] = MoveEndMoveBlockRecoil,
     [MOVEEND_SHEER_FORCE] = MoveEndSheerForce,

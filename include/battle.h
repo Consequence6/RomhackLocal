@@ -583,7 +583,7 @@ struct EventStates
 };
 
 // Cleared at the beginning of the battle. Fields need to be cleared when needed manually otherwise.
-struct SolisAbilityState
+struct AfterlightAbilityState
 {
     u16 enteredTurn, lastActionTurn, waterStreak;
     u16 previousMove, currentMove;
@@ -599,10 +599,10 @@ struct SolisAbilityState
 
 struct BattleStruct
 {
-    struct SolisAbilityState solis[MAX_BATTLERS_COUNT];
-    bool8 solisPickupUsed[MAX_BATTLE_TRAINERS][PARTY_SIZE];
-    u16 solisPickupItem[MAX_BATTLE_TRAINERS][PARTY_SIZE];
-    u16 solisPickupTurn[MAX_BATTLE_TRAINERS][PARTY_SIZE];
+    struct AfterlightAbilityState afterlight[MAX_BATTLERS_COUNT];
+    bool8 afterlightPickupUsed[MAX_BATTLE_TRAINERS][PARTY_SIZE];
+    u16 afterlightPickupItem[MAX_BATTLE_TRAINERS][PARTY_SIZE];
+    u16 afterlightPickupTurn[MAX_BATTLE_TRAINERS][PARTY_SIZE];
     struct BattlerState battlerState[MAX_BATTLERS_COUNT];
     struct PartyState partyState[MAX_BATTLE_TRAINERS][PARTY_SIZE];
     struct EventStates eventState;

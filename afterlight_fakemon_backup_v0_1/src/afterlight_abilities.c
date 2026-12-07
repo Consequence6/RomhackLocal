@@ -1,5 +1,5 @@
 #include "global.h"
-#include "solis_abilities.h"
+#include "afterlight_abilities.h"
 #include "battle_controllers.h"
 #include "battle_ai_record.h"
 #include "battle_scripts.h"
@@ -13,7 +13,7 @@
 #include "constants/battle_move_resolution.h"
 #include "constants/battle_end_turn.h"
 
-bool32 SolisOpposingAbility(enum BattlerId battler, enum Ability ability)
+bool32 AfterlightOpposingAbility(enum BattlerId battler, enum Ability ability)
 {
     for (u32 i = 0; i < gBattlersCount; i++)
         if (!IsBattlerAlly(i, battler) && IsBattlerAlive(i) && GetBattlerAbility(i) == ability)
@@ -23,19 +23,19 @@ bool32 SolisOpposingAbility(enum BattlerId battler, enum Ability ability)
 
 // State belongs to the active battler. Pickup's one use belongs to the party
 // slot, so switching cannot reset it. None of this extends the save format.
-void SolisLeave(enum BattlerId battler)
+void AfterlightLeave(enum BattlerId battler)
 {
-    memset(&gBattleStruct->solis[battler], 0, sizeof(gBattleStruct->solis[battler]));
-    gBattleStruct->solis[battler].enteredTurn = gBattleTurnCounter;
+    memset(&gBattleStruct->afterlight[battler], 0, sizeof(gBattleStruct->afterlight[battler]));
+    gBattleStruct->afterlight[battler].enteredTurn = gBattleTurnCounter;
     for (u32 i = 0; i < gBattlersCount; i++)
     {
-        if (gBattleStruct->solis[i].telepathyTarget == battler)
-            gBattleStruct->solis[i].telepathyReady = FALSE;
-        if (gBattleStruct->solis[i].stickySource == battler)
-            gBattleStruct->solis[i].stickyUntil = 0;
+        if (gBattleStruct->afterlight[i].telepathyTarget == battler)
+            gBattleStruct->afterlight[i].telepathyReady = FALSE;
+        if (gBattleStruct->afterlight[i].stickySource == battler)
+            gBattleStruct->afterlight[i].stickyUntil = 0;
         // Pressure starts afresh against a new deployment; Torrent belongs to its user.
         if (!IsBattlerAlly(i, battler))
-            gBattleStruct->solis[i].pressureReset = TRUE;
+            gBattleStruct->afterlight[i].pressureReset = TRUE;
     }
 }
 
@@ -46,11 +46,11 @@ static void SyncStatus(enum BattlerId battler)
     MarkBattlerForControllerExec(battler);
 }
 
-void SolisBeginMove(enum BattlerId battler, enum Move move)
+void AfterlightBeginMove(enum BattlerId battler, enum Move move)
 {
-    struct SolisAbilityState *s = &gBattleStruct->solis[battler];
+    struct AfterlightAbilityState *s = &gBattleStruct->afterlight[battler];
     s->eventMask = 0;
-    gBattleStruct->solis[GetOppositeBattler(battler)].eventMask = 0;
+    gBattleStruct->afterlight[GetOppositeBattler(battler)].eventMask = 0;
     s->currentMove = move;
     s->repeatDamage = !s->pressureReset && s->hasPreviousMove && s->previousMove == move && s->lastActionTurn + 1 == gBattleTurnCounter;
     if (s->lastActionTurn != gBattleTurnCounter || !s->hasPreviousMove)
@@ -74,9 +74,9 @@ void SolisBeginMove(enum BattlerId battler, enum Move move)
     }
 }
 
-void SolisFinishMove(enum BattlerId attacker, enum BattlerId target, enum Move move)
+void AfterlightFinishMove(enum BattlerId attacker, enum BattlerId target, enum Move move)
 {
-    struct SolisAbilityState *s = &gBattleStruct->solis[attacker];
+    struct AfterlightAbilityState *s = &gBattleStruct->afterlight[attacker];
     s->previousMove = move;
     s->hasPreviousMove = !gBattleStruct->unableToUseMove;
     s->lastActionTurn = gBattleTurnCounter;
@@ -85,9 +85,9 @@ void SolisFinishMove(enum BattlerId attacker, enum BattlerId target, enum Move m
         s->telepathyReady = FALSE;
 }
 
-u32 SolisModifyPower(struct DamageContext *ctx, u32 power)
+u32 AfterlightModifyPower(struct DamageContext *ctx, u32 power)
 {
-    struct SolisAbilityState *s = &gBattleStruct->solis[ctx->battlerAtk];
+    struct AfterlightAbilityState *s = &gBattleStruct->afterlight[ctx->battlerAtk];
     u64 result = power;
     if (ctx->isSelfInflicted) return power;
     if (ctx->abilities[ctx->battlerAtk] == ABILITY_TORRENT && ctx->moveType == TYPE_WATER)
@@ -102,9 +102,9 @@ u32 SolisModifyPower(struct DamageContext *ctx, u32 power)
     return max(1, min(result, 0xFFFFFFFFu));
 }
 
-u32 SolisModifySpeed(enum BattlerId battler, enum Ability ability, u32 speed, u32 weather)
+u32 AfterlightModifySpeed(enum BattlerId battler, enum Ability ability, u32 speed, u32 weather)
 {
-    if (ability == ABILITY_EARLY_BIRD && gBattleStruct->solis[battler].enteredTurn == gBattleTurnCounter)
+    if (ability == ABILITY_EARLY_BIRD && gBattleStruct->afterlight[battler].enteredTurn == gBattleTurnCounter)
         speed = speed * 3 / 2;
     if (ability == ABILITY_RAIN_DISH)
         speed = (weather & B_WEATHER_RAIN) ? speed * 3 / 4 : speed * 3 / 2;
@@ -113,24 +113,24 @@ u32 SolisModifySpeed(enum BattlerId battler, enum Ability ability, u32 speed, u3
     return max(1, speed);
 }
 
-bool32 SolisStickyActive(enum BattlerId battler)
+bool32 AfterlightStickyActive(enum BattlerId battler)
 {
-    struct SolisAbilityState *s = &gBattleStruct->solis[battler];
+    struct AfterlightAbilityState *s = &gBattleStruct->afterlight[battler];
     return s->stickyUntil != 0 && s->stickyUntil >= gBattleTurnCounter
         && IsBattlerAlive(s->stickySource) && GetBattlerAbility(s->stickySource) == ABILITY_STICKY_HOLD;
 }
 
-s32 SolisModifyPriority(enum BattlerId battler, enum Ability ability, enum Move move, s32 priority)
+s32 AfterlightModifyPriority(enum BattlerId battler, enum Ability ability, enum Move move, s32 priority)
 {
     enum BattlerId foe = GetOppositeBattler(battler);
     if (IsBattlerAlive(foe) && GetBattlerAbility(foe) == ABILITY_OWN_TEMPO && priority > 0)
         priority = 0;
-    if (IsBattleMoveStatus(move) && SolisStickyActive(battler))
+    if (IsBattleMoveStatus(move) && AfterlightStickyActive(battler))
         priority--;
     return priority;
 }
 
-void SolisDelaySwitches(void)
+void AfterlightDelaySwitches(void)
 {
     // Stable partition: items retain their precedence, then moves, then manual
     // switches facing Suction Cups. U-turn/Volt Switch are still move actions.
@@ -192,10 +192,10 @@ static bool32 HealSelf(enum BattlerId battler, u32 divisor)
     return TRUE;
 }
 
-bool32 SolisTryInclement(enum BattlerId battler, enum Move move)
+bool32 AfterlightTryInclement(enum BattlerId battler, enum Move move)
 {
     enum BattleWeather weather;
-    if (GetBattlerAbility(battler) != ABILITY_INCLEMENT || gBattleStruct->solis[battler].inclementUsed || IsBattleMoveStatus(move)) return FALSE;
+    if (GetBattlerAbility(battler) != ABILITY_INCLEMENT || gBattleStruct->afterlight[battler].inclementUsed || IsBattleMoveStatus(move)) return FALSE;
     switch (GetMoveType(move))
     {
     case TYPE_FIRE: weather = BATTLE_WEATHER_SUN; break;
@@ -205,7 +205,7 @@ bool32 SolisTryInclement(enum BattlerId battler, enum Move move)
     case TYPE_GRASS: weather = BATTLE_WEATHER_OVERGROWTH; break;
     default: return FALSE;
     }
-    gBattleStruct->solis[battler].inclementUsed = TRUE;
+    gBattleStruct->afterlight[battler].inclementUsed = TRUE;
     if (TryChangeBattleWeather(battler, weather, ABILITY_INCLEMENT) != WEATHER_FAILURE_SUCCESS) return FALSE;
     gBattlerAbility = gBattleScripting.battler = battler;
     gLastUsedAbility = ABILITY_INCLEMENT;
@@ -214,21 +214,21 @@ bool32 SolisTryInclement(enum BattlerId battler, enum Move move)
     return TRUE;
 }
 
-void SolisRememberConsumedItem(enum BattlerId battler, enum Item item)
+void AfterlightRememberConsumedItem(enum BattlerId battler, enum Item item)
 {
     u32 trainer = GetBattlerTrainer(battler), slot = gBattlerPartyIndexes[battler];
-    if (!gBattleStruct->solisPickupUsed[trainer][slot] && GetBattlerAbility(battler) == ABILITY_PICKUP)
+    if (!gBattleStruct->afterlightPickupUsed[trainer][slot] && GetBattlerAbility(battler) == ABILITY_PICKUP)
     {
-        gBattleStruct->solisPickupItem[trainer][slot] = item;
-        gBattleStruct->solisPickupTurn[trainer][slot] = gBattleTurnCounter
+        gBattleStruct->afterlightPickupItem[trainer][slot] = item;
+        gBattleStruct->afterlightPickupTurn[trainer][slot] = gBattleTurnCounter
             + (gBattleStruct->eventState.endTurn > ENDTURN_ORDER && gBattleStruct->eventState.endTurn < ENDTURN_COUNT ? 1 : 2);
     }
 }
 
-s32 SolisAbilityEffect(enum AbilityEffect event, enum BattlerId battler, enum Ability ability, enum Move move, bool32 trigger)
+s32 AfterlightAbilityEffect(enum AbilityEffect event, enum BattlerId battler, enum Ability ability, enum Move move, bool32 trigger)
 {
     enum BattlerId atk = gBattlerAttacker, def = gBattlerTarget;
-    struct SolisAbilityState *s = &gBattleStruct->solis[battler];
+    struct AfterlightAbilityState *s = &gBattleStruct->afterlight[battler];
     enum BattlerId foe = GetOppositeBattler(battler);
     bool32 contact = IsMoveMakingContact(atk, def, GetBattlerAbility(atk), GetBattlerHoldEffect(atk), move);
     bool32 hit = IsBattlerTurnDamaged(def, EXCLUDING_SUBSTITUTES);
@@ -277,11 +277,11 @@ s32 SolisAbilityEffect(enum AbilityEffect event, enum BattlerId battler, enum Ab
         if (ability == ABILITY_PICKUP)
         {
             u32 trainer = GetBattlerTrainer(battler), slot = gBattlerPartyIndexes[battler];
-            if (!gBattleStruct->solisPickupUsed[trainer][slot] && gBattleMons[battler].item == ITEM_NONE
-             && gBattleStruct->solisPickupItem[trainer][slot] != ITEM_NONE && gBattleTurnCounter >= gBattleStruct->solisPickupTurn[trainer][slot])
+            if (!gBattleStruct->afterlightPickupUsed[trainer][slot] && gBattleMons[battler].item == ITEM_NONE
+             && gBattleStruct->afterlightPickupItem[trainer][slot] != ITEM_NONE && gBattleTurnCounter >= gBattleStruct->afterlightPickupTurn[trainer][slot])
             {
-                enum Item item = gBattleStruct->solisPickupItem[trainer][slot];
-                gBattleStruct->solisPickupUsed[trainer][slot] = TRUE;
+                enum Item item = gBattleStruct->afterlightPickupItem[trainer][slot];
+                gBattleStruct->afterlightPickupUsed[trainer][slot] = TRUE;
                 gBattleMons[battler].item = item;
                 SetMonData(GetBattlerMon(battler), MON_DATA_HELD_ITEM, &item);
                 BtlController_EmitSetMonData(battler, B_COMM_TO_CONTROLLER, REQUEST_HELDITEM_BATTLE, 0, sizeof(item), &item);
@@ -353,8 +353,8 @@ s32 SolisAbilityEffect(enum AbilityEffect event, enum BattlerId battler, enum Ab
             if (hit && IsBattlerAlive(def))
             {
                 if (ability == ABILITY_DAMP && GetBattleMoveType(move)==TYPE_WATER)return StatEffect(battler,def,STAT_SPEED,-1);
-                if (ability == ABILITY_SWARM && GetBattleMoveType(move)==TYPE_BUG)gBattleStruct->solis[def].swarmTurns=3;
-                if (ability == ABILITY_STICKY_HOLD && contact){gBattleStruct->solis[def].stickySource=battler;gBattleStruct->solis[def].stickyUntil=gBattleTurnCounter+1;}
+                if (ability == ABILITY_SWARM && GetBattleMoveType(move)==TYPE_BUG)gBattleStruct->afterlight[def].swarmTurns=3;
+                if (ability == ABILITY_STICKY_HOLD && contact){gBattleStruct->afterlight[def].stickySource=battler;gBattleStruct->afterlight[def].stickyUntil=gBattleTurnCounter+1;}
                 if (ability == ABILITY_PICKPOCKET && gBattleMons[battler].item==ITEM_NONE && gBattleMons[def].item!=ITEM_NONE
                  && GetBattlerAbility(def)!=ABILITY_STICKY_HOLD && CanStealItem(battler,def,gBattleMons[def].item) && !GetBattlerPartyState(def)->isKnockedOff)
                 {
@@ -368,20 +368,20 @@ s32 SolisAbilityEffect(enum AbilityEffect event, enum BattlerId battler, enum Ab
     return -1;
 }
 
-bool32 SolisEndTurnInfestation(enum BattlerId battler)
+bool32 AfterlightEndTurnInfestation(enum BattlerId battler)
 {
-    if (!gBattleStruct->solis[battler].swarmTurns) return FALSE;
-    gBattleStruct->solis[battler].swarmTurns--;
+    if (!gBattleStruct->afterlight[battler].swarmTurns) return FALSE;
+    gBattleStruct->afterlight[battler].swarmTurns--;
     if (!IsBattlerAlive(battler) || GetBattlerAbility(battler)==ABILITY_MAGIC_GUARD) return FALSE;
     gBattlerAttacker=battler;
     gBattlerAbility=GetOppositeBattler(battler);
     SetPassiveDamageAmount(battler,max(1,GetNonDynamaxMaxHP(battler)/8));
-    BattleScriptCall(BattleScript_SolisInfestation);
+    BattleScriptCall(BattleScript_AfterlightInfestation);
     return TRUE;
 }
 
 // Separate phase: catches self-targeting setup moves without displacing Plus.
-bool32 SolisFoeStatusReaction(enum BattlerId attacker, enum Move move)
+bool32 AfterlightFoeStatusReaction(enum BattlerId attacker, enum Move move)
 {
     enum BattlerId owner=GetOppositeBattler(attacker);
     if (!IsBattlerAlive(owner) || GetBattlerAbility(owner)!=ABILITY_HYPER_CUTTER

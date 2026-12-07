@@ -133,7 +133,7 @@ enum MoveEndState
     MOVEEND_RESIST_BERRY_MESSAGE,
     MOVEEND_FORM_CHANGE_ON_HIT, // Disguise / Gulp Missile
     MOVEEND_ABILITIES_ATTACKER,
-    MOVEEND_SOLIS_STATUS_REACTION,
+    MOVEEND_AFTERLIGHT_STATUS_REACTION,
     MOVEEND_QUEUE_DANCER,
     MOVEEND_STATUS_IMMUNITY_ABILITIES, // TODO: Do berries come before????
     MOVEEND_ATTACKER_INVISIBLE,
@@ -150,7 +150,7 @@ enum MoveEndState
     MOVEEND_BOUNCED_MOVE,
     MOVEEND_HP_THRESHOLD_ITEMS_TARGET, // Activation only during a multi hit move / ability (Parental Bond)
     MOVEEND_MULTIHIT_MOVE,
-    MOVEEND_SOLIS_LOW_GEAR,
+    MOVEEND_AFTERLIGHT_LOW_GEAR,
     MOVEEND_DEFROST,
     MOVEEND_MOVE_BLOCK_RECOIL, // Recoil effects should still happen even if Sheer Force applies
     MOVEEND_SHEER_FORCE, // If move is Sheer Force affected, jump to effects that are not suppressed

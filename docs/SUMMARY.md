@@ -152,3 +152,7 @@
     - [Release Schedule and Process](team_procedures/schedule.md)
     - [Merge Checklist](team_procedures/merge_checklist.md)
     - [Scope Guidelines](team_procedures/scope.md)
+- [Afterlight]()
+    - [Ability changes](afterlight_abilities.md)
+    - [Ability test audit](afterlight_ability_test_audit.md)
+    - [Quality-of-life options](afterlight_qol_ii.md)

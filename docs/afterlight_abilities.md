@@ -1,4 +1,4 @@
-# Solis ability integration, v0.1
+# Afterlight ability integration, v0.1
 
 This implements the latest agreed ability designs, rather than the older tentative spreadsheet. Ordinary, unchanged abilities retain their Expansion behavior. All new regression battles are singles.
 
@@ -69,7 +69,7 @@ Existing integer rounding and ordinary protections such as Magic Guard, status i
 - Quick Feet, Rattled → Unrestrained.
 - Frisk, Insomnia, Keen Eye, Steadfast, Tangled Feet, Emergency Exit, Wimp Out: remove from species slots and retain remaining choices. Hidden slots are preserved; if only a hidden choice survives, it also becomes an ordinary choice.
 
-`solis_ability_slot_migrations.json` records every migration. Five baseline species/forms outside the working dex have no surviving approved choice: Wimpod, Golisopod, Mega Mewtwo X/Y, and Starly. Their old slots are retained and explicitly marked unresolved. No arbitrary replacements were assigned. Retired numeric IDs and old implementations remain available for baseline compatibility; the working-dex slot migration determines availability.
+`afterlight_ability_slot_migrations.json` records every migration. Five baseline species/forms outside the working dex have no surviving approved choice: Wimpod, Golisopod, Mega Mewtwo X/Y, and Starly. Their old slots are retained and explicitly marked unresolved. No arbitrary replacements were assigned. Retired numeric IDs and old implementations remain available for baseline compatibility; the working-dex slot migration determines availability.
 
 ## Integration boundaries
 
@@ -78,4 +78,4 @@ Existing integer rounding and ordinary protections such as Magic Guard, status i
 - A Fire starter line has not been selected. Blaze's mechanics are implemented for any existing/future holder; this patch does not alter starter selection or encounters.
 - Forewarn and Stall remain their baseline versions: the available proposals were not finalized for the working dex.
 - Existing Expansion AI has the new damage/speed calculations and can record new ability activations, but its broader heuristics/ability ratings have not been retuned for the new designs.
-- This changes source, not a compiled ROM. Build and execute the Solis battle tests before release. Original upstream tests for changed designs may intentionally expect obsolete behavior and require migration.
+- This changes source, not a compiled ROM. Build and execute the Afterlight battle tests before release. Original upstream tests for changed designs may intentionally expect obsolete behavior and require migration.

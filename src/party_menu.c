@@ -2954,7 +2954,7 @@ static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
     sPartyMenuInternal->numActions = 0;
     AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, MENU_SUMMARY);
 
-    // Solis: Fly and Flash are available without a learned move.
+    // Afterlight: Fly and Flash are available without a learned move.
     // Other HM actions can be triggered by interacting with the obstacle.
     AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, FIELD_MOVE_FLY + MENU_FIELD_MOVES);
     if (IsFieldMoveUnlocked(FIELD_MOVE_FLASH))

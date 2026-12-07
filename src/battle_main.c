@@ -1,5 +1,5 @@
 #include "global.h"
-#include "solis_abilities.h"
+#include "afterlight_abilities.h"
 #include "battle.h"
 #include "battle_anim.h"
 #include "battle_ai_main.h"
@@ -2876,7 +2876,7 @@ static void BattleStartClearSetData(void)
 
 static void ClearSetDataOnLeave(enum BattlerId battler)
 {
-    SolisLeave(battler);
+    AfterlightLeave(battler);
     // Clear Rage Fist stacks
     if (GetConfig(B_RAGE_FIST) >= GEN_CHAMPIONS)
         GetBattlerPartyState(battler)->timesGotHit = 0;
@@ -4439,7 +4439,7 @@ u32 GetBattlerTotalSpeedStat(enum BattlerId battler, enum Ability ability, enum 
     if (ability != ABILITY_LIMBER && gSideStatuses[GetBattlerSide(battler)] & SIDE_STATUS_SWAMP)
         speed /= 4;
 
-    return SolisModifySpeed(battler, ability, speed, weather);
+    return AfterlightModifySpeed(battler, ability, speed, weather);
 }
 
 s32 GetChosenMovePriority(enum BattlerId battler, enum Ability ability)
@@ -4499,7 +4499,7 @@ s32 GetBattleMovePriority(enum BattlerId battler, enum Ability ability, enum Mov
         priority += 3;
     }
 
-    return SolisModifyPriority(battler, ability, move, priority);
+    return AfterlightModifyPriority(battler, ability, move, priority);
 }
 
 s32 GetWhichBattlerFasterArgs(struct BattleCalcValues *calcValues, bool32 ignoreChosenMoves, u32 speedBattler1, u32 speedBattler2, s32 priority1, s32 priority2)
@@ -4743,7 +4743,7 @@ static void SetActionsAndBattlersTurnOrder(void)
             }
         }
     }
-    SolisDelaySwitches();
+    AfterlightDelaySwitches();
     gBattleMainFunc = CheckChangingTurnOrderEffects;
     gBattleScripting.battler = 0;
 }

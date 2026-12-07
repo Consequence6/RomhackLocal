@@ -1,4 +1,4 @@
-static const struct LevelUpMove sSolisNiplupLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightNiplupLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_ICE_SHARD),
@@ -11,7 +11,7 @@ static const struct LevelUpMove sSolisNiplupLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisNiplupTeachableLearnset[] = {
+static const u16 sAfterlightNiplupTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_ICE_SHARD,
@@ -24,43 +24,7 @@ static const u16 sSolisNiplupTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisShivergeistLevelUpLearnset[] = {
-    LEVEL_UP_MOVE(1, MOVE_GROWL),
-    LEVEL_UP_MOVE(1, MOVE_TACKLE),
-    LEVEL_UP_MOVE(5, MOVE_ICE_SHARD),
-    LEVEL_UP_MOVE(8, MOVE_LICK),
-    LEVEL_UP_MOVE(12, MOVE_ICE_FANG),
-    LEVEL_UP_MOVE(15, MOVE_SHADOW_SNEAK),
-    LEVEL_UP_MOVE(16, MOVE_PROTECT),
-    LEVEL_UP_MOVE(22, MOVE_ICE_PUNCH),
-    LEVEL_UP_MOVE(25, MOVE_SHADOW_CLAW),
-    LEVEL_UP_MOVE(28, MOVE_SWORDS_DANCE),
-    LEVEL_UP_MOVE(34, MOVE_ICICLE_CRASH),
-    LEVEL_UP_MOVE(37, MOVE_PHANTOM_FORCE),
-    LEVEL_UP_MOVE(48, MOVE_ICE_SPINNER),
-    LEVEL_UP_MOVE(51, MOVE_POLTERGEIST),
-    LEVEL_UP_END
-};
-
-static const u16 sSolisShivergeistTeachableLearnset[] = {
-    MOVE_GROWL,
-    MOVE_TACKLE,
-    MOVE_ICE_SHARD,
-    MOVE_LICK,
-    MOVE_ICE_FANG,
-    MOVE_SHADOW_SNEAK,
-    MOVE_PROTECT,
-    MOVE_ICE_PUNCH,
-    MOVE_SHADOW_CLAW,
-    MOVE_SWORDS_DANCE,
-    MOVE_ICICLE_CRASH,
-    MOVE_PHANTOM_FORCE,
-    MOVE_ICE_SPINNER,
-    MOVE_POLTERGEIST,
-    MOVE_UNAVAILABLE,
-};
-
-static const struct LevelUpMove sSolisEmperishLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightShivergeistLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_ICE_SHARD),
@@ -78,7 +42,7 @@ static const struct LevelUpMove sSolisEmperishLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisEmperishTeachableLearnset[] = {
+static const u16 sAfterlightShivergeistTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_ICE_SHARD,
@@ -96,7 +60,43 @@ static const u16 sSolisEmperishTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisDunosisLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightEmperishLevelUpLearnset[] = {
+    LEVEL_UP_MOVE(1, MOVE_GROWL),
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(5, MOVE_ICE_SHARD),
+    LEVEL_UP_MOVE(8, MOVE_LICK),
+    LEVEL_UP_MOVE(12, MOVE_ICE_FANG),
+    LEVEL_UP_MOVE(15, MOVE_SHADOW_SNEAK),
+    LEVEL_UP_MOVE(16, MOVE_PROTECT),
+    LEVEL_UP_MOVE(22, MOVE_ICE_PUNCH),
+    LEVEL_UP_MOVE(25, MOVE_SHADOW_CLAW),
+    LEVEL_UP_MOVE(28, MOVE_SWORDS_DANCE),
+    LEVEL_UP_MOVE(34, MOVE_ICICLE_CRASH),
+    LEVEL_UP_MOVE(37, MOVE_PHANTOM_FORCE),
+    LEVEL_UP_MOVE(48, MOVE_ICE_SPINNER),
+    LEVEL_UP_MOVE(51, MOVE_POLTERGEIST),
+    LEVEL_UP_END
+};
+
+static const u16 sAfterlightEmperishTeachableLearnset[] = {
+    MOVE_GROWL,
+    MOVE_TACKLE,
+    MOVE_ICE_SHARD,
+    MOVE_LICK,
+    MOVE_ICE_FANG,
+    MOVE_SHADOW_SNEAK,
+    MOVE_PROTECT,
+    MOVE_ICE_PUNCH,
+    MOVE_SHADOW_CLAW,
+    MOVE_SWORDS_DANCE,
+    MOVE_ICICLE_CRASH,
+    MOVE_PHANTOM_FORCE,
+    MOVE_ICE_SPINNER,
+    MOVE_POLTERGEIST,
+    MOVE_UNAVAILABLE,
+};
+
+static const struct LevelUpMove sAfterlightDunosisLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_MUD_SLAP),
@@ -109,7 +109,7 @@ static const struct LevelUpMove sSolisDunosisLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisDunosisTeachableLearnset[] = {
+static const u16 sAfterlightDunosisTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_MUD_SLAP,
@@ -122,7 +122,7 @@ static const u16 sSolisDunosisTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisSiltseerLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightSiltseerLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_MUD_SLAP),
@@ -140,7 +140,7 @@ static const struct LevelUpMove sSolisSiltseerLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisSiltseerTeachableLearnset[] = {
+static const u16 sAfterlightSiltseerTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_MUD_SLAP,
@@ -158,7 +158,7 @@ static const u16 sSolisSiltseerTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisDjinolithLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightDjinolithLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_MUD_SLAP),
@@ -176,7 +176,7 @@ static const struct LevelUpMove sSolisDjinolithLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisDjinolithTeachableLearnset[] = {
+static const u16 sAfterlightDjinolithTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_MUD_SLAP,
@@ -196,7 +196,7 @@ static const u16 sSolisDjinolithTeachableLearnset[] = {
 
 
 
-static const struct LevelUpMove sSolisBeldentLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightBeldentLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_METAL_CLAW),
@@ -210,7 +210,7 @@ static const struct LevelUpMove sSolisBeldentLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisBeldentTeachableLearnset[] = {
+static const u16 sAfterlightBeldentTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_METAL_CLAW,
@@ -224,45 +224,7 @@ static const u16 sSolisBeldentTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisFerrocityLevelUpLearnset[] = {
-    LEVEL_UP_MOVE(1, MOVE_GROWL),
-    LEVEL_UP_MOVE(1, MOVE_TACKLE),
-    LEVEL_UP_MOVE(5, MOVE_METAL_CLAW),
-    LEVEL_UP_MOVE(8, MOVE_ROCK_SMASH),
-    LEVEL_UP_MOVE(12, MOVE_BULLET_PUNCH),
-    LEVEL_UP_MOVE(15, MOVE_LOW_KICK),
-    LEVEL_UP_MOVE(16, MOVE_PROTECT),
-    LEVEL_UP_MOVE(22, MOVE_IRON_HEAD),
-    LEVEL_UP_MOVE(25, MOVE_BRICK_BREAK),
-    LEVEL_UP_MOVE(25, MOVE_TRICK_ROOM),
-    LEVEL_UP_MOVE(28, MOVE_SWORDS_DANCE),
-    LEVEL_UP_MOVE(34, MOVE_SMART_STRIKE),
-    LEVEL_UP_MOVE(37, MOVE_DRAIN_PUNCH),
-    LEVEL_UP_MOVE(48, MOVE_HEAVY_SLAM),
-    LEVEL_UP_MOVE(51, MOVE_CLOSE_COMBAT),
-    LEVEL_UP_END
-};
-
-static const u16 sSolisFerrocityTeachableLearnset[] = {
-    MOVE_GROWL,
-    MOVE_TACKLE,
-    MOVE_METAL_CLAW,
-    MOVE_ROCK_SMASH,
-    MOVE_BULLET_PUNCH,
-    MOVE_LOW_KICK,
-    MOVE_PROTECT,
-    MOVE_IRON_HEAD,
-    MOVE_BRICK_BREAK,
-    MOVE_TRICK_ROOM,
-    MOVE_SWORDS_DANCE,
-    MOVE_SMART_STRIKE,
-    MOVE_DRAIN_PUNCH,
-    MOVE_HEAVY_SLAM,
-    MOVE_CLOSE_COMBAT,
-    MOVE_UNAVAILABLE,
-};
-
-static const struct LevelUpMove sSolisVictorqueLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightFerrocityLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_METAL_CLAW),
@@ -281,7 +243,7 @@ static const struct LevelUpMove sSolisVictorqueLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisVictorqueTeachableLearnset[] = {
+static const u16 sAfterlightFerrocityTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_METAL_CLAW,
@@ -300,7 +262,45 @@ static const u16 sSolisVictorqueTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisNippentLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightVictorqueLevelUpLearnset[] = {
+    LEVEL_UP_MOVE(1, MOVE_GROWL),
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(5, MOVE_METAL_CLAW),
+    LEVEL_UP_MOVE(8, MOVE_ROCK_SMASH),
+    LEVEL_UP_MOVE(12, MOVE_BULLET_PUNCH),
+    LEVEL_UP_MOVE(15, MOVE_LOW_KICK),
+    LEVEL_UP_MOVE(16, MOVE_PROTECT),
+    LEVEL_UP_MOVE(22, MOVE_IRON_HEAD),
+    LEVEL_UP_MOVE(25, MOVE_BRICK_BREAK),
+    LEVEL_UP_MOVE(25, MOVE_TRICK_ROOM),
+    LEVEL_UP_MOVE(28, MOVE_SWORDS_DANCE),
+    LEVEL_UP_MOVE(34, MOVE_SMART_STRIKE),
+    LEVEL_UP_MOVE(37, MOVE_DRAIN_PUNCH),
+    LEVEL_UP_MOVE(48, MOVE_HEAVY_SLAM),
+    LEVEL_UP_MOVE(51, MOVE_CLOSE_COMBAT),
+    LEVEL_UP_END
+};
+
+static const u16 sAfterlightVictorqueTeachableLearnset[] = {
+    MOVE_GROWL,
+    MOVE_TACKLE,
+    MOVE_METAL_CLAW,
+    MOVE_ROCK_SMASH,
+    MOVE_BULLET_PUNCH,
+    MOVE_LOW_KICK,
+    MOVE_PROTECT,
+    MOVE_IRON_HEAD,
+    MOVE_BRICK_BREAK,
+    MOVE_TRICK_ROOM,
+    MOVE_SWORDS_DANCE,
+    MOVE_SMART_STRIKE,
+    MOVE_DRAIN_PUNCH,
+    MOVE_HEAVY_SLAM,
+    MOVE_CLOSE_COMBAT,
+    MOVE_UNAVAILABLE,
+};
+
+static const struct LevelUpMove sAfterlightNippentLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_ICE_SHARD),
@@ -318,7 +318,7 @@ static const struct LevelUpMove sSolisNippentLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisNippentTeachableLearnset[] = {
+static const u16 sAfterlightNippentTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_ICE_SHARD,
@@ -336,7 +336,7 @@ static const u16 sSolisNippentTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisRimadderLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightRimadderLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_ICE_SHARD),
@@ -354,7 +354,7 @@ static const struct LevelUpMove sSolisRimadderLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisRimadderTeachableLearnset[] = {
+static const u16 sAfterlightRimadderTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_ICE_SHARD,
@@ -372,7 +372,7 @@ static const u16 sSolisRimadderTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisCryobraLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightCryobraLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_ICE_SHARD),
@@ -390,7 +390,7 @@ static const struct LevelUpMove sSolisCryobraLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisCryobraTeachableLearnset[] = {
+static const u16 sAfterlightCryobraTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_ICE_SHARD,
@@ -408,7 +408,7 @@ static const u16 sSolisCryobraTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisSlushlingLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightSlushlingLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_ICE_SHARD),
@@ -428,7 +428,7 @@ static const struct LevelUpMove sSolisSlushlingLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisSlushlingTeachableLearnset[] = {
+static const u16 sAfterlightSlushlingTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_ICE_SHARD,
@@ -448,7 +448,7 @@ static const u16 sSolisSlushlingTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisSmogreLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightSmogreLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_ICE_SHARD),
@@ -468,7 +468,7 @@ static const struct LevelUpMove sSolisSmogreLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisSmogreTeachableLearnset[] = {
+static const u16 sAfterlightSmogreTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_ICE_SHARD,
@@ -488,7 +488,7 @@ static const u16 sSolisSmogreTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisCairnletLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightCairnletLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_ROCK_THROW),
@@ -506,7 +506,7 @@ static const struct LevelUpMove sSolisCairnletLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisCairnletTeachableLearnset[] = {
+static const u16 sAfterlightCairnletTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_ROCK_THROW,
@@ -524,7 +524,7 @@ static const u16 sSolisCairnletTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisBarrowraithLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightBarrowraithLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_ROCK_THROW),
@@ -540,7 +540,7 @@ static const struct LevelUpMove sSolisBarrowraithLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisBarrowraithTeachableLearnset[] = {
+static const u16 sAfterlightBarrowraithTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_ROCK_THROW,
@@ -556,7 +556,7 @@ static const u16 sSolisBarrowraithTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisPebboolLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightPebboolLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_ROCK_THROW),
@@ -571,7 +571,7 @@ static const struct LevelUpMove sSolisPebboolLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisPebboolTeachableLearnset[] = {
+static const u16 sAfterlightPebboolTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_ROCK_THROW,
@@ -586,7 +586,7 @@ static const u16 sSolisPebboolTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisCrysonerLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightCrysonerLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_ROCK_THROW),
@@ -601,7 +601,7 @@ static const struct LevelUpMove sSolisCrysonerLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisCrysonerTeachableLearnset[] = {
+static const u16 sAfterlightCrysonerTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_ROCK_THROW,
@@ -616,7 +616,7 @@ static const u16 sSolisCrysonerTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisThrallethystLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightThrallethystLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_ROCK_THROW),
@@ -631,7 +631,7 @@ static const struct LevelUpMove sSolisThrallethystLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisThrallethystTeachableLearnset[] = {
+static const u16 sAfterlightThrallethystTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_ROCK_THROW,
@@ -648,7 +648,7 @@ static const u16 sSolisThrallethystTeachableLearnset[] = {
 
 
 
-static const struct LevelUpMove sSolisSilketchLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightSilketchLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_STRUGGLE_BUG),
@@ -664,7 +664,7 @@ static const struct LevelUpMove sSolisSilketchLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisSilketchTeachableLearnset[] = {
+static const u16 sAfterlightSilketchTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_STRUGGLE_BUG,
@@ -680,7 +680,7 @@ static const u16 sSolisSilketchTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisMosaigonLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightMosaigonLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_STRUGGLE_BUG),
@@ -696,7 +696,7 @@ static const struct LevelUpMove sSolisMosaigonLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisMosaigonTeachableLearnset[] = {
+static const u16 sAfterlightMosaigonTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_STRUGGLE_BUG,
@@ -712,7 +712,7 @@ static const u16 sSolisMosaigonTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisAurmiteLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightAurmiteLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_PAY_DAY),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
@@ -731,7 +731,7 @@ static const struct LevelUpMove sSolisAurmiteLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisAurmiteTeachableLearnset[] = {
+static const u16 sAfterlightAurmiteTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_PAY_DAY,
     MOVE_TACKLE,
@@ -750,7 +750,7 @@ static const u16 sSolisAurmiteTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisBulliontLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightBulliontLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_PAY_DAY),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
@@ -769,7 +769,7 @@ static const struct LevelUpMove sSolisBulliontLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisBulliontTeachableLearnset[] = {
+static const u16 sAfterlightBulliontTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_PAY_DAY,
     MOVE_TACKLE,
@@ -788,7 +788,7 @@ static const u16 sSolisBulliontTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisHoardopteraLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightHoardopteraLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_PAY_DAY),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
@@ -807,7 +807,7 @@ static const struct LevelUpMove sSolisHoardopteraLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisHoardopteraTeachableLearnset[] = {
+static const u16 sAfterlightHoardopteraTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_PAY_DAY,
     MOVE_TACKLE,
@@ -826,7 +826,7 @@ static const u16 sSolisHoardopteraTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisKindlitLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightKindlitLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_EMBER),
@@ -844,7 +844,7 @@ static const struct LevelUpMove sSolisKindlitLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisKindlitTeachableLearnset[] = {
+static const u16 sAfterlightKindlitTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_EMBER,
@@ -862,7 +862,7 @@ static const u16 sSolisKindlitTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisCindacottaLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightCindacottaLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_EMBER),
@@ -881,7 +881,7 @@ static const struct LevelUpMove sSolisCindacottaLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisCindacottaTeachableLearnset[] = {
+static const u16 sAfterlightCindacottaTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_EMBER,
@@ -900,7 +900,7 @@ static const u16 sSolisCindacottaTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisRouxieLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightRouxieLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_WATER_GUN),
@@ -920,7 +920,7 @@ static const struct LevelUpMove sSolisRouxieLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisRouxieTeachableLearnset[] = {
+static const u16 sAfterlightRouxieTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_WATER_GUN,
@@ -940,7 +940,7 @@ static const u16 sSolisRouxieTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisEtouffaerieLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightEtouffaerieLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_WATER_GUN),
@@ -960,7 +960,7 @@ static const struct LevelUpMove sSolisEtouffaerieLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisEtouffaerieTeachableLearnset[] = {
+static const u16 sAfterlightEtouffaerieTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_WATER_GUN,
@@ -980,7 +980,7 @@ static const u16 sSolisEtouffaerieTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisLilipLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightLilipLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_ABSORB),
@@ -998,7 +998,7 @@ static const struct LevelUpMove sSolisLilipLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisLilipTeachableLearnset[] = {
+static const u16 sAfterlightLilipTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_ABSORB,
@@ -1016,7 +1016,7 @@ static const u16 sSolisLilipTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisReedlyLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightReedlyLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_ABSORB),
@@ -1034,7 +1034,7 @@ static const struct LevelUpMove sSolisReedlyLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisReedlyTeachableLearnset[] = {
+static const u16 sAfterlightReedlyTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_ABSORB,
@@ -1052,7 +1052,7 @@ static const u16 sSolisReedlyTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisMarshestyLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightMarshestyLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_ABSORB),
@@ -1071,7 +1071,7 @@ static const struct LevelUpMove sSolisMarshestyLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisMarshestyTeachableLearnset[] = {
+static const u16 sAfterlightMarshestyTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_ABSORB,
@@ -1090,7 +1090,7 @@ static const u16 sSolisMarshestyTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisFlurrbLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightFlurrbLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_POWDER_SNOW),
@@ -1108,7 +1108,7 @@ static const struct LevelUpMove sSolisFlurrbLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisFlurrbTeachableLearnset[] = {
+static const u16 sAfterlightFlurrbTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_POWDER_SNOW,
@@ -1126,7 +1126,7 @@ static const u16 sSolisFlurrbTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisGlobicleLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightGlobicleLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_POWDER_SNOW),
@@ -1144,7 +1144,7 @@ static const struct LevelUpMove sSolisGlobicleLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisGlobicleTeachableLearnset[] = {
+static const u16 sAfterlightGlobicleTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_POWDER_SNOW,
@@ -1162,7 +1162,7 @@ static const u16 sSolisGlobicleTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisDivingelLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightDivingelLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_ICE_SHARD),
@@ -1180,7 +1180,7 @@ static const struct LevelUpMove sSolisDivingelLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisDivingelTeachableLearnset[] = {
+static const u16 sAfterlightDivingelTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_ICE_SHARD,
@@ -1198,7 +1198,7 @@ static const u16 sSolisDivingelTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisBathysbellLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightBathysbellLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_ICE_SHARD),
@@ -1217,7 +1217,7 @@ static const struct LevelUpMove sSolisBathysbellLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisBathysbellTeachableLearnset[] = {
+static const u16 sAfterlightBathysbellTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_ICE_SHARD,
@@ -1236,7 +1236,7 @@ static const u16 sSolisBathysbellTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisSimmerianLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightSimmerianLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_POWDER_SNOW),
@@ -1254,7 +1254,7 @@ static const struct LevelUpMove sSolisSimmerianLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisSimmerianTeachableLearnset[] = {
+static const u16 sAfterlightSimmerianTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_POWDER_SNOW,
@@ -1272,7 +1272,7 @@ static const u16 sSolisSimmerianTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisOnsenianLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightOnsenianLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_POWDER_SNOW),
@@ -1290,7 +1290,7 @@ static const struct LevelUpMove sSolisOnsenianLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisOnsenianTeachableLearnset[] = {
+static const u16 sAfterlightOnsenianTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_POWDER_SNOW,
@@ -1308,7 +1308,7 @@ static const u16 sSolisOnsenianTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisThermacaqueLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightThermacaqueLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_POWDER_SNOW),
@@ -1326,7 +1326,7 @@ static const struct LevelUpMove sSolisThermacaqueLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisThermacaqueTeachableLearnset[] = {
+static const u16 sAfterlightThermacaqueTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_POWDER_SNOW,
@@ -1344,7 +1344,7 @@ static const u16 sSolisThermacaqueTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisTussletLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightTussletLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_MUD_SLAP),
@@ -1362,7 +1362,7 @@ static const struct LevelUpMove sSolisTussletLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisTussletTeachableLearnset[] = {
+static const u16 sAfterlightTussletTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_MUD_SLAP,
@@ -1380,7 +1380,7 @@ static const u16 sSolisTussletTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisBurrumbleLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightBurrumbleLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_MUD_SLAP),
@@ -1398,7 +1398,7 @@ static const struct LevelUpMove sSolisBurrumbleLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisBurrumbleTeachableLearnset[] = {
+static const u16 sAfterlightBurrumbleTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_MUD_SLAP,
@@ -1416,7 +1416,7 @@ static const u16 sSolisBurrumbleTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisWombrawlLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightWombrawlLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_MUD_SLAP),
@@ -1434,7 +1434,7 @@ static const struct LevelUpMove sSolisWombrawlLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisWombrawlTeachableLearnset[] = {
+static const u16 sAfterlightWombrawlTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_MUD_SLAP,
@@ -1452,7 +1452,7 @@ static const u16 sSolisWombrawlTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisPyramLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightPyramLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_ROCK_THROW),
@@ -1470,7 +1470,7 @@ static const struct LevelUpMove sSolisPyramLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisPyramTeachableLearnset[] = {
+static const u16 sAfterlightPyramTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_ROCK_THROW,
@@ -1488,7 +1488,7 @@ static const u16 sSolisPyramTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisPyrampereLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightPyrampereLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_ROCK_THROW),
@@ -1506,7 +1506,7 @@ static const struct LevelUpMove sSolisPyrampereLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisPyrampereTeachableLearnset[] = {
+static const u16 sAfterlightPyrampereTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_ROCK_THROW,
@@ -1524,7 +1524,7 @@ static const u16 sSolisPyrampereTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisMarklingLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightMarklingLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_FAIRY_WIND),
@@ -1539,7 +1539,7 @@ static const struct LevelUpMove sSolisMarklingLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisMarklingTeachableLearnset[] = {
+static const u16 sAfterlightMarklingTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_FAIRY_WIND,
@@ -1554,7 +1554,7 @@ static const u16 sSolisMarklingTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisFoldrakeLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightFoldrakeLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_FAIRY_WIND),
@@ -1573,7 +1573,7 @@ static const struct LevelUpMove sSolisFoldrakeLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisFoldrakeTeachableLearnset[] = {
+static const u16 sAfterlightFoldrakeTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_FAIRY_WIND,
@@ -1592,7 +1592,7 @@ static const u16 sSolisFoldrakeTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisFablewyrmLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightFablewyrmLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_FAIRY_WIND),
@@ -1611,7 +1611,7 @@ static const struct LevelUpMove sSolisFablewyrmLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisFablewyrmTeachableLearnset[] = {
+static const u16 sAfterlightFablewyrmTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_FAIRY_WIND,
@@ -1630,7 +1630,7 @@ static const u16 sSolisFablewyrmTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisPifletLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightPifletLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_PAY_DAY),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
@@ -1649,7 +1649,7 @@ static const struct LevelUpMove sSolisPifletLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisPifletTeachableLearnset[] = {
+static const u16 sAfterlightPifletTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_PAY_DAY,
     MOVE_TACKLE,
@@ -1668,7 +1668,7 @@ static const u16 sSolisPifletTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisMagpillageLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightMagpillageLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_PAY_DAY),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
@@ -1687,7 +1687,7 @@ static const struct LevelUpMove sSolisMagpillageLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisMagpillageTeachableLearnset[] = {
+static const u16 sAfterlightMagpillageTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_PAY_DAY,
     MOVE_TACKLE,
@@ -1706,7 +1706,7 @@ static const u16 sSolisMagpillageTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisMinnowispLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightMinnowispLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_WATER_GUN),
@@ -1722,7 +1722,7 @@ static const struct LevelUpMove sSolisMinnowispLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisMinnowispTeachableLearnset[] = {
+static const u16 sAfterlightMinnowispTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_WATER_GUN,
@@ -1738,7 +1738,7 @@ static const u16 sSolisMinnowispTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisLantideLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightLantideLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_WATER_GUN),
@@ -1754,7 +1754,7 @@ static const struct LevelUpMove sSolisLantideLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisLantideTeachableLearnset[] = {
+static const u16 sAfterlightLantideTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_WATER_GUN,
@@ -1770,7 +1770,7 @@ static const u16 sSolisLantideTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisNibblennyLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightNibblennyLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_WATER_GUN),
@@ -1783,7 +1783,7 @@ static const struct LevelUpMove sSolisNibblennyLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisNibblennyTeachableLearnset[] = {
+static const u16 sAfterlightNibblennyTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_WATER_GUN,
@@ -1796,7 +1796,7 @@ static const u16 sSolisNibblennyTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisParroreefLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightParroreefLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_WATER_GUN),
@@ -1814,7 +1814,7 @@ static const struct LevelUpMove sSolisParroreefLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisParroreefTeachableLearnset[] = {
+static const u16 sAfterlightParroreefTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_WATER_GUN,
@@ -1832,7 +1832,7 @@ static const u16 sSolisParroreefTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisPumimpLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightPumimpLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_EMBER),
@@ -1849,7 +1849,7 @@ static const struct LevelUpMove sSolisPumimpLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisPumimpTeachableLearnset[] = {
+static const u16 sAfterlightPumimpTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_EMBER,
@@ -1866,7 +1866,7 @@ static const u16 sSolisPumimpTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisCaldogreLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightCaldogreLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_EMBER),
@@ -1883,7 +1883,7 @@ static const struct LevelUpMove sSolisCaldogreLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisCaldogreTeachableLearnset[] = {
+static const u16 sAfterlightCaldogreTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_EMBER,
@@ -1900,7 +1900,7 @@ static const u16 sSolisCaldogreTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisFumidgeLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightFumidgeLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_STRUGGLE_BUG),
@@ -1917,7 +1917,7 @@ static const struct LevelUpMove sSolisFumidgeLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisFumidgeTeachableLearnset[] = {
+static const u16 sAfterlightFumidgeTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_STRUGGLE_BUG,
@@ -1934,7 +1934,7 @@ static const u16 sSolisFumidgeTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisVentisectLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightVentisectLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_STRUGGLE_BUG),
@@ -1951,7 +1951,7 @@ static const struct LevelUpMove sSolisVentisectLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisVentisectTeachableLearnset[] = {
+static const u16 sAfterlightVentisectTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_STRUGGLE_BUG,
@@ -1968,7 +1968,7 @@ static const u16 sSolisVentisectTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisSootuftLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightSootuftLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(8, MOVE_EMBER),
@@ -1985,7 +1985,7 @@ static const struct LevelUpMove sSolisSootuftLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisSootuftTeachableLearnset[] = {
+static const u16 sAfterlightSootuftTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_EMBER,
@@ -2002,7 +2002,7 @@ static const u16 sSolisSootuftTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisSmouldustLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightSmouldustLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(8, MOVE_EMBER),
@@ -2019,7 +2019,7 @@ static const struct LevelUpMove sSolisSmouldustLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisSmouldustTeachableLearnset[] = {
+static const u16 sAfterlightSmouldustTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_EMBER,
@@ -2036,7 +2036,7 @@ static const u16 sSolisSmouldustTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisAshootLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightAshootLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_ABSORB),
@@ -2054,7 +2054,7 @@ static const struct LevelUpMove sSolisAshootLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisAshootTeachableLearnset[] = {
+static const u16 sAfterlightAshootTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_ABSORB,
@@ -2072,7 +2072,7 @@ static const u16 sSolisAshootTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisPyrophiteLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightPyrophiteLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_ABSORB),
@@ -2090,7 +2090,7 @@ static const struct LevelUpMove sSolisPyrophiteLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisPyrophiteTeachableLearnset[] = {
+static const u16 sAfterlightPyrophiteTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_ABSORB,
@@ -2108,7 +2108,7 @@ static const u16 sSolisPyrophiteTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisChlorafloraLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightChlorafloraLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_ABSORB),
@@ -2126,7 +2126,7 @@ static const struct LevelUpMove sSolisChlorafloraLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisChlorafloraTeachableLearnset[] = {
+static const u16 sAfterlightChlorafloraTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_ABSORB,
@@ -2144,7 +2144,7 @@ static const u16 sSolisChlorafloraTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisPyroetteLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightPyroetteLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_ABSORB),
@@ -2162,7 +2162,7 @@ static const struct LevelUpMove sSolisPyroetteLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisPyroetteTeachableLearnset[] = {
+static const u16 sAfterlightPyroetteTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_ABSORB,
@@ -2180,7 +2180,7 @@ static const u16 sSolisPyroetteTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisCarbrilliantLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightCarbrilliantLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_ROCK_THROW),
@@ -2198,7 +2198,7 @@ static const struct LevelUpMove sSolisCarbrilliantLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisCarbrilliantTeachableLearnset[] = {
+static const u16 sAfterlightCarbrilliantTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_ROCK_THROW,
@@ -2216,7 +2216,7 @@ static const u16 sSolisCarbrilliantTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisTempraformLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightTempraformLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(10, MOVE_WEATHER_BALL),
@@ -2238,7 +2238,7 @@ static const struct LevelUpMove sSolisTempraformLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisTempraformTeachableLearnset[] = {
+static const u16 sAfterlightTempraformTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_WEATHER_BALL,
@@ -2270,7 +2270,7 @@ static const u16 sSolisTempraformTeachableLearnset[] = {
 
 
 
-static const struct LevelUpMove sSolisWreckquiemLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightWreckquiemLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_LEAFAGE),
@@ -2291,7 +2291,7 @@ static const struct LevelUpMove sSolisWreckquiemLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisWreckquiemTeachableLearnset[] = {
+static const u16 sAfterlightWreckquiemTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_LEAFAGE,
@@ -2312,7 +2312,7 @@ static const u16 sSolisWreckquiemTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisPyukumbraLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightPyukumbraLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_WATER_GUN),
@@ -2326,7 +2326,7 @@ static const struct LevelUpMove sSolisPyukumbraLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisPyukumbraTeachableLearnset[] = {
+static const u16 sAfterlightPyukumbraTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_WATER_GUN,
@@ -2340,7 +2340,7 @@ static const u16 sSolisPyukumbraTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisLegionyxLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightLegionyxLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_ROCK_SMASH),
@@ -2358,7 +2358,7 @@ static const struct LevelUpMove sSolisLegionyxLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisLegionyxTeachableLearnset[] = {
+static const u16 sAfterlightLegionyxTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_ROCK_SMASH,
@@ -2376,7 +2376,7 @@ static const u16 sSolisLegionyxTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisDracovoreLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightDracovoreLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_WATER_GUN),
@@ -2394,7 +2394,7 @@ static const struct LevelUpMove sSolisDracovoreLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisDracovoreTeachableLearnset[] = {
+static const u16 sAfterlightDracovoreTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_WATER_GUN,
@@ -2412,7 +2412,7 @@ static const u16 sSolisDracovoreTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisMajeteorLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightMajeteorLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_ROCK_THROW),
@@ -2430,7 +2430,7 @@ static const struct LevelUpMove sSolisMajeteorLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisMajeteorTeachableLearnset[] = {
+static const u16 sAfterlightMajeteorTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_ROCK_THROW,
@@ -2450,7 +2450,7 @@ static const u16 sSolisMajeteorTeachableLearnset[] = {
 
 
 
-static const struct LevelUpMove sSolisMawliciousLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightMawliciousLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_METAL_CLAW),
@@ -2466,7 +2466,7 @@ static const struct LevelUpMove sSolisMawliciousLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisMawliciousTeachableLearnset[] = {
+static const u16 sAfterlightMawliciousTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_METAL_CLAW,
@@ -2482,7 +2482,7 @@ static const u16 sSolisMawliciousTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisOrthaugerLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightOrthaugerLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_METAL_CLAW),
@@ -2500,7 +2500,7 @@ static const struct LevelUpMove sSolisOrthaugerLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisOrthaugerTeachableLearnset[] = {
+static const u16 sAfterlightOrthaugerTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_METAL_CLAW,
@@ -2518,7 +2518,7 @@ static const u16 sSolisOrthaugerTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisFloraleiLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightFloraleiLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_FAIRY_WIND),
@@ -2531,7 +2531,7 @@ static const struct LevelUpMove sSolisFloraleiLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisFloraleiTeachableLearnset[] = {
+static const u16 sAfterlightFloraleiTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_FAIRY_WIND,
@@ -2544,7 +2544,7 @@ static const u16 sSolisFloraleiTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisBellowtorchLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightBellowtorchLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_EMBER),
@@ -2561,7 +2561,7 @@ static const struct LevelUpMove sSolisBellowtorchLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisBellowtorchTeachableLearnset[] = {
+static const u16 sAfterlightBellowtorchTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_EMBER,
@@ -2578,7 +2578,7 @@ static const u16 sSolisBellowtorchTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisSkimuraiLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightSkimuraiLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_FURY_CUTTER),
@@ -2596,7 +2596,7 @@ static const struct LevelUpMove sSolisSkimuraiLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisSkimuraiTeachableLearnset[] = {
+static const u16 sAfterlightSkimuraiTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_FURY_CUTTER,
@@ -2614,7 +2614,7 @@ static const u16 sSolisSkimuraiTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisLunaclysmLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightLunaclysmLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_POUND),
     LEVEL_UP_MOVE(5, MOVE_ROCK_THROW),
@@ -2631,7 +2631,7 @@ static const struct LevelUpMove sSolisLunaclysmLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisLunaclysmTeachableLearnset[] = {
+static const u16 sAfterlightLunaclysmTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_POUND,
     MOVE_ROCK_THROW,
@@ -2648,7 +2648,7 @@ static const u16 sSolisLunaclysmTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisCoronovaLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightCoronovaLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_ROCK_THROW),
@@ -2665,7 +2665,7 @@ static const struct LevelUpMove sSolisCoronovaLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisCoronovaTeachableLearnset[] = {
+static const u16 sAfterlightCoronovaTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_ROCK_THROW,
@@ -2682,7 +2682,7 @@ static const u16 sSolisCoronovaTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const struct LevelUpMove sSolisShogundoLevelUpLearnset[] = {
+static const struct LevelUpMove sAfterlightShogundoLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_GROWL),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(5, MOVE_WATER_GUN),
@@ -2695,7 +2695,7 @@ static const struct LevelUpMove sSolisShogundoLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const u16 sSolisShogundoTeachableLearnset[] = {
+static const u16 sAfterlightShogundoTeachableLearnset[] = {
     MOVE_GROWL,
     MOVE_TACKLE,
     MOVE_WATER_GUN,

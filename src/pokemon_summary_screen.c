@@ -206,7 +206,7 @@ static bool8 ExtractMonDataToSummaryStruct(struct Pokemon *);
 static void SetDefaultTilemaps(void);
 static void CloseSummaryScreen(u8);
 static void Task_HandleInput(u8);
-static void Task_SolisEditStats(u8);
+static void Task_AfterlightEditStats(u8);
 static void ChangeSummaryPokemon(u8, s8);
 static void Task_ChangeSummaryMon(u8);
 static s8 AdvanceMonIndex(s8);
@@ -1738,7 +1738,7 @@ static void HandleMoveRelearnerInput(u8 taskId)
     }
 }
 
-static bool32 SolisCanEditSummary(void)
+static bool32 AfterlightCanEditSummary(void)
 {
     return !gMain.inBattle && !sMonSummaryScreen->lockMovesFlag
         && !sMonSummaryScreen->summary.isEgg
@@ -1747,7 +1747,7 @@ static bool32 SolisCanEditSummary(void)
         && !MenuHelpers_IsLinkActive();
 }
 
-static void SolisCycleAbility(void)
+static void AfterlightCycleAbility(void)
 {
     u8 oldSlot = sMonSummaryScreen->summary.abilityNum;
     enum Species species = sMonSummaryScreen->summary.species;
@@ -1835,18 +1835,18 @@ static void Task_HandleInput(u8 taskId)
             PlaySE(SE_SELECT);
             BeginCloseSummaryScreen(taskId);
         }
-        else if (JOY_NEW(SELECT_BUTTON) && SolisCanEditSummary() && sMonSummaryScreen->currPageIndex == PSS_PAGE_INFO)
+        else if (JOY_NEW(SELECT_BUTTON) && AfterlightCanEditSummary() && sMonSummaryScreen->currPageIndex == PSS_PAGE_INFO)
         {
-            SolisCycleAbility();
+            AfterlightCycleAbility();
         }
-        else if (JOY_NEW(SELECT_BUTTON) && SolisCanEditSummary() && !sMonSummaryScreen->isBoxMon
+        else if (JOY_NEW(SELECT_BUTTON) && AfterlightCanEditSummary() && !sMonSummaryScreen->isBoxMon
               && sMonSummaryScreen->currPageIndex == PSS_PAGE_SKILLS
               && sMonSummaryScreen->skillsPageMode != SUMMARY_SKILLS_MODE_STATS
-              && CheckBagHasItem(ITEM_SOLIS_TRAINING_KIT, 1))
+              && CheckBagHasItem(ITEM_AFTERLIGHT_TRAINING_KIT, 1))
         {
             gTasks[taskId].data[0] = 0;
-            gTasks[taskId].func = Task_SolisEditStats;
-            Task_SolisEditStats(taskId);
+            gTasks[taskId].func = Task_AfterlightEditStats;
+            Task_AfterlightEditStats(taskId);
         }
         else if (DEBUG_POKEMON_SPRITE_VISUALIZER && JOY_NEW(SELECT_BUTTON) && !gMain.inBattle)
         {
@@ -1934,7 +1934,7 @@ static void ShowMonSkillsInfo(u8 taskId, s16 mode)
 }
 
 // A selects the next stat; left/right change by one, L/R by ten; B exits.
-static void Task_SolisEditStats(u8 taskId)
+static void Task_AfterlightEditStats(u8 taskId)
 {
     static const u8 *const names[] = {
         COMPOUND_STRING("HP"), COMPOUND_STRING("ATK"), COMPOUND_STRING("DEF"),
@@ -1983,7 +1983,7 @@ static void Task_SolisEditStats(u8 taskId)
         CalculateMonStats(mon);
         CopyMonToSummaryStruct(&sMonSummaryScreen->currentMon);
         ShowMonSkillsInfo(taskId, sMonSummaryScreen->skillsPageMode);
-        gTasks[taskId].func = Task_SolisEditStats;
+        gTasks[taskId].func = Task_AfterlightEditStats;
     }
     FillWindowPixelBuffer(PSS_LABEL_WINDOW_PROMPT_UTILITY, PIXEL_FILL(0));
     PutWindowTilemap(PSS_LABEL_WINDOW_PROMPT_UTILITY);

@@ -1,5 +1,5 @@
 #include "global.h"
-#include "solis_abilities.h"
+#include "afterlight_abilities.h"
 #include "battle.h"
 #include "battle_hold_effects.h"
 #include "battle_setup.h"
@@ -669,7 +669,7 @@ static bool32 HandleEndTurnCurse(enum BattlerId battler)
 static bool32 HandleEndTurnSwarm(enum BattlerId battler)
 {
     gBattleStruct->eventState.endTurnBattler++;
-    return SolisEndTurnInfestation(battler);
+    return AfterlightEndTurnInfestation(battler);
 }
 
 static bool32 HandleEndTurnWrap(enum BattlerId battler)

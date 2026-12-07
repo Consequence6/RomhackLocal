@@ -149,7 +149,7 @@ RustboroCity_DevonCorp_3F_Movement_PlayerApproachDesk:
 RustboroCity_DevonCorp_3F_EventScript_MrStone::
 	lock
 	faceplayer
-	goto_if_set FLAG_RECEIVED_EXP_SHARE, RustboroCity_DevonCorp_3F_EventScript_SolisExpAllAfterFavor
+	goto_if_set FLAG_RECEIVED_EXP_SHARE, RustboroCity_DevonCorp_3F_EventScript_AfterlightExpAllAfterFavor
 	goto_if_set FLAG_DELIVERED_STEVEN_LETTER, RustboroCity_DevonCorp_3F_EventScript_GiveExpShare
 	msgbox RustboroCity_DevonCorp_3F_Text_CountingOnYou, MSGBOX_DEFAULT
 	closemessage
@@ -158,16 +158,16 @@ RustboroCity_DevonCorp_3F_EventScript_MrStone::
 	release
 	end
 
-RustboroCity_DevonCorp_3F_EventScript_SolisExpAllAfterFavor::
+RustboroCity_DevonCorp_3F_EventScript_AfterlightExpAllAfterFavor::
 	checkitem ITEM_EXP_ALL, 1
 	goto_if_eq VAR_RESULT, TRUE, RustboroCity_DevonCorp_3F_EventScript_MrStoneAfterFavor
 	giveitem ITEM_EXP_ALL
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	msgbox RustboroCity_DevonCorp_3F_Text_SolisExpAll, MSGBOX_DEFAULT
+	msgbox RustboroCity_DevonCorp_3F_Text_AfterlightExpAll, MSGBOX_DEFAULT
 	release
 	end
 
-RustboroCity_DevonCorp_3F_Text_SolisExpAll:
+RustboroCity_DevonCorp_3F_Text_AfterlightExpAll:
 	.string "Use EXP. ALL from your BAG to toggle\n"
 	.string "experience sharing for your party.$"
 
@@ -177,10 +177,10 @@ RustboroCity_DevonCorp_3F_EventScript_GiveExpShare::
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_RECEIVED_EXP_SHARE
 	checkitem ITEM_EXP_ALL, 1
-	goto_if_eq VAR_RESULT, TRUE, RustboroCity_DevonCorp_3F_EventScript_SolisExplainExpShare
+	goto_if_eq VAR_RESULT, TRUE, RustboroCity_DevonCorp_3F_EventScript_AfterlightExplainExpShare
 	giveitem ITEM_EXP_ALL
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-RustboroCity_DevonCorp_3F_EventScript_SolisExplainExpShare::
+RustboroCity_DevonCorp_3F_EventScript_AfterlightExplainExpShare::
 	msgbox RustboroCity_DevonCorp_3F_Text_ExplainExpShare, MSGBOX_DEFAULT
 	closemessage
 	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection

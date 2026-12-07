@@ -3141,13 +3141,13 @@ BattleScript_WeatherAbilityActivates::
 	jumpifability BS_SCRIPTING, ABILITY_SAND_SPIT, BattleScript_SandSpitActivates
 	printfromtable gAbilityWeatherChangeStringId
 BattleScript_WeatherAbilityActivatesContinue:
-	jumpifbyte CMP_EQUAL, cMULTISTRING_CHOOSER, B_MSG_STARTED_OVERGROWTH, BattleScript_SolisOvergrowthActivate
+	jumpifbyte CMP_EQUAL, cMULTISTRING_CHOOSER, B_MSG_STARTED_OVERGROWTH, BattleScript_AfterlightOvergrowthActivate
 	waitstate
 	playanimation_var BS_BATTLER_0, sB_ANIM_ARG1
 	call BattleScript_ActivateWeatherAbilities
 	return
 
-BattleScript_SolisOvergrowthActivate:
+BattleScript_AfterlightOvergrowthActivate:
 	waitmessage B_WAIT_TIME_LONG
 	call BattleScript_ActivateWeatherAbilities
 	return
@@ -3179,9 +3179,9 @@ BattleScript_OrichalcumPulseActivatesInSun::
 BattleScript_WeatherContinues::
 	printfromtable gWeatherTurnStringIds
 	waitmessage B_WAIT_TIME_LONG
-	jumpifbyte CMP_EQUAL, cMULTISTRING_CHOOSER, B_MSG_WEATHER_TURN_OVERGROWTH, BattleScript_SolisOvergrowthContinues
+	jumpifbyte CMP_EQUAL, cMULTISTRING_CHOOSER, B_MSG_WEATHER_TURN_OVERGROWTH, BattleScript_AfterlightOvergrowthContinues
 	playanimation_var BS_ATTACKER, sB_ANIM_ARG1
-BattleScript_SolisOvergrowthContinues:
+BattleScript_AfterlightOvergrowthContinues:
 	setbyte gBattleCommunication, 0
 	call BattleScript_ActivateWeatherAbilities
 	return
@@ -4636,7 +4636,7 @@ BattleScript_HarvestActivates::
 BattleScript_HarvestActivatesEnd:
 	return
 
-BattleScript_SolisInfestation::
+BattleScript_AfterlightInfestation::
 	healthbarupdate BS_ATTACKER
 	datahpupdate BS_ATTACKER, ASSURANCE_DOUBLE
 	printstring STRINGID_PKMNWASHURT
