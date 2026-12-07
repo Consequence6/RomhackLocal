@@ -2563,7 +2563,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .aiRating = 9,
     },
     [ABILITY_SHIFTING_SANDS] = { .name = _("Shifting Sands"), .description = COMPOUND_STRING("Changes form with the weather."), .aiRating = 7, },
-    [ABILITY_MAGNETIC_DOMINION] = { .name = _("Magnetic Field"), .description = COMPOUND_STRING("Sets Trick Room on entry."), .aiRating = 7, },
+    [ABILITY_MAGNETIC_DOMINION] = { .name = _("Magnetic Field"), .description = COMPOUND_STRING("Trick Room; attacks trade Speed for Atk."), .aiRating = 7, },
     [ABILITY_UNSHACKLED] = { .name = _("Unshackled"), .description = COMPOUND_STRING("HP changes defenses and offense."), .aiRating = 7, },
     [ABILITY_TREASURE_HOARD] = { .name = _("Treasure Hoard"), .description = COMPOUND_STRING("Items grant defensive boosts."), .aiRating = 7, },
     [ABILITY_SPICY] = { .name = _("Spicy"), .description = COMPOUND_STRING("Boosts Fire moves; may burn foes."), .aiRating = 7, },
@@ -2571,4 +2571,11 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_PLOT_TWIST] = { .name = _("Plot Twist"), .description = COMPOUND_STRING("At half HP, gains a surprise boost."), .aiRating = 7, },
     [ABILITY_SHIPWRECK] = { .name = _("Shipwreck"), .description = COMPOUND_STRING("Steel hits lower the foe's Speed."), .aiRating = 7, },
     [ABILITY_FORMATION] = { .name = _("Formation"), .description = COMPOUND_STRING("Defense on entry; Attack on KOs."), .aiRating = 7, },
+    [ABILITY_LOW_GEAR] =
+    {
+        .name = _("Low Gear"),
+        .description = COMPOUND_STRING("Attacks raise Atk and lower Speed."),
+        .aiRating = 8,
+    },
+
 };

@@ -4005,6 +4005,12 @@ static enum MoveEndResult MoveEndHpThresholdItemsTarget(struct BattleCalcValues 
     return result;
 }
 
+static enum MoveEndResult MoveEndSolisLowGear(struct BattleCalcValues *cv)
+{
+    gBattleScripting.moveendState++;
+    return SolisTryLowGear(cv->battlerAtk, cv->move) ? MOVEEND_RESULT_RUN_SCRIPT : MOVEEND_RESULT_CONTINUE;
+}
+
 static enum MoveEndResult MoveEndMultihitMove(struct BattleCalcValues *cv)
 {
     enum MoveEndResult result = MOVEEND_RESULT_CONTINUE;
@@ -5259,6 +5265,7 @@ static enum MoveEndResult (*const sMoveEndHandlers[])(struct BattleCalcValues *c
     [MOVEEND_BOUNCED_MOVE] = MoveEndBouncedMove,
     [MOVEEND_HP_THRESHOLD_ITEMS_TARGET] = MoveEndHpThresholdItemsTarget,
     [MOVEEND_MULTIHIT_MOVE] = MoveEndMultihitMove,
+    [MOVEEND_SOLIS_LOW_GEAR] = MoveEndSolisLowGear,
     [MOVEEND_DEFROST] = MoveEndDefrost,
     [MOVEEND_MOVE_BLOCK_RECOIL] = MoveEndMoveBlockRecoil,
     [MOVEEND_SHEER_FORCE] = MoveEndSheerForce,

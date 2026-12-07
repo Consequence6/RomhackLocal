@@ -1,0 +1,87 @@
+#include "global.h"
+#include "test/battle.h"
+
+SINGLE_BATTLE_TEST("Afterlight Low Gear: early stages trade Speed for Attack without setting Trick Room")
+{
+    enum Species species;
+    PARAMETRIZE { species = SPECIES_BELDENT; }
+    PARAMETRIZE { species = SPECIES_FERROCITY; }
+    GIVEN {
+        PLAYER(species) { Ability(ABILITY_LOW_GEAR); }
+        OPPONENT(SPECIES_WOBBUFFET) { HP(1000); MaxHP(1000); }
+    } WHEN { TURN { MOVE(player,MOVE_TACKLE); } }
+    THEN {
+        EXPECT_EQ(player->statStages[STAT_ATK],DEFAULT_STAT_STAGE+1);
+        EXPECT_EQ(player->statStages[STAT_SPEED],DEFAULT_STAT_STAGE-1);
+        EXPECT_EQ(gFieldStatuses & STATUS_FIELD_TRICK_ROOM,0);
+    }
+}
+
+SINGLE_BATTLE_TEST("Afterlight Low Gear: Victorque retains Trick Room and gains the same trade")
+{
+    GIVEN {
+        PLAYER(SPECIES_VICTORQUE) { Ability(ABILITY_MAGNETIC_DOMINION); }
+        OPPONENT(SPECIES_WOBBUFFET) { HP(1000); MaxHP(1000); }
+    } WHEN { TURN { MOVE(player,MOVE_TACKLE); } }
+    THEN {
+        EXPECT(gFieldStatuses & STATUS_FIELD_TRICK_ROOM);
+        EXPECT_EQ(player->statStages[STAT_ATK],DEFAULT_STAT_STAGE+1);
+        EXPECT_EQ(player->statStages[STAT_SPEED],DEFAULT_STAT_STAGE-1);
+    }
+}
+
+SINGLE_BATTLE_TEST("Afterlight Low Gear: status moves do not trigger the trade")
+{
+    GIVEN { PLAYER(SPECIES_BELDENT) { Ability(ABILITY_LOW_GEAR); } OPPONENT(SPECIES_WOBBUFFET); }
+    WHEN { TURN { MOVE(player,MOVE_GROWL); } }
+    THEN {
+        EXPECT_EQ(player->statStages[STAT_ATK],DEFAULT_STAT_STAGE);
+        EXPECT_EQ(player->statStages[STAT_SPEED],DEFAULT_STAT_STAGE);
+    }
+}
+
+SINGLE_BATTLE_TEST("Afterlight Low Gear: multihit attacks trigger only once")
+{
+    GIVEN {
+        PLAYER(SPECIES_FERROCITY) { Ability(ABILITY_LOW_GEAR); }
+        OPPONENT(SPECIES_WOBBUFFET) { HP(1000); MaxHP(1000); }
+    } WHEN { TURN { MOVE(player,MOVE_DOUBLE_KICK); } }
+    THEN {
+        EXPECT_EQ(player->statStages[STAT_ATK],DEFAULT_STAT_STAGE+1);
+        EXPECT_EQ(player->statStages[STAT_SPEED],DEFAULT_STAT_STAGE-1);
+    }
+}
+
+SINGLE_BATTLE_TEST("Afterlight Low Gear: using another attack repeats the trade")
+{
+    GIVEN {
+        PLAYER(SPECIES_BELDENT) { Ability(ABILITY_LOW_GEAR); }
+        OPPONENT(SPECIES_WOBBUFFET) { HP(1000); MaxHP(1000); }
+    } WHEN { TURN { MOVE(player,MOVE_TACKLE); } TURN { MOVE(player,MOVE_TACKLE); } }
+    THEN {
+        EXPECT_EQ(player->statStages[STAT_ATK],DEFAULT_STAT_STAGE+2);
+        EXPECT_EQ(player->statStages[STAT_SPEED],DEFAULT_STAT_STAGE-2);
+    }
+}
+
+SINGLE_BATTLE_TEST("Afterlight Low Gear: a protected target still counts as using an attack")
+{
+    GIVEN { PLAYER(SPECIES_BELDENT) { Ability(ABILITY_LOW_GEAR); } OPPONENT(SPECIES_WOBBUFFET); }
+    WHEN { TURN { MOVE(player,MOVE_TACKLE); MOVE(opponent,MOVE_PROTECT); } }
+    THEN {
+        EXPECT_EQ(player->statStages[STAT_ATK],DEFAULT_STAT_STAGE+1);
+        EXPECT_EQ(player->statStages[STAT_SPEED],DEFAULT_STAT_STAGE-1);
+    }
+}
+
+SINGLE_BATTLE_TEST("Afterlight Low Gear: two-turn moves boost on the attack turn only")
+{
+    GIVEN {
+        PLAYER(SPECIES_BELDENT) { Ability(ABILITY_LOW_GEAR); }
+        OPPONENT(SPECIES_WOBBUFFET) { HP(1000); MaxHP(1000); }
+    } WHEN { TURN { MOVE(player,MOVE_DIG); } TURN { MOVE(player,MOVE_DIG); } }
+    THEN {
+        EXPECT_EQ(player->statStages[STAT_ATK],DEFAULT_STAT_STAGE+1);
+        EXPECT_EQ(player->statStages[STAT_SPEED],DEFAULT_STAT_STAGE-1);
+    }
+}

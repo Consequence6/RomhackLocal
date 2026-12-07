@@ -352,6 +352,7 @@ enum __attribute__((packed)) Ability
     ABILITY_PLOT_TWIST,
     ABILITY_SHIPWRECK,
     ABILITY_FORMATION,
+    ABILITY_LOW_GEAR,
     ABILITIES_COUNT,
 };
 

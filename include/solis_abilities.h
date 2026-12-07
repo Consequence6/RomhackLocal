@@ -15,5 +15,6 @@ void SolisDelaySwitches(void);
 void SolisRememberConsumedItem(enum BattlerId battler, enum Item item);
 bool32 SolisEndTurnInfestation(enum BattlerId battler);
 bool32 SolisFoeStatusReaction(enum BattlerId attacker, enum Move move);
+bool32 SolisTryLowGear(enum BattlerId battler, enum Move move);
 bool32 SolisTryInclement(enum BattlerId battler, enum Move move);
 #endif
