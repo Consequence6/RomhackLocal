@@ -177,6 +177,31 @@ static bool32 StatEffect(enum BattlerId owner, enum BattlerId target, enum Stat 
     return TRUE;
 }
 
+// Low Gear: one Attack stage for one Speed stage after using an attack.
+bool32 SolisTryLowGear(enum BattlerId battler, enum Move move)
+{
+    enum Ability ability = GetBattlerAbility(battler);
+    if ((ability != ABILITY_LOW_GEAR && ability != ABILITY_MAGNETIC_DOMINION)
+     || !IsBattlerAlive(battler) || IsBattleMoveStatus(move)
+     || gBattleStruct->unableToUseMove || gProtectStructs[battler].chargingTurn)
+        return FALSE;
+
+    bool32 raiseAttack = CompareStat(battler, STAT_ATK, MAX_STAT_STAGE, CMP_LESS_THAN, ABILITY_NONE);
+    bool32 lowerSpeed = CompareStat(battler, STAT_SPEED, MIN_STAT_STAGE, CMP_GREATER_THAN, ABILITY_NONE);
+    if (!raiseAttack && !lowerSpeed)
+        return FALSE;
+
+    gEffectBattler = gBattlerAbility = battler;
+    gLastUsedAbility = ability;
+    RecordAbilityBattle(battler, ability);
+    if (raiseAttack)
+        SetStatChange(battler, STAT_ATK, 1);
+    if (lowerSpeed)
+        SetStatChange(battler, STAT_SPEED, -1);
+    BattleScriptCall(BattleScript_AbilityStatChange);
+    return TRUE;
+}
+
 static bool32 Retaliate(enum BattlerId owner, enum BattlerId attacker)
 {
     if (!IsBattlerAlive(attacker) || GetBattlerAbility(attacker) == ABILITY_MAGIC_GUARD) return FALSE;

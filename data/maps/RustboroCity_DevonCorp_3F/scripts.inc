@@ -149,7 +149,7 @@ RustboroCity_DevonCorp_3F_Movement_PlayerApproachDesk:
 RustboroCity_DevonCorp_3F_EventScript_MrStone::
 	lock
 	faceplayer
-	goto_if_set FLAG_RECEIVED_EXP_SHARE, RustboroCity_DevonCorp_3F_EventScript_MrStoneAfterFavor
+	goto_if_set FLAG_RECEIVED_EXP_SHARE, RustboroCity_DevonCorp_3F_EventScript_SolisExpAllAfterFavor
 	goto_if_set FLAG_DELIVERED_STEVEN_LETTER, RustboroCity_DevonCorp_3F_EventScript_GiveExpShare
 	msgbox RustboroCity_DevonCorp_3F_Text_CountingOnYou, MSGBOX_DEFAULT
 	closemessage
@@ -158,11 +158,29 @@ RustboroCity_DevonCorp_3F_EventScript_MrStone::
 	release
 	end
 
+RustboroCity_DevonCorp_3F_EventScript_SolisExpAllAfterFavor::
+	checkitem ITEM_EXP_ALL, 1
+	goto_if_eq VAR_RESULT, TRUE, RustboroCity_DevonCorp_3F_EventScript_MrStoneAfterFavor
+	giveitem ITEM_EXP_ALL
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	msgbox RustboroCity_DevonCorp_3F_Text_SolisExpAll, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_DevonCorp_3F_Text_SolisExpAll:
+	.string "Use EXP. ALL from your BAG to toggle\n"
+	.string "experience sharing for your party.$"
+
 RustboroCity_DevonCorp_3F_EventScript_GiveExpShare::
 	msgbox RustboroCity_DevonCorp_3F_Text_ThankYouForDeliveringLetter, MSGBOX_DEFAULT
 	giveitem ITEM_EXP_SHARE
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_RECEIVED_EXP_SHARE
+	checkitem ITEM_EXP_ALL, 1
+	goto_if_eq VAR_RESULT, TRUE, RustboroCity_DevonCorp_3F_EventScript_SolisExplainExpShare
+	giveitem ITEM_EXP_ALL
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+RustboroCity_DevonCorp_3F_EventScript_SolisExplainExpShare::
 	msgbox RustboroCity_DevonCorp_3F_Text_ExplainExpShare, MSGBOX_DEFAULT
 	closemessage
 	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection

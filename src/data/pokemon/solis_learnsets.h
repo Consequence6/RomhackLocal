@@ -2963,12 +2963,12 @@ static const u16 sSolisFablewyrmTeachableLearnset[] = {
 };
 
 static const struct LevelUpMove sSolisPifletLevelUpLearnset[] = {
-    LEVEL_UP_MOVE(1, MOVE_PAY_DAY),
     LEVEL_UP_MOVE(1, MOVE_PECK),
     LEVEL_UP_MOVE(4, MOVE_LEER),
     LEVEL_UP_MOVE(7, MOVE_BITE),
     LEVEL_UP_MOVE(10, MOVE_QUICK_ATTACK),
     LEVEL_UP_MOVE(13, MOVE_THIEF),
+    LEVEL_UP_MOVE(15, MOVE_PAY_DAY),
     LEVEL_UP_MOVE(16, MOVE_WING_ATTACK),
     LEVEL_UP_MOVE(19, MOVE_TAUNT),
     LEVEL_UP_MOVE(22, MOVE_KNOCK_OFF),
@@ -3021,12 +3021,12 @@ static const u16 sSolisPifletTeachableLearnset[] = {
 
 static const struct LevelUpMove sSolisMagpillageLevelUpLearnset[] = {
     LEVEL_UP_MOVE(0, MOVE_KNOCK_OFF),
-    LEVEL_UP_MOVE(1, MOVE_PAY_DAY),
     LEVEL_UP_MOVE(1, MOVE_PECK),
     LEVEL_UP_MOVE(4, MOVE_LEER),
     LEVEL_UP_MOVE(7, MOVE_BITE),
     LEVEL_UP_MOVE(10, MOVE_QUICK_ATTACK),
     LEVEL_UP_MOVE(13, MOVE_THIEF),
+    LEVEL_UP_MOVE(15, MOVE_PAY_DAY),
     LEVEL_UP_MOVE(16, MOVE_WING_ATTACK),
     LEVEL_UP_MOVE(19, MOVE_TAUNT),
     LEVEL_UP_MOVE(22, MOVE_KNOCK_OFF),
