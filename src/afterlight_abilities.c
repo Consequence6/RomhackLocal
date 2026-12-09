@@ -177,13 +177,14 @@ static bool32 StatEffect(enum BattlerId owner, enum BattlerId target, enum Stat 
     return TRUE;
 }
 
-// Low Gear: one Attack stage for one Speed stage after using an attack.
+// Low Gear: one Attack stage for one Speed stage after a damaging hit.
 bool32 AfterlightTryLowGear(enum BattlerId battler, enum Move move)
 {
     enum Ability ability = GetBattlerAbility(battler);
     if ((ability != ABILITY_LOW_GEAR && ability != ABILITY_MAGNETIC_DOMINION)
      || !IsBattlerAlive(battler) || IsBattleMoveStatus(move)
-     || gBattleStruct->unableToUseMove || gProtectStructs[battler].chargingTurn)
+     || gBattleStruct->unableToUseMove || gProtectStructs[battler].chargingTurn
+     || !IsAnyTargetTurnDamaged(battler, INCLUDING_SUBSTITUTES))
         return FALSE;
 
     bool32 raiseAttack = CompareStat(battler, STAT_ATK, MAX_STAT_STAGE, CMP_LESS_THAN, ABILITY_NONE);

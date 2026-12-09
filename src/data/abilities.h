@@ -2563,7 +2563,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .aiRating = 9,
     },
     [ABILITY_SHIFTING_SANDS] = { .name = _("Shifting Sands"), .description = COMPOUND_STRING("Changes form with the weather."), .aiRating = 7, },
-    [ABILITY_MAGNETIC_DOMINION] = { .name = _("Magnetic Field"), .description = COMPOUND_STRING("Trick Room; attacks trade Speed for Atk."), .aiRating = 7, },
+    [ABILITY_MAGNETIC_DOMINION] = { .name = _("Magnetic Field"), .description = COMPOUND_STRING("Trick Room; hits trade Speed for Atk."), .aiRating = 7, },
     [ABILITY_UNSHACKLED] = { .name = _("Unshackled"), .description = COMPOUND_STRING("HP changes defenses and offense."), .aiRating = 7, },
     [ABILITY_TREASURE_HOARD] = { .name = _("Treasure Hoard"), .description = COMPOUND_STRING("Items grant defensive boosts."), .aiRating = 7, },
     [ABILITY_SPICY] = { .name = _("Spicy"), .description = COMPOUND_STRING("Boosts Fire moves; may burn foes."), .aiRating = 7, },
@@ -2574,7 +2574,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_LOW_GEAR] =
     {
         .name = _("Low Gear"),
-        .description = COMPOUND_STRING("Attacks raise Atk and lower Speed."),
+        .description = COMPOUND_STRING("Hits raise Atk and lower Speed."),
         .aiRating = 8,
     },
 
