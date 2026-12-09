@@ -1774,7 +1774,22 @@ static void PrintMonInfo(u32 num, u32 value, u32 owned, u32 newEntry)
     {
         category = gText_5MarksPokemon;
     }
-    PrintInfoScreenText(category, 123, 31);
+    // AFTERLIGHT_DEX_CATEGORY_V1: keep full classifications within the screen.
+    {
+        u8 font = FONT_NORMAL;
+        u32 left = 123;
+        u32 width = GetStringWidth(font, category, 0);
+        const u8 colors[] = {TEXT_COLOR_TRANSPARENT, TEXT_DYNAMIC_COLOR_6, TEXT_COLOR_LIGHT_GRAY};
+
+        if (left + width > DISPLAY_WIDTH - 4)
+        {
+            font = FONT_SMALL;
+            width = GetStringWidth(font, category, 0);
+        }
+        if (left + width > DISPLAY_WIDTH - 4)
+            left = (width < DISPLAY_WIDTH - 4) ? DISPLAY_WIDTH - 4 - width : 0;
+        AddTextPrinterParameterized4(0, font, left, 31, 0, 0, colors, TEXT_SKIP_DRAW, category);
+    }
     PrintMonMeasurements(species,owned);
     if (owned)
         description = GetSpeciesPokedexDescription(species);
