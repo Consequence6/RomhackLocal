@@ -10618,27 +10618,16 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_RazorFang,
     },
 
+    // Afterlight: retained as an inert compatibility slot; never distributed.
     [ITEM_EVIOLITE] =
     {
-        .name = ITEM_NAME("Eviolite"),
-    #if I_PRICE >= GEN_9
-        .price = 50000,
-    #elif I_PRICE >= GEN_7
-        .price = 4000,
-    #else
-        .price = 200,
-    #endif
-        .holdEffect = HOLD_EFFECT_EVIOLITE,
-        .holdEffectParam = 50,
-        .description = COMPOUND_STRING(
-            "Ups the defensive\n"
-            "stats of Pokémon\n"
-            "that can evolve."),
+        .name = ITEM_NAME("Unused"),
+        .price = 0,
+        .holdEffect = HOLD_EFFECT_NONE,
+        .description = COMPOUND_STRING("An unavailable item."),
         .pocket = POCKET_ITEMS,
-        .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
-        .flingPower = 40,
         .iconPic = gItemIcon_Eviolite,
         .iconPalette = gItemIconPalette_Eviolite,
     },

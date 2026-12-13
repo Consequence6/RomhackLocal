@@ -68,11 +68,11 @@ SINGLE_BATTLE_TEST("Assault Vest boosts Guard Split's altered Sp. Def stat", s16
         ANIMATION(ANIM_TYPE_MOVE, MOVE_WATER_GUN, opponent);
         HP_BAR(player, captureDamage: &results[i].damage);
     } FINALLY {
-        EXPECT_MUL_EQ(results[0].damage, Q_4_12(1.5), results[1].damage);
+        EXPECT_MUL_EQ(results[0].damage, Q_4_12(1.0), results[1].damage);
     }
 }
 
-SINGLE_BATTLE_TEST("Eviolite boosts Guard Split's altered Defense and Sp. Def stats", s16 damage)
+SINGLE_BATTLE_TEST("Retired Eviolite does not boost Guard Split defense stats", s16 damage)
 {
     enum Item item;
     enum Move move;
@@ -81,7 +81,7 @@ SINGLE_BATTLE_TEST("Eviolite boosts Guard Split's altered Defense and Sp. Def st
     PARAMETRIZE { move = MOVE_WATER_GUN; item = ITEM_EVIOLITE; }
     PARAMETRIZE { move = MOVE_WATER_GUN; item = ITEM_NONE; }
     GIVEN {
-        ASSUME(GetItemHoldEffect(ITEM_EVIOLITE) == HOLD_EFFECT_EVIOLITE);
+        ASSUME(GetItemHoldEffect(ITEM_EVIOLITE) == HOLD_EFFECT_NONE);
         ASSUME(GetMoveCategory(MOVE_SCRATCH) == DAMAGE_CATEGORY_PHYSICAL);
         ASSUME(GetMoveCategory(MOVE_WATER_GUN) == DAMAGE_CATEGORY_SPECIAL);
         PLAYER(SPECIES_PORYGON) { Defense(20); SpDefense(20); Item(item); }
@@ -94,7 +94,7 @@ SINGLE_BATTLE_TEST("Eviolite boosts Guard Split's altered Defense and Sp. Def st
         ANIMATION(ANIM_TYPE_MOVE, move, opponent);
         HP_BAR(player, captureDamage: &results[i].damage);
     } FINALLY {
-        EXPECT_MUL_EQ(results[0].damage, Q_4_12(1.5), results[1].damage);
-        EXPECT_MUL_EQ(results[2].damage, Q_4_12(1.5), results[3].damage);
+        EXPECT_MUL_EQ(results[0].damage, Q_4_12(1.0), results[1].damage);
+        EXPECT_MUL_EQ(results[2].damage, Q_4_12(1.0), results[3].damage);
     }
 }

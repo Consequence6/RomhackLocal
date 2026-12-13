@@ -3,10 +3,10 @@
 
 ASSUMPTIONS
 {
-    ASSUME(gItemsInfo[ITEM_EVIOLITE].holdEffect == HOLD_EFFECT_EVIOLITE);
+    ASSUME(gItemsInfo[ITEM_EVIOLITE].holdEffect == HOLD_EFFECT_NONE);
 }
 
-SINGLE_BATTLE_TEST("Eviolite boosts Defense and Sp. Def for unevolved Pokemon", s16 damage)
+SINGLE_BATTLE_TEST("Retired Eviolite does not boost unevolved Pokemon defenses", s16 damage)
 {
     enum Move move;
     enum Item item;
@@ -27,8 +27,8 @@ SINGLE_BATTLE_TEST("Eviolite boosts Defense and Sp. Def for unevolved Pokemon", 
         ANIMATION(ANIM_TYPE_MOVE, move, opponent);
         HP_BAR(player, captureDamage: &results[i].damage);
     } FINALLY {
-        EXPECT_MUL_EQ(results[0].damage, Q_4_12(1.5), results[1].damage);
-        EXPECT_MUL_EQ(results[2].damage, Q_4_12(1.5), results[3].damage);
+        EXPECT_MUL_EQ(results[0].damage, Q_4_12(1.0), results[1].damage);
+        EXPECT_MUL_EQ(results[2].damage, Q_4_12(1.0), results[3].damage);
     }
 }
 
@@ -58,7 +58,7 @@ SINGLE_BATTLE_TEST("Eviolite does not boost Defense or Sp. Def for evolved Pokem
     }
 }
 
-SINGLE_BATTLE_TEST("Eviolite uses original species after Transform", s16 damage)
+SINGLE_BATTLE_TEST("Retired Eviolite remains inert after Transform", s16 damage)
 {
     enum Item item;
 
@@ -77,6 +77,6 @@ SINGLE_BATTLE_TEST("Eviolite uses original species after Transform", s16 damage)
         ANIMATION(ANIM_TYPE_MOVE, MOVE_SCRATCH, opponent);
         HP_BAR(player, captureDamage: &results[i].damage);
     } FINALLY {
-        EXPECT_MUL_EQ(results[0].damage, Q_4_12(1.5), results[1].damage);
+        EXPECT_MUL_EQ(results[0].damage, Q_4_12(1.0), results[1].damage);
     }
 }

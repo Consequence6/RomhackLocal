@@ -170,7 +170,7 @@ SINGLE_BATTLE_TEST("Body Press is not influenced by Defense modifiers other than
     PARAMETRIZE { species = SPECIES_WOBBUFFET; ability = ABILITY_SHADOW_TAG;   item = ITEM_ASSAULT_VEST; status = STATUS1_NONE; }
 
     GIVEN {
-        ASSUME(GetItemHoldEffect(ITEM_EVIOLITE) == HOLD_EFFECT_EVIOLITE);
+        ASSUME(GetItemHoldEffect(ITEM_EVIOLITE) == HOLD_EFFECT_NONE);
         ASSUME(GetItemHoldEffect(ITEM_ASSAULT_VEST) == HOLD_EFFECT_ASSAULT_VEST);
         PLAYER(species) { Ability(ability); Item(item); Status1(status); Attack(100); Defense(100); SpDefense(100); }
         OPPONENT(SPECIES_WOBBUFFET) { MaxHP(500); HP(500); Defense(100); }

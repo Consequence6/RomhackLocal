@@ -129,6 +129,13 @@ LittlerootTown_ProfessorBirchsLab_EventScript_GoSeeRival::
 	end
 
 LittlerootTown_ProfessorBirchsLab_EventScript_AgreeToSeeRival::
+	@ Give and enable Exp. All silently when the player accepts Birch's request.
+	checkitem ITEM_EXP_ALL, 1
+	goto_if_eq VAR_RESULT, TRUE, LittlerootTown_ProfessorBirchsLab_EventScript_AfterExpAll
+	additem ITEM_EXP_ALL, 1
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag I_EXP_SHARE_FLAG
+LittlerootTown_ProfessorBirchsLab_EventScript_AfterExpAll:
 	msgbox LittlerootTown_ProfessorBirchsLab_Text_GetRivalToTeachYou, MSGBOX_DEFAULT
 	clearflag FLAG_HIDE_ROUTE_101_BOY
 	setvar VAR_BIRCH_LAB_STATE, 3

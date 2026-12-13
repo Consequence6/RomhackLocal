@@ -219,7 +219,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_NIPPENT] = {
-        .baseHP = 40, .baseAttack = 60, .baseDefense = 40, .baseSpAttack = 35, .baseSpDefense = 45, .baseSpeed = 80,
+        .baseHP = 40, .baseAttack = 57, .baseDefense = 40, .baseSpAttack = 41, .baseSpDefense = 45, .baseSpeed = 77,
         .types = MON_TYPES(TYPE_ICE, TYPE_POISON),
         .catchRate = 120, .expYield = 100, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -241,7 +241,7 @@
         .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_RIMADDER}),
     },
     [SPECIES_RIMADDER] = {
-        .baseHP = 55, .baseAttack = 85, .baseDefense = 55, .baseSpAttack = 45, .baseSpDefense = 60, .baseSpeed = 100,
+        .baseHP = 55, .baseAttack = 80, .baseDefense = 55, .baseSpAttack = 55, .baseSpDefense = 60, .baseSpeed = 95,
         .types = MON_TYPES(TYPE_ICE, TYPE_POISON),
         .catchRate = 120, .expYield = 133, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -263,7 +263,7 @@
         .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_CRYOBRA, CONDITIONS({IF_MIN_OVERWORLD_STEPS, 2000})}),
     },
     [SPECIES_CRYOBRA] = {
-        .baseHP = 70, .baseAttack = 120, .baseDefense = 70, .baseSpAttack = 55, .baseSpDefense = 80, .baseSpeed = 130,
+        .baseHP = 70, .baseAttack = 110, .baseDefense = 70, .baseSpAttack = 75, .baseSpDefense = 80, .baseSpeed = 120,
         .types = MON_TYPES(TYPE_ICE, TYPE_POISON),
         .catchRate = 45, .expYield = 183, .evYield_Speed = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -284,7 +284,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_SLUSHLING] = {
-        .baseHP = 75, .baseAttack = 45, .baseDefense = 80, .baseSpAttack = 45, .baseSpDefense = 65, .baseSpeed = 20,
+        .baseHP = 74, .baseAttack = 47, .baseDefense = 78, .baseSpAttack = 45, .baseSpDefense = 60, .baseSpeed = 26,
         .types = MON_TYPES(TYPE_ICE, TYPE_POISON),
         .catchRate = 120, .expYield = 110, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -460,7 +460,7 @@
         .formChangeTable = sAfterlightThrallethystFormChangeTable,
     },
     [SPECIES_SILKETCH] = {
-        .baseHP = 50, .baseAttack = 40, .baseDefense = 50, .baseSpAttack = 65, .baseSpDefense = 60, .baseSpeed = 55,
+        .baseHP = 50, .baseAttack = 46, .baseDefense = 48, .baseSpAttack = 62, .baseSpDefense = 62, .baseSpeed = 52,
         .types = MON_TYPES(TYPE_BUG, TYPE_DRAGON),
         .catchRate = 120, .expYield = 106, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -482,7 +482,7 @@
         .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_MOSAIGON}),
     },
     [SPECIES_MOSAIGON] = {
-        .baseHP = 75, .baseAttack = 55, .baseDefense = 70, .baseSpAttack = 125, .baseSpDefense = 90, .baseSpeed = 120,
+        .baseHP = 75, .baseAttack = 75, .baseDefense = 65, .baseSpAttack = 115, .baseSpDefense = 95, .baseSpeed = 110,
         .types = MON_TYPES(TYPE_BUG, TYPE_DRAGON),
         .catchRate = 45, .expYield = 183, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -568,7 +568,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_KINDLIT] = {
-        .baseHP = 65, .baseAttack = 30, .baseDefense = 65, .baseSpAttack = 65, .baseSpDefense = 85, .baseSpeed = 25,
+        .baseHP = 65, .baseAttack = 38, .baseDefense = 63, .baseSpAttack = 65, .baseSpDefense = 79, .baseSpeed = 25,
         .types = MON_TYPES(TYPE_FIRE, TYPE_FAIRY),
         .catchRate = 120, .expYield = 111, .evYield_SpDefense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -611,7 +611,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_ROUXIE] = {
-        .baseHP = 60, .baseAttack = 35, .baseDefense = 50, .baseSpAttack = 85, .baseSpDefense = 65, .baseSpeed = 35,
+        .baseHP = 60, .baseAttack = 43, .baseDefense = 50, .baseSpAttack = 82, .baseSpDefense = 62, .baseSpeed = 33,
         .types = MON_TYPES(TYPE_WATER, TYPE_FAIRY),
         .catchRate = 120, .expYield = 110, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -654,7 +654,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_LILIP] = {
-        .baseHP = 55, .baseAttack = 35, .baseDefense = 45, .baseSpAttack = 60, .baseSpDefense = 80, .baseSpeed = 25,
+        .baseHP = 55, .baseAttack = 43, .baseDefense = 45, .baseSpAttack = 60, .baseSpDefense = 72, .baseSpeed = 25,
         .types = MON_TYPES(TYPE_GRASS, TYPE_WATER),
         .catchRate = 120, .expYield = 100, .evYield_SpDefense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -676,7 +676,7 @@
         .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_REEDLY}),
     },
     [SPECIES_REEDLY] = {
-        .baseHP = 75, .baseAttack = 45, .baseDefense = 65, .baseSpAttack = 80, .baseSpDefense = 105, .baseSpeed = 30,
+        .baseHP = 75, .baseAttack = 57, .baseDefense = 65, .baseSpAttack = 80, .baseSpDefense = 93, .baseSpeed = 30,
         .types = MON_TYPES(TYPE_GRASS, TYPE_WATER),
         .catchRate = 120, .expYield = 133, .evYield_SpDefense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -719,7 +719,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_FLURRB] = {
-        .baseHP = 50, .baseAttack = 30, .baseDefense = 50, .baseSpAttack = 80, .baseSpDefense = 75, .baseSpeed = 50,
+        .baseHP = 51, .baseAttack = 37, .baseDefense = 47, .baseSpAttack = 79, .baseSpDefense = 72, .baseSpeed = 49,
         .types = MON_TYPES(TYPE_ICE, TYPE_PSYCHIC),
         .catchRate = 120, .expYield = 111, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -870,7 +870,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_TUSSLET] = {
-        .baseHP = 50, .baseAttack = 75, .baseDefense = 55, .baseSpAttack = 30, .baseSpDefense = 40, .baseSpeed = 60,
+        .baseHP = 50, .baseAttack = 72, .baseDefense = 54, .baseSpAttack = 38, .baseSpDefense = 40, .baseSpeed = 56,
         .types = MON_TYPES(TYPE_GROUND, TYPE_FIGHTING),
         .catchRate = 120, .expYield = 103, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -892,7 +892,7 @@
         .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_BURRUMBLE}),
     },
     [SPECIES_BURRUMBLE] = {
-        .baseHP = 75, .baseAttack = 100, .baseDefense = 80, .baseSpAttack = 35, .baseSpDefense = 55, .baseSpeed = 65,
+        .baseHP = 75, .baseAttack = 96, .baseDefense = 78, .baseSpAttack = 47, .baseSpDefense = 55, .baseSpeed = 59,
         .types = MON_TYPES(TYPE_GROUND, TYPE_FIGHTING),
         .catchRate = 120, .expYield = 136, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -935,7 +935,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_PYRAM] = {
-        .baseHP = 55, .baseAttack = 70, .baseDefense = 70, .baseSpAttack = 40, .baseSpDefense = 45, .baseSpeed = 60,
+        .baseHP = 55, .baseAttack = 67, .baseDefense = 69, .baseSpAttack = 47, .baseSpDefense = 46, .baseSpeed = 56,
         .types = MON_TYPES(TYPE_ROCK, TYPE_ELECTRIC),
         .catchRate = 120, .expYield = 113, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -978,7 +978,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_MARKLING] = {
-        .baseHP = 45, .baseAttack = 30, .baseDefense = 50, .baseSpAttack = 60, .baseSpDefense = 65, .baseSpeed = 50,
+        .baseHP = 45, .baseAttack = 36, .baseDefense = 48, .baseSpAttack = 57, .baseSpDefense = 65, .baseSpeed = 49,
         .types = MON_TYPES(TYPE_FAIRY),
         .catchRate = 120, .expYield = 100, .evYield_SpDefense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1000,7 +1000,7 @@
         .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_FOLDRAKE}),
     },
     [SPECIES_FOLDRAKE] = {
-        .baseHP = 60, .baseAttack = 50, .baseDefense = 65, .baseSpAttack = 95, .baseSpDefense = 75, .baseSpeed = 65,
+        .baseHP = 60, .baseAttack = 60, .baseDefense = 62, .baseSpAttack = 90, .baseSpDefense = 75, .baseSpeed = 63,
         .types = MON_TYPES(TYPE_FAIRY, TYPE_DRAGON),
         .catchRate = 120, .expYield = 136, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1022,7 +1022,7 @@
         .evolutions = EVOLUTION({EVO_LEVEL, 48, SPECIES_FABLEWYRM}),
     },
     [SPECIES_FABLEWYRM] = {
-        .baseHP = 85, .baseAttack = 60, .baseDefense = 85, .baseSpAttack = 130, .baseSpDefense = 105, .baseSpeed = 85,
+        .baseHP = 85, .baseAttack = 80, .baseDefense = 80, .baseSpAttack = 120, .baseSpDefense = 105, .baseSpeed = 80,
         .types = MON_TYPES(TYPE_FAIRY, TYPE_DRAGON),
         .catchRate = 45, .expYield = 190, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1043,7 +1043,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_PIFLET] = {
-        .baseHP = 45, .baseAttack = 65, .baseDefense = 40, .baseSpAttack = 35, .baseSpDefense = 45, .baseSpeed = 90,
+        .baseHP = 45, .baseAttack = 62, .baseDefense = 40, .baseSpAttack = 43, .baseSpDefense = 45, .baseSpeed = 85,
         .types = MON_TYPES(TYPE_DARK, TYPE_FLYING),
         .catchRate = 120, .expYield = 106, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1086,7 +1086,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_MINNOWISP] = {
-        .baseHP = 40, .baseAttack = 30, .baseDefense = 35, .baseSpAttack = 80, .baseSpDefense = 50, .baseSpeed = 85,
+        .baseHP = 41, .baseAttack = 37, .baseDefense = 34, .baseSpAttack = 77, .baseSpDefense = 50, .baseSpeed = 81,
         .types = MON_TYPES(TYPE_WATER, TYPE_GHOST),
         .catchRate = 120, .expYield = 106, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1108,7 +1108,7 @@
         .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_LANTIDE}),
     },
     [SPECIES_LANTIDE] = {
-        .baseHP = 60, .baseAttack = 40, .baseDefense = 60, .baseSpAttack = 130, .baseSpDefense = 80, .baseSpeed = 130,
+        .baseHP = 65, .baseAttack = 65, .baseDefense = 55, .baseSpAttack = 120, .baseSpDefense = 80, .baseSpeed = 115,
         .types = MON_TYPES(TYPE_WATER, TYPE_GHOST),
         .catchRate = 45, .expYield = 173, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1129,7 +1129,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_NIBBLENNY] = {
-        .baseHP = 60, .baseAttack = 80, .baseDefense = 65, .baseSpAttack = 35, .baseSpDefense = 45, .baseSpeed = 45,
+        .baseHP = 60, .baseAttack = 77, .baseDefense = 63, .baseSpAttack = 43, .baseSpDefense = 45, .baseSpeed = 42,
         .types = MON_TYPES(TYPE_WATER),
         .catchRate = 120, .expYield = 110, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1151,7 +1151,7 @@
         .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_PARROREEF}),
     },
     [SPECIES_PARROREEF] = {
-        .baseHP = 95, .baseAttack = 125, .baseDefense = 105, .baseSpAttack = 40, .baseSpDefense = 75, .baseSpeed = 60,
+        .baseHP = 95, .baseAttack = 115, .baseDefense = 100, .baseSpAttack = 65, .baseSpDefense = 75, .baseSpeed = 50,
         .types = MON_TYPES(TYPE_WATER, TYPE_GROUND),
         .catchRate = 45, .expYield = 173, .evYield_Attack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1215,7 +1215,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_FUMIDGE] = {
-        .baseHP = 45, .baseAttack = 35, .baseDefense = 45, .baseSpAttack = 75, .baseSpDefense = 55, .baseSpeed = 75,
+        .baseHP = 46, .baseAttack = 42, .baseDefense = 44, .baseSpAttack = 70, .baseSpDefense = 54, .baseSpeed = 74,
         .types = MON_TYPES(TYPE_BUG, TYPE_FIRE),
         .catchRate = 120, .expYield = 110, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1258,7 +1258,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_SOOTUFT] = {
-        .baseHP = 55, .baseAttack = 35, .baseDefense = 40, .baseSpAttack = 75, .baseSpDefense = 55, .baseSpeed = 70,
+        .baseHP = 55, .baseAttack = 43, .baseDefense = 40, .baseSpAttack = 72, .baseSpDefense = 55, .baseSpeed = 65,
         .types = MON_TYPES(TYPE_NORMAL, TYPE_FIRE),
         .catchRate = 120, .expYield = 110, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1280,7 +1280,7 @@
         .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_SMOULDUST}),
     },
     [SPECIES_SMOULDUST] = {
-        .baseHP = 75, .baseAttack = 40, .baseDefense = 60, .baseSpAttack = 115, .baseSpDefense = 85, .baseSpeed = 105,
+        .baseHP = 75, .baseAttack = 65, .baseDefense = 60, .baseSpAttack = 105, .baseSpDefense = 85, .baseSpeed = 90,
         .types = MON_TYPES(TYPE_NORMAL, TYPE_FIRE),
         .catchRate = 45, .expYield = 170, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1387,7 +1387,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_CARBRILLIANT] = {
-        .baseHP = 65, .baseAttack = 55, .baseDefense = 140, .baseSpAttack = 65, .baseSpDefense = 140, .baseSpeed = 55,
+        .baseHP = 70, .baseAttack = 75, .baseDefense = 140, .baseSpAttack = 70, .baseSpDefense = 115, .baseSpeed = 50,
         .types = MON_TYPES(TYPE_ROCK, TYPE_FAIRY),
         .catchRate = 45, .expYield = 183, .evYield_Defense = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1408,7 +1408,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_TEMPRAFORM] = {
-        .baseHP = 90, .baseAttack = 60, .baseDefense = 80, .baseSpAttack = 110, .baseSpDefense = 80, .baseSpeed = 100,
+        .baseHP = 90, .baseAttack = 80, .baseDefense = 75, .baseSpAttack = 100, .baseSpDefense = 85, .baseSpeed = 90,
         .types = MON_TYPES(TYPE_NORMAL),
         .catchRate = 45, .expYield = 173, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1431,7 +1431,7 @@
         .formChangeTable = sAfterlightTempraformFormChangeTable,
     },
     [SPECIES_TEMPRAFORM_SUNNY] = {
-        .baseHP = 90, .baseAttack = 60, .baseDefense = 80, .baseSpAttack = 110, .baseSpDefense = 80, .baseSpeed = 100,
+        .baseHP = 90, .baseAttack = 80, .baseDefense = 75, .baseSpAttack = 100, .baseSpDefense = 85, .baseSpeed = 90,
         .types = MON_TYPES(TYPE_FIRE),
         .catchRate = 45, .expYield = 173, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1454,7 +1454,7 @@
         .formChangeTable = sAfterlightTempraformFormChangeTable,
     },
     [SPECIES_TEMPRAFORM_RAINY] = {
-        .baseHP = 90, .baseAttack = 60, .baseDefense = 80, .baseSpAttack = 110, .baseSpDefense = 80, .baseSpeed = 100,
+        .baseHP = 90, .baseAttack = 80, .baseDefense = 75, .baseSpAttack = 100, .baseSpDefense = 85, .baseSpeed = 90,
         .types = MON_TYPES(TYPE_WATER),
         .catchRate = 45, .expYield = 173, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1477,7 +1477,7 @@
         .formChangeTable = sAfterlightTempraformFormChangeTable,
     },
     [SPECIES_TEMPRAFORM_SNOWY] = {
-        .baseHP = 90, .baseAttack = 60, .baseDefense = 80, .baseSpAttack = 110, .baseSpDefense = 80, .baseSpeed = 100,
+        .baseHP = 90, .baseAttack = 80, .baseDefense = 75, .baseSpAttack = 100, .baseSpDefense = 85, .baseSpeed = 90,
         .types = MON_TYPES(TYPE_ICE),
         .catchRate = 45, .expYield = 173, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1500,7 +1500,7 @@
         .formChangeTable = sAfterlightTempraformFormChangeTable,
     },
     [SPECIES_TEMPRAFORM_SANDY] = {
-        .baseHP = 90, .baseAttack = 60, .baseDefense = 80, .baseSpAttack = 110, .baseSpDefense = 80, .baseSpeed = 100,
+        .baseHP = 90, .baseAttack = 80, .baseDefense = 75, .baseSpAttack = 100, .baseSpDefense = 85, .baseSpeed = 90,
         .types = MON_TYPES(TYPE_NORMAL, TYPE_ROCK),
         .catchRate = 45, .expYield = 173, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1523,7 +1523,7 @@
         .formChangeTable = sAfterlightTempraformFormChangeTable,
     },
     [SPECIES_TEMPRAFORM_OVERGROWN] = {
-        .baseHP = 90, .baseAttack = 60, .baseDefense = 80, .baseSpAttack = 110, .baseSpDefense = 80, .baseSpeed = 100,
+        .baseHP = 90, .baseAttack = 80, .baseDefense = 75, .baseSpAttack = 100, .baseSpDefense = 85, .baseSpeed = 90,
         .types = MON_TYPES(TYPE_NORMAL, TYPE_GRASS),
         .catchRate = 45, .expYield = 173, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1588,7 +1588,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_LEGIONYX] = {
-        .baseHP = 80, .baseAttack = 120, .baseDefense = 120, .baseSpAttack = 50, .baseSpDefense = 75, .baseSpeed = 85,
+        .baseHP = 80, .baseAttack = 110, .baseDefense = 115, .baseSpAttack = 75, .baseSpDefense = 75, .baseSpeed = 75,
         .types = MON_TYPES(TYPE_FIGHTING, TYPE_STEEL),
         .catchRate = 45, .expYield = 176, .evYield_Attack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1609,7 +1609,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_DRACOVORE] = {
-        .baseHP = 100, .baseAttack = 110, .baseDefense = 110, .baseSpAttack = 70, .baseSpDefense = 85, .baseSpeed = 75,
+        .baseHP = 100, .baseAttack = 105, .baseDefense = 100, .baseSpAttack = 90, .baseSpDefense = 85, .baseSpeed = 70,
         .types = MON_TYPES(TYPE_WATER, TYPE_DRAGON),
         .catchRate = 45, .expYield = 183, .evYield_Attack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1676,7 +1676,7 @@
         .formChangeTable = sAfterlightMajeteorFormChangeTable,
     },
     [SPECIES_MAWLICIOUS] = {
-        .baseHP = 75, .baseAttack = 125, .baseDefense = 110, .baseSpAttack = 55, .baseSpDefense = 85, .baseSpeed = 70,
+        .baseHP = 75, .baseAttack = 115, .baseDefense = 105, .baseSpAttack = 80, .baseSpDefense = 85, .baseSpeed = 60,
         .types = MON_TYPES(TYPE_STEEL, TYPE_FAIRY),
         .catchRate = 45, .expYield = 173, .evYield_Attack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1697,7 +1697,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_ORTHAUGER] = {
-        .baseHP = 90, .baseAttack = 95, .baseDefense = 155, .baseSpAttack = 50, .baseSpDefense = 70, .baseSpeed = 70,
+        .baseHP = 90, .baseAttack = 95, .baseDefense = 145, .baseSpAttack = 75, .baseSpDefense = 65, .baseSpeed = 60,
         .types = MON_TYPES(TYPE_STEEL, TYPE_GROUND),
         .catchRate = 45, .expYield = 176, .evYield_Defense = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1739,7 +1739,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_BELLOWTORCH] = {
-        .baseHP = 95, .baseAttack = 85, .baseDefense = 85, .baseSpAttack = 125, .baseSpDefense = 85, .baseSpeed = 55,
+        .baseHP = 95, .baseAttack = 100, .baseDefense = 80, .baseSpAttack = 115, .baseSpDefense = 85, .baseSpeed = 55,
         .types = MON_TYPES(TYPE_FIRE, TYPE_STEEL),
         .catchRate = 45, .expYield = 176, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1760,7 +1760,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_SKIMURAI] = {
-        .baseHP = 70, .baseAttack = 120, .baseDefense = 65, .baseSpAttack = 50, .baseSpDefense = 75, .baseSpeed = 120,
+        .baseHP = 70, .baseAttack = 110, .baseDefense = 65, .baseSpAttack = 75, .baseSpDefense = 75, .baseSpeed = 105,
         .types = MON_TYPES(TYPE_BUG, TYPE_WATER),
         .catchRate = 45, .expYield = 173, .evYield_Attack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1802,7 +1802,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_CORONOVA] = {
-        .baseHP = 85, .baseAttack = 130, .baseDefense = 95, .baseSpAttack = 110, .baseSpDefense = 70, .baseSpeed = 60,
+        .baseHP = 90, .baseAttack = 120, .baseDefense = 90, .baseSpAttack = 110, .baseSpDefense = 75, .baseSpeed = 65,
         .types = MON_TYPES(TYPE_ROCK, TYPE_PSYCHIC),
         .catchRate = 45, .expYield = 183, .evYield_Attack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,

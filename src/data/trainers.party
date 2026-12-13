@@ -35,7 +35,7 @@ If a field is not specified, it will use it's default value.
 Required fields for Pokemon:
     - Species (Either as SPECIES_ABRA or Abra)
       This line also specifies Gender, Nickname and Held item.
-      Alfred (Abra) (M) @ Eviolite
+      Alfred (Abra) (M) @ Leftovers
       Roberta (SPECIES_ABRA) (F) @ ITEM_CHOICE_SPECS
       Both lines are valid. Gender (M) or (F) must use a capital letter.
       Nickname length is limited to 10 characters using standard letters.
@@ -8254,7 +8254,7 @@ Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-Posshell @ Eviolite
+Posshell @ Leftovers
 Level: 33
 Ability: Thick Fat
 EVs: 132 HP / 0 Atk / 124 Def / 0 SpA / 0 SpD / 0 Spe
