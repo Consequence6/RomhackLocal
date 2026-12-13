@@ -12,14 +12,14 @@ SINGLE_BATTLE_TEST("Fickle Beam deals double damage 30% of the time")
 
     PASSES_RANDOMLY(30, 100, RNG_FICKLE_BEAM);
     GIVEN {
-        ASSUME(GetMovePower(MOVE_DAZZLING_GLEAM) == GetMovePower(MOVE_FICKLE_BEAM));
+        ASSUME(GetMovePower(MOVE_DARK_PULSE) == GetMovePower(MOVE_FICKLE_BEAM));
         PLAYER(SPECIES_WOBBUFFET);
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
-        TURN { MOVE(player, MOVE_DAZZLING_GLEAM); }
+        TURN { MOVE(player, MOVE_DARK_PULSE); }
         TURN { MOVE(player, MOVE_FICKLE_BEAM); }
     } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_DAZZLING_GLEAM, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_DARK_PULSE, player);
         HP_BAR(opponent, captureDamage: &damage[0]);
         ANIMATION(ANIM_TYPE_MOVE, MOVE_FICKLE_BEAM, player);
         HP_BAR(opponent, captureDamage: &damage[1]);

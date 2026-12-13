@@ -21,18 +21,13 @@ SINGLE_BATTLE_TEST("Teatime causes the user to consume its Berry, ignoring HP re
     }
 }
 
-SINGLE_BATTLE_TEST("Teatime causes the user to consume its Berry, even in the pressence of Unnerve")
+SINGLE_BATTLE_TEST("Teatime consumes berries under Unnerve but their stat boosts are blocked")
 {
     GIVEN {
         PLAYER(SPECIES_WOBBUFFET) { Item(ITEM_LIECHI_BERRY); }
-        OPPONENT(SPECIES_EKANS) { Ability(ABILITY_UNNERVE); }
-    } WHEN {
-        TURN { MOVE(player, MOVE_TEATIME); }
-    } SCENE {
-        MESSAGE("Wobbuffet used Teatime!");
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_TEATIME, player);
-        MESSAGE("The Liechi Berry boosted Wobbuffet's Attack!");
-    }
+        OPPONENT(SPECIES_WOBBUFFET) { Ability(ABILITY_UNNERVE); }
+    } WHEN { TURN { MOVE(player, MOVE_TEATIME); } }
+    THEN { EXPECT_EQ(player->item, ITEM_NONE); EXPECT_EQ(player->statStages[STAT_ATK], DEFAULT_STAT_STAGE); }
 }
 
 SINGLE_BATTLE_TEST("Teatime causes the user to consume its Berry, even under the effects of Magic Room")

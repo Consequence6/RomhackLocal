@@ -71,13 +71,12 @@ SINGLE_BATTLE_TEST("Syrup Bomb is prevented by Bulletproof")
     }
 }
 
-SINGLE_BATTLE_TEST("Sticky Syrup speed reduction is prevented by Clear Body, White Smoke or Full Metal Body")
+SINGLE_BATTLE_TEST("Sticky Syrup speed reduction is prevented by Clear Body or Full Metal Body")
 {
     enum Species species;
     enum Ability ability;
 
     PARAMETRIZE { species = SPECIES_BELDUM; ability = ABILITY_CLEAR_BODY; }
-    PARAMETRIZE { species = SPECIES_TORKOAL; ability = ABILITY_WHITE_SMOKE; }
     PARAMETRIZE { species = SPECIES_SOLGALEO; ability = ABILITY_FULL_METAL_BODY; }
 
     GIVEN {
@@ -261,7 +260,7 @@ SINGLE_BATTLE_TEST("Sticky Syrup stat drop is prevented by Mist")
     }
 }
 
-DOUBLE_BATTLE_TEST("Sticky Syrup stat drop is prevented by Flower Veil")
+DOUBLE_BATTLE_TEST("Sticky Syrup stat drop is permitted alongside Flower Veil")
 {
     GIVEN {
         ASSUME(GetSpeciesType(SPECIES_CHIKORITA, 0) == TYPE_GRASS || GetSpeciesType(SPECIES_CHIKORITA, 1) == TYPE_GRASS);
@@ -274,10 +273,9 @@ DOUBLE_BATTLE_TEST("Sticky Syrup stat drop is prevented by Flower Veil")
     } SCENE {
         ANIMATION(ANIM_TYPE_MOVE, MOVE_SYRUP_BOMB, playerLeft);
         ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_SYRUP_BOMB_SPEED_DROP, opponentRight);
-        ABILITY_POPUP(opponentLeft, ABILITY_FLOWER_VEIL);
-        NOT ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_STATS_CHANGE, opponentRight);
+        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_STATS_CHANGE, opponentRight);
     } THEN {
-        EXPECT_EQ(opponentRight->statStages[STAT_SPEED], DEFAULT_STAT_STAGE);
+        EXPECT_EQ(opponentRight->statStages[STAT_SPEED], DEFAULT_STAT_STAGE - 1);
     }
 }
 

@@ -1,20 +1,23 @@
 #include "global.h"
 #include "test/battle.h"
 
-SINGLE_BATTLE_TEST("Torrent boosts Water-type moves in a pinch", s16 damage)
+SINGLE_BATTLE_TEST("Torrent scales consecutive Water attacks and resets after another move")
 {
-    u16 hp;
-    PARAMETRIZE { hp = 99; }
-    PARAMETRIZE { hp = 33; }
+    s16 damage[3];
     GIVEN {
-        ASSUME(GetMoveType(MOVE_BUBBLE) == TYPE_WATER);
-        PLAYER(SPECIES_SQUIRTLE) { Ability(ABILITY_TORRENT); MaxHP(99); HP(hp); }
-        OPPONENT(SPECIES_WOBBUFFET);
+        PLAYER(SPECIES_SQUIRTLE) { Ability(ABILITY_TORRENT); }
+        OPPONENT(SPECIES_WOBBUFFET) { HP(1000); MaxHP(1000); }
     } WHEN {
-        TURN { MOVE(player, MOVE_BUBBLE); }
+        TURN { MOVE(player, MOVE_WATER_GUN); }
+        TURN { MOVE(player, MOVE_WATER_GUN); }
+        TURN { MOVE(player, MOVE_CELEBRATE); }
+        TURN { MOVE(player, MOVE_WATER_GUN); }
     } SCENE {
-        HP_BAR(opponent, captureDamage: &results[i].damage);
-    } FINALLY {
-        EXPECT_MUL_EQ(results[0].damage, Q_4_12(1.5), results[1].damage);
+        HP_BAR(opponent, captureDamage: &damage[0]);
+        HP_BAR(opponent, captureDamage: &damage[1]);
+        HP_BAR(opponent, captureDamage: &damage[2]);
+    } THEN {
+        EXPECT_MUL_EQ(damage[0], Q_4_12(1.2), damage[1]);
+        EXPECT_EQ(damage[0], damage[2]);
     }
 }

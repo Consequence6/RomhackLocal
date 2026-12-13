@@ -21,21 +21,14 @@ SINGLE_BATTLE_TEST("Destiny Knot infatuates back when holder is targeted")
     }
 }
 
-SINGLE_BATTLE_TEST("Destiny Knot infatuates back when holder is attacking")
+SINGLE_BATTLE_TEST("Destiny Knot does not react to Cute Charm's entry stat drop")
 {
     GIVEN {
         PLAYER(SPECIES_WOBBUFFET) { Gender(MON_MALE); Item(ITEM_DESTINY_KNOT); }
-        OPPONENT(SPECIES_CLEFAIRY)  { Gender(MON_FEMALE); Ability(ABILITY_CUTE_CHARM); }
-    } WHEN {
-        TURN { MOVE(player, MOVE_TACKLE); }
-    } SCENE {
-        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_HELD_ITEM_EFFECT, player);
-        MESSAGE("The opposing Clefairy fell in love because of the Destiny Knot!");
-    } THEN {
-        EXPECT(opponent->volatiles.infatuation);
-    }
+        OPPONENT(SPECIES_CLEFAIRY) { Gender(MON_FEMALE); Ability(ABILITY_CUTE_CHARM); }
+    } WHEN { TURN { MOVE(player, MOVE_TACKLE); } }
+    THEN { EXPECT(!opponent->volatiles.infatuation); EXPECT(!player->volatiles.infatuation); }
 }
-
 
 SINGLE_BATTLE_TEST("Destiny Knot procs but fails if the target is already infatuated")
 {
@@ -65,16 +58,12 @@ SINGLE_BATTLE_TEST("Destiny Knot procs but fails if the target is oblivious")
     }
 }
 
-SINGLE_BATTLE_TEST("Destiny Knot procs but fails if the target is already infatuated (cute charm)")
+SINGLE_BATTLE_TEST("Destiny Knot does not activate from contact with Cute Charm")
 {
     GIVEN {
         PLAYER(SPECIES_CLEFAIRY) { Gender(MON_MALE); Ability(ABILITY_CUTE_CHARM); }
-        OPPONENT(SPECIES_WOBBUFFET)  { Gender(MON_FEMALE); Item(ITEM_DESTINY_KNOT); }
-    } WHEN {
-        TURN { MOVE(opponent, MOVE_ATTRACT); }
-        TURN { MOVE(opponent, MOVE_TACKLE); }
-    } SCENE {
-        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_HELD_ITEM_EFFECT, opponent);
-        MESSAGE("But it failed!");
-    }
+        OPPONENT(SPECIES_WOBBUFFET) { Gender(MON_FEMALE); Item(ITEM_DESTINY_KNOT); }
+    } WHEN { TURN { MOVE(opponent, MOVE_TACKLE); } }
+    THEN { EXPECT(!opponent->volatiles.infatuation); EXPECT(!player->volatiles.infatuation); }
 }
+

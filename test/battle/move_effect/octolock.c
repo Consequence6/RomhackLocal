@@ -18,13 +18,12 @@ SINGLE_BATTLE_TEST("Octolock decreases Defense and Sp. Def by at the end of the 
     }
 }
 
-SINGLE_BATTLE_TEST("Octolock reduction is prevented by Clear Body, White Smoke and Full Metal Body")
+SINGLE_BATTLE_TEST("Octolock reduction is prevented by Clear Body and Full Metal Body")
 {
     enum Species species;
     enum Ability ability;
 
     PARAMETRIZE { species = SPECIES_BELDUM; ability = ABILITY_CLEAR_BODY; }
-    PARAMETRIZE { species = SPECIES_TORKOAL; ability = ABILITY_WHITE_SMOKE; }
     PARAMETRIZE { species = SPECIES_SOLGALEO; ability = ABILITY_FULL_METAL_BODY; }
 
     GIVEN {
@@ -196,7 +195,7 @@ SINGLE_BATTLE_TEST("Octolock stat drop is prevented by Mist")
     }
 }
 
-DOUBLE_BATTLE_TEST("Octolock stat drop is prevented by Flower Veil")
+DOUBLE_BATTLE_TEST("Octolock stat drop is permitted alongside Flower Veil")
 {
     GIVEN {
         ASSUME(GetSpeciesType(SPECIES_CHIKORITA, 0) == TYPE_GRASS || GetSpeciesType(SPECIES_CHIKORITA, 1) == TYPE_GRASS);
@@ -208,10 +207,9 @@ DOUBLE_BATTLE_TEST("Octolock stat drop is prevented by Flower Veil")
         TURN { MOVE(playerLeft, MOVE_OCTOLOCK, target: opponentRight); }
     } SCENE {
         ANIMATION(ANIM_TYPE_MOVE, MOVE_OCTOLOCK, playerLeft);
-        ABILITY_POPUP(opponentLeft, ABILITY_FLOWER_VEIL);
-        NOT ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_STATS_CHANGE, opponentRight);
+        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_STATS_CHANGE, opponentRight);
     } THEN {
-        EXPECT_EQ(opponentRight->statStages[STAT_DEF], DEFAULT_STAT_STAGE);
-        EXPECT_EQ(opponentRight->statStages[STAT_SPDEF], DEFAULT_STAT_STAGE);
+        EXPECT_EQ(opponentRight->statStages[STAT_DEF], DEFAULT_STAT_STAGE - 1);
+        EXPECT_EQ(opponentRight->statStages[STAT_SPDEF], DEFAULT_STAT_STAGE - 1);
     }
 }

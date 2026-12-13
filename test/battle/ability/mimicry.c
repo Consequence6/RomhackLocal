@@ -39,7 +39,7 @@ SINGLE_BATTLE_TEST("Mimicry changes the battler's type based on Terrain")
     }
 }
 
-SINGLE_BATTLE_TEST("Mimicry restores the battler's types when terrain is removed by Steel Roller and Ice Spinner")
+SINGLE_BATTLE_TEST("Mimicry restores the battler's types when terrain is removed by Steel Roller")
 {
     u32 j;
     enum Move terrainMove = MOVE_NONE;
@@ -48,7 +48,6 @@ SINGLE_BATTLE_TEST("Mimicry restores the battler's types when terrain is removed
     for (j = 0; j < ARRAY_COUNT(terrainData); j++)
     {
         PARAMETRIZE { removeTerrainMove = MOVE_STEEL_ROLLER; terrainMove = terrainData[j][0]; }
-        PARAMETRIZE { removeTerrainMove = MOVE_ICE_SPINNER; terrainMove =  terrainData[j][0]; }
     }
 
     GIVEN {
@@ -125,4 +124,11 @@ DOUBLE_BATTLE_TEST("Mimicry triggers after Skill Swap")
         EXPECT_EQ(playerRight->types[0], TYPE_GRASS);
         EXPECT_EQ(playerRight->types[1], TYPE_GRASS);
     }
+}
+
+SINGLE_BATTLE_TEST("Ice Spinner preserves Mimicry's terrain type")
+{
+    GIVEN { PLAYER(SPECIES_WOBBUFFET); OPPONENT(SPECIES_STUNFISK_GALAR) { Ability(ABILITY_MIMICRY); } }
+    WHEN { TURN { MOVE(opponent, MOVE_ELECTRIC_TERRAIN); } TURN { MOVE(player, MOVE_ICE_SPINNER); } }
+    THEN { EXPECT_EQ(opponent->types[0], TYPE_ELECTRIC); EXPECT_EQ(gFieldTimers.terrain, B_TERRAIN_ELECTRIC); }
 }

@@ -4901,7 +4901,17 @@ static enum MoveEndResult MoveEndThirdMoveBlock(struct BattleCalcValues *cv)
         }
         break;
     case EFFECT_ICE_SPINNER:
-        if (IsAnyTargetTurnDamaged(cv->battlerAtk, INCLUDING_SUBSTITUTES))
+        if (cv->move == MOVE_SPLINTERED_STORMSHARDS)
+        {
+            if (gFieldTimers.terrain != B_TERRAIN_NONE
+             && IsAnyTargetTurnDamaged(cv->battlerAtk, INCLUDING_SUBSTITUTES))
+            {
+                BattleScriptCall(BattleScript_RemoveTerrain);
+                result = MOVEEND_RESULT_RUN_SCRIPT;
+            }
+            break;
+        }
+        if (IsAnyTargetAffected() && IsAnyTargetTurnDamaged(cv->battlerAtk, INCLUDING_SUBSTITUTES))
         {
             if ((!IsBattlerAlive(cv->battlerAtk) || gLastPrintedMoves[cv->battlerAtk] != cv->move) && GetConfig(B_FAINT_MOVE_EFFECT_TIMING) < GEN_CHAMPIONS)
                 break;

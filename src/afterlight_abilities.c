@@ -98,9 +98,22 @@ static void AfterlightDirectBoost(enum BattlerId b, enum Stat stat)
 
 u32 AfterlightModifyPower(struct DamageContext *ctx, u32 power)
 {
-    struct AfterlightAbilityState *s = &gBattleStruct->afterlight[ctx->battlerAtk];
     u64 result = power;
     if (ctx->isSelfInflicted || power == 0) return power;
+    switch (ctx->abilities[ctx->battlerAtk])
+    {
+    case ABILITY_SPICY:
+    case ABILITY_UNSHACKLED:
+    case ABILITY_TORRENT:
+    case ABILITY_TELEPATHY:
+    case ABILITY_FLOWER_VEIL:
+        break;
+    default:
+        if (ctx->abilities[ctx->battlerDef] != ABILITY_PRESSURE)
+            return power;
+        break;
+    }
+    struct AfterlightAbilityState *s = &gBattleStruct->afterlight[ctx->battlerAtk];
     if (ctx->abilities[ctx->battlerAtk] == ABILITY_SPICY && ctx->moveType == TYPE_FIRE)
         result = result * 3 / 2;
     if (ctx->abilities[ctx->battlerAtk] == ABILITY_UNSHACKLED
@@ -340,7 +353,8 @@ s32 AfterlightAbilityEffect(enum AbilityEffect event, enum BattlerId battler, en
     enum BattlerId atk = gBattlerAttacker, def = gBattlerTarget;
     struct AfterlightAbilityState *s = &gBattleStruct->afterlight[battler];
     enum BattlerId foe = GetOppositeBattler(battler);
-    bool32 contact = IsMoveMakingContact(atk, def, GetBattlerAbility(atk), GetBattlerHoldEffect(atk), move);
+    bool32 contact = (event == ABILITYEFFECT_MOVE_END || event == ABILITYEFFECT_MOVE_END_ATTACKER)
+        && IsMoveMakingContact(atk, def, GetBattlerAbility(atk), GetBattlerHoldEffect(atk), move);
     bool32 hit = IsBattlerTurnDamaged(def, EXCLUDING_SUBSTITUTES);
     if (event == ABILITYEFFECT_ON_SWITCHIN && trigger)
     {
@@ -408,6 +422,7 @@ s32 AfterlightAbilityEffect(enum AbilityEffect event, enum BattlerId battler, en
                     continue;
                 if (active < gBattlersCount)
                 {
+                    gBattleMons[active].volatiles.nightmare = FALSE;
                     gBattlerAbility = battler;
                     gBattleScripting.battler = active;
                     BattleScriptCall(BattleScript_HealerActivates);

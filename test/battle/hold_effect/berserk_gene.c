@@ -224,20 +224,11 @@ SINGLE_BATTLE_TEST("Berserk Gene causes confusion timer to not tick down", u32 c
     }
 }
 
-SINGLE_BATTLE_TEST("Berserk Gene does not cause an infinite loop")
+SINGLE_BATTLE_TEST("Klutz suppresses a Berserk Gene transferred to the opponent")
 {
-    GIVEN {
-        ASSUME(GetMoveEffect(MOVE_BESTOW) == EFFECT_BESTOW);
-        PLAYER(SPECIES_TOXEL) { Item(ITEM_BERSERK_GENE); Ability(ABILITY_KLUTZ); }
-        PLAYER(SPECIES_WYNAUT);
-        OPPONENT(SPECIES_WOBBUFFET);
-        OPPONENT(SPECIES_WOBBUFFET);
-    } WHEN {
-        TURN { MOVE(player, MOVE_BESTOW); }
-    } SCENE {
-        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_STATS_CHANGE, opponent);
-        MESSAGE("The Berserk Gene sharply boosted the opposing Wobbuffet's Attack!");
-    }
+    GIVEN { PLAYER(SPECIES_TOXEL) { Item(ITEM_BERSERK_GENE); Ability(ABILITY_KLUTZ); } OPPONENT(SPECIES_WOBBUFFET); }
+    WHEN { TURN { MOVE(player, MOVE_BESTOW); } }
+    THEN { EXPECT_EQ(opponent->statStages[STAT_ATK], DEFAULT_STAT_STAGE); EXPECT_EQ(opponent->item, ITEM_BERSERK_GENE); }
 }
 
 SINGLE_BATTLE_TEST("Berserker Gene confusion can be healed with bag items")

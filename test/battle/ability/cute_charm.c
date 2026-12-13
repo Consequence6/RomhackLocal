@@ -1,93 +1,36 @@
 #include "global.h"
 #include "test/battle.h"
 
-SINGLE_BATTLE_TEST("Cute Charm inflicts infatuation on contact")
+SINGLE_BATTLE_TEST("Cute Charm lowers Special Attack on entry regardless of gender")
 {
-    enum Move move;
-    PARAMETRIZE { move = MOVE_SCRATCH; }
-    PARAMETRIZE { move = MOVE_SWIFT; }
+    enum Species species;
+    u32 gender;
+    PARAMETRIZE { species = SPECIES_CLEFAIRY; gender = MON_MALE; }
+    PARAMETRIZE { species = SPECIES_CLEFAIRY; gender = MON_FEMALE; }
+    PARAMETRIZE { species = SPECIES_STARMIE; gender = MON_GENDERLESS; }
     GIVEN {
-        ASSUME(MoveMakesContact(MOVE_SCRATCH));
-        ASSUME(!MoveMakesContact(MOVE_SWIFT));
         PLAYER(SPECIES_WOBBUFFET) { Gender(MON_MALE); }
+        OPPONENT(species) { Ability(ABILITY_CUTE_CHARM); Gender(gender); }
+    } WHEN { TURN {} }
+    THEN { EXPECT_EQ(player->statStages[STAT_SPATK], DEFAULT_STAT_STAGE - 1); }
+}
+SINGLE_BATTLE_TEST("Cute Charm does not infatuate after contact or trigger Destiny Knot")
+{
+    GIVEN {
+        PLAYER(SPECIES_WOBBUFFET) { Gender(MON_MALE); Item(ITEM_DESTINY_KNOT); }
         OPPONENT(SPECIES_CLEFAIRY) { Gender(MON_FEMALE); Ability(ABILITY_CUTE_CHARM); }
-    } WHEN {
-        TURN { MOVE(player, move); }
-        TURN { MOVE(player, move); }
-    } SCENE {
-        if (MoveMakesContact(move)) {
-            ABILITY_POPUP(opponent, ABILITY_CUTE_CHARM);
-            ANIMATION(ANIM_TYPE_STATUS, B_ANIM_STATUS_INFATUATION, player);
-            MESSAGE("Wobbuffet fell in love!");
-            MESSAGE("Wobbuffet is in love with the opposing Clefairy!");
-        } else {
-            NONE_OF {
-                ABILITY_POPUP(opponent, ABILITY_CUTE_CHARM);
-                ANIMATION(ANIM_TYPE_STATUS, B_ANIM_STATUS_INFATUATION, player);
-                MESSAGE("Wobbuffet fell in love!");
-                MESSAGE("Wobbuffet is in love with the opposing Clefairy!");
-            }
-        }
+    } WHEN { TURN { MOVE(player, MOVE_SCRATCH); } }
+    THEN {
+        EXPECT(!player->volatiles.infatuation);
+        EXPECT(!opponent->volatiles.infatuation);
+        EXPECT_EQ(player->statStages[STAT_SPATK], DEFAULT_STAT_STAGE - 1);
     }
 }
-
-SINGLE_BATTLE_TEST("Cute Charm cannot infatuate same gender")
+SINGLE_BATTLE_TEST("Cute Charm entry drop is blocked by Oblivious")
 {
     GIVEN {
-        PLAYER(SPECIES_WOBBUFFET) { Gender(MON_MALE); }
-        OPPONENT(SPECIES_CLEFAIRY) { Gender(MON_MALE); Ability(ABILITY_CUTE_CHARM); }
-    } WHEN {
-        TURN { MOVE(player, MOVE_SCRATCH); }
-        TURN { MOVE(player, MOVE_SCRATCH); }
-    } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_SCRATCH, player);
-        NOT ABILITY_POPUP(opponent, ABILITY_CUTE_CHARM);
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_SCRATCH, player);
-    }
-}
-
-SINGLE_BATTLE_TEST("Cute Charm cannot infatuate if either Pokémon is genderless")
-{
-    enum Species playerSpecies, opponentSpecies;
-
-    PARAMETRIZE { playerSpecies = SPECIES_STARMIE; opponentSpecies = SPECIES_NIDOQUEEN; }
-    PARAMETRIZE { playerSpecies = SPECIES_NIDOKING; opponentSpecies = SPECIES_STARMIE; }
-
-    GIVEN {
-        ASSUME(MoveMakesContact(MOVE_SCRATCH));
-        ASSUME(gSpeciesInfo[SPECIES_NIDOKING].genderRatio == MON_MALE);
-        ASSUME(gSpeciesInfo[SPECIES_NIDOQUEEN].genderRatio == MON_FEMALE);
-        ASSUME(gSpeciesInfo[SPECIES_STARMIE].genderRatio == MON_GENDERLESS);
-        PLAYER(playerSpecies);
-        OPPONENT(opponentSpecies) { Ability(ABILITY_CUTE_CHARM); }
-    } WHEN {
-        TURN { MOVE(player, MOVE_SCRATCH, WITH_RNG(RNG_CUTE_CHARM, 1)); }
-    } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_SCRATCH, player);
-        NOT ABILITY_POPUP(opponent, ABILITY_CUTE_CHARM);
-    } THEN {
-        EXPECT(!(player->volatiles.infatuation));
-    }
-}
-
-SINGLE_BATTLE_TEST("Cute Charm triggers 1/3 times (Gen3) or 30% (Gen 4+) of the time")
-{
-    u32 config, passes, trials;
-    PARAMETRIZE { config = GEN_3; passes = 1; trials = 3; }  // 33.3%
-    PARAMETRIZE { config = GEN_4; passes = 3; trials = 10; } // 30%
-    PASSES_RANDOMLY(passes, trials, RNG_CUTE_CHARM);
-    GIVEN {
-        WITH_CONFIG(B_ABILITY_TRIGGER_CHANCE, config);
-        ASSUME(MoveMakesContact(MOVE_SCRATCH));
-        PLAYER(SPECIES_WOBBUFFET) { Gender(MON_MALE); }
-        OPPONENT(SPECIES_CLEFAIRY) { Gender(MON_FEMALE); Ability(ABILITY_CUTE_CHARM); }
-    } WHEN {
-        TURN { MOVE(player, MOVE_SCRATCH); }
-        TURN { MOVE(player, MOVE_SCRATCH); }
-    } SCENE {
-        ABILITY_POPUP(opponent, ABILITY_CUTE_CHARM);
-        ANIMATION(ANIM_TYPE_STATUS, B_ANIM_STATUS_INFATUATION, player);
-        MESSAGE("Wobbuffet fell in love!");
-        MESSAGE("Wobbuffet is in love with the opposing Clefairy!");
-    }
+        PLAYER(SPECIES_WOBBUFFET) { Ability(ABILITY_OBLIVIOUS); }
+        OPPONENT(SPECIES_CLEFAIRY) { Ability(ABILITY_CUTE_CHARM); }
+    } WHEN { TURN {} }
+    THEN { EXPECT_EQ(player->statStages[STAT_SPATK], DEFAULT_STAT_STAGE); }
 }

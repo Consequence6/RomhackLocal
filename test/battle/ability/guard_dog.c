@@ -144,33 +144,15 @@ SINGLE_BATTLE_TEST("Guard Dog does not activate if Intimidate cannot lower Attac
     }
 }
 
-DOUBLE_BATTLE_TEST("Guard Dog does not activate if Intimidate is blocked by Flower Veil")
+DOUBLE_BATTLE_TEST("Guard Dog reverses Intimidate even alongside Flower Veil")
 {
     GIVEN {
-        ASSUME(GetMoveEffect(MOVE_FORESTS_CURSE) == EFFECT_THIRD_TYPE);
-        ASSUME(GetMoveArgType(MOVE_FORESTS_CURSE) == TYPE_GRASS);
         PLAYER(SPECIES_COMFEY) { Ability(ABILITY_FLOWER_VEIL); Speed(40); }
         PLAYER(SPECIES_OKIDOGI) { Ability(ABILITY_GUARD_DOG); Speed(30); }
-        OPPONENT(SPECIES_WOBBUFFET) { Speed(20); }
-        OPPONENT(SPECIES_WOBBUFFET) { Speed(10); }
-        OPPONENT(SPECIES_ARBOK) { Ability(ABILITY_INTIMIDATE); Speed(5); }
-    } WHEN {
-        TURN { MOVE(playerLeft, MOVE_FORESTS_CURSE, target: playerRight); }
-        TURN { SWITCH(opponentRight, 2); }
-    } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_FORESTS_CURSE, playerLeft);
-        ABILITY_POPUP(opponentRight, ABILITY_INTIMIDATE);
-        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_STATS_CHANGE, playerLeft);
-        ABILITY_POPUP(playerLeft, ABILITY_FLOWER_VEIL);
-        NONE_OF {
-            ABILITY_POPUP(playerRight, ABILITY_GUARD_DOG);
-            ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_STATS_CHANGE, playerRight);
-            MESSAGE("Okidogi's Attack rose!");
-        }
-    } THEN {
-        EXPECT_EQ(playerRight->types[2], TYPE_GRASS);
-        EXPECT_EQ(playerRight->statStages[STAT_ATK], DEFAULT_STAT_STAGE);
-    }
+        OPPONENT(SPECIES_ARBOK) { Ability(ABILITY_INTIMIDATE); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN { TURN {} }
+    THEN { EXPECT_EQ(playerRight->statStages[STAT_ATK], DEFAULT_STAT_STAGE + 1); }
 }
 
 DOUBLE_BATTLE_TEST("Guard Dog activates before Flower Veil if it has higher unmodified Speed")

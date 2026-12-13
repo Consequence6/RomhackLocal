@@ -208,7 +208,7 @@ SINGLE_BATTLE_TEST("Hit Escape: U-turn will fail to switch if the user faints")
     }
 }
 
-SINGLE_BATTLE_TEST("Hit Escape: U-Turn switches user out and target activates Pickpocket before replacement enters")
+SINGLE_BATTLE_TEST("Hit Escape: U-Turn switches user out and target does not activate offensive Pickpocket")
 {
     GIVEN {
         PLAYER(SPECIES_WOBBUFFET) { Item(ITEM_POTION); }
@@ -219,7 +219,7 @@ SINGLE_BATTLE_TEST("Hit Escape: U-Turn switches user out and target activates Pi
     } SCENE {
         ANIMATION(ANIM_TYPE_MOVE, MOVE_U_TURN, player);
         HP_BAR(opponent);
-        ABILITY_POPUP(opponent, ABILITY_PICKPOCKET);
+        NOT ABILITY_POPUP(opponent, ABILITY_PICKPOCKET);
         ABILITY_POPUP(player, ABILITY_INTIMIDATE);
     }
 }

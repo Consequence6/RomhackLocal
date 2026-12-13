@@ -497,14 +497,12 @@ DOUBLE_BATTLE_TEST("Ally Switch updates attract battler")
         OPPONENT(SPECIES_CLEFAIRY) { Speed(20); Gender(MON_FEMALE); Ability(ABILITY_CUTE_CHARM); }
         OPPONENT(SPECIES_RALTS)    { Speed(30); }
     } WHEN {
-        TURN { MOVE(playerLeft, MOVE_TACKLE, target: opponentLeft); }
+        TURN { MOVE(opponentLeft, MOVE_ATTRACT, target: playerLeft); }
         TURN { MOVE(opponentRight, MOVE_ALLY_SWITCH); }
         TURN {}
     } SCENE {
         // turn 1
-        MESSAGE("Wobbuffet used Tackle!");
-        HP_BAR(opponentLeft);
-        ABILITY_POPUP(opponentLeft, ABILITY_CUTE_CHARM);
+        MESSAGE("The opposing Clefairy used Attract!");
         ANIMATION(ANIM_TYPE_STATUS, B_ANIM_STATUS_INFATUATION, playerLeft);
         MESSAGE("Wobbuffet fell in love!");
         // turn 2
