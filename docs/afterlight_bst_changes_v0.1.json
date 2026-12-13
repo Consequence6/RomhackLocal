@@ -1,0 +1,1612 @@
+[
+  {
+    "species": "CRYOBRA",
+    "name": "Cryobra",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      75,
+      125,
+      75,
+      55,
+      85,
+      135
+    ],
+    "after": [
+      70,
+      120,
+      70,
+      55,
+      80,
+      130
+    ],
+    "old_bst": 550,
+    "new_bst": 525
+  },
+  {
+    "species": "SMOGRE",
+    "name": "Smogre",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      115,
+      70,
+      125,
+      65,
+      105,
+      40
+    ],
+    "after": [
+      110,
+      65,
+      120,
+      65,
+      100,
+      40
+    ],
+    "old_bst": 520,
+    "new_bst": 500
+  },
+  {
+    "species": "BARROWRAITH",
+    "name": "Barrowraith",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      95,
+      45,
+      115,
+      115,
+      120,
+      30
+    ],
+    "after": [
+      90,
+      45,
+      110,
+      110,
+      115,
+      30
+    ],
+    "old_bst": 520,
+    "new_bst": 500
+  },
+  {
+    "species": "MOSAIGON",
+    "name": "Mosaigon",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      75,
+      55,
+      70,
+      130,
+      95,
+      125
+    ],
+    "after": [
+      75,
+      55,
+      70,
+      125,
+      90,
+      120
+    ],
+    "old_bst": 550,
+    "new_bst": 535
+  },
+  {
+    "species": "HOARDOPTERA",
+    "name": "Hoardoptera",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      95,
+      140,
+      130,
+      50,
+      90,
+      45
+    ],
+    "after": [
+      90,
+      130,
+      120,
+      45,
+      85,
+      45
+    ],
+    "old_bst": 550,
+    "new_bst": 515
+  },
+  {
+    "species": "CINDACOTTA",
+    "name": "Cindacotta",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      100,
+      40,
+      95,
+      100,
+      150,
+      35
+    ],
+    "after": [
+      95,
+      40,
+      90,
+      95,
+      145,
+      35
+    ],
+    "old_bst": 520,
+    "new_bst": 500
+  },
+  {
+    "species": "ETOUFFAERIE",
+    "name": "\u00c9touffaerie",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      90,
+      45,
+      75,
+      115,
+      110,
+      85
+    ],
+    "after": [
+      85,
+      45,
+      75,
+      110,
+      105,
+      80
+    ],
+    "old_bst": 520,
+    "new_bst": 500
+  },
+  {
+    "species": "MARSHESTY",
+    "name": "Marshesty",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      115,
+      55,
+      95,
+      105,
+      140,
+      40
+    ],
+    "after": [
+      110,
+      50,
+      90,
+      100,
+      130,
+      35
+    ],
+    "old_bst": 550,
+    "new_bst": 515
+  },
+  {
+    "species": "GLOBICLE",
+    "name": "Globicle",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      75,
+      40,
+      80,
+      120,
+      120,
+      95
+    ],
+    "after": [
+      75,
+      40,
+      75,
+      115,
+      115,
+      90
+    ],
+    "old_bst": 530,
+    "new_bst": 510
+  },
+  {
+    "species": "BATHYSBELL",
+    "name": "Bathysbell",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      85,
+      100,
+      150,
+      50,
+      105,
+      35
+    ],
+    "after": [
+      85,
+      95,
+      145,
+      50,
+      100,
+      35
+    ],
+    "old_bst": 525,
+    "new_bst": 510
+  },
+  {
+    "species": "THERMACAQUE",
+    "name": "Thermacaque",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      115,
+      105,
+      95,
+      110,
+      85,
+      40
+    ],
+    "after": [
+      110,
+      100,
+      90,
+      105,
+      80,
+      35
+    ],
+    "old_bst": 550,
+    "new_bst": 520
+  },
+  {
+    "species": "WOMBRAWL",
+    "name": "Wombrawl",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      110,
+      140,
+      110,
+      40,
+      85,
+      65
+    ],
+    "after": [
+      105,
+      130,
+      105,
+      35,
+      80,
+      60
+    ],
+    "old_bst": 550,
+    "new_bst": 515
+  },
+  {
+    "species": "PYRAMPERE",
+    "name": "Pyrampere",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      80,
+      115,
+      100,
+      55,
+      65,
+      105
+    ],
+    "after": [
+      75,
+      110,
+      95,
+      50,
+      60,
+      100
+    ],
+    "old_bst": 520,
+    "new_bst": 490
+  },
+  {
+    "species": "FABLEWYRM",
+    "name": "Fablewyrm",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      85,
+      60,
+      90,
+      135,
+      110,
+      90
+    ],
+    "after": [
+      85,
+      60,
+      85,
+      130,
+      105,
+      85
+    ],
+    "old_bst": 570,
+    "new_bst": 550
+  },
+  {
+    "species": "MAGPILLAGE",
+    "name": "Magpillage",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      70,
+      110,
+      65,
+      45,
+      80,
+      130
+    ],
+    "after": [
+      65,
+      100,
+      60,
+      40,
+      75,
+      120
+    ],
+    "old_bst": 500,
+    "new_bst": 460
+  },
+  {
+    "species": "LANTIDE",
+    "name": "Lantide",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      65,
+      40,
+      60,
+      135,
+      85,
+      135
+    ],
+    "after": [
+      60,
+      40,
+      60,
+      130,
+      80,
+      130
+    ],
+    "old_bst": 520,
+    "new_bst": 500
+  },
+  {
+    "species": "PARROREEF",
+    "name": "Parroreef",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      100,
+      130,
+      110,
+      40,
+      80,
+      60
+    ],
+    "after": [
+      95,
+      125,
+      105,
+      40,
+      75,
+      60
+    ],
+    "old_bst": 520,
+    "new_bst": 500
+  },
+  {
+    "species": "CALDOGRE",
+    "name": "Caldogre",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      115,
+      65,
+      110,
+      130,
+      80,
+      25
+    ],
+    "after": [
+      110,
+      60,
+      105,
+      125,
+      75,
+      25
+    ],
+    "old_bst": 525,
+    "new_bst": 500
+  },
+  {
+    "species": "VENTISECT",
+    "name": "Ventisect",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      75,
+      50,
+      75,
+      130,
+      100,
+      90
+    ],
+    "after": [
+      70,
+      45,
+      70,
+      120,
+      90,
+      85
+    ],
+    "old_bst": 520,
+    "new_bst": 480
+  },
+  {
+    "species": "SMOULDUST",
+    "name": "Smouldust",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      80,
+      45,
+      65,
+      120,
+      90,
+      110
+    ],
+    "after": [
+      75,
+      40,
+      60,
+      115,
+      85,
+      105
+    ],
+    "old_bst": 510,
+    "new_bst": 480
+  },
+  {
+    "species": "CHLORAFLORA",
+    "name": "Chloraflora",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      105,
+      55,
+      100,
+      125,
+      130,
+      35
+    ],
+    "after": [
+      100,
+      50,
+      95,
+      115,
+      120,
+      35
+    ],
+    "old_bst": 550,
+    "new_bst": 515
+  },
+  {
+    "species": "PYROETTE",
+    "name": "Pyroette",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      75,
+      65,
+      75,
+      130,
+      85,
+      120
+    ],
+    "after": [
+      70,
+      60,
+      70,
+      120,
+      80,
+      115
+    ],
+    "old_bst": 550,
+    "new_bst": 515
+  },
+  {
+    "species": "CARBRILLIANT",
+    "name": "Carbrilliant",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      70,
+      55,
+      150,
+      70,
+      150,
+      55
+    ],
+    "after": [
+      65,
+      55,
+      140,
+      65,
+      140,
+      55
+    ],
+    "old_bst": 550,
+    "new_bst": 520
+  },
+  {
+    "species": "FLORALEI",
+    "name": "Floralei",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      65,
+      55,
+      95,
+      110,
+      120,
+      95
+    ],
+    "after": [
+      65,
+      55,
+      90,
+      105,
+      115,
+      90
+    ],
+    "old_bst": 540,
+    "new_bst": 520
+  },
+  {
+    "species": "SKIMURAI",
+    "name": "Skimurai",
+    "path": "src/data/pokemon/species_info/afterlight_families.h",
+    "before": [
+      70,
+      125,
+      70,
+      50,
+      80,
+      125
+    ],
+    "after": [
+      70,
+      120,
+      65,
+      50,
+      75,
+      120
+    ],
+    "old_bst": 520,
+    "new_bst": 500
+  },
+  {
+    "species": "MATRIOSSUM",
+    "name": "Matriossum",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      120,
+      100,
+      130,
+      40,
+      100,
+      50
+    ],
+    "after": [
+      110,
+      95,
+      120,
+      40,
+      95,
+      45
+    ],
+    "old_bst": 540,
+    "new_bst": 505
+  },
+  {
+    "species": "HOLLEROY",
+    "name": "Holleroy",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      70,
+      120,
+      65,
+      45,
+      75,
+      125
+    ],
+    "after": [
+      65,
+      110,
+      60,
+      40,
+      70,
+      115
+    ],
+    "old_bst": 500,
+    "new_bst": 460
+  },
+  {
+    "species": "FRILLIGNITE",
+    "name": "Frillignite",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      75,
+      125,
+      65,
+      60,
+      75,
+      120
+    ],
+    "after": [
+      70,
+      120,
+      60,
+      55,
+      70,
+      115
+    ],
+    "old_bst": 520,
+    "new_bst": 490
+  },
+  {
+    "species": "PYROSCALE",
+    "name": "Pyroscale",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      95,
+      120,
+      145,
+      40,
+      90,
+      40
+    ],
+    "after": [
+      90,
+      115,
+      135,
+      40,
+      85,
+      35
+    ],
+    "old_bst": 530,
+    "new_bst": 500
+  },
+  {
+    "species": "AQUAPIR",
+    "name": "Aquapir",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      120,
+      45,
+      90,
+      115,
+      115,
+      35
+    ],
+    "after": [
+      115,
+      45,
+      85,
+      110,
+      110,
+      35
+    ],
+    "old_bst": 520,
+    "new_bst": 500
+  },
+  {
+    "species": "NAUTALISK",
+    "name": "Nautalisk",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      70,
+      60,
+      65,
+      125,
+      75,
+      125
+    ],
+    "after": [
+      65,
+      55,
+      60,
+      120,
+      70,
+      120
+    ],
+    "old_bst": 520,
+    "new_bst": 490
+  },
+  {
+    "species": "QUILLOSSUS",
+    "name": "Quillossus",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      105,
+      85,
+      130,
+      45,
+      140,
+      45
+    ],
+    "after": [
+      100,
+      80,
+      120,
+      45,
+      130,
+      40
+    ],
+    "old_bst": 550,
+    "new_bst": 515
+  },
+  {
+    "species": "DYNOMODO",
+    "name": "Dynomodo",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      65,
+      125,
+      65,
+      65,
+      70,
+      140
+    ],
+    "after": [
+      65,
+      120,
+      60,
+      60,
+      65,
+      135
+    ],
+    "old_bst": 530,
+    "new_bst": 505
+  },
+  {
+    "species": "BRAMBUNNY",
+    "name": "Brambunny",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      70,
+      120,
+      80,
+      45,
+      70,
+      130
+    ],
+    "after": [
+      65,
+      110,
+      75,
+      40,
+      65,
+      120
+    ],
+    "old_bst": 515,
+    "new_bst": 475
+  },
+  {
+    "species": "CANOPOTH",
+    "name": "Canopoth",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      130,
+      65,
+      125,
+      65,
+      115,
+      30
+    ],
+    "after": [
+      120,
+      60,
+      120,
+      60,
+      110,
+      30
+    ],
+    "old_bst": 530,
+    "new_bst": 500
+  },
+  {
+    "species": "RIMEFLECT",
+    "name": "Rimeflect",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      70,
+      55,
+      85,
+      125,
+      75,
+      120
+    ],
+    "after": [
+      70,
+      55,
+      80,
+      120,
+      70,
+      115
+    ],
+    "old_bst": 530,
+    "new_bst": 510
+  },
+  {
+    "species": "CITADICE",
+    "name": "Citadice",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      110,
+      75,
+      175,
+      40,
+      105,
+      25
+    ],
+    "after": [
+      105,
+      70,
+      170,
+      40,
+      100,
+      25
+    ],
+    "old_bst": 530,
+    "new_bst": 510
+  },
+  {
+    "species": "RATAPULT",
+    "name": "Ratapult",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      70,
+      130,
+      70,
+      35,
+      75,
+      140
+    ],
+    "after": [
+      65,
+      125,
+      65,
+      35,
+      70,
+      130
+    ],
+    "old_bst": 520,
+    "new_bst": 490
+  },
+  {
+    "species": "YOGAMINGO",
+    "name": "Yogamingo",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      85,
+      55,
+      95,
+      125,
+      130,
+      40
+    ],
+    "after": [
+      80,
+      55,
+      90,
+      120,
+      125,
+      40
+    ],
+    "old_bst": 530,
+    "new_bst": 510
+  },
+  {
+    "species": "CHROMATOX",
+    "name": "Chromatox",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      100,
+      40,
+      110,
+      120,
+      110,
+      40
+    ],
+    "after": [
+      95,
+      35,
+      105,
+      115,
+      105,
+      35
+    ],
+    "old_bst": 520,
+    "new_bst": 490
+  },
+  {
+    "species": "VENOSHREW",
+    "name": "Venoshrew",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      65,
+      130,
+      65,
+      40,
+      80,
+      140
+    ],
+    "after": [
+      60,
+      125,
+      60,
+      40,
+      75,
+      130
+    ],
+    "old_bst": 520,
+    "new_bst": 490
+  },
+  {
+    "species": "SANDGLASSEL",
+    "name": "Sandglassel",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      65,
+      45,
+      75,
+      130,
+      90,
+      125
+    ],
+    "after": [
+      60,
+      45,
+      70,
+      125,
+      85,
+      120
+    ],
+    "old_bst": 530,
+    "new_bst": 505
+  },
+  {
+    "species": "FALLOWARK",
+    "name": "Fallowark",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      130,
+      85,
+      160,
+      30,
+      90,
+      35
+    ],
+    "after": [
+      120,
+      80,
+      150,
+      30,
+      85,
+      35
+    ],
+    "old_bst": 530,
+    "new_bst": 500
+  },
+  {
+    "species": "MANTAKITE",
+    "name": "Mantakite",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      70,
+      55,
+      65,
+      135,
+      75,
+      130
+    ],
+    "after": [
+      65,
+      55,
+      60,
+      130,
+      70,
+      125
+    ],
+    "old_bst": 530,
+    "new_bst": 505
+  },
+  {
+    "species": "AEROGATE",
+    "name": "Aerogate",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      125,
+      60,
+      130,
+      70,
+      105,
+      40
+    ],
+    "after": [
+      120,
+      55,
+      120,
+      65,
+      100,
+      40
+    ],
+    "old_bst": 530,
+    "new_bst": 500
+  },
+  {
+    "species": "ASTERAYE",
+    "name": "Asteraye",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      70,
+      40,
+      65,
+      135,
+      100,
+      120
+    ],
+    "after": [
+      65,
+      40,
+      60,
+      130,
+      95,
+      115
+    ],
+    "old_bst": 530,
+    "new_bst": 505
+  },
+  {
+    "species": "MNEMONARCH",
+    "name": "Mnemonarch",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      120,
+      135,
+      115,
+      60,
+      90,
+      30
+    ],
+    "after": [
+      115,
+      130,
+      110,
+      55,
+      85,
+      30
+    ],
+    "old_bst": 550,
+    "new_bst": 525
+  },
+  {
+    "species": "CREASCYTHE",
+    "name": "Creascythe",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      65,
+      130,
+      75,
+      40,
+      75,
+      135
+    ],
+    "after": [
+      60,
+      120,
+      70,
+      35,
+      70,
+      125
+    ],
+    "old_bst": 520,
+    "new_bst": 480
+  },
+  {
+    "species": "TAPESTRIX",
+    "name": "Tapestrix",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      100,
+      50,
+      125,
+      85,
+      125,
+      35
+    ],
+    "after": [
+      95,
+      45,
+      120,
+      80,
+      115,
+      35
+    ],
+    "old_bst": 520,
+    "new_bst": 490
+  },
+  {
+    "species": "BASALTRUM",
+    "name": "Basaltrum",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      100,
+      95,
+      175,
+      35,
+      90,
+      35
+    ],
+    "after": [
+      95,
+      90,
+      165,
+      35,
+      85,
+      30
+    ],
+    "old_bst": 530,
+    "new_bst": 500
+  },
+  {
+    "species": "MONOLYTH",
+    "name": "Monolyth",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      100,
+      45,
+      100,
+      95,
+      160,
+      30
+    ],
+    "after": [
+      95,
+      40,
+      95,
+      90,
+      150,
+      30
+    ],
+    "old_bst": 530,
+    "new_bst": 500
+  },
+  {
+    "species": "SLUMBERWIGHT",
+    "name": "Slumberwight",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      130,
+      80,
+      85,
+      55,
+      150,
+      30
+    ],
+    "after": [
+      125,
+      75,
+      80,
+      55,
+      145,
+      30
+    ],
+    "old_bst": 530,
+    "new_bst": 510
+  },
+  {
+    "species": "LURKINGER",
+    "name": "Lurkinger",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      70,
+      40,
+      70,
+      135,
+      80,
+      125
+    ],
+    "after": [
+      65,
+      40,
+      65,
+      125,
+      75,
+      120
+    ],
+    "old_bst": 520,
+    "new_bst": 490
+  },
+  {
+    "species": "PUPPETRICK",
+    "name": "Puppetrick",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      105,
+      65,
+      140,
+      65,
+      130,
+      45
+    ],
+    "after": [
+      100,
+      60,
+      130,
+      60,
+      120,
+      45
+    ],
+    "old_bst": 550,
+    "new_bst": 515
+  },
+  {
+    "species": "TEMPERION",
+    "name": "Temperion",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      95,
+      85,
+      165,
+      40,
+      105,
+      40
+    ],
+    "after": [
+      90,
+      80,
+      155,
+      40,
+      100,
+      35
+    ],
+    "old_bst": 530,
+    "new_bst": 500
+  },
+  {
+    "species": "RIVETILE",
+    "name": "Rivetile",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      80,
+      40,
+      105,
+      130,
+      65,
+      110
+    ],
+    "after": [
+      75,
+      40,
+      100,
+      125,
+      60,
+      105
+    ],
+    "old_bst": 530,
+    "new_bst": 505
+  },
+  {
+    "species": "SERENHART",
+    "name": "Serenhart",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      105,
+      45,
+      90,
+      120,
+      140,
+      50
+    ],
+    "after": [
+      100,
+      45,
+      85,
+      115,
+      135,
+      45
+    ],
+    "old_bst": 550,
+    "new_bst": 525
+  },
+  {
+    "species": "HEARTHARE",
+    "name": "Hearthare",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      100,
+      45,
+      120,
+      115,
+      105,
+      35
+    ],
+    "after": [
+      95,
+      40,
+      115,
+      110,
+      100,
+      30
+    ],
+    "old_bst": 520,
+    "new_bst": 490
+  },
+  {
+    "species": "BOREALISK",
+    "name": "Borealisk",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      100,
+      50,
+      105,
+      140,
+      85,
+      70
+    ],
+    "after": [
+      95,
+      50,
+      100,
+      135,
+      80,
+      65
+    ],
+    "old_bst": 550,
+    "new_bst": 525
+  },
+  {
+    "species": "BASTIBEETLE",
+    "name": "Bastibeetle",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      100,
+      115,
+      165,
+      35,
+      100,
+      35
+    ],
+    "after": [
+      95,
+      105,
+      155,
+      35,
+      95,
+      30
+    ],
+    "old_bst": 550,
+    "new_bst": 515
+  },
+  {
+    "species": "VELVENOM",
+    "name": "Velvenom",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      90,
+      115,
+      85,
+      45,
+      125,
+      60
+    ],
+    "after": [
+      80,
+      105,
+      80,
+      40,
+      115,
+      55
+    ],
+    "old_bst": 520,
+    "new_bst": 475
+  },
+  {
+    "species": "TOXIQUE",
+    "name": "Toxique",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      100,
+      40,
+      120,
+      80,
+      140,
+      40
+    ],
+    "after": [
+      95,
+      40,
+      115,
+      75,
+      130,
+      35
+    ],
+    "old_bst": 520,
+    "new_bst": 490
+  },
+  {
+    "species": "LACEARACH",
+    "name": "Lacearach",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      65,
+      125,
+      75,
+      55,
+      75,
+      135
+    ],
+    "after": [
+      60,
+      120,
+      70,
+      55,
+      70,
+      130
+    ],
+    "old_bst": 530,
+    "new_bst": 505
+  },
+  {
+    "species": "VOLTFORGE",
+    "name": "Voltforge",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      95,
+      115,
+      110,
+      120,
+      60,
+      30
+    ],
+    "after": [
+      90,
+      110,
+      105,
+      115,
+      55,
+      30
+    ],
+    "old_bst": 530,
+    "new_bst": 505
+  },
+  {
+    "species": "NIGHTWIGHT",
+    "name": "Nightwight",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      65,
+      40,
+      65,
+      135,
+      90,
+      135
+    ],
+    "after": [
+      60,
+      40,
+      60,
+      130,
+      85,
+      130
+    ],
+    "old_bst": 530,
+    "new_bst": 505
+  },
+  {
+    "species": "BAMBUTSU",
+    "name": "Bambutsu",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      80,
+      130,
+      105,
+      40,
+      85,
+      90
+    ],
+    "after": [
+      75,
+      125,
+      100,
+      40,
+      80,
+      85
+    ],
+    "old_bst": 530,
+    "new_bst": 505
+  },
+  {
+    "species": "FROSTERN",
+    "name": "Frostern",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      75,
+      60,
+      65,
+      135,
+      75,
+      120
+    ],
+    "after": [
+      70,
+      60,
+      60,
+      130,
+      70,
+      115
+    ],
+    "old_bst": 530,
+    "new_bst": 505
+  },
+  {
+    "species": "GRANDRIBBON",
+    "name": "Grandribbon",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      75,
+      125,
+      80,
+      50,
+      85,
+      115
+    ],
+    "after": [
+      70,
+      120,
+      75,
+      50,
+      80,
+      110
+    ],
+    "old_bst": 530,
+    "new_bst": 505
+  },
+  {
+    "species": "DOJOYAMA",
+    "name": "Dojoyama",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      150,
+      115,
+      80,
+      35,
+      110,
+      40
+    ],
+    "after": [
+      140,
+      110,
+      75,
+      35,
+      105,
+      35
+    ],
+    "old_bst": 530,
+    "new_bst": 500
+  },
+  {
+    "species": "PARASOLUS",
+    "name": "Parasolus",
+    "path": "src/data/pokemon/species_info/afterlight_new_families.h",
+    "before": [
+      105,
+      45,
+      120,
+      95,
+      125,
+      40
+    ],
+    "after": [
+      100,
+      40,
+      115,
+      90,
+      120,
+      40
+    ],
+    "old_bst": 530,
+    "new_bst": 505
+  }
+]

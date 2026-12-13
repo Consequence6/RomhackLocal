@@ -1,61 +1,61 @@
 Name,Species ID,Typing,HP,Attack,Defense,Sp. Attack,Sp. Defense,Speed,BST,Role,Family,Stage,Evolves into,Provisional level,Ability 1,Ability 2,Hidden ability,Future sprite directory
 Pouchip,SPECIES_POUCHIP,Normal,60,55,65,30,55,35,300,Developing physical wall,Pouchip,1,Posshell,20,Gluttony,Thick Fat,Healer,graphics/pokemon/afterlight/pouchip
 Posshell,SPECIES_POSSHELL,Normal,85,75,90,35,75,40,400,Developing physical wall,Pouchip,2,Matriossum,40,Gluttony,Thick Fat,Healer,graphics/pokemon/afterlight/posshell
-Matriossum,SPECIES_MATRIOSSUM,Normal,120,100,130,40,100,50,540,Physical wall,Pouchip,3,,,Gluttony,Thick Fat,Healer,graphics/pokemon/afterlight/matriossum
+Matriossum,SPECIES_MATRIOSSUM,Normal,110,95,120,40,95,45,505,Physical wall,Pouchip,3,,,Gluttony,Thick Fat,Healer,graphics/pokemon/afterlight/matriossum
 Piprairie,SPECIES_PIPRAIRIE,Normal,45,70,40,30,45,80,310,Developing physical sweeper,Piprairie,1,Holleroy,24,Scrappy,Soundproof,Stakeout,graphics/pokemon/afterlight/piprairie
-Holleroy,SPECIES_HOLLEROY,Normal,70,120,65,45,75,125,500,Physical sweeper,Piprairie,2,,,Scrappy,Soundproof,Stakeout,graphics/pokemon/afterlight/holleroy
+Holleroy,SPECIES_HOLLEROY,Normal,65,110,60,40,70,115,460,Physical sweeper,Piprairie,2,,,Scrappy,Soundproof,Stakeout,graphics/pokemon/afterlight/holleroy
 Matchlit,SPECIES_MATCHLIT,Fire,45,70,40,50,40,75,320,Developing physical sweeper,Matchlit,1,Frillignite,32,Blaze,Flash Fire,Hustle,graphics/pokemon/afterlight/matchlit
-Frillignite,SPECIES_FRILLIGNITE,Fire,75,125,65,60,75,120,520,Physical sweeper,Matchlit,2,,,Blaze,Flash Fire,Hustle,graphics/pokemon/afterlight/frillignite
+Frillignite,SPECIES_FRILLIGNITE,Fire,70,120,60,55,70,115,490,Physical sweeper,Matchlit,2,,,Blaze,Flash Fire,Hustle,graphics/pokemon/afterlight/frillignite
 Cindillo,SPECIES_CINDILLO,Fire,65,65,90,30,55,25,330,Developing bulky physical attacker,Cindillo,1,Pyroscale,32,Flame Body,Magma Armor,Stamina,graphics/pokemon/afterlight/cindillo
-Pyroscale,SPECIES_PYROSCALE,Fire,95,120,145,40,90,40,530,Bulky physical attacker,Cindillo,2,,,Flame Body,Magma Armor,Stamina,graphics/pokemon/afterlight/pyroscale
+Pyroscale,SPECIES_PYROSCALE,Fire,90,115,135,40,85,35,500,Bulky physical attacker,Cindillo,2,,,Flame Body,Magma Armor,Stamina,graphics/pokemon/afterlight/pyroscale
 Dripir,SPECIES_DRIPIR,Water,75,30,55,65,70,35,330,Developing bulky special attacker,Dripir,1,Aquapir,32,Water Absorb,Own Tempo,Rain Dish,graphics/pokemon/afterlight/dripir
-Aquapir,SPECIES_AQUAPIR,Water,120,45,90,115,115,35,520,Bulky special attacker,Dripir,2,,,Water Absorb,Own Tempo,Rain Dish,graphics/pokemon/afterlight/aquapir
+Aquapir,SPECIES_AQUAPIR,Water,115,45,85,110,110,35,500,Bulky special attacker,Dripir,2,,,Water Absorb,Own Tempo,Rain Dish,graphics/pokemon/afterlight/aquapir
 Siphlet,SPECIES_SIPHLET,Water,45,50,40,65,45,85,330,Developing special sweeper,Siphlet,1,Nautalisk,32,Torrent,Suction Cups,Mega Launcher,graphics/pokemon/afterlight/siphlet
-Nautalisk,SPECIES_NAUTALISK,Water,70,60,65,125,75,125,520,Special sweeper,Siphlet,2,,,Torrent,Suction Cups,Mega Launcher,graphics/pokemon/afterlight/nautalisk
+Nautalisk,SPECIES_NAUTALISK,Water,65,55,60,120,70,120,490,Special sweeper,Siphlet,2,,,Torrent,Suction Cups,Mega Launcher,graphics/pokemon/afterlight/nautalisk
 Quillvolt,SPECIES_QUILLVOLT,Electric,55,60,70,35,60,30,310,Developing mixed wall,Quillvolt,1,Bristorm,20,Static,Iron Barbs,White Smoke,graphics/pokemon/afterlight/quillvolt
 Bristorm,SPECIES_BRISTORM,Electric,75,80,90,40,90,35,410,Developing mixed wall,Quillvolt,2,Quillossus,40,Static,Iron Barbs,White Smoke,graphics/pokemon/afterlight/bristorm
-Quillossus,SPECIES_QUILLOSSUS,Electric,105,85,130,45,140,45,550,Mixed wall,Quillvolt,3,,,Static,Iron Barbs,White Smoke,graphics/pokemon/afterlight/quillossus
+Quillossus,SPECIES_QUILLOSSUS,Electric,100,80,120,45,130,40,515,Mixed wall,Quillvolt,3,,,Static,Iron Barbs,White Smoke,graphics/pokemon/afterlight/quillossus
 Gecklick,SPECIES_GECKLICK,Electric,40,70,40,45,45,90,330,Developing physical sweeper,Gecklick,1,Dynomodo,32,Compound Eyes,Limber,Strong Jaw,graphics/pokemon/afterlight/gecklick
-Dynomodo,SPECIES_DYNOMODO,Electric,65,125,65,65,70,140,530,Physical sweeper,Gecklick,2,,,Compound Eyes,Limber,Strong Jaw,graphics/pokemon/afterlight/dynomodo
+Dynomodo,SPECIES_DYNOMODO,Electric,65,120,60,60,65,135,505,Physical sweeper,Gecklick,2,,,Compound Eyes,Limber,Strong Jaw,graphics/pokemon/afterlight/dynomodo
 Tumblever,SPECIES_TUMBLEVER,Grass,45,65,55,35,40,80,320,Developing physical sweeper,Tumblever,1,Brambunny,32,Overgrow,Reckless,Infiltrator,graphics/pokemon/afterlight/tumblever
-Brambunny,SPECIES_BRAMBUNNY,Grass,70,120,80,45,70,130,515,Physical sweeper,Tumblever,2,,,Overgrow,Reckless,Infiltrator,graphics/pokemon/afterlight/brambunny
+Brambunny,SPECIES_BRAMBUNNY,Grass,65,110,75,40,65,120,475,Physical sweeper,Tumblever,2,,,Overgrow,Reckless,Infiltrator,graphics/pokemon/afterlight/brambunny
 Slovenleaf,SPECIES_SLOVENLEAF,Grass,80,45,75,45,75,20,340,Developing mixed wall,Slovenleaf,1,Canopoth,32,Leaf Guard,Flower Veil,Unaware,graphics/pokemon/afterlight/slovenleaf
-Canopoth,SPECIES_CANOPOTH,Grass,130,65,125,65,115,30,530,Mixed wall,Slovenleaf,2,,,Leaf Guard,Flower Veil,Unaware,graphics/pokemon/afterlight/canopoth
+Canopoth,SPECIES_CANOPOTH,Grass,120,60,120,60,110,30,500,Mixed wall,Slovenleaf,2,,,Leaf Guard,Flower Veil,Unaware,graphics/pokemon/afterlight/canopoth
 Glintlet,SPECIES_GLINTLET,Ice,45,45,50,70,45,75,330,Developing special sweeper,Glintlet,1,Rimeflect,32,Illuminate,Snow Cloak,Magic Bounce,graphics/pokemon/afterlight/glintlet
-Rimeflect,SPECIES_RIMEFLECT,Ice,70,55,85,125,75,120,530,Special sweeper,Glintlet,2,,,Illuminate,Snow Cloak,Magic Bounce,graphics/pokemon/afterlight/rimeflect
+Rimeflect,SPECIES_RIMEFLECT,Ice,70,55,80,120,70,115,510,Special sweeper,Glintlet,2,,,Illuminate,Snow Cloak,Magic Bounce,graphics/pokemon/afterlight/rimeflect
 Snowbrick,SPECIES_SNOWBRICK,Ice,70,45,110,35,60,20,340,Developing physical wall,Snowbrick,1,Citadice,32,Ice Body,Battle Armor,Filter,graphics/pokemon/afterlight/snowbrick
-Citadice,SPECIES_CITADICE,Ice,110,75,175,40,105,25,530,Physical wall,Snowbrick,2,,,Ice Body,Battle Armor,Filter,graphics/pokemon/afterlight/citadice
+Citadice,SPECIES_CITADICE,Ice,105,70,170,40,100,25,510,Physical wall,Snowbrick,2,,,Ice Body,Battle Armor,Filter,graphics/pokemon/afterlight/citadice
 Hopgrip,SPECIES_HOPGRIP,Fighting,45,75,45,30,45,85,325,Developing physical sweeper,Hopgrip,1,Ratapult,32,Iron Fist,Limber,Reckless,graphics/pokemon/afterlight/hopgrip
-Ratapult,SPECIES_RATAPULT,Fighting,70,130,70,35,75,140,520,Physical sweeper,Hopgrip,2,,,Iron Fist,Limber,Reckless,graphics/pokemon/afterlight/ratapult
+Ratapult,SPECIES_RATAPULT,Fighting,65,125,65,35,70,130,490,Physical sweeper,Hopgrip,2,,,Iron Fist,Limber,Reckless,graphics/pokemon/afterlight/ratapult
 Posenk,SPECIES_POSENK,Fighting,55,35,65,75,75,25,330,Developing bulky special attacker,Posenk,1,Yogamingo,32,Own Tempo,Healer,Analytic,graphics/pokemon/afterlight/posenk
-Yogamingo,SPECIES_YOGAMINGO,Fighting,85,55,95,125,130,40,530,Bulky special attacker,Posenk,2,,,Own Tempo,Healer,Analytic,graphics/pokemon/afterlight/yogamingo
+Yogamingo,SPECIES_YOGAMINGO,Fighting,80,55,90,120,125,40,510,Bulky special attacker,Posenk,2,,,Own Tempo,Healer,Analytic,graphics/pokemon/afterlight/yogamingo
 Poislug,SPECIES_POISLUG,Poison,65,30,70,75,65,25,330,Developing bulky special attacker,Poislug,1,Chromatox,32,Liquid Ooze,Water Compaction,Corrosion,graphics/pokemon/afterlight/poislug
-Chromatox,SPECIES_CHROMATOX,Poison,100,40,110,120,110,40,520,Bulky special attacker,Poislug,2,,,Liquid Ooze,Water Compaction,Corrosion,graphics/pokemon/afterlight/chromatox
+Chromatox,SPECIES_CHROMATOX,Poison,95,35,105,115,105,35,490,Bulky special attacker,Poislug,2,,,Liquid Ooze,Water Compaction,Corrosion,graphics/pokemon/afterlight/chromatox
 Nibnox,SPECIES_NIBNOX,Poison,45,75,45,30,45,90,330,Developing physical sweeper,Nibnox,1,Venoshrew,32,Poison Touch,Infiltrator,Strong Jaw,graphics/pokemon/afterlight/nibnox
-Venoshrew,SPECIES_VENOSHREW,Poison,65,130,65,40,80,140,520,Physical sweeper,Nibnox,2,,,Poison Touch,Infiltrator,Strong Jaw,graphics/pokemon/afterlight/venoshrew
+Venoshrew,SPECIES_VENOSHREW,Poison,60,125,60,40,75,130,490,Physical sweeper,Nibnox,2,,,Poison Touch,Infiltrator,Strong Jaw,graphics/pokemon/afterlight/venoshrew
 Grainamel,SPECIES_GRAINAMEL,Ground,45,40,55,80,50,60,330,Developing special sweeper,Grainamel,1,Sandglassel,32,Sand Stream,Sand Rush,Unrestrained,graphics/pokemon/afterlight/grainamel
-Sandglassel,SPECIES_SANDGLASSEL,Ground,65,45,75,130,90,125,530,Special sweeper,Grainamel,2,,,Sand Stream,Sand Rush,Unrestrained,graphics/pokemon/afterlight/sandglassel
+Sandglassel,SPECIES_SANDGLASSEL,Ground,60,45,70,125,85,120,505,Special sweeper,Grainamel,2,,,Sand Stream,Sand Rush,Unrestrained,graphics/pokemon/afterlight/sandglassel
 Clodlet,SPECIES_CLODLET,Ground,75,45,110,25,50,25,330,Developing physical wall,Clodlet,1,Fallowark,32,Stamina,Sap Sipper,Water Absorb,graphics/pokemon/afterlight/clodlet
-Fallowark,SPECIES_FALLOWARK,Ground,130,85,160,30,90,35,530,Physical wall,Clodlet,2,,,Stamina,Sap Sipper,Water Absorb,graphics/pokemon/afterlight/fallowark
+Fallowark,SPECIES_FALLOWARK,Ground,120,80,150,30,85,35,500,Physical wall,Clodlet,2,,,Stamina,Sap Sipper,Water Absorb,graphics/pokemon/afterlight/fallowark
 Breezray,SPECIES_BREEZRAY,Flying,45,40,40,80,45,80,330,Developing special sweeper,Breezray,1,Mantakite,32,Wind Power,Cloud Nine,Aerilate,graphics/pokemon/afterlight/breezray
-Mantakite,SPECIES_MANTAKITE,Flying,70,55,65,135,75,130,530,Special sweeper,Breezray,2,,,Wind Power,Cloud Nine,Aerilate,graphics/pokemon/afterlight/mantakite
+Mantakite,SPECIES_MANTAKITE,Flying,65,55,60,130,70,125,505,Special sweeper,Breezray,2,,,Wind Power,Cloud Nine,Aerilate,graphics/pokemon/afterlight/mantakite
 Pufferig,SPECIES_PUFFERIG,Flying,80,40,75,45,65,25,330,Developing physical wall,Pufferig,1,Aerogate,32,Fluffy,Overcoat,White Smoke,graphics/pokemon/afterlight/pufferig
-Aerogate,SPECIES_AEROGATE,Flying,125,60,130,70,105,40,530,Physical wall,Pufferig,2,,,Fluffy,Overcoat,White Smoke,graphics/pokemon/afterlight/aerogate
+Aerogate,SPECIES_AEROGATE,Flying,120,55,120,65,100,40,500,Physical wall,Pufferig,2,,,Fluffy,Overcoat,White Smoke,graphics/pokemon/afterlight/aerogate
 Starglim,SPECIES_STARGLIM,Psychic,45,30,45,85,65,60,330,Developing special sweeper,Starglim,1,Asteraye,32,Illuminate,Trace,Competitive,graphics/pokemon/afterlight/starglim
-Asteraye,SPECIES_ASTERAYE,Psychic,70,40,65,135,100,120,530,Special sweeper,Starglim,2,,,Illuminate,Trace,Competitive,graphics/pokemon/afterlight/asteraye
+Asteraye,SPECIES_ASTERAYE,Psychic,65,40,60,130,95,115,505,Special sweeper,Starglim,2,,,Illuminate,Trace,Competitive,graphics/pokemon/afterlight/asteraye
 Remephant,SPECIES_REMEPHANT,Psychic,65,65,65,40,55,20,310,Developing bulky physical attacker,Remephant,1,Loxocall,20,Own Tempo,Thick Fat,Analytic,graphics/pokemon/afterlight/remephant
 Loxocall,SPECIES_LOXOCALL,Psychic,90,95,90,45,65,35,420,Developing bulky physical attacker,Remephant,2,Mnemonarch,40,Own Tempo,Thick Fat,Analytic,graphics/pokemon/afterlight/loxocall
-Mnemonarch,SPECIES_MNEMONARCH,Psychic,120,135,115,60,90,30,550,Bulky physical attacker,Remephant,3,,,Own Tempo,Thick Fat,Analytic,graphics/pokemon/afterlight/mnemonarch
+Mnemonarch,SPECIES_MNEMONARCH,Psychic,115,130,110,55,85,30,525,Bulky physical attacker,Remephant,3,,,Own Tempo,Thick Fat,Analytic,graphics/pokemon/afterlight/mnemonarch
 Foldidge,SPECIES_FOLDIDGE,Bug,40,75,50,30,45,80,320,Developing physical sweeper,Foldidge,1,Creascythe,32,Sharpness,Swarm,Super Luck,graphics/pokemon/afterlight/foldidge
-Creascythe,SPECIES_CREASCYTHE,Bug,65,130,75,40,75,135,520,Physical sweeper,Foldidge,2,,,Sharpness,Swarm,Super Luck,graphics/pokemon/afterlight/creascythe
+Creascythe,SPECIES_CREASCYTHE,Bug,60,120,70,35,70,125,480,Physical sweeper,Foldidge,2,,,Sharpness,Swarm,Super Luck,graphics/pokemon/afterlight/creascythe
 Spoolit,SPECIES_SPOOLIT,Bug,65,40,75,60,65,25,330,Developing mixed wall,Spoolit,1,Tapestrix,32,Shield Dust,Soundproof,Prankster,graphics/pokemon/afterlight/spoolit
-Tapestrix,SPECIES_TAPESTRIX,Bug,100,50,125,85,125,35,520,Mixed wall,Spoolit,2,,,Shield Dust,Soundproof,Prankster,graphics/pokemon/afterlight/tapestrix
+Tapestrix,SPECIES_TAPESTRIX,Bug,95,45,120,80,115,35,490,Mixed wall,Spoolit,2,,,Shield Dust,Soundproof,Prankster,graphics/pokemon/afterlight/tapestrix
 Cobblub,SPECIES_COBBLUB,Rock,65,55,110,30,45,25,330,Developing physical wall,Cobblub,1,Basaltrum,32,Sturdy,Solid Rock,Sand Stream,graphics/pokemon/afterlight/cobblub
-Basaltrum,SPECIES_BASALTRUM,Rock,100,95,175,35,90,35,530,Physical wall,Cobblub,2,,,Sturdy,Solid Rock,Sand Stream,graphics/pokemon/afterlight/basaltrum
+Basaltrum,SPECIES_BASALTRUM,Rock,95,90,165,35,85,30,500,Physical wall,Cobblub,2,,,Sturdy,Solid Rock,Sand Stream,graphics/pokemon/afterlight/basaltrum
 Clinkstone,SPECIES_CLINKSTONE,Rock,65,35,65,60,85,20,330,Developing special wall,Clinkstone,1,Monolyth,32,Soundproof,Pressure,Levitate,graphics/pokemon/afterlight/clinkstone
-Monolyth,SPECIES_MONOLYTH,Rock,100,45,100,95,160,30,530,Special wall,Clinkstone,2,,,Soundproof,Pressure,Levitate,graphics/pokemon/afterlight/monolyth
+Monolyth,SPECIES_MONOLYTH,Rock,95,40,95,90,150,30,500,Special wall,Clinkstone,2,,,Soundproof,Pressure,Levitate,graphics/pokemon/afterlight/monolyth
 Napparition,SPECIES_NAPPARITION,Ghost,75,35,50,35,100,25,320,Developing special wall,Napparition,1,Slumberwight,32,Comatose,Cursed Body,Fluffy,graphics/pokemon/afterlight/napparition
-Slumberwight,SPECIES_SLUMBERWIGHT,Ghost,130,80,85,55,150,30,530,Special wall,Napparition,2,,,Comatose,Cursed Body,Fluffy,graphics/pokemon/afterlight/slumberwight
+Slumberwight,SPECIES_SLUMBERWIGHT,Ghost,125,75,80,55,145,30,510,Special wall,Napparition,2,,,Comatose,Cursed Body,Fluffy,graphics/pokemon/afterlight/slumberwight
 Chimefawn,SPECIES_CHIMEFAWN,Ghost,65,60,65,65,65,60,380,Developing bulky physical attacker,Chimefawn,1,Knellhart,48,Soundproof,None,None,graphics/pokemon/afterlight/chimefawn
 Knellhart,SPECIES_KNELLHART,Ghost/Steel,100,135,115,75,110,65,600,Bulky physical attacker,Chimefawn,2,,,Death Knell,None,None,graphics/pokemon/afterlight/knellhart
 Broodlet,SPECIES_BROODLET,Dragon,50,80,55,40,45,60,330,Developing physical sweeper,Broodlet,1,Hatchydra,24,Strong Jaw,Own Tempo,Mold Breaker,graphics/pokemon/afterlight/broodlet
@@ -64,42 +64,42 @@ Hydrantics,SPECIES_HYDRANTICS,Dragon,100,145,95,65,80,115,600,Physical sweeper,B
 Pennant,SPECIES_PENNANT,Dragon,65,75,65,55,65,55,380,Developing bulky physical attacker,Pennant,1,Regabanner,48,Inner Focus,None,None,graphics/pokemon/afterlight/pennant
 Regabanner,SPECIES_REGABANNER,Dragon/Steel,95,130,115,85,95,80,600,Bulky physical attacker,Pennant,2,,,Unfallen Banner,None,None,graphics/pokemon/afterlight/regabanner
 Baitkit,SPECIES_BAITKIT,Dark,45,35,40,75,45,85,325,Developing special sweeper,Baitkit,1,Lurkinger,32,Stakeout,Infiltrator,Illusion,graphics/pokemon/afterlight/baitkit
-Lurkinger,SPECIES_LURKINGER,Dark,70,40,70,135,80,125,520,Special sweeper,Baitkit,2,,,Stakeout,Infiltrator,Illusion,graphics/pokemon/afterlight/lurkinger
+Lurkinger,SPECIES_LURKINGER,Dark,65,40,65,125,75,120,490,Special sweeper,Baitkit,2,,,Stakeout,Infiltrator,Illusion,graphics/pokemon/afterlight/lurkinger
 Mimask,SPECIES_MIMASK,Dark,60,40,75,55,50,30,310,Developing mixed wall,Mimask,1,Marionox,20,Cursed Body,Wandering Spirit,Prankster,graphics/pokemon/afterlight/mimask
 Marionox,SPECIES_MARIONOX,Dark,85,55,100,65,75,45,425,Developing mixed wall,Mimask,2,Puppetrick,40,Cursed Body,Wandering Spirit,Prankster,graphics/pokemon/afterlight/marionox
-Puppetrick,SPECIES_PUPPETRICK,Dark,105,65,140,65,130,45,550,Mixed wall,Mimask,3,,,Cursed Body,Wandering Spirit,Prankster,graphics/pokemon/afterlight/puppetrick
+Puppetrick,SPECIES_PUPPETRICK,Dark,100,60,130,60,120,45,515,Mixed wall,Mimask,3,,,Cursed Body,Wandering Spirit,Prankster,graphics/pokemon/afterlight/puppetrick
 Ferrule,SPECIES_FERRULE,Steel,55,45,105,30,65,30,330,Developing physical wall,Ferrule,1,Temperion,32,Battle Armor,Heatproof,Stamina,graphics/pokemon/afterlight/ferrule
-Temperion,SPECIES_TEMPERION,Steel,95,85,165,40,105,40,530,Physical wall,Ferrule,2,,,Battle Armor,Heatproof,Stamina,graphics/pokemon/afterlight/temperion
+Temperion,SPECIES_TEMPERION,Steel,90,80,155,40,100,35,500,Physical wall,Ferrule,2,,,Battle Armor,Heatproof,Stamina,graphics/pokemon/afterlight/temperion
 Clipjaw,SPECIES_CLIPJAW,Steel,55,30,70,80,45,50,330,Developing special sweeper,Clipjaw,1,Rivetile,32,Light Metal,Bulletproof,Sheer Force,graphics/pokemon/afterlight/clipjaw
-Rivetile,SPECIES_RIVETILE,Steel,80,40,105,130,65,110,530,Special sweeper,Clipjaw,2,,,Light Metal,Bulletproof,Sheer Force,graphics/pokemon/afterlight/rivetile
+Rivetile,SPECIES_RIVETILE,Steel,75,40,100,125,60,105,505,Special sweeper,Clipjaw,2,,,Light Metal,Bulletproof,Sheer Force,graphics/pokemon/afterlight/rivetile
 Wishawn,SPECIES_WISHAWN,Fairy,55,30,45,70,75,35,310,Developing special wall,Wishawn,1,Whimsiwish,20,Healer,Natural Cure,Magic Bounce,graphics/pokemon/afterlight/wishawn
 Whimsiwish,SPECIES_WHIMSIWISH,Fairy,75,40,65,95,100,45,420,Developing special wall,Wishawn,2,Serenhart,40,Healer,Natural Cure,Magic Bounce,graphics/pokemon/afterlight/whimsiwish
-Serenhart,SPECIES_SERENHART,Fairy,105,45,90,120,140,50,550,Special wall,Wishawn,3,,,Healer,Natural Cure,Magic Bounce,graphics/pokemon/afterlight/serenhart
+Serenhart,SPECIES_SERENHART,Fairy,100,45,85,115,135,45,525,Special wall,Wishawn,3,,,Healer,Natural Cure,Magic Bounce,graphics/pokemon/afterlight/serenhart
 Dustbun,SPECIES_DUSTBUN,Fairy,65,35,75,65,55,35,330,Developing bulky special attacker,Dustbun,1,Hearthare,32,Fluffy,Flame Body,Triage,graphics/pokemon/afterlight/dustbun
-Hearthare,SPECIES_HEARTHARE,Fairy,100,45,120,115,105,35,520,Bulky special attacker,Dustbun,2,,,Fluffy,Flame Body,Triage,graphics/pokemon/afterlight/hearthare
+Hearthare,SPECIES_HEARTHARE,Fairy,95,40,115,110,100,30,490,Bulky special attacker,Dustbun,2,,,Fluffy,Flame Body,Triage,graphics/pokemon/afterlight/hearthare
 Sleetip,SPECIES_SLEETIP,Water/Ice,50,35,55,70,45,55,310,Developing bulky special attacker,Sleetip,1,Glacilance,20,Torrent,Ice Body,Slush Rush,graphics/pokemon/afterlight/sleetip
 Glacilance,SPECIES_GLACILANCE,Water/Ice,75,45,80,100,65,55,420,Developing bulky special attacker,Sleetip,2,Borealisk,40,Torrent,Ice Body,Slush Rush,graphics/pokemon/afterlight/glacilance
-Borealisk,SPECIES_BOREALISK,Water/Ice,100,50,105,140,85,70,550,Bulky special attacker,Sleetip,3,,,Torrent,Ice Body,Slush Rush,graphics/pokemon/afterlight/borealisk
+Borealisk,SPECIES_BOREALISK,Water/Ice,95,50,100,135,80,65,525,Bulky special attacker,Sleetip,3,,,Torrent,Ice Body,Slush Rush,graphics/pokemon/afterlight/borealisk
 Clay Grub,SPECIES_CLAY_GRUB,Bug/Ground,55,60,90,25,50,20,300,Developing physical wall,Clay Grub,1,Kilnscarab,20,Sturdy,Battle Armor,Water Absorb,graphics/pokemon/afterlight/clay_grub
 Kilnscarab,SPECIES_KILNSCARAB,Bug/Ground,75,85,125,35,65,35,420,Developing physical wall,Clay Grub,2,Bastibeetle,40,Sturdy,Battle Armor,Water Absorb,graphics/pokemon/afterlight/kilnscarab
-Bastibeetle,SPECIES_BASTIBEETLE,Bug/Ground,100,115,165,35,100,35,550,Physical wall,Clay Grub,3,,,Sturdy,Battle Armor,Water Absorb,graphics/pokemon/afterlight/bastibeetle
+Bastibeetle,SPECIES_BASTIBEETLE,Bug/Ground,95,105,155,35,95,30,515,Physical wall,Clay Grub,3,,,Sturdy,Battle Armor,Water Absorb,graphics/pokemon/afterlight/bastibeetle
 Velvittle,SPECIES_VELVITTLE,Bug/Poison,50,60,60,40,65,45,320,Developing bulky physical attacker,Velvittle,1,Velvenom,32,Shield Dust,Poison Touch,Tinted Lens,graphics/pokemon/afterlight/velvittle
-Velvenom,SPECIES_VELVENOM,Bug/Poison,90,115,85,45,125,60,520,Bulky physical attacker,Velvittle,2,,,Shield Dust,Poison Touch,Tinted Lens,graphics/pokemon/afterlight/velvenom
+Velvenom,SPECIES_VELVENOM,Bug/Poison,80,105,80,40,115,55,475,Bulky physical attacker,Velvittle,2,,,Shield Dust,Poison Touch,Tinted Lens,graphics/pokemon/afterlight/velvenom
 Whiffet,SPECIES_WHIFFET,Poison/Normal,65,30,70,45,85,40,335,Developing mixed wall,Whiffet,1,Toxique,32,Stench,Aroma Veil,Neutralizing Gas,graphics/pokemon/afterlight/whiffet
-Toxique,SPECIES_TOXIQUE,Poison/Normal,100,40,120,80,140,40,520,Mixed wall,Whiffet,2,,,Stench,Aroma Veil,Neutralizing Gas,graphics/pokemon/afterlight/toxique
+Toxique,SPECIES_TOXIQUE,Poison/Normal,95,40,115,75,130,35,490,Mixed wall,Whiffet,2,,,Stench,Aroma Veil,Neutralizing Gas,graphics/pokemon/afterlight/toxique
 Rimelet,SPECIES_RIMELET,Ice/Bug,40,65,50,45,45,85,330,Developing physical sweeper,Rimelet,1,Lacearach,32,Swarm,Compound Eyes,Sniper,graphics/pokemon/afterlight/rimelet
-Lacearach,SPECIES_LACEARACH,Ice/Bug,65,125,75,55,75,135,530,Physical sweeper,Rimelet,2,,,Swarm,Compound Eyes,Sniper,graphics/pokemon/afterlight/lacearach
+Lacearach,SPECIES_LACEARACH,Ice/Bug,60,120,70,55,70,130,505,Physical sweeper,Rimelet,2,,,Swarm,Compound Eyes,Sniper,graphics/pokemon/afterlight/lacearach
 Coilkind,SPECIES_COILKIND,Fire/Electric,60,55,75,70,45,25,330,Developing bulky mixed attacker,Coilkind,1,Voltforge,32,Flash Fire,Electromorphosis,Magma Armor,graphics/pokemon/afterlight/coilkind
-Voltforge,SPECIES_VOLTFORGE,Fire/Electric,95,115,110,120,60,30,530,Bulky mixed attacker,Coilkind,2,,,Flash Fire,Electromorphosis,Magma Armor,graphics/pokemon/afterlight/voltforge
+Voltforge,SPECIES_VOLTFORGE,Fire/Electric,90,110,105,115,55,30,505,Bulky mixed attacker,Coilkind,2,,,Flash Fire,Electromorphosis,Magma Armor,graphics/pokemon/afterlight/voltforge
 Hissper,SPECIES_HISSPER,Ghost/Electric,40,30,40,85,55,80,330,Developing special sweeper,Hissper,1,Nightwight,32,Illuminate,Infiltrator,Drought,graphics/pokemon/afterlight/hissper
-Nightwight,SPECIES_NIGHTWIGHT,Ghost/Electric,65,40,65,135,90,135,530,Special sweeper,Hissper,2,,,Illuminate,Infiltrator,Drought,graphics/pokemon/afterlight/nightwight
+Nightwight,SPECIES_NIGHTWIGHT,Ghost/Electric,60,40,60,130,85,130,505,Special sweeper,Hissper,2,,,Illuminate,Infiltrator,Drought,graphics/pokemon/afterlight/nightwight
 Sprar,SPECIES_SPRAR,Fighting/Grass,50,70,65,30,55,60,330,Developing bulky physical attacker,Sprar,1,Bambutsu,32,Inner Focus,Sharpness,Scrappy,graphics/pokemon/afterlight/sprar
-Bambutsu,SPECIES_BAMBUTSU,Fighting/Grass,80,130,105,40,85,90,530,Bulky physical attacker,Sprar,2,,,Inner Focus,Sharpness,Scrappy,graphics/pokemon/afterlight/bambutsu
+Bambutsu,SPECIES_BAMBUTSU,Fighting/Grass,75,125,100,40,80,85,505,Bulky physical attacker,Sprar,2,,,Inner Focus,Sharpness,Scrappy,graphics/pokemon/afterlight/bambutsu
 Wickrime,SPECIES_WICKRIME,Fire/Ice,45,55,45,80,45,60,330,Developing special sweeper,Wickrime,1,Frostern,32,Blaze,Ice Body,Magic Guard,graphics/pokemon/afterlight/wickrime
-Frostern,SPECIES_FROSTERN,Fire/Ice,75,60,65,135,75,120,530,Special sweeper,Wickrime,2,,,Blaze,Ice Body,Magic Guard,graphics/pokemon/afterlight/frostern
+Frostern,SPECIES_FROSTERN,Fire/Ice,70,60,60,130,70,115,505,Special sweeper,Wickrime,2,,,Blaze,Ice Body,Magic Guard,graphics/pokemon/afterlight/frostern
 Twirlace,SPECIES_TWIRLACE,Fighting/Fairy,50,70,50,35,50,75,330,Developing physical sweeper,Twirlace,1,Grandribbon,32,Cute Charm,Own Tempo,Technician,graphics/pokemon/afterlight/twirlace
-Grandribbon,SPECIES_GRANDRIBBON,Fighting/Fairy,75,125,80,50,85,115,530,Physical sweeper,Twirlace,2,,,Cute Charm,Own Tempo,Technician,graphics/pokemon/afterlight/grandribbon
+Grandribbon,SPECIES_GRANDRIBBON,Fighting/Fairy,70,120,75,50,80,110,505,Physical sweeper,Twirlace,2,,,Cute Charm,Own Tempo,Technician,graphics/pokemon/afterlight/grandribbon
 Bagrit,SPECIES_BAGRIT,Fighting/Ground,85,65,65,25,65,25,330,Developing bulky physical attacker,Bagrit,1,Dojoyama,32,Guts,Thick Fat,Iron Fist,graphics/pokemon/afterlight/bagrit
-Dojoyama,SPECIES_DOJOYAMA,Fighting/Ground,150,115,80,35,110,40,530,Bulky physical attacker,Bagrit,2,,,Guts,Thick Fat,Iron Fist,graphics/pokemon/afterlight/dojoyama
+Dojoyama,SPECIES_DOJOYAMA,Fighting/Ground,140,110,75,35,105,35,500,Bulky physical attacker,Bagrit,2,,,Guts,Thick Fat,Iron Fist,graphics/pokemon/afterlight/dojoyama
 Drizzlet,SPECIES_DRIZZLET,Water/Flying,60,40,75,55,75,25,330,Developing mixed wall,Drizzlet,1,Parasolus,32,Drizzle,Cloud Nine,Rain Dish,graphics/pokemon/afterlight/drizzlet
-Parasolus,SPECIES_PARASOLUS,Water/Flying,105,45,120,95,125,40,530,Mixed wall,Drizzlet,2,,,Drizzle,Cloud Nine,Rain Dish,graphics/pokemon/afterlight/parasolus
+Parasolus,SPECIES_PARASOLUS,Water/Flying,100,40,115,90,120,40,505,Mixed wall,Drizzlet,2,,,Drizzle,Cloud Nine,Rain Dish,graphics/pokemon/afterlight/parasolus

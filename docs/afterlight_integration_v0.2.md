@@ -7,7 +7,7 @@ The regional roster contains 215 species in 95 families.
 
 The renamed species are Poislug, Slovenleaf, Remephant, Loxocall, Foldidge and
 Nightwight. Numeric species and national dex IDs are preserved by the renames.
-See `Afterlight_Pokedex_v0.7.html` for the complete searchable guide and artwork.
+See `Afterlight_Pokedex_v0.8.html` for the complete searchable guide and artwork.
 
 Only supplied `anim_front.png` files were used for front sprites. The separate
 front_1/front_2 images were ignored. All 104 edited front animations preserve
