@@ -5231,10 +5231,7 @@ static void Cmd_tryhealhalfhealth(void)
 
     SetHealAmount(gBattlerTarget, GetNonDynamaxMaxHP(gBattlerTarget) / 2);
     if (gBattleMons[gBattlerTarget].hp == gBattleMons[gBattlerTarget].maxHP)
-    {
-        gBattleStruct->moveResultFlags[gBattlerTarget] |= MOVE_RESULT_FAILED;
         gBattlescriptCurrInstr = failInstr;
-    }
     else
         gBattlescriptCurrInstr = cmd->nextInstr;
 }

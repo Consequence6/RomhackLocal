@@ -16,11 +16,13 @@ SINGLE_BATTLE_TEST("Pickpocket steals on successful damaging attacks without req
 SINGLE_BATTLE_TEST("Pickpocket respects held items and Sticky Hold")
 {
     bool32 alreadyHolding;
-    PARAMETRIZE { alreadyHolding = FALSE; }
-    PARAMETRIZE { alreadyHolding = TRUE; }
+    enum Ability targetAbility;
+    PARAMETRIZE { alreadyHolding = FALSE; targetAbility = ABILITY_STICKY_HOLD; }
+    PARAMETRIZE { alreadyHolding = TRUE; targetAbility = ABILITY_STICKY_HOLD; }
+    PARAMETRIZE { alreadyHolding = TRUE; targetAbility = ABILITY_HONEY_GATHER; }
     GIVEN {
         PLAYER(SPECIES_SNEASEL) { Ability(ABILITY_PICKPOCKET); Item(alreadyHolding ? ITEM_EVIOLITE : ITEM_NONE); }
-        OPPONENT(SPECIES_GRIMER) { Ability(ABILITY_STICKY_HOLD); Item(ITEM_MAGOST_BERRY); }
+        OPPONENT(SPECIES_GRIMER) { Ability(targetAbility); Item(ITEM_MAGOST_BERRY); }
     } WHEN { TURN { MOVE(player, MOVE_SWIFT); } }
     THEN {
         EXPECT_EQ(player->item, alreadyHolding ? ITEM_EVIOLITE : ITEM_NONE);

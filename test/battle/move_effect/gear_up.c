@@ -31,7 +31,7 @@ DOUBLE_BATTLE_TEST("Gear Up raises Attack and Sp. Attack of all Plus/Minus allie
         OPPONENT(SPECIES_PLUSLE) { Ability(ABILITY_PLUS); }
         OPPONENT(SPECIES_MINUN) { Ability(ABILITY_MINUS); }
     } WHEN {
-        TURN { MOVE(playerLeft, MOVE_GEAR_UP); }
+        TURN { MOVE(playerLeft, MOVE_GEAR_UP); MOVE(opponentLeft, MOVE_TACKLE, target: playerRight); }
     } SCENE {
         ANIMATION(ANIM_TYPE_MOVE, MOVE_GEAR_UP, playerLeft);
     } THEN {
@@ -54,7 +54,7 @@ DOUBLE_BATTLE_TEST("Gear Up used by both battlers raises Attack and Sp. Attack o
         OPPONENT(SPECIES_PLUSLE) { Ability(ABILITY_PLUS); }
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
-        TURN { MOVE(opponentLeft, MOVE_GEAR_UP); MOVE(opponentRight, MOVE_GEAR_UP); }
+        TURN { MOVE(playerLeft, MOVE_TACKLE, target: opponentRight); MOVE(opponentLeft, MOVE_GEAR_UP); MOVE(opponentRight, MOVE_GEAR_UP); }
     } SCENE {
         ANIMATION(ANIM_TYPE_MOVE, MOVE_GEAR_UP, opponentLeft);
         ANIMATION(ANIM_TYPE_MOVE, MOVE_GEAR_UP, opponentRight);

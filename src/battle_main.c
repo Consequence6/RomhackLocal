@@ -4439,7 +4439,10 @@ u32 GetBattlerTotalSpeedStat(enum BattlerId battler, enum Ability ability, enum 
     if (ability != ABILITY_LIMBER && gSideStatuses[GetBattlerSide(battler)] & SIDE_STATUS_SWAMP)
         speed /= 4;
 
-    return AfterlightModifySpeed(battler, ability, speed, weather);
+    // Ordinary comparisons are hot in switch/move AI evaluation.
+    if (ability == ABILITY_EARLY_BIRD || ability == ABILITY_RAIN_DISH || (weather & B_WEATHER_OVERGROWTH))
+        return AfterlightModifySpeed(battler, ability, speed, weather);
+    return max(1, speed);
 }
 
 s32 GetChosenMovePriority(enum BattlerId battler, enum Ability ability)
