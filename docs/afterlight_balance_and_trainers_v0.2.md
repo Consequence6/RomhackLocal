@@ -28,3 +28,6 @@ emulator battles and gameplay balance are left to CI/playtesting.
 Do not reapply the original trainer installer to modified parties: it does not
 track prior level changes and would stack them. This integration was applied
 once to the exact repository trainer source.
+
+The subsequent Trainer Stats v0.1 EV/IV/nature pass is documented in
+`afterlight_trainer_training_v0.1.md`; trainer teams and levels remain as above.

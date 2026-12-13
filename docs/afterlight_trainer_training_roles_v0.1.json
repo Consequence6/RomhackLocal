@@ -1,0 +1,1172 @@
+{
+  "Niplup": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Shivergeist": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Emperish": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Dunosis": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Siltseer": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Djinolith": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Grapbel": {
+    "role": "physical bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Ferrocity": {
+    "role": "physical bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Victorque": {
+    "role": "physical bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Nippent": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Rimadder": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Cryobra": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Piflet": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Magpillage": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Lilip": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Reedly": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Marshesty": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Markling": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Foldrake": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Fablewyrm": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Minior": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Majeteor": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Pebbool": {
+    "role": "special bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Crysoner": {
+    "role": "special bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Thrallethyst": {
+    "role": "special bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Silketch": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Mosaigon": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Aurmite": {
+    "role": "physical bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Bulliont": {
+    "role": "physical bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Hoardoptera": {
+    "role": "physical bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Mawile": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Mawlicious": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Cairnlet": {
+    "role": "special bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Barrowraith": {
+    "role": "special bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Tusslet": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Burrumble": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Wombrawl": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Divingel": {
+    "role": "physical wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Bathysbell": {
+    "role": "physical wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Minnowisp": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Lantide": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Nibblenny": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Parroreef": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Pyram": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Pyrampere": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Pyukumuku": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Pyukumbra": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Rouxie": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "\u00c9touffaerie": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Shogundo": {
+    "role": "physical wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Dondozo": {
+    "role": "physical wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Surskit": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Masquerain": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Skimurai": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Fumidge": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Ventisect": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Kindlit": {
+    "role": "special wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Cindacotta": {
+    "role": "special wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Pumimp": {
+    "role": "special bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Caldogre": {
+    "role": "special bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Sootuft": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Smouldust": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Ashoot": {
+    "role": "special sweeper",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Pyrophite": {
+    "role": "special sweeper",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Chloraflora": {
+    "role": "special sweeper",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Pyroette": {
+    "role": "special sweeper",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Carbink": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Carbrilliant": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Falinks": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Legionyx": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Flurrb": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Globicle": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Heatmor": {
+    "role": "special bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Bellowtorch": {
+    "role": "special bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Orthworm": {
+    "role": "physical wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Orthauger": {
+    "role": "physical wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Simmerian": {
+    "role": "mixed wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Onsenian": {
+    "role": "mixed wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Thermacaque": {
+    "role": "mixed wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Slushling": {
+    "role": "physical wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Smogre": {
+    "role": "physical wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Comfey": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Floralei": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Solrock": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Coronova": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Dhelmise": {
+    "role": "physical bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Wreckquiem": {
+    "role": "physical bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Dracovish": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Dracovore": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Lunatone": {
+    "role": "special wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Lunaclysm": {
+    "role": "special wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Castform": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Cumulord (source: Tempraform)": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Pouchip": {
+    "role": "physical wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Posshell": {
+    "role": "physical wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Matriossum": {
+    "role": "physical wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Piprairie": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Holleroy": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Matchlit": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Frillignite": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Cindillo": {
+    "role": "physical wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Pyroscale": {
+    "role": "physical wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Dripir": {
+    "role": "special bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Aquapir": {
+    "role": "special bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Siphlet": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Nautalisk": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Quillvolt": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Bristorm": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Quillossus": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Gecklick": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Dynomodo": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Tumblever": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Brambunny": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Slovenleaf": {
+    "role": "physical wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Canopoth": {
+    "role": "physical wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Glintlet": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Rimeflect": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Snowbrick": {
+    "role": "physical wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Citadice": {
+    "role": "physical wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Hopgrip": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Ratapult": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Posenk": {
+    "role": "special bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Yogamingo": {
+    "role": "special bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Poislug": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Chromatox": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Nibnox": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Venoshrew": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Grainamel": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Sandglassel": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Clodlet": {
+    "role": "physical wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Fallowark": {
+    "role": "physical wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Breezray": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Mantakite": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Pufferig": {
+    "role": "physical wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Aerogate": {
+    "role": "physical wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Starglim": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Asteraye": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Remephant": {
+    "role": "physical bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Loxocall": {
+    "role": "physical bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Mnemonarch": {
+    "role": "physical bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Foldidge": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Creascythe": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Spoolit": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Tapestrix": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Cobblub": {
+    "role": "physical wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Basaltrum": {
+    "role": "physical wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Clinkstone": {
+    "role": "special wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Monolyth": {
+    "role": "special wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Napparition": {
+    "role": "special wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Slumberwight": {
+    "role": "special wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Chimefawn": {
+    "role": "physical bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Knellhart": {
+    "role": "physical bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Broodlet": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Hatchydra": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Hydrantics": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Pennant": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Regabanner": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Baitkit": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Lurkinger": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Mimask": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Marionox": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Puppetrick": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Ferrule": {
+    "role": "physical wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Temperion": {
+    "role": "physical wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Clipjaw": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Rivetile": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Wishawn": {
+    "role": "special wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Whimsiwish": {
+    "role": "special wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Serenhart": {
+    "role": "special wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Dustbun": {
+    "role": "special bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Hearthare": {
+    "role": "special bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Sleetip": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Glacilance": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Borealisk": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Clay Grub": {
+    "role": "physical wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Kilnscarab": {
+    "role": "physical wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Bastibeetle": {
+    "role": "physical wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Velvittle": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Velvenom": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Whiffet": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Toxique": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Rimelet": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Lacearach": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Coilkind": {
+    "role": "mixed wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Voltforge": {
+    "role": "mixed wall",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Hissper": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Nightwight": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Sprar": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Bambutsu": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Wickrime": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Frostern": {
+    "role": "special sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Twirlace": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Grandribbon": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Bagrit": {
+    "role": "physical bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Dojoyama": {
+    "role": "physical bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Drizzlet": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Parasolus": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Porygon": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Porygon2": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Porygon-Z": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Capsakid": {
+    "role": "mixed attacker",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Scovillain": {
+    "role": "mixed attacker",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Timburr": {
+    "role": "physical bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Gurdurr": {
+    "role": "physical bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Conkeldurr": {
+    "role": "physical bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "Shuppet": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Banette": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Tinkatink": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Tinkatuff": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Tinkaton": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Sneasel": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Weavile": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Snorunt": {
+    "role": "mixed attacker",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Glalie": {
+    "role": "mixed attacker",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Froslass": {
+    "role": "mixed attacker",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "FALINKS_MEGA": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "SCOVILLAIN_MEGA": {
+    "role": "mixed attacker",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "DJINOLITH_MANIFEST": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "BELDENT": {
+    "role": "physical bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "THRALLETHYST_UNBOUND": {
+    "role": "special bruiser",
+    "slow": true,
+    "basis": "family final-stage role"
+  },
+  "MAJETEOR_CORE": {
+    "role": "mixed wall",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "SNEASEL_HISUI": {
+    "role": "physical sweeper",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "MAWILE_MEGA": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "CASTFORM_NORMAL": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "CASTFORM_SUNNY": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "CASTFORM_RAINY": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "CASTFORM_SNOWY": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "CASTFORM_SANDY": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "CASTFORM_OVERGROWN": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "BANETTE_MEGA": {
+    "role": "physical bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "GLALIE_MEGA": {
+    "role": "mixed attacker",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "FROSLASS_MEGA": {
+    "role": "mixed attacker",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Cumulord": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  },
+  "Tempraform": {
+    "role": "special bruiser",
+    "slow": false,
+    "basis": "family final-stage role"
+  }
+}
