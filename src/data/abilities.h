@@ -367,7 +367,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_SAND_STREAM] =
     {
         .name = _("Sand Stream"),
-        .description = COMPOUND_STRING("Summons sand; ranged hits hurt foes."),
+        .description = COMPOUND_STRING("Summons sand; no sand damage."),
         .aiRating = 9,
     },
 
@@ -2578,4 +2578,17 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .aiRating = 8,
     },
 
+    [ABILITY_DEATH_KNELL] =
+    {
+        .name = _("Death Knell"),
+        .description = COMPOUND_STRING("Foes' status moves cost them HP."),
+        .aiRating = 8,
+    },
+    [ABILITY_UNFALLEN_BANNER] =
+    {
+        .name = _("Unfallen Banner"),
+        .description = COMPOUND_STRING("Survives once; Atk sharply rises."),
+        .aiRating = 9,
+        .breakable = TRUE,
+    },
 };

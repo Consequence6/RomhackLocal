@@ -1,0 +1,2043 @@
+[
+  {
+    "family": "NIPLUP",
+    "pokemon": [
+      "Niplup",
+      "Shivergeist",
+      "Emperish"
+    ],
+    "species_identifiers": [
+      "NIPLUP",
+      "SHIVERGEIST",
+      "EMPERISH"
+    ],
+    "typing": "Ice → / Ice/Ghost",
+    "new": false,
+    "evolutions": [
+      "Niplup → Shivergeist: Level 16",
+      "Shivergeist → Emperish: Level 36"
+    ],
+    "locations": []
+  },
+  {
+    "family": "DUNOSIS",
+    "pokemon": [
+      "Dunosis",
+      "Siltseer",
+      "Djinolith"
+    ],
+    "species_identifiers": [
+      "DUNOSIS",
+      "SILTSEER",
+      "DJINOLITH"
+    ],
+    "typing": "Ground → / Ground/Psychic",
+    "new": false,
+    "evolutions": [
+      "Dunosis → Siltseer: Level 16",
+      "Siltseer → Djinolith: Level 36"
+    ],
+    "locations": []
+  },
+  {
+    "family": "BELDENT",
+    "pokemon": [
+      "Grapbel",
+      "Ferrocity",
+      "Victorque"
+    ],
+    "species_identifiers": [
+      "BELDENT",
+      "FERROCITY",
+      "VICTORQUE"
+    ],
+    "typing": "Steel → / Steel/Fighting",
+    "new": false,
+    "evolutions": [
+      "Grapbel → Ferrocity: Level 16",
+      "Ferrocity → Victorque: Level 36"
+    ],
+    "locations": []
+  },
+  {
+    "family": "NIPPENT",
+    "pokemon": [
+      "Nippent",
+      "Rimadder",
+      "Cryobra"
+    ],
+    "species_identifiers": [
+      "NIPPENT",
+      "RIMADDER",
+      "CRYOBRA"
+    ],
+    "typing": "Ice/Poison",
+    "new": false,
+    "evolutions": [
+      "Nippent → Rimadder: Level 20",
+      "Rimadder → Cryobra: Level up — after 2000 overworld steps"
+    ],
+    "locations": [
+      "Route 110",
+      "Route 118"
+    ]
+  },
+  {
+    "family": "PIFLET",
+    "pokemon": [
+      "Piflet",
+      "Magpillage"
+    ],
+    "species_identifiers": [
+      "PIFLET",
+      "MAGPILLAGE"
+    ],
+    "typing": "Dark/Flying",
+    "new": false,
+    "evolutions": [
+      "Piflet → Magpillage: Level up — after using Pay Day 20 times"
+    ],
+    "locations": [
+      "Route 101",
+      "Route 102",
+      "Route 103",
+      "Route 104"
+    ]
+  },
+  {
+    "family": "LILIP",
+    "pokemon": [
+      "Lilip",
+      "Reedly",
+      "Marshesty"
+    ],
+    "species_identifiers": [
+      "LILIP",
+      "REEDLY",
+      "MARSHESTY"
+    ],
+    "typing": "Grass/Water",
+    "new": false,
+    "evolutions": [
+      "Lilip → Reedly: Level 18",
+      "Reedly → Marshesty: Level 36"
+    ],
+    "locations": [
+      "Route 102",
+      "Route 119"
+    ]
+  },
+  {
+    "family": "MARKLING",
+    "pokemon": [
+      "Markling",
+      "Foldrake",
+      "Fablewyrm"
+    ],
+    "species_identifiers": [
+      "MARKLING",
+      "FOLDRAKE",
+      "FABLEWYRM"
+    ],
+    "typing": "Fairy → / Fairy/Dragon",
+    "new": false,
+    "evolutions": [
+      "Markling → Foldrake: Level 24",
+      "Foldrake → Fablewyrm: Level 48"
+    ],
+    "locations": [
+      "Altering Cave",
+      "Artisan Cave"
+    ]
+  },
+  {
+    "family": "MINIOR",
+    "pokemon": [
+      "Minior",
+      "Majeteor"
+    ],
+    "species_identifiers": [
+      "MINIOR_METEOR_RED",
+      "MAJETEOR"
+    ],
+    "typing": "Rock/Flying",
+    "new": false,
+    "evolutions": [
+      "Minior → Majeteor: Level 40"
+    ],
+    "locations": [
+      "Meteor Falls",
+      "Sky Pillar"
+    ]
+  },
+  {
+    "family": "PEBBOOL",
+    "pokemon": [
+      "Pebbool",
+      "Crysoner",
+      "Thrallethyst"
+    ],
+    "species_identifiers": [
+      "PEBBOOL",
+      "CRYSONER",
+      "THRALLETHYST"
+    ],
+    "typing": "Rock/Ghost",
+    "new": false,
+    "evolutions": [
+      "Pebbool → Crysoner: Level 22",
+      "Crysoner → Thrallethyst: Level 40"
+    ],
+    "locations": [
+      "Cave Of Origin",
+      "Mt Pyre"
+    ]
+  },
+  {
+    "family": "SILKETCH",
+    "pokemon": [
+      "Silketch",
+      "Mosaigon"
+    ],
+    "species_identifiers": [
+      "SILKETCH",
+      "MOSAIGON"
+    ],
+    "typing": "Bug/Dragon",
+    "new": false,
+    "evolutions": [
+      "Silketch → Mosaigon: Level 34"
+    ],
+    "locations": [
+      "Petalburg Woods",
+      "Route 119"
+    ]
+  },
+  {
+    "family": "AURMITE",
+    "pokemon": [
+      "Aurmite",
+      "Bulliont",
+      "Hoardoptera"
+    ],
+    "species_identifiers": [
+      "AURMITE",
+      "BULLIONT",
+      "HOARDOPTERA"
+    ],
+    "typing": "Bug/Steel",
+    "new": false,
+    "evolutions": [
+      "Aurmite → Bulliont: Level 24",
+      "Bulliont → Hoardoptera: Level up — after using Pay Day 20 times"
+    ],
+    "locations": [
+      "Granite Cave",
+      "New Mauville"
+    ]
+  },
+  {
+    "family": "MAWILE",
+    "pokemon": [
+      "Mawile",
+      "Mawlicious"
+    ],
+    "species_identifiers": [
+      "MAWILE",
+      "MAWLICIOUS"
+    ],
+    "typing": "Steel/Fairy",
+    "new": false,
+    "evolutions": [
+      "Mawile → Mawlicious: Use Metal Coat"
+    ],
+    "locations": [
+      "Granite Cave",
+      "Mirage Tower"
+    ]
+  },
+  {
+    "family": "CAIRNLET",
+    "pokemon": [
+      "Cairnlet",
+      "Barrowraith"
+    ],
+    "species_identifiers": [
+      "CAIRNLET",
+      "BARROWRAITH"
+    ],
+    "typing": "Rock/Ghost",
+    "new": false,
+    "evolutions": [
+      "Cairnlet → Barrowraith: Level 32"
+    ],
+    "locations": [
+      "Granite Cave",
+      "Meteor Falls",
+      "Route 114"
+    ]
+  },
+  {
+    "family": "TUSSLET",
+    "pokemon": [
+      "Tusslet",
+      "Burrumble",
+      "Wombrawl"
+    ],
+    "species_identifiers": [
+      "TUSSLET",
+      "BURRUMBLE",
+      "WOMBRAWL"
+    ],
+    "typing": "Ground/Fighting",
+    "new": false,
+    "evolutions": [
+      "Tusslet → Burrumble: Level 20",
+      "Burrumble → Wombrawl: Level 36"
+    ],
+    "locations": [
+      "Granite Cave",
+      "Route 115"
+    ]
+  },
+  {
+    "family": "DIVINGEL",
+    "pokemon": [
+      "Divingel",
+      "Bathysbell"
+    ],
+    "species_identifiers": [
+      "DIVINGEL",
+      "BATHYSBELL"
+    ],
+    "typing": "Ice/Steel",
+    "new": false,
+    "evolutions": [
+      "Divingel → Bathysbell: Level 34"
+    ],
+    "locations": [
+      "Route 125",
+      "Seafloor Cavern",
+      "Shoal Cave",
+      "Underwater Route 126"
+    ]
+  },
+  {
+    "family": "MINNOWISP",
+    "pokemon": [
+      "Minnowisp",
+      "Lantide"
+    ],
+    "species_identifiers": [
+      "MINNOWISP",
+      "LANTIDE"
+    ],
+    "typing": "Water/Ghost",
+    "new": false,
+    "evolutions": [
+      "Minnowisp → Lantide: Level 28"
+    ],
+    "locations": [
+      "Abandoned Ship",
+      "Lilycove City",
+      "Route 108",
+      "Route 122",
+      "Sootopolis City"
+    ]
+  },
+  {
+    "family": "NIBBLENNY",
+    "pokemon": [
+      "Nibblenny",
+      "Parroreef"
+    ],
+    "species_identifiers": [
+      "NIBBLENNY",
+      "PARROREEF"
+    ],
+    "typing": "Water → / Water/Ground",
+    "new": false,
+    "evolutions": [
+      "Nibblenny → Parroreef: Level 30"
+    ],
+    "locations": [
+      "Route 107",
+      "Route 109",
+      "Route 124",
+      "Route 130",
+      "Slateport City"
+    ]
+  },
+  {
+    "family": "PYRAM",
+    "pokemon": [
+      "Pyram",
+      "Pyrampere"
+    ],
+    "species_identifiers": [
+      "PYRAM",
+      "PYRAMPERE"
+    ],
+    "typing": "Rock/Electric",
+    "new": false,
+    "evolutions": [
+      "Pyram → Pyrampere: Level 30"
+    ],
+    "locations": [
+      "New Mauville",
+      "Route 111"
+    ]
+  },
+  {
+    "family": "PYUKUMUKU",
+    "pokemon": [
+      "Pyukumuku",
+      "Pyukumbra"
+    ],
+    "species_identifiers": [
+      "PYUKUMUKU",
+      "PYUKUMBRA"
+    ],
+    "typing": "Water",
+    "new": false,
+    "evolutions": [
+      "Pyukumuku → Pyukumbra: Level 30"
+    ],
+    "locations": [
+      "Dewford Town",
+      "Route 106",
+      "Route 129",
+      "Route 131",
+      "Route 132"
+    ]
+  },
+  {
+    "family": "ROUXIE",
+    "pokemon": [
+      "Rouxie",
+      "Étouffaerie"
+    ],
+    "species_identifiers": [
+      "ROUXIE",
+      "ETOUFFAERIE"
+    ],
+    "typing": "Water/Fairy",
+    "new": false,
+    "evolutions": [
+      "Rouxie → Étouffaerie: Level 30"
+    ],
+    "locations": [
+      "Route 110",
+      "Route 117",
+      "Route 123"
+    ]
+  },
+  {
+    "family": "SHOGUNDO",
+    "pokemon": [
+      "Shogundo",
+      "Dondozo"
+    ],
+    "species_identifiers": [
+      "SHOGUNDO",
+      "DONDOZO"
+    ],
+    "typing": "Water",
+    "new": false,
+    "evolutions": [
+      "Shogundo → Dondozo: Level 38"
+    ],
+    "locations": [
+      "Pacifidlog Town",
+      "Route 111",
+      "Route 120",
+      "Route 123",
+      "Safari Zone"
+    ]
+  },
+  {
+    "family": "SURSKIT",
+    "pokemon": [
+      "Surskit",
+      "Masquerain",
+      "Skimurai"
+    ],
+    "species_identifiers": [
+      "SURSKIT",
+      "MASQUERAIN",
+      "SKIMURAI"
+    ],
+    "typing": "Bug/Water → / Bug/Flying",
+    "new": false,
+    "evolutions": [
+      "Surskit → Skimurai: Use Metal Coat",
+      "Surskit → Masquerain: Level 22"
+    ],
+    "locations": [
+      "Petalburg City",
+      "Route 102",
+      "Route 103",
+      "Route 110"
+    ]
+  },
+  {
+    "family": "FUMIDGE",
+    "pokemon": [
+      "Fumidge",
+      "Ventisect"
+    ],
+    "species_identifiers": [
+      "FUMIDGE",
+      "VENTISECT"
+    ],
+    "typing": "Bug/Fire",
+    "new": false,
+    "evolutions": [
+      "Fumidge → Ventisect: Level 28"
+    ],
+    "locations": [
+      "Fiery Path",
+      "Magma Hideout"
+    ]
+  },
+  {
+    "family": "KINDLIT",
+    "pokemon": [
+      "Kindlit",
+      "Cindacotta"
+    ],
+    "species_identifiers": [
+      "KINDLIT",
+      "CINDACOTTA"
+    ],
+    "typing": "Fire/Fairy",
+    "new": false,
+    "evolutions": [
+      "Kindlit → Cindacotta: Level up — high friendship"
+    ],
+    "locations": [
+      "Jagged Pass",
+      "Route 112",
+      "Route 113"
+    ]
+  },
+  {
+    "family": "PUMIMP",
+    "pokemon": [
+      "Pumimp",
+      "Caldogre"
+    ],
+    "species_identifiers": [
+      "PUMIMP",
+      "CALDOGRE"
+    ],
+    "typing": "Fire/Rock",
+    "new": false,
+    "evolutions": [
+      "Pumimp → Caldogre: Level 32"
+    ],
+    "locations": [
+      "Fiery Path",
+      "Jagged Pass"
+    ]
+  },
+  {
+    "family": "SOOTUFT",
+    "pokemon": [
+      "Sootuft",
+      "Smouldust"
+    ],
+    "species_identifiers": [
+      "SOOTUFT",
+      "SMOULDUST"
+    ],
+    "typing": "Normal/Fire",
+    "new": false,
+    "evolutions": [
+      "Sootuft → Smouldust: Level 26"
+    ],
+    "locations": [
+      "Route 112",
+      "Route 113"
+    ]
+  },
+  {
+    "family": "ASHOOT",
+    "pokemon": [
+      "Ashoot",
+      "Pyrophite",
+      "Chloraflora",
+      "Pyroette"
+    ],
+    "species_identifiers": [
+      "ASHOOT",
+      "PYROPHITE",
+      "CHLORAFLORA",
+      "PYROETTE"
+    ],
+    "typing": "Grass/Fire",
+    "new": false,
+    "evolutions": [
+      "Ashoot → Pyrophite: Level 22",
+      "Pyrophite → Chloraflora: Use Leaf Stone",
+      "Pyrophite → Pyroette: Use Fire Stone"
+    ],
+    "locations": [
+      "Route 113",
+      "Route 114"
+    ]
+  },
+  {
+    "family": "CARBINK",
+    "pokemon": [
+      "Carbink",
+      "Carbrilliant"
+    ],
+    "species_identifiers": [
+      "CARBINK",
+      "CARBRILLIANT"
+    ],
+    "typing": "Rock/Fairy",
+    "new": false,
+    "evolutions": [
+      "Carbink → Carbrilliant: Level 38"
+    ],
+    "locations": [
+      "Cave Of Origin",
+      "Meteor Falls",
+      "Seafloor Cavern"
+    ]
+  },
+  {
+    "family": "FALINKS",
+    "pokemon": [
+      "Falinks",
+      "Legionyx"
+    ],
+    "species_identifiers": [
+      "FALINKS",
+      "LEGIONYX"
+    ],
+    "typing": "Fighting/Steel",
+    "new": false,
+    "evolutions": [
+      "Falinks → Legionyx: Level 36"
+    ],
+    "locations": [
+      "Route 115",
+      "Victory Road"
+    ]
+  },
+  {
+    "family": "FLURRB",
+    "pokemon": [
+      "Flurrb",
+      "Globicle"
+    ],
+    "species_identifiers": [
+      "FLURRB",
+      "GLOBICLE"
+    ],
+    "typing": "Ice/Psychic",
+    "new": false,
+    "evolutions": [
+      "Flurrb → Globicle: Level 30"
+    ],
+    "locations": [
+      "Shoal Cave",
+      "Sky Pillar"
+    ]
+  },
+  {
+    "family": "HEATMOR",
+    "pokemon": [
+      "Heatmor",
+      "Bellowtorch"
+    ],
+    "species_identifiers": [
+      "HEATMOR",
+      "BELLOWTORCH"
+    ],
+    "typing": "Fire → / Fire/Steel",
+    "new": false,
+    "evolutions": [
+      "Heatmor → Bellowtorch: Level 36"
+    ],
+    "locations": [
+      "Fiery Path",
+      "Magma Hideout"
+    ]
+  },
+  {
+    "family": "ORTHWORM",
+    "pokemon": [
+      "Orthworm",
+      "Orthauger"
+    ],
+    "species_identifiers": [
+      "ORTHWORM",
+      "ORTHAUGER"
+    ],
+    "typing": "Steel → / Steel/Ground",
+    "new": false,
+    "evolutions": [
+      "Orthworm → Orthauger: Use Metal Coat"
+    ],
+    "locations": [
+      "Desert Underpass",
+      "Mirage Tower",
+      "Route 111"
+    ]
+  },
+  {
+    "family": "SIMMERIAN",
+    "pokemon": [
+      "Simmerian",
+      "Onsenian",
+      "Thermacaque"
+    ],
+    "species_identifiers": [
+      "SIMMERIAN",
+      "ONSENIAN",
+      "THERMACAQUE"
+    ],
+    "typing": "Ice/Fire",
+    "new": false,
+    "evolutions": [
+      "Simmerian → Onsenian: Level 22",
+      "Onsenian → Thermacaque: Level 38"
+    ],
+    "locations": [
+      "Fiery Path",
+      "Jagged Pass"
+    ]
+  },
+  {
+    "family": "SLUSHLING",
+    "pokemon": [
+      "Slushling",
+      "Smogre"
+    ],
+    "species_identifiers": [
+      "SLUSHLING",
+      "SMOGRE"
+    ],
+    "typing": "Ice/Poison",
+    "new": false,
+    "evolutions": [
+      "Slushling → Smogre: Level 28"
+    ],
+    "locations": [
+      "Route 128",
+      "Route 133",
+      "Route 134",
+      "Shoal Cave"
+    ]
+  },
+  {
+    "family": "COMFEY",
+    "pokemon": [
+      "Comfey",
+      "Floralei"
+    ],
+    "species_identifiers": [
+      "COMFEY",
+      "FLORALEI"
+    ],
+    "typing": "Fairy",
+    "new": false,
+    "evolutions": [
+      "Comfey → Floralei: Level 30"
+    ],
+    "locations": [
+      "Route 121",
+      "Safari Zone"
+    ]
+  },
+  {
+    "family": "SOLROCK",
+    "pokemon": [
+      "Solrock",
+      "Coronova"
+    ],
+    "species_identifiers": [
+      "SOLROCK",
+      "CORONOVA"
+    ],
+    "typing": "Rock/Psychic",
+    "new": false,
+    "evolutions": [
+      "Solrock → Coronova: Use Sun Stone"
+    ],
+    "locations": [
+      "Meteor Falls",
+      "Mirage Tower"
+    ]
+  },
+  {
+    "family": "DHELMISE",
+    "pokemon": [
+      "Dhelmise",
+      "Wreckquiem"
+    ],
+    "species_identifiers": [
+      "DHELMISE",
+      "WRECKQUIEM"
+    ],
+    "typing": "Ghost/Grass → / Grass/Ghost",
+    "new": false,
+    "evolutions": [
+      "Dhelmise → Wreckquiem: Level 42"
+    ],
+    "locations": [
+      "Abandoned Ship",
+      "Ever Grande City",
+      "Route 108",
+      "Victory Road"
+    ]
+  },
+  {
+    "family": "DRACOVISH",
+    "pokemon": [
+      "Dracovish",
+      "Dracovore"
+    ],
+    "species_identifiers": [
+      "DRACOVISH",
+      "DRACOVORE"
+    ],
+    "typing": "Water/Dragon",
+    "new": false,
+    "evolutions": [
+      "Dracovish → Dracovore: Level 48"
+    ],
+    "locations": [
+      "Meteor Falls",
+      "Underwater Route 124",
+      "Underwater Route 126"
+    ]
+  },
+  {
+    "family": "LUNATONE",
+    "pokemon": [
+      "Lunatone",
+      "Lunaclysm"
+    ],
+    "species_identifiers": [
+      "LUNATONE",
+      "LUNACLYSM"
+    ],
+    "typing": "Rock/Psychic",
+    "new": false,
+    "evolutions": [
+      "Lunatone → Lunaclysm: Use Moon Stone"
+    ],
+    "locations": [
+      "Cave Of Origin",
+      "Meteor Falls"
+    ]
+  },
+  {
+    "family": "CASTFORM",
+    "pokemon": [
+      "Castform",
+      "Cumulord (source: Tempraform)"
+    ],
+    "species_identifiers": [
+      "CASTFORM_NORMAL",
+      "TEMPRAFORM"
+    ],
+    "typing": "Normal",
+    "new": false,
+    "evolutions": [
+      "Castform → Cumulord (source: Tempraform): Level 36"
+    ],
+    "locations": []
+  },
+  {
+    "family": "POUCHIP",
+    "pokemon": [
+      "Pouchip",
+      "Posshell",
+      "Matriossum"
+    ],
+    "species_identifiers": [
+      "POUCHIP",
+      "POSSHELL",
+      "MATRIOSSUM"
+    ],
+    "typing": "Normal",
+    "new": true,
+    "evolutions": [
+      "Pouchip → Posshell: Level 20",
+      "Posshell → Matriossum: Level 40"
+    ],
+    "locations": [
+      "Route 101",
+      "Route 102",
+      "Route 103",
+      "Route 104"
+    ]
+  },
+  {
+    "family": "PIPRAIRIE",
+    "pokemon": [
+      "Piprairie",
+      "Holleroy"
+    ],
+    "species_identifiers": [
+      "PIPRAIRIE",
+      "HOLLEROY"
+    ],
+    "typing": "Normal",
+    "new": true,
+    "evolutions": [
+      "Piprairie → Holleroy: Level 24"
+    ],
+    "locations": [
+      "Route 101",
+      "Route 102",
+      "Route 103",
+      "Route 104",
+      "Route 116"
+    ]
+  },
+  {
+    "family": "MATCHLIT",
+    "pokemon": [
+      "Matchlit",
+      "Frillignite"
+    ],
+    "species_identifiers": [
+      "MATCHLIT",
+      "FRILLIGNITE"
+    ],
+    "typing": "Fire",
+    "new": true,
+    "evolutions": [
+      "Matchlit → Frillignite: Level 32"
+    ],
+    "locations": [
+      "Fiery Path",
+      "Jagged Pass",
+      "Route 112"
+    ]
+  },
+  {
+    "family": "CINDILLO",
+    "pokemon": [
+      "Cindillo",
+      "Pyroscale"
+    ],
+    "species_identifiers": [
+      "CINDILLO",
+      "PYROSCALE"
+    ],
+    "typing": "Fire",
+    "new": true,
+    "evolutions": [
+      "Cindillo → Pyroscale: Level 32"
+    ],
+    "locations": [
+      "Jagged Pass",
+      "Magma Hideout",
+      "Route 112",
+      "Route 113"
+    ]
+  },
+  {
+    "family": "DRIPIR",
+    "pokemon": [
+      "Dripir",
+      "Aquapir"
+    ],
+    "species_identifiers": [
+      "DRIPIR",
+      "AQUAPIR"
+    ],
+    "typing": "Water",
+    "new": true,
+    "evolutions": [
+      "Dripir → Aquapir: Level 32"
+    ],
+    "locations": [
+      "Route 117",
+      "Route 118",
+      "Route 123"
+    ]
+  },
+  {
+    "family": "SIPHLET",
+    "pokemon": [
+      "Siphlet",
+      "Nautalisk"
+    ],
+    "species_identifiers": [
+      "SIPHLET",
+      "NAUTALISK"
+    ],
+    "typing": "Water",
+    "new": true,
+    "evolutions": [
+      "Siphlet → Nautalisk: Level 32"
+    ],
+    "locations": [
+      "Dewford Town",
+      "Route 104",
+      "Route 105",
+      "Route 109",
+      "Route 115"
+    ]
+  },
+  {
+    "family": "QUILLVOLT",
+    "pokemon": [
+      "Quillvolt",
+      "Bristorm",
+      "Quillossus"
+    ],
+    "species_identifiers": [
+      "QUILLVOLT",
+      "BRISTORM",
+      "QUILLOSSUS"
+    ],
+    "typing": "Electric",
+    "new": true,
+    "evolutions": [
+      "Quillvolt → Bristorm: Level 20",
+      "Bristorm → Quillossus: Level 40"
+    ],
+    "locations": [
+      "Route 103",
+      "Route 110",
+      "Route 118"
+    ]
+  },
+  {
+    "family": "GECKLICK",
+    "pokemon": [
+      "Gecklick",
+      "Dynomodo"
+    ],
+    "species_identifiers": [
+      "GECKLICK",
+      "DYNOMODO"
+    ],
+    "typing": "Electric",
+    "new": true,
+    "evolutions": [
+      "Gecklick → Dynomodo: Level 32"
+    ],
+    "locations": [
+      "New Mauville",
+      "Route 118"
+    ]
+  },
+  {
+    "family": "TUMBLEVER",
+    "pokemon": [
+      "Tumblever",
+      "Brambunny"
+    ],
+    "species_identifiers": [
+      "TUMBLEVER",
+      "BRAMBUNNY"
+    ],
+    "typing": "Grass",
+    "new": true,
+    "evolutions": [
+      "Tumblever → Brambunny: Level 32"
+    ],
+    "locations": [
+      "Petalburg Woods",
+      "Route 111",
+      "Route 117"
+    ]
+  },
+  {
+    "family": "SLOVENLEAF",
+    "pokemon": [
+      "Slovenleaf",
+      "Canopoth"
+    ],
+    "species_identifiers": [
+      "SLOVENLEAF",
+      "CANOPOTH"
+    ],
+    "typing": "Grass",
+    "new": true,
+    "evolutions": [
+      "Slovenleaf → Canopoth: Level 32"
+    ],
+    "locations": [
+      "Petalburg Woods",
+      "Route 114",
+      "Route 119",
+      "Route 121",
+      "Safari Zone"
+    ]
+  },
+  {
+    "family": "GLINTLET",
+    "pokemon": [
+      "Glintlet",
+      "Rimeflect"
+    ],
+    "species_identifiers": [
+      "GLINTLET",
+      "RIMEFLECT"
+    ],
+    "typing": "Ice",
+    "new": true,
+    "evolutions": [
+      "Glintlet → Rimeflect: Level 32"
+    ],
+    "locations": [
+      "Shoal Cave"
+    ]
+  },
+  {
+    "family": "SNOWBRICK",
+    "pokemon": [
+      "Snowbrick",
+      "Citadice"
+    ],
+    "species_identifiers": [
+      "SNOWBRICK",
+      "CITADICE"
+    ],
+    "typing": "Ice",
+    "new": true,
+    "evolutions": [
+      "Snowbrick → Citadice: Level 32"
+    ],
+    "locations": [
+      "Shoal Cave"
+    ]
+  },
+  {
+    "family": "HOPGRIP",
+    "pokemon": [
+      "Hopgrip",
+      "Ratapult"
+    ],
+    "species_identifiers": [
+      "HOPGRIP",
+      "RATAPULT"
+    ],
+    "typing": "Fighting",
+    "new": true,
+    "evolutions": [
+      "Hopgrip → Ratapult: Level 32"
+    ],
+    "locations": [
+      "Route 115",
+      "Route 116",
+      "Victory Road"
+    ]
+  },
+  {
+    "family": "POSENK",
+    "pokemon": [
+      "Posenk",
+      "Yogamingo"
+    ],
+    "species_identifiers": [
+      "POSENK",
+      "YOGAMINGO"
+    ],
+    "typing": "Fighting",
+    "new": true,
+    "evolutions": [
+      "Posenk → Yogamingo: Level 32"
+    ],
+    "locations": [
+      "Route 117",
+      "Route 123",
+      "Route 130",
+      "Safari Zone"
+    ]
+  },
+  {
+    "family": "POISLUG",
+    "pokemon": [
+      "Poislug",
+      "Chromatox"
+    ],
+    "species_identifiers": [
+      "POISLUG",
+      "CHROMATOX"
+    ],
+    "typing": "Poison",
+    "new": true,
+    "evolutions": [
+      "Poislug → Chromatox: Level 32"
+    ],
+    "locations": [
+      "Route 110",
+      "Route 119"
+    ]
+  },
+  {
+    "family": "NIBNOX",
+    "pokemon": [
+      "Nibnox",
+      "Venoshrew"
+    ],
+    "species_identifiers": [
+      "NIBNOX",
+      "VENOSHREW"
+    ],
+    "typing": "Poison",
+    "new": true,
+    "evolutions": [
+      "Nibnox → Venoshrew: Level 32"
+    ],
+    "locations": [
+      "Petalburg Woods",
+      "Route 120"
+    ]
+  },
+  {
+    "family": "GRAINAMEL",
+    "pokemon": [
+      "Grainamel",
+      "Sandglassel"
+    ],
+    "species_identifiers": [
+      "GRAINAMEL",
+      "SANDGLASSEL"
+    ],
+    "typing": "Ground",
+    "new": true,
+    "evolutions": [
+      "Grainamel → Sandglassel: Level 32"
+    ],
+    "locations": [
+      "Desert Underpass",
+      "Mirage Tower",
+      "Route 111"
+    ]
+  },
+  {
+    "family": "CLODLET",
+    "pokemon": [
+      "Clodlet",
+      "Fallowark"
+    ],
+    "species_identifiers": [
+      "CLODLET",
+      "FALLOWARK"
+    ],
+    "typing": "Ground",
+    "new": true,
+    "evolutions": [
+      "Clodlet → Fallowark: Level 32"
+    ],
+    "locations": [
+      "Route 114",
+      "Route 116",
+      "Route 123"
+    ]
+  },
+  {
+    "family": "BREEZRAY",
+    "pokemon": [
+      "Breezray",
+      "Mantakite"
+    ],
+    "species_identifiers": [
+      "BREEZRAY",
+      "MANTAKITE"
+    ],
+    "typing": "Flying",
+    "new": true,
+    "evolutions": [
+      "Breezray → Mantakite: Level 32"
+    ],
+    "locations": [
+      "Route 104",
+      "Route 114",
+      "Route 115",
+      "Route 130"
+    ]
+  },
+  {
+    "family": "PUFFERIG",
+    "pokemon": [
+      "Pufferig",
+      "Aerogate"
+    ],
+    "species_identifiers": [
+      "PUFFERIG",
+      "AEROGATE"
+    ],
+    "typing": "Flying",
+    "new": true,
+    "evolutions": [
+      "Pufferig → Aerogate: Level 32"
+    ],
+    "locations": [
+      "Route 115",
+      "Route 130",
+      "Sky Pillar"
+    ]
+  },
+  {
+    "family": "STARGLIM",
+    "pokemon": [
+      "Starglim",
+      "Asteraye"
+    ],
+    "species_identifiers": [
+      "STARGLIM",
+      "ASTERAYE"
+    ],
+    "typing": "Psychic",
+    "new": true,
+    "evolutions": [
+      "Starglim → Asteraye: Level 32"
+    ],
+    "locations": [
+      "Cave Of Origin",
+      "Mt Pyre",
+      "Route 120"
+    ]
+  },
+  {
+    "family": "REMEPHANT",
+    "pokemon": [
+      "Remephant",
+      "Loxocall",
+      "Mnemonarch"
+    ],
+    "species_identifiers": [
+      "REMEPHANT",
+      "LOXOCALL",
+      "MNEMONARCH"
+    ],
+    "typing": "Psychic",
+    "new": true,
+    "evolutions": [
+      "Remephant → Loxocall: Level 20",
+      "Loxocall → Mnemonarch: Level 40"
+    ],
+    "locations": [
+      "Cave Of Origin",
+      "Mt Pyre",
+      "Safari Zone"
+    ]
+  },
+  {
+    "family": "FOLDIDGE",
+    "pokemon": [
+      "Foldidge",
+      "Creascythe"
+    ],
+    "species_identifiers": [
+      "FOLDIDGE",
+      "CREASCYTHE"
+    ],
+    "typing": "Bug",
+    "new": true,
+    "evolutions": [
+      "Foldidge → Creascythe: Level 32"
+    ],
+    "locations": [
+      "Petalburg Woods",
+      "Route 119"
+    ]
+  },
+  {
+    "family": "SPOOLIT",
+    "pokemon": [
+      "Spoolit",
+      "Tapestrix"
+    ],
+    "species_identifiers": [
+      "SPOOLIT",
+      "TAPESTRIX"
+    ],
+    "typing": "Bug",
+    "new": true,
+    "evolutions": [
+      "Spoolit → Tapestrix: Level 32"
+    ],
+    "locations": [
+      "Route 120",
+      "Route 121"
+    ]
+  },
+  {
+    "family": "COBBLUB",
+    "pokemon": [
+      "Cobblub",
+      "Basaltrum"
+    ],
+    "species_identifiers": [
+      "COBBLUB",
+      "BASALTRUM"
+    ],
+    "typing": "Rock",
+    "new": true,
+    "evolutions": [
+      "Cobblub → Basaltrum: Level 32"
+    ],
+    "locations": [
+      "Granite Cave",
+      "Magma Hideout",
+      "Meteor Falls",
+      "Seafloor Cavern"
+    ]
+  },
+  {
+    "family": "CLINKSTONE",
+    "pokemon": [
+      "Clinkstone",
+      "Monolyth"
+    ],
+    "species_identifiers": [
+      "CLINKSTONE",
+      "MONOLYTH"
+    ],
+    "typing": "Rock",
+    "new": true,
+    "evolutions": [
+      "Clinkstone → Monolyth: Level 32"
+    ],
+    "locations": [
+      "Desert Underpass",
+      "Granite Cave",
+      "Mirage Tower",
+      "Route 116",
+      "Rusturf Tunnel"
+    ]
+  },
+  {
+    "family": "NAPPARITION",
+    "pokemon": [
+      "Napparition",
+      "Slumberwight"
+    ],
+    "species_identifiers": [
+      "NAPPARITION",
+      "SLUMBERWIGHT"
+    ],
+    "typing": "Ghost",
+    "new": true,
+    "evolutions": [
+      "Napparition → Slumberwight: Level 32"
+    ],
+    "locations": [
+      "Artisan Cave",
+      "Desert Underpass",
+      "Mt Pyre",
+      "Rusturf Tunnel"
+    ]
+  },
+  {
+    "family": "CHIMEFAWN",
+    "pokemon": [
+      "Chimefawn",
+      "Knellhart"
+    ],
+    "species_identifiers": [
+      "CHIMEFAWN",
+      "KNELLHART"
+    ],
+    "typing": "Ghost → / Ghost/Steel",
+    "new": true,
+    "evolutions": [
+      "Chimefawn → Knellhart: Level 48"
+    ],
+    "locations": [
+      "Mt Pyre",
+      "Route 130"
+    ]
+  },
+  {
+    "family": "BROODLET",
+    "pokemon": [
+      "Broodlet",
+      "Hatchydra",
+      "Hydrantics"
+    ],
+    "species_identifiers": [
+      "BROODLET",
+      "HATCHYDRA",
+      "HYDRANTICS"
+    ],
+    "typing": "Dragon",
+    "new": true,
+    "evolutions": [
+      "Broodlet → Hatchydra: Level 24",
+      "Hatchydra → Hydrantics: Level 50"
+    ],
+    "locations": [
+      "Sky Pillar",
+      "Victory Road"
+    ]
+  },
+  {
+    "family": "PENNANT",
+    "pokemon": [
+      "Pennant",
+      "Regabanner"
+    ],
+    "species_identifiers": [
+      "PENNANT",
+      "REGABANNER"
+    ],
+    "typing": "Dragon → / Dragon/Steel",
+    "new": true,
+    "evolutions": [
+      "Pennant → Regabanner: Level 48"
+    ],
+    "locations": [
+      "Sky Pillar",
+      "Victory Road"
+    ]
+  },
+  {
+    "family": "BAITKIT",
+    "pokemon": [
+      "Baitkit",
+      "Lurkinger"
+    ],
+    "species_identifiers": [
+      "BAITKIT",
+      "LURKINGER"
+    ],
+    "typing": "Dark",
+    "new": true,
+    "evolutions": [
+      "Baitkit → Lurkinger: Level 32"
+    ],
+    "locations": [
+      "Altering Cave",
+      "Route 120"
+    ]
+  },
+  {
+    "family": "MIMASK",
+    "pokemon": [
+      "Mimask",
+      "Marionox",
+      "Puppetrick"
+    ],
+    "species_identifiers": [
+      "MIMASK",
+      "MARIONOX",
+      "PUPPETRICK"
+    ],
+    "typing": "Dark",
+    "new": true,
+    "evolutions": [
+      "Mimask → Marionox: Level 20",
+      "Marionox → Puppetrick: Level 40"
+    ],
+    "locations": [
+      "Altering Cave",
+      "Artisan Cave",
+      "Route 121"
+    ]
+  },
+  {
+    "family": "FERRULE",
+    "pokemon": [
+      "Ferrule",
+      "Temperion"
+    ],
+    "species_identifiers": [
+      "FERRULE",
+      "TEMPERION"
+    ],
+    "typing": "Steel",
+    "new": true,
+    "evolutions": [
+      "Ferrule → Temperion: Level 32"
+    ],
+    "locations": [
+      "Magma Hideout",
+      "New Mauville",
+      "Seafloor Cavern",
+      "Victory Road"
+    ]
+  },
+  {
+    "family": "CLIPJAW",
+    "pokemon": [
+      "Clipjaw",
+      "Rivetile"
+    ],
+    "species_identifiers": [
+      "CLIPJAW",
+      "RIVETILE"
+    ],
+    "typing": "Steel",
+    "new": true,
+    "evolutions": [
+      "Clipjaw → Rivetile: Level 32"
+    ],
+    "locations": [
+      "Route 110",
+      "Route 118",
+      "Seafloor Cavern"
+    ]
+  },
+  {
+    "family": "WISHAWN",
+    "pokemon": [
+      "Wishawn",
+      "Whimsiwish",
+      "Serenhart"
+    ],
+    "species_identifiers": [
+      "WISHAWN",
+      "WHIMSIWISH",
+      "SERENHART"
+    ],
+    "typing": "Fairy",
+    "new": true,
+    "evolutions": [
+      "Wishawn → Whimsiwish: Level 20",
+      "Whimsiwish → Serenhart: Level 40"
+    ],
+    "locations": [
+      "Artisan Cave",
+      "Route 117",
+      "Route 120",
+      "Route 123"
+    ]
+  },
+  {
+    "family": "DUSTBUN",
+    "pokemon": [
+      "Dustbun",
+      "Hearthare"
+    ],
+    "species_identifiers": [
+      "DUSTBUN",
+      "HEARTHARE"
+    ],
+    "typing": "Fairy",
+    "new": true,
+    "evolutions": [
+      "Dustbun → Hearthare: Level 32"
+    ],
+    "locations": [
+      "Altering Cave",
+      "Artisan Cave"
+    ]
+  },
+  {
+    "family": "SLEETIP",
+    "pokemon": [
+      "Sleetip",
+      "Glacilance",
+      "Borealisk"
+    ],
+    "species_identifiers": [
+      "SLEETIP",
+      "GLACILANCE",
+      "BOREALISK"
+    ],
+    "typing": "Water/Ice",
+    "new": true,
+    "evolutions": [
+      "Sleetip → Glacilance: Level 20",
+      "Glacilance → Borealisk: Level 40"
+    ],
+    "locations": [
+      "Mossdeep City",
+      "Route 125",
+      "Route 126",
+      "Route 127",
+      "Shoal Cave"
+    ]
+  },
+  {
+    "family": "CLAY_GRUB",
+    "pokemon": [
+      "Clay Grub",
+      "Kilnscarab",
+      "Bastibeetle"
+    ],
+    "species_identifiers": [
+      "CLAY_GRUB",
+      "KILNSCARAB",
+      "BASTIBEETLE"
+    ],
+    "typing": "Bug/Ground",
+    "new": true,
+    "evolutions": [
+      "Clay Grub → Kilnscarab: Level 20",
+      "Kilnscarab → Bastibeetle: Level 40"
+    ],
+    "locations": [
+      "Route 116",
+      "Rusturf Tunnel"
+    ]
+  },
+  {
+    "family": "VELVITTLE",
+    "pokemon": [
+      "Velvittle",
+      "Velvenom"
+    ],
+    "species_identifiers": [
+      "VELVITTLE",
+      "VELVENOM"
+    ],
+    "typing": "Bug/Poison",
+    "new": true,
+    "evolutions": [
+      "Velvittle → Velvenom: Level 32"
+    ],
+    "locations": [
+      "Route 119"
+    ]
+  },
+  {
+    "family": "WHIFFET",
+    "pokemon": [
+      "Whiffet",
+      "Toxique"
+    ],
+    "species_identifiers": [
+      "WHIFFET",
+      "TOXIQUE"
+    ],
+    "typing": "Poison/Normal",
+    "new": true,
+    "evolutions": [
+      "Whiffet → Toxique: Level 32"
+    ],
+    "locations": [
+      "Route 117",
+      "Route 121"
+    ]
+  },
+  {
+    "family": "RIMELET",
+    "pokemon": [
+      "Rimelet",
+      "Lacearach"
+    ],
+    "species_identifiers": [
+      "RIMELET",
+      "LACEARACH"
+    ],
+    "typing": "Ice/Bug",
+    "new": true,
+    "evolutions": [
+      "Rimelet → Lacearach: Level 32"
+    ],
+    "locations": [
+      "Shoal Cave"
+    ]
+  },
+  {
+    "family": "COILKIND",
+    "pokemon": [
+      "Coilkind",
+      "Voltforge"
+    ],
+    "species_identifiers": [
+      "COILKIND",
+      "VOLTFORGE"
+    ],
+    "typing": "Fire/Electric",
+    "new": true,
+    "evolutions": [
+      "Coilkind → Voltforge: Level 32"
+    ],
+    "locations": [
+      "Fiery Path",
+      "Jagged Pass",
+      "Magma Hideout",
+      "New Mauville"
+    ]
+  },
+  {
+    "family": "HISSPER",
+    "pokemon": [
+      "Hissper",
+      "Nightwight"
+    ],
+    "species_identifiers": [
+      "HISSPER",
+      "NIGHTWIGHT"
+    ],
+    "typing": "Ghost/Electric",
+    "new": true,
+    "evolutions": [
+      "Hissper → Nightwight: Level 32"
+    ],
+    "locations": [
+      "Altering Cave",
+      "New Mauville"
+    ]
+  },
+  {
+    "family": "SPRAR",
+    "pokemon": [
+      "Sprar",
+      "Bambutsu"
+    ],
+    "species_identifiers": [
+      "SPRAR",
+      "BAMBUTSU"
+    ],
+    "typing": "Fighting/Grass",
+    "new": true,
+    "evolutions": [
+      "Sprar → Bambutsu: Level 32"
+    ],
+    "locations": [
+      "Route 114",
+      "Route 119",
+      "Route 123",
+      "Safari Zone"
+    ]
+  },
+  {
+    "family": "WICKRIME",
+    "pokemon": [
+      "Wickrime",
+      "Frostern"
+    ],
+    "species_identifiers": [
+      "WICKRIME",
+      "FROSTERN"
+    ],
+    "typing": "Fire/Ice",
+    "new": true,
+    "evolutions": [
+      "Wickrime → Frostern: Level 32"
+    ],
+    "locations": [
+      "Seafloor Cavern",
+      "Shoal Cave"
+    ]
+  },
+  {
+    "family": "TWIRLACE",
+    "pokemon": [
+      "Twirlace",
+      "Grandribbon"
+    ],
+    "species_identifiers": [
+      "TWIRLACE",
+      "GRANDRIBBON"
+    ],
+    "typing": "Fighting/Fairy",
+    "new": true,
+    "evolutions": [
+      "Twirlace → Grandribbon: Level 32"
+    ],
+    "locations": [
+      "Route 121",
+      "Safari Zone",
+      "Victory Road"
+    ]
+  },
+  {
+    "family": "BAGRIT",
+    "pokemon": [
+      "Bagrit",
+      "Dojoyama"
+    ],
+    "species_identifiers": [
+      "BAGRIT",
+      "DOJOYAMA"
+    ],
+    "typing": "Fighting/Ground",
+    "new": true,
+    "evolutions": [
+      "Bagrit → Dojoyama: Level 32"
+    ],
+    "locations": [
+      "Desert Underpass",
+      "Route 111"
+    ]
+  },
+  {
+    "family": "DRIZZLET",
+    "pokemon": [
+      "Drizzlet",
+      "Parasolus"
+    ],
+    "species_identifiers": [
+      "DRIZZLET",
+      "PARASOLUS"
+    ],
+    "typing": "Water/Flying",
+    "new": true,
+    "evolutions": [
+      "Drizzlet → Parasolus: Level 32"
+    ],
+    "locations": [
+      "Route 114",
+      "Route 117",
+      "Route 118",
+      "Route 121",
+      "Safari Zone"
+    ]
+  },
+  {
+    "family": "PORYGON",
+    "pokemon": [
+      "Porygon",
+      "Porygon2",
+      "Porygon-Z"
+    ],
+    "species_identifiers": [
+      "PORYGON",
+      "PORYGON2",
+      "PORYGON_Z"
+    ],
+    "typing": "Normal",
+    "new": false,
+    "evolutions": [
+      "Porygon → Porygon2: Trade — holding Upgrade",
+      "Porygon → Porygon2: Use Upgrade",
+      "Porygon2 → Porygon-Z: Trade — holding Dubious Disc",
+      "Porygon2 → Porygon-Z: Use Dubious Disc"
+    ],
+    "locations": [
+      "New Mauville"
+    ]
+  },
+  {
+    "family": "CAPSAKID",
+    "pokemon": [
+      "Capsakid",
+      "Scovillain"
+    ],
+    "species_identifiers": [
+      "CAPSAKID",
+      "SCOVILLAIN"
+    ],
+    "typing": "Grass → / Grass/Fire",
+    "new": false,
+    "evolutions": [
+      "Capsakid → Scovillain: Use Fire Stone"
+    ],
+    "locations": [
+      "Route 112",
+      "Route 113"
+    ]
+  },
+  {
+    "family": "TIMBURR",
+    "pokemon": [
+      "Timburr",
+      "Gurdurr",
+      "Conkeldurr"
+    ],
+    "species_identifiers": [
+      "TIMBURR",
+      "GURDURR",
+      "CONKELDURR"
+    ],
+    "typing": "Fighting",
+    "new": false,
+    "evolutions": [
+      "Timburr → Gurdurr: Level 25",
+      "Gurdurr → Conkeldurr: Trade",
+      "Gurdurr → Conkeldurr: Use Linking Cord"
+    ],
+    "locations": [
+      "Route 116",
+      "Victory Road"
+    ]
+  },
+  {
+    "family": "SHUPPET",
+    "pokemon": [
+      "Shuppet",
+      "Banette"
+    ],
+    "species_identifiers": [
+      "SHUPPET",
+      "BANETTE"
+    ],
+    "typing": "Ghost",
+    "new": false,
+    "evolutions": [
+      "Shuppet → Banette: Level 37"
+    ],
+    "locations": [
+      "Altering Cave",
+      "Mt Pyre"
+    ]
+  },
+  {
+    "family": "TINKATINK",
+    "pokemon": [
+      "Tinkatink",
+      "Tinkatuff",
+      "Tinkaton"
+    ],
+    "species_identifiers": [
+      "TINKATINK",
+      "TINKATUFF",
+      "TINKATON"
+    ],
+    "typing": "Fairy/Steel",
+    "new": false,
+    "evolutions": [
+      "Tinkatink → Tinkatuff: Level 24",
+      "Tinkatuff → Tinkaton: Level 38"
+    ],
+    "locations": [
+      "Granite Cave",
+      "New Mauville"
+    ]
+  },
+  {
+    "family": "SNEASEL",
+    "pokemon": [
+      "Sneasel",
+      "Weavile"
+    ],
+    "species_identifiers": [
+      "SNEASEL",
+      "WEAVILE"
+    ],
+    "typing": "Dark/Ice",
+    "new": false,
+    "evolutions": [
+      "Sneasel → Weavile: Level up — during Night, holding Razor Claw",
+      "Sneasel → Weavile: Use Razor Claw — during Night"
+    ],
+    "locations": [
+      "Route 120",
+      "Shoal Cave"
+    ]
+  },
+  {
+    "family": "SNORUNT",
+    "pokemon": [
+      "Snorunt",
+      "Glalie",
+      "Froslass"
+    ],
+    "species_identifiers": [
+      "SNORUNT",
+      "GLALIE",
+      "FROSLASS"
+    ],
+    "typing": "Ice → / Ice/Ghost",
+    "new": false,
+    "evolutions": [
+      "Snorunt → Glalie: Level 42",
+      "Snorunt → Froslass: Use Dawn Stone — Female only"
+    ],
+    "locations": [
+      "Shoal Cave",
+      "Sky Pillar"
+    ]
+  }
+]

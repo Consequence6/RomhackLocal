@@ -42,7 +42,7 @@ This implements the latest agreed ability designs, rather than the older tentati
 | Plus | A successful status move raises Special Attack one stage, at most once per turn. |
 | Pressure | Retains additional PP cost; repeating the same damaging move on consecutive turns deals half damage from the second use, without compounding. Changing move or deployment resets the comparison. |
 | Rain Dish | In rain: restores one eighth HP, Defense ×1.5, Speed ×0.75. Otherwise: no healing, Defense ×0.75, Speed ×1.5. |
-| Sand Stream | Sets sandstorm; holder avoids sand damage. In active sand, damaging non-contact moves retaliate for one eighth of the attacker's maximum HP. |
+| Sand Stream | Sets sandstorm; holder avoids sand damage. Does not retaliate against attacks. |
 | Snow Cloak | Removes evasion effect; damaging non-contact moves in snow/hail lower the attacker's Speed one stage. |
 | Soundproof | Retains sound immunity; using a sound move raises a random Defense, Special Defense, or Special Attack stage, once per move. |
 | Stench | Poison/toxic immunity; 30% chance to badly poison the foe each turn. Removes flinch proc. |
@@ -79,3 +79,17 @@ Existing integer rounding and ordinary protections such as Magic Guard, status i
 - Forewarn and Stall remain their baseline versions: the available proposals were not finalized for the working dex.
 - Existing Expansion AI has the new damage/speed calculations and can record new ability activations, but its broader heuristics/ability ratings have not been retuned for the new designs.
 - This changes source, not a compiled ROM. Build and execute the Afterlight battle tests before release. Original upstream tests for changed designs may intentionally expect obsolete behavior and require migration.
+
+## New-species legendary abilities
+
+| Ability | Rule |
+| --- | --- |
+| Death Knell | Knellhart punishes a foe's successful status move with 1/8 maximum HP indirect damage, once per turn. Failed moves, charging turns and Magic Guard do not trigger damage. |
+| Unfallen Banner | Regabanner survives one otherwise lethal direct hit at 1 HP and gains two Attack stages. Full HP is not required. Later multihit strikes and indirect damage can KO it. The battle-only party-slot use survives switching and revival. |
+
+The 104-species roster and all three assigned ability slots are in
+`afterlight_new_species_reference.csv`. Chimefawn and Pennant have ordinary
+pre-evolution abilities; their signatures belong only to the final species.
+Unfallen Banner follows normal ability suppression and Mold Breaker rules;
+AI damage estimates do not spend its use. Endure and False Swipe do not
+spend the use when they already prevent a knockout.

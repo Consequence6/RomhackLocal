@@ -162,6 +162,8 @@ const struct SpeciesInfo gSpeciesInfo[] =
 
     #include "species_info/afterlight_families.h"
 
+    #include "species_info/afterlight_new_families.h"
+
     [SPECIES_EGG] =
     {
         .frontPic = gMonFrontPic_Egg,

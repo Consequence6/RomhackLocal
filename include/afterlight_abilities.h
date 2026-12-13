@@ -17,4 +17,7 @@ bool32 AfterlightEndTurnInfestation(enum BattlerId battler);
 bool32 AfterlightFoeStatusReaction(enum BattlerId attacker, enum Move move);
 bool32 AfterlightTryLowGear(enum BattlerId battler, enum Move move);
 bool32 AfterlightTryInclement(enum BattlerId battler, enum Move move);
+bool32 AfterlightTryDeathKnell(enum BattlerId attacker, enum BattlerId target, enum Move move);
+bool32 AfterlightTryUnfallenBanner(struct DamageContext *ctx);
+bool32 AfterlightUnfallenBannerBoost(enum BattlerId battler);
 #endif

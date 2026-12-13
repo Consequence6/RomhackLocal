@@ -595,11 +595,15 @@ struct AfterlightAbilityState
     bool8 pressureReset, repeatDamage, plusUsed;
     u16 plusTurn;
     bool8 plotTwistUsed;
+    bool8 unfallenBannerPending;
 };
 
 struct BattleStruct
 {
     struct AfterlightAbilityState afterlight[MAX_BATTLERS_COUNT];
+    // Party-slot state survives switching, fainting and revival within a battle.
+    bool8 afterlightBannerUsed[MAX_BATTLE_TRAINERS][PARTY_SIZE];
+    u32 afterlightKnellTurn[MAX_BATTLE_TRAINERS][PARTY_SIZE]; // last trigger turn + 1
     bool8 afterlightPickupUsed[MAX_BATTLE_TRAINERS][PARTY_SIZE];
     u16 afterlightPickupItem[MAX_BATTLE_TRAINERS][PARTY_SIZE];
     u16 afterlightPickupTurn[MAX_BATTLE_TRAINERS][PARTY_SIZE];

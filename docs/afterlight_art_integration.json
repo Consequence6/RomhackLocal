@@ -1,0 +1,3226 @@
+[
+  {
+    "name": "Pouchip",
+    "species_id": "SPECIES_POUCHIP",
+    "input_folder": "001_Pouchip",
+    "directory": "graphics/pokemon/afterlight/pouchip",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        7,
+        7,
+        56,
+        62
+      ],
+      [
+        8,
+        2,
+        57,
+        57
+      ]
+    ],
+    "back_bounds": [
+      2,
+      7,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Posshell",
+    "species_id": "SPECIES_POSSHELL",
+    "input_folder": "002_Posshell",
+    "directory": "graphics/pokemon/afterlight/posshell",
+    "icon_palette": 0,
+    "front_bounds": [
+      [
+        5,
+        7,
+        61,
+        62
+      ],
+      [
+        3,
+        2,
+        61,
+        52
+      ]
+    ],
+    "back_bounds": [
+      2,
+      14,
+      60,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Matriossum",
+    "species_id": "SPECIES_MATRIOSSUM",
+    "input_folder": "003_Matriossum",
+    "directory": "graphics/pokemon/afterlight/matriossum",
+    "icon_palette": 0,
+    "front_bounds": [
+      [
+        3,
+        15,
+        62,
+        62
+      ],
+      [
+        2,
+        17,
+        59,
+        60
+      ]
+    ],
+    "back_bounds": [
+      2,
+      3,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Piprairie",
+    "species_id": "SPECIES_PIPRAIRIE",
+    "input_folder": "004_Piprairie",
+    "directory": "graphics/pokemon/afterlight/piprairie",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        8,
+        11,
+        55,
+        62
+      ],
+      [
+        10,
+        2,
+        56,
+        55
+      ]
+    ],
+    "back_bounds": [
+      2,
+      4,
+      61,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 10
+  },
+  {
+    "name": "Holleroy",
+    "species_id": "SPECIES_HOLLEROY",
+    "input_folder": "005_Holleroy",
+    "directory": "graphics/pokemon/afterlight/holleroy",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        4,
+        6,
+        60,
+        60
+      ],
+      [
+        2,
+        3,
+        62,
+        62
+      ]
+    ],
+    "back_bounds": [
+      5,
+      2,
+      59,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Matchlit",
+    "species_id": "SPECIES_MATCHLIT",
+    "input_folder": "006_Matchlit",
+    "directory": "graphics/pokemon/afterlight/matchlit",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        7,
+        10,
+        56,
+        52
+      ],
+      [
+        7,
+        2,
+        56,
+        51
+      ]
+    ],
+    "back_bounds": [
+      2,
+      12,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Frillignite",
+    "species_id": "SPECIES_FRILLIGNITE",
+    "input_folder": "007_Frillignite",
+    "directory": "graphics/pokemon/afterlight/frillignite",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        2,
+        21,
+        62,
+        60
+      ],
+      [
+        6,
+        10,
+        57,
+        62
+      ]
+    ],
+    "back_bounds": [
+      2,
+      11,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Cindillo",
+    "species_id": "SPECIES_CINDILLO",
+    "input_folder": "008_Cindillo",
+    "directory": "graphics/pokemon/afterlight/cindillo",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        8,
+        11,
+        55,
+        62
+      ],
+      [
+        7,
+        2,
+        57,
+        51
+      ]
+    ],
+    "back_bounds": [
+      2,
+      10,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Pyroscale",
+    "species_id": "SPECIES_PYROSCALE",
+    "input_folder": "009_Pyroscale",
+    "directory": "graphics/pokemon/afterlight/pyroscale",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        2,
+        28,
+        62,
+        61
+      ],
+      [
+        2,
+        12,
+        57,
+        62
+      ]
+    ],
+    "back_bounds": [
+      2,
+      6,
+      62,
+      46
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Dripir",
+    "species_id": "SPECIES_DRIPIR",
+    "input_folder": "010_Dripir",
+    "directory": "graphics/pokemon/afterlight/dripir",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        4,
+        10,
+        60,
+        62
+      ],
+      [
+        2,
+        16,
+        62,
+        58
+      ]
+    ],
+    "back_bounds": [
+      2,
+      4,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Aquapir",
+    "species_id": "SPECIES_AQUAPIR",
+    "input_folder": "011_Aquapir",
+    "directory": "graphics/pokemon/afterlight/aquapir",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        2,
+        22,
+        62,
+        62
+      ],
+      [
+        2,
+        25,
+        62,
+        61
+      ]
+    ],
+    "back_bounds": [
+      2,
+      18,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Siphlet",
+    "species_id": "SPECIES_SIPHLET",
+    "input_folder": "012_Siphlet",
+    "directory": "graphics/pokemon/afterlight/siphlet",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        4,
+        9,
+        59,
+        62
+      ],
+      [
+        2,
+        2,
+        61,
+        60
+      ]
+    ],
+    "back_bounds": [
+      2,
+      4,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Nautalisk",
+    "species_id": "SPECIES_NAUTALISK",
+    "input_folder": "013_Nautalisk",
+    "directory": "graphics/pokemon/afterlight/nautalisk",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        2,
+        17,
+        62,
+        61
+      ],
+      [
+        2,
+        16,
+        62,
+        62
+      ]
+    ],
+    "back_bounds": [
+      2,
+      19,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Quillvolt",
+    "species_id": "SPECIES_QUILLVOLT",
+    "input_folder": "014_Quillvolt",
+    "directory": "graphics/pokemon/afterlight/quillvolt",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        6,
+        8,
+        58,
+        50
+      ],
+      [
+        8,
+        3,
+        52,
+        55
+      ]
+    ],
+    "back_bounds": [
+      2,
+      13,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Bristorm",
+    "species_id": "SPECIES_BRISTORM",
+    "input_folder": "015_Bristorm",
+    "directory": "graphics/pokemon/afterlight/bristorm",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        6,
+        10,
+        59,
+        62
+      ],
+      [
+        5,
+        2,
+        58,
+        49
+      ]
+    ],
+    "back_bounds": [
+      13,
+      4,
+      62,
+      53
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Quillossus",
+    "species_id": "SPECIES_QUILLOSSUS",
+    "input_folder": "016_Quillossus",
+    "directory": "graphics/pokemon/afterlight/quillossus",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        2,
+        6,
+        62,
+        62
+      ],
+      [
+        3,
+        6,
+        62,
+        59
+      ]
+    ],
+    "back_bounds": [
+      2,
+      2,
+      61,
+      55
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Gecklick",
+    "species_id": "SPECIES_GECKLICK",
+    "input_folder": "017_Gecklick",
+    "directory": "graphics/pokemon/afterlight/gecklick",
+    "icon_palette": 4,
+    "front_bounds": [
+      [
+        3,
+        16,
+        60,
+        62
+      ],
+      [
+        2,
+        7,
+        62,
+        61
+      ]
+    ],
+    "back_bounds": [
+      2,
+      18,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Dynomodo",
+    "species_id": "SPECIES_DYNOMODO",
+    "input_folder": "018_Dynomodo",
+    "directory": "graphics/pokemon/afterlight/dynomodo",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        3,
+        22,
+        62,
+        62
+      ],
+      [
+        2,
+        12,
+        62,
+        60
+      ]
+    ],
+    "back_bounds": [
+      7,
+      24,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Tumblever",
+    "species_id": "SPECIES_TUMBLEVER",
+    "input_folder": "019_Tumblever",
+    "directory": "graphics/pokemon/afterlight/tumblever",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        9,
+        4,
+        52,
+        54
+      ],
+      [
+        7,
+        8,
+        56,
+        58
+      ]
+    ],
+    "back_bounds": [
+      9,
+      2,
+      55,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Brambunny",
+    "species_id": "SPECIES_BRAMBUNNY",
+    "input_folder": "020_Brambunny",
+    "directory": "graphics/pokemon/afterlight/brambunny",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        2,
+        3,
+        62,
+        62
+      ],
+      [
+        2,
+        4,
+        60,
+        61
+      ]
+    ],
+    "back_bounds": [
+      4,
+      2,
+      59,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Slovenleaf",
+    "species_id": "SPECIES_SLOVENLEAF",
+    "input_folder": "021_Budrowse",
+    "directory": "graphics/pokemon/afterlight/slovenleaf",
+    "icon_palette": 1,
+    "front_bounds": [
+      [
+        5,
+        4,
+        53,
+        56
+      ],
+      [
+        7,
+        6,
+        58,
+        55
+      ]
+    ],
+    "back_bounds": [
+      10,
+      2,
+      53,
+      55
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Canopoth",
+    "species_id": "SPECIES_CANOPOTH",
+    "input_folder": "022_Canopoth",
+    "directory": "graphics/pokemon/afterlight/canopoth",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        5,
+        17,
+        62,
+        62
+      ],
+      [
+        2,
+        10,
+        62,
+        59
+      ]
+    ],
+    "back_bounds": [
+      2,
+      20,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Glintlet",
+    "species_id": "SPECIES_GLINTLET",
+    "input_folder": "023_Glintlet",
+    "directory": "graphics/pokemon/afterlight/glintlet",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        7,
+        5,
+        58,
+        62
+      ],
+      [
+        5,
+        2,
+        58,
+        51
+      ]
+    ],
+    "back_bounds": [
+      9,
+      2,
+      55,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Rimeflect",
+    "species_id": "SPECIES_RIMEFLECT",
+    "input_folder": "024_Rimeflect",
+    "directory": "graphics/pokemon/afterlight/rimeflect",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        2,
+        20,
+        62,
+        61
+      ],
+      [
+        2,
+        10,
+        62,
+        56
+      ]
+    ],
+    "back_bounds": [
+      2,
+      16,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Snowbrick",
+    "species_id": "SPECIES_SNOWBRICK",
+    "input_folder": "025_Snowbrick",
+    "directory": "graphics/pokemon/afterlight/snowbrick",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        3,
+        13,
+        62,
+        62
+      ],
+      [
+        2,
+        12,
+        60,
+        58
+      ]
+    ],
+    "back_bounds": [
+      2,
+      9,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Citadice",
+    "species_id": "SPECIES_CITADICE",
+    "input_folder": "026_Citadice",
+    "directory": "graphics/pokemon/afterlight/citadice",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        2,
+        9,
+        62,
+        62
+      ],
+      [
+        2,
+        11,
+        62,
+        60
+      ]
+    ],
+    "back_bounds": [
+      2,
+      10,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Hopgrip",
+    "species_id": "SPECIES_HOPGRIP",
+    "input_folder": "027_Hopgrip",
+    "directory": "graphics/pokemon/afterlight/hopgrip",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        7,
+        9,
+        54,
+        52
+      ],
+      [
+        6,
+        3,
+        57,
+        55
+      ]
+    ],
+    "back_bounds": [
+      2,
+      6,
+      61,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Ratapult",
+    "species_id": "SPECIES_RATAPULT",
+    "input_folder": "028_Ratapult",
+    "directory": "graphics/pokemon/afterlight/ratapult",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        4,
+        5,
+        60,
+        55
+      ],
+      [
+        3,
+        4,
+        51,
+        57
+      ]
+    ],
+    "back_bounds": [
+      5,
+      2,
+      58,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Posenk",
+    "species_id": "SPECIES_POSENK",
+    "input_folder": "029_Posenk",
+    "directory": "graphics/pokemon/afterlight/posenk",
+    "icon_palette": 0,
+    "front_bounds": [
+      [
+        12,
+        5,
+        54,
+        57
+      ],
+      [
+        7,
+        5,
+        56,
+        62
+      ]
+    ],
+    "back_bounds": [
+      8,
+      2,
+      55,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Yogamingo",
+    "species_id": "SPECIES_YOGAMINGO",
+    "input_folder": "030_Yogamingo",
+    "directory": "graphics/pokemon/afterlight/yogamingo",
+    "icon_palette": 0,
+    "front_bounds": [
+      [
+        8,
+        4,
+        59,
+        62
+      ],
+      [
+        2,
+        5,
+        62,
+        62
+      ]
+    ],
+    "back_bounds": [
+      8,
+      2,
+      56,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Poislug",
+    "species_id": "SPECIES_POISLUG",
+    "input_folder": "031_Dabslug",
+    "directory": "graphics/pokemon/afterlight/poislug",
+    "icon_palette": 1,
+    "front_bounds": [
+      [
+        8,
+        8,
+        55,
+        52
+      ],
+      [
+        8,
+        3,
+        52,
+        56
+      ]
+    ],
+    "back_bounds": [
+      2,
+      2,
+      61,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Chromatox",
+    "species_id": "SPECIES_CHROMATOX",
+    "input_folder": "032_Chromatox",
+    "directory": "graphics/pokemon/afterlight/chromatox",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        3,
+        20,
+        62,
+        62
+      ],
+      [
+        2,
+        14,
+        62,
+        61
+      ]
+    ],
+    "back_bounds": [
+      2,
+      16,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Nibnox",
+    "species_id": "SPECIES_NIBNOX",
+    "input_folder": "033_Nibnox",
+    "directory": "graphics/pokemon/afterlight/nibnox",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        2,
+        24,
+        62,
+        62
+      ],
+      [
+        5,
+        11,
+        61,
+        60
+      ]
+    ],
+    "back_bounds": [
+      2,
+      24,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Venoshrew",
+    "species_id": "SPECIES_VENOSHREW",
+    "input_folder": "034_Venoshrew",
+    "directory": "graphics/pokemon/afterlight/venoshrew",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        4,
+        27,
+        62,
+        62
+      ],
+      [
+        5,
+        17,
+        60,
+        58
+      ]
+    ],
+    "back_bounds": [
+      2,
+      12,
+      60,
+      52
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Grainamel",
+    "species_id": "SPECIES_GRAINAMEL",
+    "input_folder": "035_Grainamel",
+    "directory": "graphics/pokemon/afterlight/grainamel",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        6,
+        8,
+        61,
+        62
+      ],
+      [
+        2,
+        9,
+        62,
+        60
+      ]
+    ],
+    "back_bounds": [
+      5,
+      2,
+      58,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Sandglassel",
+    "species_id": "SPECIES_SANDGLASSEL",
+    "input_folder": "036_Sandglassel",
+    "directory": "graphics/pokemon/afterlight/sandglassel",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        2,
+        9,
+        62,
+        62
+      ],
+      [
+        3,
+        15,
+        62,
+        58
+      ]
+    ],
+    "back_bounds": [
+      2,
+      6,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Clodlet",
+    "species_id": "SPECIES_CLODLET",
+    "input_folder": "037_Clodlet",
+    "directory": "graphics/pokemon/afterlight/clodlet",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        2,
+        14,
+        62,
+        62
+      ],
+      [
+        2,
+        14,
+        62,
+        61
+      ]
+    ],
+    "back_bounds": [
+      2,
+      12,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Fallowark",
+    "species_id": "SPECIES_FALLOWARK",
+    "input_folder": "038_Fallowark",
+    "directory": "graphics/pokemon/afterlight/fallowark",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        2,
+        18,
+        62,
+        62
+      ],
+      [
+        2,
+        12,
+        62,
+        61
+      ]
+    ],
+    "back_bounds": [
+      5,
+      19,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Breezray",
+    "species_id": "SPECIES_BREEZRAY",
+    "input_folder": "039_Breezray",
+    "directory": "graphics/pokemon/afterlight/breezray",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        2,
+        20,
+        62,
+        62
+      ],
+      [
+        3,
+        9,
+        59,
+        48
+      ]
+    ],
+    "back_bounds": [
+      2,
+      17,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Mantakite",
+    "species_id": "SPECIES_MANTAKITE",
+    "input_folder": "040_Mantakite",
+    "directory": "graphics/pokemon/afterlight/mantakite",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        2,
+        24,
+        62,
+        62
+      ],
+      [
+        5,
+        18,
+        62,
+        58
+      ]
+    ],
+    "back_bounds": [
+      2,
+      18,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Pufferig",
+    "species_id": "SPECIES_PUFFERIG",
+    "input_folder": "041_Pufferig",
+    "directory": "graphics/pokemon/afterlight/pufferig",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        6,
+        9,
+        59,
+        62
+      ],
+      [
+        5,
+        2,
+        58,
+        53
+      ]
+    ],
+    "back_bounds": [
+      3,
+      2,
+      61,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Aerogate",
+    "species_id": "SPECIES_AEROGATE",
+    "input_folder": "042_Aerogate",
+    "directory": "graphics/pokemon/afterlight/aerogate",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        2,
+        15,
+        61,
+        62
+      ],
+      [
+        10,
+        2,
+        57,
+        60
+      ]
+    ],
+    "back_bounds": [
+      2,
+      19,
+      62,
+      61
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Starglim",
+    "species_id": "SPECIES_STARGLIM",
+    "input_folder": "043_Starglim",
+    "directory": "graphics/pokemon/afterlight/starglim",
+    "icon_palette": 0,
+    "front_bounds": [
+      [
+        2,
+        10,
+        56,
+        62
+      ],
+      [
+        5,
+        5,
+        62,
+        61
+      ]
+    ],
+    "back_bounds": [
+      2,
+      10,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Asteraye",
+    "species_id": "SPECIES_ASTERAYE",
+    "input_folder": "044_Asteraye",
+    "directory": "graphics/pokemon/afterlight/asteraye",
+    "icon_palette": 0,
+    "front_bounds": [
+      [
+        2,
+        16,
+        62,
+        62
+      ],
+      [
+        3,
+        20,
+        62,
+        59
+      ]
+    ],
+    "back_bounds": [
+      2,
+      18,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Remephant",
+    "species_id": "SPECIES_REMEPHANT",
+    "input_folder": "045_Rememphant",
+    "directory": "graphics/pokemon/afterlight/remephant",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        8,
+        8,
+        55,
+        62
+      ],
+      [
+        6,
+        2,
+        57,
+        60
+      ]
+    ],
+    "back_bounds": [
+      5,
+      2,
+      59,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Loxocall",
+    "species_id": "SPECIES_LOXOCALL",
+    "input_folder": "046_Recollectusk",
+    "directory": "graphics/pokemon/afterlight/loxocall",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        5,
+        3,
+        58,
+        54
+      ],
+      [
+        6,
+        2,
+        55,
+        56
+      ]
+    ],
+    "back_bounds": [
+      7,
+      2,
+      56,
+      54
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Mnemonarch",
+    "species_id": "SPECIES_MNEMONARCH",
+    "input_folder": "047_Mnemonarch",
+    "directory": "graphics/pokemon/afterlight/mnemonarch",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        4,
+        8,
+        62,
+        62
+      ],
+      [
+        2,
+        11,
+        62,
+        61
+      ]
+    ],
+    "back_bounds": [
+      2,
+      4,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Foldidge",
+    "species_id": "SPECIES_FOLDIDGE",
+    "input_folder": "048_Foldymph",
+    "directory": "graphics/pokemon/afterlight/foldidge",
+    "icon_palette": 1,
+    "front_bounds": [
+      [
+        6,
+        2,
+        54,
+        62
+      ],
+      [
+        4,
+        4,
+        60,
+        62
+      ]
+    ],
+    "back_bounds": [
+      7,
+      2,
+      56,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Creascythe",
+    "species_id": "SPECIES_CREASCYTHE",
+    "input_folder": "049_Creascythe",
+    "directory": "graphics/pokemon/afterlight/creascythe",
+    "icon_palette": 0,
+    "front_bounds": [
+      [
+        5,
+        11,
+        61,
+        62
+      ],
+      [
+        2,
+        17,
+        62,
+        55
+      ]
+    ],
+    "back_bounds": [
+      2,
+      3,
+      62,
+      61
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Spoolit",
+    "species_id": "SPECIES_SPOOLIT",
+    "input_folder": "050_Spoolit",
+    "directory": "graphics/pokemon/afterlight/spoolit",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        5,
+        7,
+        60,
+        54
+      ],
+      [
+        3,
+        2,
+        59,
+        50
+      ]
+    ],
+    "back_bounds": [
+      2,
+      8,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Tapestrix",
+    "species_id": "SPECIES_TAPESTRIX",
+    "input_folder": "051_Tapestrix",
+    "directory": "graphics/pokemon/afterlight/tapestrix",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        3,
+        7,
+        61,
+        52
+      ],
+      [
+        3,
+        2,
+        61,
+        57
+      ]
+    ],
+    "back_bounds": [
+      2,
+      14,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Cobblub",
+    "species_id": "SPECIES_COBBLUB",
+    "input_folder": "052_Cobblub",
+    "directory": "graphics/pokemon/afterlight/cobblub",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        5,
+        7,
+        59,
+        50
+      ],
+      [
+        5,
+        3,
+        57,
+        58
+      ]
+    ],
+    "back_bounds": [
+      2,
+      10,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Basaltrum",
+    "species_id": "SPECIES_BASALTRUM",
+    "input_folder": "053_Basaltrum",
+    "directory": "graphics/pokemon/afterlight/basaltrum",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        3,
+        8,
+        61,
+        50
+      ],
+      [
+        3,
+        1,
+        57,
+        57
+      ]
+    ],
+    "back_bounds": [
+      2,
+      6,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Clinkstone",
+    "species_id": "SPECIES_CLINKSTONE",
+    "input_folder": "054_Clinkstone",
+    "directory": "graphics/pokemon/afterlight/clinkstone",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        5,
+        9,
+        61,
+        62
+      ],
+      [
+        2,
+        6,
+        62,
+        62
+      ]
+    ],
+    "back_bounds": [
+      2,
+      2,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Monolyth",
+    "species_id": "SPECIES_MONOLYTH",
+    "input_folder": "055_Monolyth",
+    "directory": "graphics/pokemon/afterlight/monolyth",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        2,
+        11,
+        62,
+        62
+      ],
+      [
+        4,
+        4,
+        62,
+        60
+      ]
+    ],
+    "back_bounds": [
+      2,
+      13,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Napparition",
+    "species_id": "SPECIES_NAPPARITION",
+    "input_folder": "056_Napparition",
+    "directory": "graphics/pokemon/afterlight/napparition",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        2,
+        22,
+        62,
+        62
+      ],
+      [
+        3,
+        21,
+        62,
+        60
+      ]
+    ],
+    "back_bounds": [
+      2,
+      19,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Slumberwight",
+    "species_id": "SPECIES_SLUMBERWIGHT",
+    "input_folder": "057_Slumberwight",
+    "directory": "graphics/pokemon/afterlight/slumberwight",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        5,
+        9,
+        61,
+        50
+      ],
+      [
+        3,
+        3,
+        61,
+        53
+      ]
+    ],
+    "back_bounds": [
+      7,
+      19,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Chimefawn",
+    "species_id": "SPECIES_CHIMEFAWN",
+    "input_folder": "058_Chimefawn",
+    "directory": "graphics/pokemon/afterlight/chimefawn",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        10,
+        3,
+        60,
+        62
+      ],
+      [
+        2,
+        5,
+        62,
+        60
+      ]
+    ],
+    "back_bounds": [
+      9,
+      2,
+      55,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Knellhart",
+    "species_id": "SPECIES_KNELLHART",
+    "input_folder": "059_Knellhart",
+    "directory": "graphics/pokemon/afterlight/knellhart",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        4,
+        8,
+        62,
+        62
+      ],
+      [
+        2,
+        6,
+        62,
+        56
+      ]
+    ],
+    "back_bounds": [
+      2,
+      3,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Broodlet",
+    "species_id": "SPECIES_BROODLET",
+    "input_folder": "060_Broodlet",
+    "directory": "graphics/pokemon/afterlight/broodlet",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        4,
+        8,
+        58,
+        51
+      ],
+      [
+        6,
+        4,
+        57,
+        57
+      ]
+    ],
+    "back_bounds": [
+      9,
+      16,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Hatchydra",
+    "species_id": "SPECIES_HATCHYDRA",
+    "input_folder": "061_Hatchydra",
+    "directory": "graphics/pokemon/afterlight/hatchydra",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        2,
+        20,
+        62,
+        62
+      ],
+      [
+        3,
+        16,
+        62,
+        59
+      ]
+    ],
+    "back_bounds": [
+      2,
+      17,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Hydrantics",
+    "species_id": "SPECIES_HYDRANTICS",
+    "input_folder": "062_Hydrantics",
+    "directory": "graphics/pokemon/afterlight/hydrantics",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        2,
+        6,
+        62,
+        61
+      ],
+      [
+        2,
+        11,
+        62,
+        62
+      ]
+    ],
+    "back_bounds": [
+      2,
+      11,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Pennant",
+    "species_id": "SPECIES_PENNANT",
+    "input_folder": "063_Pennant",
+    "directory": "graphics/pokemon/afterlight/pennant",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        5,
+        5,
+        58,
+        53
+      ],
+      [
+        5,
+        3,
+        53,
+        55
+      ]
+    ],
+    "back_bounds": [
+      10,
+      5,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Regabanner",
+    "species_id": "SPECIES_REGABANNER",
+    "input_folder": "064_Regabanner",
+    "directory": "graphics/pokemon/afterlight/regabanner",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        2,
+        20,
+        62,
+        62
+      ],
+      [
+        2,
+        12,
+        62,
+        60
+      ]
+    ],
+    "back_bounds": [
+      2,
+      8,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Baitkit",
+    "species_id": "SPECIES_BAITKIT",
+    "input_folder": "065_Baitkit",
+    "directory": "graphics/pokemon/afterlight/baitkit",
+    "icon_palette": 0,
+    "front_bounds": [
+      [
+        8,
+        5,
+        57,
+        62
+      ],
+      [
+        7,
+        2,
+        54,
+        57
+      ]
+    ],
+    "back_bounds": [
+      4,
+      2,
+      59,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Lurkinger",
+    "species_id": "SPECIES_LURKINGER",
+    "input_folder": "066_Lurkinger",
+    "directory": "graphics/pokemon/afterlight/lurkinger",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        3,
+        18,
+        62,
+        61
+      ],
+      [
+        2,
+        9,
+        62,
+        62
+      ]
+    ],
+    "back_bounds": [
+      2,
+      9,
+      62,
+      52
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Mimask",
+    "species_id": "SPECIES_MIMASK",
+    "input_folder": "067_Mimask",
+    "directory": "graphics/pokemon/afterlight/mimask",
+    "icon_palette": 0,
+    "front_bounds": [
+      [
+        9,
+        4,
+        54,
+        62
+      ],
+      [
+        5,
+        2,
+        58,
+        57
+      ]
+    ],
+    "back_bounds": [
+      5,
+      2,
+      58,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Marionox",
+    "species_id": "SPECIES_MARIONOX",
+    "input_folder": "068_Marionox",
+    "directory": "graphics/pokemon/afterlight/marionox",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        8,
+        11,
+        54,
+        62
+      ],
+      [
+        4,
+        11,
+        60,
+        62
+      ]
+    ],
+    "back_bounds": [
+      2,
+      2,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Puppetrick",
+    "species_id": "SPECIES_PUPPETRICK",
+    "input_folder": "069_Puppetrick",
+    "directory": "graphics/pokemon/afterlight/puppetrick",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        9,
+        10,
+        61,
+        61
+      ],
+      [
+        2,
+        8,
+        62,
+        62
+      ]
+    ],
+    "back_bounds": [
+      2,
+      2,
+      61,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Ferrule",
+    "species_id": "SPECIES_FERRULE",
+    "input_folder": "070_Ferrule",
+    "directory": "graphics/pokemon/afterlight/ferrule",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        7,
+        8,
+        56,
+        52
+      ],
+      [
+        7,
+        2,
+        52,
+        61
+      ]
+    ],
+    "back_bounds": [
+      2,
+      5,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Temperion",
+    "species_id": "SPECIES_TEMPERION",
+    "input_folder": "071_Temperion",
+    "directory": "graphics/pokemon/afterlight/temperion",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        3,
+        7,
+        61,
+        52
+      ],
+      [
+        5,
+        4,
+        61,
+        59
+      ]
+    ],
+    "back_bounds": [
+      2,
+      17,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Clipjaw",
+    "species_id": "SPECIES_CLIPJAW",
+    "input_folder": "072_Clipjaw",
+    "directory": "graphics/pokemon/afterlight/clipjaw",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        5,
+        14,
+        59,
+        52
+      ],
+      [
+        5,
+        4,
+        56,
+        55
+      ]
+    ],
+    "back_bounds": [
+      2,
+      6,
+      62,
+      50
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Rivetile",
+    "species_id": "SPECIES_RIVETILE",
+    "input_folder": "073_Rivetile",
+    "directory": "graphics/pokemon/afterlight/rivetile",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        3,
+        27,
+        62,
+        62
+      ],
+      [
+        2,
+        13,
+        62,
+        62
+      ]
+    ],
+    "back_bounds": [
+      2,
+      26,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Wishawn",
+    "species_id": "SPECIES_WISHAWN",
+    "input_folder": "074_Wishawn",
+    "directory": "graphics/pokemon/afterlight/wishawn",
+    "icon_palette": 0,
+    "front_bounds": [
+      [
+        9,
+        2,
+        51,
+        62
+      ],
+      [
+        4,
+        4,
+        59,
+        55
+      ]
+    ],
+    "back_bounds": [
+      12,
+      2,
+      51,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Whimsiwish",
+    "species_id": "SPECIES_WHIMSIWISH",
+    "input_folder": "075_Whimsiwish",
+    "directory": "graphics/pokemon/afterlight/whimsiwish",
+    "icon_palette": 0,
+    "front_bounds": [
+      [
+        9,
+        4,
+        56,
+        56
+      ],
+      [
+        8,
+        3,
+        56,
+        52
+      ]
+    ],
+    "back_bounds": [
+      11,
+      2,
+      53,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Serenhart",
+    "species_id": "SPECIES_SERENHART",
+    "input_folder": "076_Serenhart",
+    "directory": "graphics/pokemon/afterlight/serenhart",
+    "icon_palette": 0,
+    "front_bounds": [
+      [
+        3,
+        3,
+        62,
+        62
+      ],
+      [
+        2,
+        5,
+        60,
+        59
+      ]
+    ],
+    "back_bounds": [
+      5,
+      2,
+      59,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Dustbun",
+    "species_id": "SPECIES_DUSTBUN",
+    "input_folder": "077_Dustbun",
+    "directory": "graphics/pokemon/afterlight/dustbun",
+    "icon_palette": 0,
+    "front_bounds": [
+      [
+        2,
+        15,
+        62,
+        62
+      ],
+      [
+        2,
+        7,
+        61,
+        57
+      ]
+    ],
+    "back_bounds": [
+      2,
+      7,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Hearthare",
+    "species_id": "SPECIES_HEARTHARE",
+    "input_folder": "078_Hearthare",
+    "directory": "graphics/pokemon/afterlight/hearthare",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        3,
+        7,
+        60,
+        52
+      ],
+      [
+        4,
+        3,
+        60,
+        57
+      ]
+    ],
+    "back_bounds": [
+      2,
+      4,
+      62,
+      51
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Sleetip",
+    "species_id": "SPECIES_SLEETIP",
+    "input_folder": "079_Sleetip",
+    "directory": "graphics/pokemon/afterlight/sleetip",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        5,
+        11,
+        59,
+        47
+      ],
+      [
+        8,
+        3,
+        53,
+        57
+      ]
+    ],
+    "back_bounds": [
+      2,
+      7,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Glacilance",
+    "species_id": "SPECIES_GLACILANCE",
+    "input_folder": "080_Glacilance",
+    "directory": "graphics/pokemon/afterlight/glacilance",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        2,
+        23,
+        62,
+        59
+      ],
+      [
+        5,
+        11,
+        62,
+        62
+      ]
+    ],
+    "back_bounds": [
+      2,
+      10,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Borealisk",
+    "species_id": "SPECIES_BOREALISK",
+    "input_folder": "081_Borealisk",
+    "directory": "graphics/pokemon/afterlight/borealisk",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        2,
+        20,
+        62,
+        57
+      ],
+      [
+        2,
+        14,
+        61,
+        62
+      ]
+    ],
+    "back_bounds": [
+      5,
+      10,
+      62,
+      54
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Clay Grub",
+    "species_id": "SPECIES_CLAY_GRUB",
+    "input_folder": "082_Clay_Grub",
+    "directory": "graphics/pokemon/afterlight/clay_grub",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        4,
+        7,
+        60,
+        52
+      ],
+      [
+        12,
+        3,
+        55,
+        58
+      ]
+    ],
+    "back_bounds": [
+      2,
+      11,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Kilnscarab",
+    "species_id": "SPECIES_KILNSCARAB",
+    "input_folder": "083_Kilnscarab",
+    "directory": "graphics/pokemon/afterlight/kilnscarab",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        4,
+        7,
+        57,
+        54
+      ],
+      [
+        6,
+        4,
+        59,
+        57
+      ]
+    ],
+    "back_bounds": [
+      2,
+      2,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Bastibeetle",
+    "species_id": "SPECIES_BASTIBEETLE",
+    "input_folder": "084_Bastibeetle",
+    "directory": "graphics/pokemon/afterlight/bastibeetle",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        4,
+        10,
+        62,
+        62
+      ],
+      [
+        2,
+        6,
+        62,
+        59
+      ]
+    ],
+    "back_bounds": [
+      2,
+      6,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Velvittle",
+    "species_id": "SPECIES_VELVITTLE",
+    "input_folder": "085_Velvittle",
+    "directory": "graphics/pokemon/afterlight/velvittle",
+    "icon_palette": 0,
+    "front_bounds": [
+      [
+        2,
+        19,
+        62,
+        62
+      ],
+      [
+        3,
+        16,
+        58,
+        61
+      ]
+    ],
+    "back_bounds": [
+      2,
+      12,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Velvenom",
+    "species_id": "SPECIES_VELVENOM",
+    "input_folder": "086_Velvenom",
+    "directory": "graphics/pokemon/afterlight/velvenom",
+    "icon_palette": 0,
+    "front_bounds": [
+      [
+        2,
+        28,
+        62,
+        59
+      ],
+      [
+        2,
+        16,
+        61,
+        62
+      ]
+    ],
+    "back_bounds": [
+      2,
+      13,
+      62,
+      47
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Whiffet",
+    "species_id": "SPECIES_WHIFFET",
+    "input_folder": "087_Whiffet",
+    "directory": "graphics/pokemon/afterlight/whiffet",
+    "icon_palette": 1,
+    "front_bounds": [
+      [
+        3,
+        12,
+        62,
+        62
+      ],
+      [
+        2,
+        8,
+        59,
+        61
+      ]
+    ],
+    "back_bounds": [
+      2,
+      13,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Toxique",
+    "species_id": "SPECIES_TOXIQUE",
+    "input_folder": "088_Toxique",
+    "directory": "graphics/pokemon/afterlight/toxique",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        4,
+        8,
+        61,
+        62
+      ],
+      [
+        3,
+        2,
+        61,
+        50
+      ]
+    ],
+    "back_bounds": [
+      2,
+      14,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Rimelet",
+    "species_id": "SPECIES_RIMELET",
+    "input_folder": "089_Rimelet",
+    "directory": "graphics/pokemon/afterlight/rimelet",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        3,
+        16,
+        61,
+        62
+      ],
+      [
+        2,
+        14,
+        62,
+        59
+      ]
+    ],
+    "back_bounds": [
+      2,
+      19,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Lacearach",
+    "species_id": "SPECIES_LACEARACH",
+    "input_folder": "090_Lacearach",
+    "directory": "graphics/pokemon/afterlight/lacearach",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        3,
+        14,
+        61,
+        50
+      ],
+      [
+        3,
+        2,
+        61,
+        49
+      ]
+    ],
+    "back_bounds": [
+      2,
+      24,
+      62,
+      61
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Coilkind",
+    "species_id": "SPECIES_COILKIND",
+    "input_folder": "091_Coilkind",
+    "directory": "graphics/pokemon/afterlight/coilkind",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        2,
+        12,
+        62,
+        62
+      ],
+      [
+        3,
+        7,
+        61,
+        59
+      ]
+    ],
+    "back_bounds": [
+      2,
+      13,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Voltforge",
+    "species_id": "SPECIES_VOLTFORGE",
+    "input_folder": "092_Voltforge",
+    "directory": "graphics/pokemon/afterlight/voltforge",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        6,
+        4,
+        60,
+        54
+      ],
+      [
+        3,
+        2,
+        61,
+        60
+      ]
+    ],
+    "back_bounds": [
+      2,
+      5,
+      62,
+      61
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Hissper",
+    "species_id": "SPECIES_HISSPER",
+    "input_folder": "093_Hissper",
+    "directory": "graphics/pokemon/afterlight/hissper",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        13,
+        4,
+        49,
+        62
+      ],
+      [
+        13,
+        2,
+        50,
+        57
+      ]
+    ],
+    "back_bounds": [
+      14,
+      2,
+      50,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Nightwight",
+    "species_id": "SPECIES_NIGHTWIGHT",
+    "input_folder": "094_Wraithwave",
+    "directory": "graphics/pokemon/afterlight/nightwight",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        7,
+        5,
+        60,
+        62
+      ],
+      [
+        4,
+        2,
+        58,
+        57
+      ]
+    ],
+    "back_bounds": [
+      2,
+      5,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Sprar",
+    "species_id": "SPECIES_SPRAR",
+    "input_folder": "095_Sprar",
+    "directory": "graphics/pokemon/afterlight/sprar",
+    "icon_palette": 1,
+    "front_bounds": [
+      [
+        9,
+        6,
+        53,
+        60
+      ],
+      [
+        7,
+        2,
+        56,
+        62
+      ]
+    ],
+    "back_bounds": [
+      8,
+      2,
+      55,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Bambutsu",
+    "species_id": "SPECIES_BAMBUTSU",
+    "input_folder": "096_Bambutsu",
+    "directory": "graphics/pokemon/afterlight/bambutsu",
+    "icon_palette": 1,
+    "front_bounds": [
+      [
+        3,
+        5,
+        62,
+        62
+      ],
+      [
+        2,
+        9,
+        61,
+        61
+      ]
+    ],
+    "back_bounds": [
+      2,
+      2,
+      61,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Wickrime",
+    "species_id": "SPECIES_WICKRIME",
+    "input_folder": "097_Wickrime",
+    "directory": "graphics/pokemon/afterlight/wickrime",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        17,
+        3,
+        52,
+        62
+      ],
+      [
+        8,
+        2,
+        55,
+        57
+      ]
+    ],
+    "back_bounds": [
+      15,
+      2,
+      49,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Frostern",
+    "species_id": "SPECIES_FROSTERN",
+    "input_folder": "098_Frostern",
+    "directory": "graphics/pokemon/afterlight/frostern",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        3,
+        4,
+        61,
+        56
+      ],
+      [
+        4,
+        1,
+        59,
+        61
+      ]
+    ],
+    "back_bounds": [
+      2,
+      6,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Twirlace",
+    "species_id": "SPECIES_TWIRLACE",
+    "input_folder": "099_Twirlace",
+    "directory": "graphics/pokemon/afterlight/twirlace",
+    "icon_palette": 0,
+    "front_bounds": [
+      [
+        2,
+        11,
+        61,
+        62
+      ],
+      [
+        4,
+        4,
+        62,
+        61
+      ]
+    ],
+    "back_bounds": [
+      2,
+      6,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Grandribbon",
+    "species_id": "SPECIES_GRANDRIBBON",
+    "input_folder": "100_Grandribbon",
+    "directory": "graphics/pokemon/afterlight/grandribbon",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        2,
+        13,
+        62,
+        60
+      ],
+      [
+        2,
+        7,
+        60,
+        62
+      ]
+    ],
+    "back_bounds": [
+      2,
+      10,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Bagrit",
+    "species_id": "SPECIES_BAGRIT",
+    "input_folder": "101_Bagrit",
+    "directory": "graphics/pokemon/afterlight/bagrit",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        7,
+        8,
+        62,
+        62
+      ],
+      [
+        2,
+        10,
+        59,
+        61
+      ]
+    ],
+    "back_bounds": [
+      5,
+      2,
+      58,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Dojoyama",
+    "species_id": "SPECIES_DOJOYAMA",
+    "input_folder": "102_Dojoyama",
+    "directory": "graphics/pokemon/afterlight/dojoyama",
+    "icon_palette": 5,
+    "front_bounds": [
+      [
+        2,
+        10,
+        64,
+        62
+      ],
+      [
+        2,
+        9,
+        62,
+        60
+      ]
+    ],
+    "back_bounds": [
+      10,
+      9,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Drizzlet",
+    "species_id": "SPECIES_DRIZZLET",
+    "input_folder": "103_Drizzlet",
+    "directory": "graphics/pokemon/afterlight/drizzlet",
+    "icon_palette": 2,
+    "front_bounds": [
+      [
+        7,
+        6,
+        55,
+        62
+      ],
+      [
+        7,
+        2,
+        56,
+        55
+      ]
+    ],
+    "back_bounds": [
+      8,
+      2,
+      55,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  },
+  {
+    "name": "Parasolus",
+    "species_id": "SPECIES_PARASOLUS",
+    "input_folder": "104_Parasolus",
+    "directory": "graphics/pokemon/afterlight/parasolus",
+    "icon_palette": 3,
+    "front_bounds": [
+      [
+        2,
+        21,
+        62,
+        62
+      ],
+      [
+        3,
+        17,
+        60,
+        61
+      ]
+    ],
+    "back_bounds": [
+      2,
+      18,
+      62,
+      62
+    ],
+    "authoritative_front": "anim_front.png",
+    "exact_front_and_back_rgba_after_gba_alpha_threshold": true,
+    "front_alpha_thresholded_pixels": 0,
+    "back_alpha_thresholded_pixels": 0
+  }
+]

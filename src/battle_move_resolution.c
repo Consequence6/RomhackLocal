@@ -3429,7 +3429,9 @@ static enum MoveEndResult MoveEndAbilities(struct BattleCalcValues *cv)
     enum MoveEndResult result = MOVEEND_RESULT_CONTINUE;
     enum Ability targetAbility = cv->abilities[cv->battlerDef];
 
-    if (AbilityBattleEffects(ABILITYEFFECT_MOVE_END, cv->battlerDef, targetAbility, 0, TRUE))
+    if (AfterlightUnfallenBannerBoost(cv->battlerDef))
+        result = MOVEEND_RESULT_RUN_SCRIPT;
+    else if (AbilityBattleEffects(ABILITYEFFECT_MOVE_END, cv->battlerDef, targetAbility, 0, TRUE))
         result = MOVEEND_RESULT_RUN_SCRIPT;
     else if (TryClearIllusion(cv->battlerDef, targetAbility))
         result = MOVEEND_RESULT_RUN_SCRIPT;
@@ -3485,6 +3487,8 @@ static enum MoveEndResult MoveEndAbilitiesAttacker(struct BattleCalcValues *cv)
 static enum MoveEndResult MoveEndAfterlightReaction(struct BattleCalcValues *cv)
 {
     gBattleScripting.moveendState++;
+    if (AfterlightTryDeathKnell(cv->battlerAtk, cv->battlerDef, cv->move))
+        return MOVEEND_RESULT_RUN_SCRIPT;
     return AfterlightFoeStatusReaction(cv->battlerAtk, cv->move) ? MOVEEND_RESULT_RUN_SCRIPT : MOVEEND_RESULT_CONTINUE;
 }
 

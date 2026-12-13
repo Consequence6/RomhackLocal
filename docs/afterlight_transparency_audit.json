@@ -1,0 +1,5949 @@
+{
+  "species_count": 104,
+  "indexed_images_checked": 520,
+  "runtime_images_checked": 416,
+  "authoritative_front": "uploaded anim_front.png; front_1/front_2 never used",
+  "front_colors_and_alpha_preserved": true,
+  "back_partial_alpha_normalized": {
+    "species": "Piprairie",
+    "pixels": 10,
+    "threshold": 128
+  },
+  "checks": [
+    {
+      "name": "Pouchip",
+      "species_id": "SPECIES_POUCHIP",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2943,
+          "transparent_pixels": 5249,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1866,
+          "transparent_pixels": 2230,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 902,
+          "transparent_pixels": 1146,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1351,
+          "transparent_pixels": 2745,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 451,
+          "transparent_pixels": 573,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Posshell",
+      "species_id": "SPECIES_POSSHELL",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3412,
+          "transparent_pixels": 4780,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1599,
+          "transparent_pixels": 2497,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 676,
+          "transparent_pixels": 1372,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1211,
+          "transparent_pixels": 2885,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 338,
+          "transparent_pixels": 686,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Matriossum",
+      "species_id": "SPECIES_MATRIOSSUM",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3401,
+          "transparent_pixels": 4791,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2282,
+          "transparent_pixels": 1814,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1032,
+          "transparent_pixels": 1016,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1625,
+          "transparent_pixels": 2471,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 516,
+          "transparent_pixels": 508,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Piprairie",
+      "species_id": "SPECIES_PIPRAIRIE",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3031,
+          "transparent_pixels": 5161,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2344,
+          "transparent_pixels": 1752,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1206,
+          "transparent_pixels": 842,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1787,
+          "transparent_pixels": 2309,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 603,
+          "transparent_pixels": 421,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Holleroy",
+      "species_id": "SPECIES_HOLLEROY",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 4605,
+          "transparent_pixels": 3587,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2384,
+          "transparent_pixels": 1712,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 940,
+          "transparent_pixels": 1108,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1794,
+          "transparent_pixels": 2302,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 470,
+          "transparent_pixels": 554,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Matchlit",
+      "species_id": "SPECIES_MATCHLIT",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2199,
+          "transparent_pixels": 5993,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1354,
+          "transparent_pixels": 2742,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 678,
+          "transparent_pixels": 1370,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1033,
+          "transparent_pixels": 3063,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 339,
+          "transparent_pixels": 685,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Frillignite",
+      "species_id": "SPECIES_FRILLIGNITE",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2245,
+          "transparent_pixels": 5947,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1382,
+          "transparent_pixels": 2714,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 628,
+          "transparent_pixels": 1420,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1198,
+          "transparent_pixels": 2898,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 314,
+          "transparent_pixels": 710,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Cindillo",
+      "species_id": "SPECIES_CINDILLO",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3053,
+          "transparent_pixels": 5139,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2475,
+          "transparent_pixels": 1621,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1118,
+          "transparent_pixels": 930,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2015,
+          "transparent_pixels": 2081,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 559,
+          "transparent_pixels": 465,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Pyroscale",
+      "species_id": "SPECIES_PYROSCALE",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2528,
+          "transparent_pixels": 5664,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1307,
+          "transparent_pixels": 2789,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 618,
+          "transparent_pixels": 1430,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1264,
+          "transparent_pixels": 2832,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 309,
+          "transparent_pixels": 715,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Dripir",
+      "species_id": "SPECIES_DRIPIR",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3556,
+          "transparent_pixels": 4636,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2304,
+          "transparent_pixels": 1792,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1030,
+          "transparent_pixels": 1018,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1544,
+          "transparent_pixels": 2552,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 515,
+          "transparent_pixels": 509,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Aquapir",
+      "species_id": "SPECIES_AQUAPIR",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3257,
+          "transparent_pixels": 4935,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1838,
+          "transparent_pixels": 2258,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 892,
+          "transparent_pixels": 1156,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1580,
+          "transparent_pixels": 2516,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 446,
+          "transparent_pixels": 578,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Siphlet",
+      "species_id": "SPECIES_SIPHLET",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3906,
+          "transparent_pixels": 4286,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2356,
+          "transparent_pixels": 1740,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1188,
+          "transparent_pixels": 860,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2010,
+          "transparent_pixels": 2086,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 594,
+          "transparent_pixels": 430,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Nautalisk",
+      "species_id": "SPECIES_NAUTALISK",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2947,
+          "transparent_pixels": 5245,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1549,
+          "transparent_pixels": 2547,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 818,
+          "transparent_pixels": 1230,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1729,
+          "transparent_pixels": 2367,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 409,
+          "transparent_pixels": 615,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Quillvolt",
+      "species_id": "SPECIES_QUILLVOLT",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3092,
+          "transparent_pixels": 5100,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1898,
+          "transparent_pixels": 2198,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1046,
+          "transparent_pixels": 1002,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1816,
+          "transparent_pixels": 2280,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 523,
+          "transparent_pixels": 501,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Bristorm",
+      "species_id": "SPECIES_BRISTORM",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2944,
+          "transparent_pixels": 5248,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1686,
+          "transparent_pixels": 2410,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 926,
+          "transparent_pixels": 1122,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1740,
+          "transparent_pixels": 2356,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 463,
+          "transparent_pixels": 561,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Quillossus",
+      "species_id": "SPECIES_QUILLOSSUS",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3748,
+          "transparent_pixels": 4444,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1628,
+          "transparent_pixels": 2468,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 676,
+          "transparent_pixels": 1372,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1373,
+          "transparent_pixels": 2723,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 338,
+          "transparent_pixels": 686,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Gecklick",
+      "species_id": "SPECIES_GECKLICK",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3326,
+          "transparent_pixels": 4866,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1680,
+          "transparent_pixels": 2416,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 930,
+          "transparent_pixels": 1118,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1587,
+          "transparent_pixels": 2509,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 465,
+          "transparent_pixels": 559,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Dynomodo",
+      "species_id": "SPECIES_DYNOMODO",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2952,
+          "transparent_pixels": 5240,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1332,
+          "transparent_pixels": 2764,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 810,
+          "transparent_pixels": 1238,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1059,
+          "transparent_pixels": 3037,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 405,
+          "transparent_pixels": 619,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Tumblever",
+      "species_id": "SPECIES_TUMBLEVER",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2476,
+          "transparent_pixels": 5716,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1785,
+          "transparent_pixels": 2311,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 874,
+          "transparent_pixels": 1174,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1879,
+          "transparent_pixels": 2217,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 437,
+          "transparent_pixels": 587,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Brambunny",
+      "species_id": "SPECIES_BRAMBUNNY",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 4033,
+          "transparent_pixels": 4159,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1930,
+          "transparent_pixels": 2166,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1042,
+          "transparent_pixels": 1006,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1744,
+          "transparent_pixels": 2352,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 521,
+          "transparent_pixels": 503,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Slovenleaf",
+      "species_id": "SPECIES_SLOVENLEAF",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2481,
+          "transparent_pixels": 5711,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1233,
+          "transparent_pixels": 2863,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 904,
+          "transparent_pixels": 1144,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1052,
+          "transparent_pixels": 3044,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 452,
+          "transparent_pixels": 572,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Canopoth",
+      "species_id": "SPECIES_CANOPOTH",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3976,
+          "transparent_pixels": 4216,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1738,
+          "transparent_pixels": 2358,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 626,
+          "transparent_pixels": 1422,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1429,
+          "transparent_pixels": 2667,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 313,
+          "transparent_pixels": 711,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Glintlet",
+      "species_id": "SPECIES_GLINTLET",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2700,
+          "transparent_pixels": 5492,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1333,
+          "transparent_pixels": 2763,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 798,
+          "transparent_pixels": 1250,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1543,
+          "transparent_pixels": 2553,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 399,
+          "transparent_pixels": 625,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Rimeflect",
+      "species_id": "SPECIES_RIMEFLECT",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3182,
+          "transparent_pixels": 5010,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1550,
+          "transparent_pixels": 2546,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 600,
+          "transparent_pixels": 1448,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1391,
+          "transparent_pixels": 2705,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 300,
+          "transparent_pixels": 724,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Snowbrick",
+      "species_id": "SPECIES_SNOWBRICK",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3960,
+          "transparent_pixels": 4232,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2245,
+          "transparent_pixels": 1851,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 784,
+          "transparent_pixels": 1264,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1332,
+          "transparent_pixels": 2764,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 392,
+          "transparent_pixels": 632,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Citadice",
+      "species_id": "SPECIES_CITADICE",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 4240,
+          "transparent_pixels": 3952,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1967,
+          "transparent_pixels": 2129,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1092,
+          "transparent_pixels": 956,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1920,
+          "transparent_pixels": 2176,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 546,
+          "transparent_pixels": 478,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Hopgrip",
+      "species_id": "SPECIES_HOPGRIP",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2053,
+          "transparent_pixels": 6139,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1718,
+          "transparent_pixels": 2378,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 816,
+          "transparent_pixels": 1232,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1183,
+          "transparent_pixels": 2913,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 408,
+          "transparent_pixels": 616,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Ratapult",
+      "species_id": "SPECIES_RATAPULT",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3092,
+          "transparent_pixels": 5100,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1505,
+          "transparent_pixels": 2591,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1038,
+          "transparent_pixels": 1010,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1363,
+          "transparent_pixels": 2733,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 519,
+          "transparent_pixels": 505,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Posenk",
+      "species_id": "SPECIES_POSENK",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2015,
+          "transparent_pixels": 6177,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1032,
+          "transparent_pixels": 3064,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 670,
+          "transparent_pixels": 1378,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 953,
+          "transparent_pixels": 3143,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 335,
+          "transparent_pixels": 689,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Yogamingo",
+      "species_id": "SPECIES_YOGAMINGO",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3012,
+          "transparent_pixels": 5180,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1358,
+          "transparent_pixels": 2738,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 842,
+          "transparent_pixels": 1206,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1507,
+          "transparent_pixels": 2589,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 421,
+          "transparent_pixels": 603,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Poislug",
+      "species_id": "SPECIES_POISLUG",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2270,
+          "transparent_pixels": 5922,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1889,
+          "transparent_pixels": 2207,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1014,
+          "transparent_pixels": 1034,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1823,
+          "transparent_pixels": 2273,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 507,
+          "transparent_pixels": 517,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Chromatox",
+      "species_id": "SPECIES_CHROMATOX",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3800,
+          "transparent_pixels": 4392,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1586,
+          "transparent_pixels": 2510,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 820,
+          "transparent_pixels": 1228,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1416,
+          "transparent_pixels": 2680,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 410,
+          "transparent_pixels": 614,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Nibnox",
+      "species_id": "SPECIES_NIBNOX",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2527,
+          "transparent_pixels": 5665,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1135,
+          "transparent_pixels": 2961,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 510,
+          "transparent_pixels": 1538,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1053,
+          "transparent_pixels": 3043,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 255,
+          "transparent_pixels": 769,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Venoshrew",
+      "species_id": "SPECIES_VENOSHREW",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2240,
+          "transparent_pixels": 5952,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1128,
+          "transparent_pixels": 2968,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 610,
+          "transparent_pixels": 1438,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1179,
+          "transparent_pixels": 2917,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 305,
+          "transparent_pixels": 719,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Grainamel",
+      "species_id": "SPECIES_GRAINAMEL",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3497,
+          "transparent_pixels": 4695,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1944,
+          "transparent_pixels": 2152,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1010,
+          "transparent_pixels": 1038,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1458,
+          "transparent_pixels": 2638,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 505,
+          "transparent_pixels": 519,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Sandglassel",
+      "species_id": "SPECIES_SANDGLASSEL",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3448,
+          "transparent_pixels": 4744,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1814,
+          "transparent_pixels": 2282,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 690,
+          "transparent_pixels": 1358,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1103,
+          "transparent_pixels": 2993,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 345,
+          "transparent_pixels": 679,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Clodlet",
+      "species_id": "SPECIES_CLODLET",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3976,
+          "transparent_pixels": 4216,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2183,
+          "transparent_pixels": 1913,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1052,
+          "transparent_pixels": 996,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2541,
+          "transparent_pixels": 1555,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 526,
+          "transparent_pixels": 498,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Fallowark",
+      "species_id": "SPECIES_FALLOWARK",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3458,
+          "transparent_pixels": 4734,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1692,
+          "transparent_pixels": 2404,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 952,
+          "transparent_pixels": 1096,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1932,
+          "transparent_pixels": 2164,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 476,
+          "transparent_pixels": 548,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Breezray",
+      "species_id": "SPECIES_BREEZRAY",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1933,
+          "transparent_pixels": 6259,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 940,
+          "transparent_pixels": 3156,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 542,
+          "transparent_pixels": 1506,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 905,
+          "transparent_pixels": 3191,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 271,
+          "transparent_pixels": 753,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Mantakite",
+      "species_id": "SPECIES_MANTAKITE",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1727,
+          "transparent_pixels": 6465,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 787,
+          "transparent_pixels": 3309,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 484,
+          "transparent_pixels": 1564,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1037,
+          "transparent_pixels": 3059,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 242,
+          "transparent_pixels": 782,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Pufferig",
+      "species_id": "SPECIES_PUFFERIG",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2445,
+          "transparent_pixels": 5747,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1699,
+          "transparent_pixels": 2397,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 882,
+          "transparent_pixels": 1166,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1480,
+          "transparent_pixels": 2616,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 441,
+          "transparent_pixels": 583,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Aerogate",
+      "species_id": "SPECIES_AEROGATE",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2444,
+          "transparent_pixels": 5748,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1036,
+          "transparent_pixels": 3060,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 618,
+          "transparent_pixels": 1430,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1165,
+          "transparent_pixels": 2931,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 309,
+          "transparent_pixels": 715,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Starglim",
+      "species_id": "SPECIES_STARGLIM",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3632,
+          "transparent_pixels": 4560,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2127,
+          "transparent_pixels": 1969,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1184,
+          "transparent_pixels": 864,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1613,
+          "transparent_pixels": 2483,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 592,
+          "transparent_pixels": 432,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Asteraye",
+      "species_id": "SPECIES_ASTERAYE",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2782,
+          "transparent_pixels": 5410,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1456,
+          "transparent_pixels": 2640,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 828,
+          "transparent_pixels": 1220,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1259,
+          "transparent_pixels": 2837,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 414,
+          "transparent_pixels": 610,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Remephant",
+      "species_id": "SPECIES_REMEPHANT",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3318,
+          "transparent_pixels": 4874,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1849,
+          "transparent_pixels": 2247,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 972,
+          "transparent_pixels": 1076,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1780,
+          "transparent_pixels": 2316,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 486,
+          "transparent_pixels": 538,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Loxocall",
+      "species_id": "SPECIES_LOXOCALL",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3108,
+          "transparent_pixels": 5084,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1688,
+          "transparent_pixels": 2408,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1046,
+          "transparent_pixels": 1002,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1420,
+          "transparent_pixels": 2676,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 523,
+          "transparent_pixels": 501,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Mnemonarch",
+      "species_id": "SPECIES_MNEMONARCH",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 4461,
+          "transparent_pixels": 3731,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2245,
+          "transparent_pixels": 1851,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1306,
+          "transparent_pixels": 742,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1946,
+          "transparent_pixels": 2150,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 653,
+          "transparent_pixels": 371,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Foldidge",
+      "species_id": "SPECIES_FOLDIDGE",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2349,
+          "transparent_pixels": 5843,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1051,
+          "transparent_pixels": 3045,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 668,
+          "transparent_pixels": 1380,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1466,
+          "transparent_pixels": 2630,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 334,
+          "transparent_pixels": 690,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Creascythe",
+      "species_id": "SPECIES_CREASCYTHE",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2003,
+          "transparent_pixels": 6189,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1473,
+          "transparent_pixels": 2623,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 740,
+          "transparent_pixels": 1308,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1364,
+          "transparent_pixels": 2732,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 370,
+          "transparent_pixels": 654,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Spoolit",
+      "species_id": "SPECIES_SPOOLIT",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2530,
+          "transparent_pixels": 5662,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1672,
+          "transparent_pixels": 2424,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 816,
+          "transparent_pixels": 1232,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1529,
+          "transparent_pixels": 2567,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 408,
+          "transparent_pixels": 616,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Tapestrix",
+      "species_id": "SPECIES_TAPESTRIX",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3481,
+          "transparent_pixels": 4711,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1648,
+          "transparent_pixels": 2448,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 930,
+          "transparent_pixels": 1118,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1829,
+          "transparent_pixels": 2267,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 465,
+          "transparent_pixels": 559,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Cobblub",
+      "species_id": "SPECIES_COBBLUB",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3088,
+          "transparent_pixels": 5104,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2023,
+          "transparent_pixels": 2073,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 932,
+          "transparent_pixels": 1116,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2283,
+          "transparent_pixels": 1813,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 466,
+          "transparent_pixels": 558,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Basaltrum",
+      "species_id": "SPECIES_BASALTRUM",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3766,
+          "transparent_pixels": 4426,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1707,
+          "transparent_pixels": 2389,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 942,
+          "transparent_pixels": 1106,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1750,
+          "transparent_pixels": 2346,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 471,
+          "transparent_pixels": 553,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Clinkstone",
+      "species_id": "SPECIES_CLINKSTONE",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3397,
+          "transparent_pixels": 4795,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2052,
+          "transparent_pixels": 2044,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1000,
+          "transparent_pixels": 1048,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2107,
+          "transparent_pixels": 1989,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 500,
+          "transparent_pixels": 524,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Monolyth",
+      "species_id": "SPECIES_MONOLYTH",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 4290,
+          "transparent_pixels": 3902,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1766,
+          "transparent_pixels": 2330,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1124,
+          "transparent_pixels": 924,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1802,
+          "transparent_pixels": 2294,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 562,
+          "transparent_pixels": 462,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Napparition",
+      "species_id": "SPECIES_NAPPARITION",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3675,
+          "transparent_pixels": 4517,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1948,
+          "transparent_pixels": 2148,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 998,
+          "transparent_pixels": 1050,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2218,
+          "transparent_pixels": 1878,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 499,
+          "transparent_pixels": 525,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Slumberwight",
+      "species_id": "SPECIES_SLUMBERWIGHT",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3034,
+          "transparent_pixels": 5158,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1453,
+          "transparent_pixels": 2643,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 802,
+          "transparent_pixels": 1246,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1611,
+          "transparent_pixels": 2485,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 401,
+          "transparent_pixels": 623,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Chimefawn",
+      "species_id": "SPECIES_CHIMEFAWN",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2847,
+          "transparent_pixels": 5345,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1280,
+          "transparent_pixels": 2816,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 844,
+          "transparent_pixels": 1204,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1542,
+          "transparent_pixels": 2554,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 422,
+          "transparent_pixels": 602,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Knellhart",
+      "species_id": "SPECIES_KNELLHART",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3231,
+          "transparent_pixels": 4961,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1830,
+          "transparent_pixels": 2266,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 854,
+          "transparent_pixels": 1194,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1426,
+          "transparent_pixels": 2670,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 427,
+          "transparent_pixels": 597,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Broodlet",
+      "species_id": "SPECIES_BROODLET",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3370,
+          "transparent_pixels": 4822,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1693,
+          "transparent_pixels": 2403,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1004,
+          "transparent_pixels": 1044,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1727,
+          "transparent_pixels": 2369,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 502,
+          "transparent_pixels": 522,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Hatchydra",
+      "species_id": "SPECIES_HATCHYDRA",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3172,
+          "transparent_pixels": 5020,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1505,
+          "transparent_pixels": 2591,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 708,
+          "transparent_pixels": 1340,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1400,
+          "transparent_pixels": 2696,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 354,
+          "transparent_pixels": 670,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Hydrantics",
+      "species_id": "SPECIES_HYDRANTICS",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 4129,
+          "transparent_pixels": 4063,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1829,
+          "transparent_pixels": 2267,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 758,
+          "transparent_pixels": 1290,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1359,
+          "transparent_pixels": 2737,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 379,
+          "transparent_pixels": 645,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Pennant",
+      "species_id": "SPECIES_PENNANT",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2422,
+          "transparent_pixels": 5770,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1430,
+          "transparent_pixels": 2666,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 740,
+          "transparent_pixels": 1308,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1240,
+          "transparent_pixels": 2856,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 370,
+          "transparent_pixels": 654,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Regabanner",
+      "species_id": "SPECIES_REGABANNER",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2750,
+          "transparent_pixels": 5442,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1291,
+          "transparent_pixels": 2805,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 556,
+          "transparent_pixels": 1492,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 957,
+          "transparent_pixels": 3139,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 278,
+          "transparent_pixels": 746,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Baitkit",
+      "species_id": "SPECIES_BAITKIT",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2660,
+          "transparent_pixels": 5532,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1968,
+          "transparent_pixels": 2128,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1004,
+          "transparent_pixels": 1044,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1577,
+          "transparent_pixels": 2519,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 502,
+          "transparent_pixels": 522,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Lurkinger",
+      "species_id": "SPECIES_LURKINGER",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3136,
+          "transparent_pixels": 5056,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1299,
+          "transparent_pixels": 2797,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 540,
+          "transparent_pixels": 1508,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1266,
+          "transparent_pixels": 2830,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 270,
+          "transparent_pixels": 754,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Mimask",
+      "species_id": "SPECIES_MIMASK",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3154,
+          "transparent_pixels": 5038,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2067,
+          "transparent_pixels": 2029,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1106,
+          "transparent_pixels": 942,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1585,
+          "transparent_pixels": 2511,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 553,
+          "transparent_pixels": 471,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Marionox",
+      "species_id": "SPECIES_MARIONOX",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2605,
+          "transparent_pixels": 5587,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1838,
+          "transparent_pixels": 2258,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1040,
+          "transparent_pixels": 1008,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1326,
+          "transparent_pixels": 2770,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 520,
+          "transparent_pixels": 504,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Puppetrick",
+      "species_id": "SPECIES_PUPPETRICK",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3796,
+          "transparent_pixels": 4396,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2120,
+          "transparent_pixels": 1976,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1070,
+          "transparent_pixels": 978,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1473,
+          "transparent_pixels": 2623,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 535,
+          "transparent_pixels": 489,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Ferrule",
+      "species_id": "SPECIES_FERRULE",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2005,
+          "transparent_pixels": 6187,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1464,
+          "transparent_pixels": 2632,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 720,
+          "transparent_pixels": 1328,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1535,
+          "transparent_pixels": 2561,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 360,
+          "transparent_pixels": 664,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Temperion",
+      "species_id": "SPECIES_TEMPERION",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3292,
+          "transparent_pixels": 4900,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1567,
+          "transparent_pixels": 2529,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 910,
+          "transparent_pixels": 1138,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1611,
+          "transparent_pixels": 2485,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 455,
+          "transparent_pixels": 569,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Clipjaw",
+      "species_id": "SPECIES_CLIPJAW",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2855,
+          "transparent_pixels": 5337,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1723,
+          "transparent_pixels": 2373,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 864,
+          "transparent_pixels": 1184,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1446,
+          "transparent_pixels": 2650,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 432,
+          "transparent_pixels": 592,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Rivetile",
+      "species_id": "SPECIES_RIVETILE",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3036,
+          "transparent_pixels": 5156,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1428,
+          "transparent_pixels": 2668,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 494,
+          "transparent_pixels": 1554,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1432,
+          "transparent_pixels": 2664,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 247,
+          "transparent_pixels": 777,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Wishawn",
+      "species_id": "SPECIES_WISHAWN",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2663,
+          "transparent_pixels": 5529,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1237,
+          "transparent_pixels": 2859,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 762,
+          "transparent_pixels": 1286,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1579,
+          "transparent_pixels": 2517,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 381,
+          "transparent_pixels": 643,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Whimsiwish",
+      "species_id": "SPECIES_WHIMSIWISH",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2092,
+          "transparent_pixels": 6100,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1014,
+          "transparent_pixels": 3082,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 852,
+          "transparent_pixels": 1196,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1013,
+          "transparent_pixels": 3083,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 426,
+          "transparent_pixels": 598,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Serenhart",
+      "species_id": "SPECIES_SERENHART",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2863,
+          "transparent_pixels": 5329,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1464,
+          "transparent_pixels": 2632,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 868,
+          "transparent_pixels": 1180,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1155,
+          "transparent_pixels": 2941,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 434,
+          "transparent_pixels": 590,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Dustbun",
+      "species_id": "SPECIES_DUSTBUN",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3554,
+          "transparent_pixels": 4638,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2170,
+          "transparent_pixels": 1926,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 898,
+          "transparent_pixels": 1150,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1518,
+          "transparent_pixels": 2578,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 449,
+          "transparent_pixels": 575,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Hearthare",
+      "species_id": "SPECIES_HEARTHARE",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3770,
+          "transparent_pixels": 4422,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1861,
+          "transparent_pixels": 2235,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 792,
+          "transparent_pixels": 1256,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1492,
+          "transparent_pixels": 2604,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 396,
+          "transparent_pixels": 628,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Sleetip",
+      "species_id": "SPECIES_SLEETIP",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1930,
+          "transparent_pixels": 6262,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1072,
+          "transparent_pixels": 3024,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 592,
+          "transparent_pixels": 1456,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 935,
+          "transparent_pixels": 3161,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 296,
+          "transparent_pixels": 728,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Glacilance",
+      "species_id": "SPECIES_GLACILANCE",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1930,
+          "transparent_pixels": 6262,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 892,
+          "transparent_pixels": 3204,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 510,
+          "transparent_pixels": 1538,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 780,
+          "transparent_pixels": 3316,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 255,
+          "transparent_pixels": 769,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Borealisk",
+      "species_id": "SPECIES_BOREALISK",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2603,
+          "transparent_pixels": 5589,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1406,
+          "transparent_pixels": 2690,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 600,
+          "transparent_pixels": 1448,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 723,
+          "transparent_pixels": 3373,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 300,
+          "transparent_pixels": 724,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Clay Grub",
+      "species_id": "SPECIES_CLAY_GRUB",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2721,
+          "transparent_pixels": 5471,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1527,
+          "transparent_pixels": 2569,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 878,
+          "transparent_pixels": 1170,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1633,
+          "transparent_pixels": 2463,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 439,
+          "transparent_pixels": 585,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Kilnscarab",
+      "species_id": "SPECIES_KILNSCARAB",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3349,
+          "transparent_pixels": 4843,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2427,
+          "transparent_pixels": 1669,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1152,
+          "transparent_pixels": 896,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2178,
+          "transparent_pixels": 1918,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 576,
+          "transparent_pixels": 448,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Bastibeetle",
+      "species_id": "SPECIES_BASTIBEETLE",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 4079,
+          "transparent_pixels": 4113,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2246,
+          "transparent_pixels": 1850,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 746,
+          "transparent_pixels": 1302,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1525,
+          "transparent_pixels": 2571,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 373,
+          "transparent_pixels": 651,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Velvittle",
+      "species_id": "SPECIES_VELVITTLE",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3151,
+          "transparent_pixels": 5041,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1858,
+          "transparent_pixels": 2238,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 800,
+          "transparent_pixels": 1248,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1534,
+          "transparent_pixels": 2562,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 400,
+          "transparent_pixels": 624,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Velvenom",
+      "species_id": "SPECIES_VELVENOM",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2568,
+          "transparent_pixels": 5624,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1091,
+          "transparent_pixels": 3005,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 588,
+          "transparent_pixels": 1460,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1325,
+          "transparent_pixels": 2771,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 294,
+          "transparent_pixels": 730,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Whiffet",
+      "species_id": "SPECIES_WHIFFET",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3778,
+          "transparent_pixels": 4414,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1774,
+          "transparent_pixels": 2322,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 952,
+          "transparent_pixels": 1096,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1371,
+          "transparent_pixels": 2725,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 476,
+          "transparent_pixels": 548,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Toxique",
+      "species_id": "SPECIES_TOXIQUE",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3291,
+          "transparent_pixels": 4901,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1559,
+          "transparent_pixels": 2537,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 550,
+          "transparent_pixels": 1498,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1175,
+          "transparent_pixels": 2921,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 275,
+          "transparent_pixels": 749,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Rimelet",
+      "species_id": "SPECIES_RIMELET",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2989,
+          "transparent_pixels": 5203,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1632,
+          "transparent_pixels": 2464,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 940,
+          "transparent_pixels": 1108,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2006,
+          "transparent_pixels": 2090,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 470,
+          "transparent_pixels": 554,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Lacearach",
+      "species_id": "SPECIES_LACEARACH",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2487,
+          "transparent_pixels": 5705,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1130,
+          "transparent_pixels": 2966,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 758,
+          "transparent_pixels": 1290,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1561,
+          "transparent_pixels": 2535,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 379,
+          "transparent_pixels": 645,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Coilkind",
+      "species_id": "SPECIES_COILKIND",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3404,
+          "transparent_pixels": 4788,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1700,
+          "transparent_pixels": 2396,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1014,
+          "transparent_pixels": 1034,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2298,
+          "transparent_pixels": 1798,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 507,
+          "transparent_pixels": 517,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Voltforge",
+      "species_id": "SPECIES_VOLTFORGE",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3034,
+          "transparent_pixels": 5158,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2114,
+          "transparent_pixels": 1982,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 664,
+          "transparent_pixels": 1384,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1349,
+          "transparent_pixels": 2747,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 332,
+          "transparent_pixels": 692,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Hissper",
+      "species_id": "SPECIES_HISSPER",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2241,
+          "transparent_pixels": 5951,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1228,
+          "transparent_pixels": 2868,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 686,
+          "transparent_pixels": 1362,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1357,
+          "transparent_pixels": 2739,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 343,
+          "transparent_pixels": 681,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Nightwight",
+      "species_id": "SPECIES_NIGHTWIGHT",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2617,
+          "transparent_pixels": 5575,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1381,
+          "transparent_pixels": 2715,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 996,
+          "transparent_pixels": 1052,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1588,
+          "transparent_pixels": 2508,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 498,
+          "transparent_pixels": 526,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Sprar",
+      "species_id": "SPECIES_SPRAR",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2593,
+          "transparent_pixels": 5599,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1582,
+          "transparent_pixels": 2514,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 882,
+          "transparent_pixels": 1166,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1506,
+          "transparent_pixels": 2590,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 441,
+          "transparent_pixels": 583,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Bambutsu",
+      "species_id": "SPECIES_BAMBUTSU",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3075,
+          "transparent_pixels": 5117,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1611,
+          "transparent_pixels": 2485,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 966,
+          "transparent_pixels": 1082,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1610,
+          "transparent_pixels": 2486,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 483,
+          "transparent_pixels": 541,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Wickrime",
+      "species_id": "SPECIES_WICKRIME",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2648,
+          "transparent_pixels": 5544,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1247,
+          "transparent_pixels": 2849,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 720,
+          "transparent_pixels": 1328,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 965,
+          "transparent_pixels": 3131,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 360,
+          "transparent_pixels": 664,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Frostern",
+      "species_id": "SPECIES_FROSTERN",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3120,
+          "transparent_pixels": 5072,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1862,
+          "transparent_pixels": 2234,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 892,
+          "transparent_pixels": 1156,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1321,
+          "transparent_pixels": 2775,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 446,
+          "transparent_pixels": 578,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Twirlace",
+      "species_id": "SPECIES_TWIRLACE",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3537,
+          "transparent_pixels": 4655,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1998,
+          "transparent_pixels": 2098,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 982,
+          "transparent_pixels": 1066,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1930,
+          "transparent_pixels": 2166,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 491,
+          "transparent_pixels": 533,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Grandribbon",
+      "species_id": "SPECIES_GRANDRIBBON",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3042,
+          "transparent_pixels": 5150,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1682,
+          "transparent_pixels": 2414,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 692,
+          "transparent_pixels": 1356,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1701,
+          "transparent_pixels": 2395,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 346,
+          "transparent_pixels": 678,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Bagrit",
+      "species_id": "SPECIES_BAGRIT",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 3689,
+          "transparent_pixels": 4503,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1936,
+          "transparent_pixels": 2160,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1110,
+          "transparent_pixels": 938,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1252,
+          "transparent_pixels": 2844,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 555,
+          "transparent_pixels": 469,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Dojoyama",
+      "species_id": "SPECIES_DOJOYAMA",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 4412,
+          "transparent_pixels": 3780,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1847,
+          "transparent_pixels": 2249,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 690,
+          "transparent_pixels": 1358,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1582,
+          "transparent_pixels": 2514,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 345,
+          "transparent_pixels": 679,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Drizzlet",
+      "species_id": "SPECIES_DRIZZLET",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2549,
+          "transparent_pixels": 5643,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1406,
+          "transparent_pixels": 2690,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 784,
+          "transparent_pixels": 1264,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1125,
+          "transparent_pixels": 2971,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 392,
+          "transparent_pixels": 632,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    },
+    {
+      "name": "Parasolus",
+      "species_id": "SPECIES_PARASOLUS",
+      "files": {
+        "anim_front.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 2359,
+          "transparent_pixels": 5833,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "back.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1050,
+          "transparent_pixels": 3046,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "icon.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 752,
+          "transparent_pixels": 1296,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "overworld.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 1369,
+          "transparent_pixels": 2727,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        },
+        "party_source.png": {
+          "indexed_png_bits": 4,
+          "colors": 16,
+          "transparent_index": 0,
+          "opaque_pixels": 376,
+          "transparent_pixels": 648,
+          "palette_matches": true,
+          "raw_index_zero_check": true,
+          "transparent_corners": true
+        }
+      },
+      "edited_front_preserved_exactly": true
+    }
+  ],
+  "native_gfx_backend": {
+    "runtime_files": 416,
+    "passed": true,
+    "tile_conversion": "actual project WriteTileImage/ReadTileImage; byte-for-byte pixel round trip",
+    "palette_conversion": "actual project ReadJascPalette/WriteGbaPalette; 16 colors, 32-byte output",
+    "png_reader": "Pillow; complete PNG/libpng front end unavailable"
+  }
+}

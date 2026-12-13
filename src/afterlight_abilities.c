@@ -213,6 +213,58 @@ static bool32 Retaliate(enum BattlerId owner, enum BattlerId attacker)
     return TRUE;
 }
 
+// Legendary abilities use transient party-slot state, never save data.
+bool32 AfterlightTryUnfallenBanner(struct DamageContext *ctx)
+{
+    enum BattlerId battler = ctx->battlerDef;
+    u32 trainer = GetBattlerTrainer(battler);
+    u32 slot = gBattlerPartyIndexes[battler];
+    if (ctx->isSelfInflicted || ctx->battlerAtk == battler
+     || ctx->abilities[battler] != ABILITY_UNFALLEN_BANNER
+     || !IsBattlerAlive(battler)
+     || gBattleStruct->afterlightBannerUsed[trainer][slot])
+        return FALSE;
+
+    if (ctx->updateFlags && !ctx->aiCalc)
+    {
+        gBattleStruct->afterlightBannerUsed[trainer][slot] = TRUE;
+        gBattleStruct->afterlight[battler].unfallenBannerPending = TRUE;
+        RecordAbilityBattle(battler, ABILITY_UNFALLEN_BANNER);
+    }
+    return TRUE;
+}
+
+bool32 AfterlightUnfallenBannerBoost(enum BattlerId battler)
+{
+    if (!gBattleStruct->afterlight[battler].unfallenBannerPending)
+        return FALSE;
+    gBattleStruct->afterlight[battler].unfallenBannerPending = FALSE;
+    if (!IsBattlerAlive(battler))
+        return FALSE;
+
+    gLastUsedAbility = ABILITY_UNFALLEN_BANNER;
+    return StatEffect(battler, battler, STAT_ATK, 2);
+}
+
+bool32 AfterlightTryDeathKnell(enum BattlerId attacker, enum BattlerId target, enum Move move)
+{
+    enum BattlerId owner = GetOppositeBattler(attacker);
+    u32 trainer = GetBattlerTrainer(owner);
+    u32 slot = gBattlerPartyIndexes[owner];
+    if (!IsBattlerAlive(owner) || GetBattlerAbility(owner) != ABILITY_DEATH_KNELL
+     || !IsBattlerAlive(attacker) || GetBattlerAbility(attacker) == ABILITY_MAGIC_GUARD
+     || !IsBattleMoveStatus(move) || gBattleStruct->unableToUseMove
+     || gProtectStructs[attacker].chargingTurn
+     || (gBattleStruct->moveResultFlags[target] & MOVE_RESULT_NO_EFFECT)
+     || gBattleStruct->afterlightKnellTurn[trainer][slot] == gBattleTurnCounter + 1u)
+        return FALSE;
+
+    gBattleStruct->afterlightKnellTurn[trainer][slot] = gBattleTurnCounter + 1u;
+    gLastUsedAbility = ABILITY_DEATH_KNELL;
+    RecordAbilityBattle(owner, ABILITY_DEATH_KNELL);
+    return Retaliate(owner, attacker);
+}
+
 static bool32 StatusEffect(enum BattlerId owner, enum BattlerId target, enum MoveEffect effect)
 {
     if (!IsBattlerAlive(target)) return FALSE;
@@ -378,7 +430,7 @@ s32 AfterlightAbilityEffect(enum AbilityEffect event, enum BattlerId battler, en
     {
         if (ability != ABILITY_HYPER_CUTTER && ability != ABILITY_BIG_PECKS
          && ability != ABILITY_TELEPATHY && ability != ABILITY_WHITE_SMOKE
-         && ability != ABILITY_SAND_STREAM && ability != ABILITY_SNOW_CLOAK
+         && ability != ABILITY_SNOW_CLOAK
          && ability != ABILITY_LIQUID_OOZE && ability != ABILITY_ANGER_POINT
          && ability != ABILITY_CUTE_CHARM && ability != ABILITY_PICKPOCKET)
             return -1;
@@ -390,7 +442,7 @@ s32 AfterlightAbilityEffect(enum AbilityEffect event, enum BattlerId battler, en
         {
             if (ability == ABILITY_BIG_PECKS && contact) return StatEffect(battler,battler,STAT_DEF,1);
             if (ability == ABILITY_TELEPATHY && !contact) { s->telepathyReady=TRUE;s->telepathyTarget=atk;return 0; }
-            if ((ability == ABILITY_WHITE_SMOKE || (ability == ABILITY_SAND_STREAM && GetWeather() & B_WEATHER_SANDSTORM)) && !contact) return Retaliate(battler,atk);
+            if (ability == ABILITY_WHITE_SMOKE && !contact) return Retaliate(battler,atk);
             if (ability == ABILITY_SNOW_CLOAK && !contact && GetWeather() & B_WEATHER_ICY_ANY) return StatEffect(battler,atk,STAT_SPEED,-1);
             if (ability == ABILITY_LIQUID_OOZE && contact && RandomPercentage(RNG_POISON_TOUCH,30)) return StatusEffect(battler,atk,MOVE_EFFECT_POISON);
             if (ability == ABILITY_ANGER_POINT && !gSpecialStatuses[battler].criticalHit && IsBattlerTurnDamaged(battler,EXCLUDING_SUBSTITUTES))

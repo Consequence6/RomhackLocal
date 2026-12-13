@@ -1,0 +1,10230 @@
+{
+  "Pouchip": {
+    "species_id": "SPECIES_POUCHIP",
+    "typing": "Normal",
+    "stage": 1,
+    "role": "Physical wall; contact punishment and reactive offense",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "DEFENSE_CURL"
+      ],
+      [
+        4,
+        "BITE"
+      ],
+      [
+        7,
+        "BABY_DOLL_EYES"
+      ],
+      [
+        10,
+        "HEADBUTT"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "COUNTER"
+      ],
+      [
+        19,
+        "BODY_SLAM"
+      ],
+      [
+        22,
+        "CRUNCH"
+      ],
+      [
+        26,
+        "IRON_DEFENSE"
+      ],
+      [
+        30,
+        "BODY_PRESS"
+      ],
+      [
+        34,
+        "REST"
+      ],
+      [
+        39,
+        "SLEEP_TALK"
+      ],
+      [
+        44,
+        "DOUBLE_EDGE"
+      ]
+    ],
+    "teachable": [
+      "BABY_DOLL_EYES",
+      "BITE",
+      "BODY_PRESS",
+      "BODY_SLAM",
+      "BULLDOZE",
+      "COUNTER",
+      "CRUNCH",
+      "DEFENSE_CURL",
+      "DIG",
+      "DOUBLE_EDGE",
+      "ENDURE",
+      "FACADE",
+      "HEADBUTT",
+      "HYPER_VOICE",
+      "ICE_PUNCH",
+      "IRON_DEFENSE",
+      "PROTECT",
+      "REST",
+      "ROAR",
+      "ROCK_SLIDE",
+      "ROCK_TOMB",
+      "SHADOW_CLAW",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SWIFT",
+      "TACKLE",
+      "THUNDER_PUNCH"
+    ],
+    "abilities": {
+      "Ability 1": "Gluttony",
+      "Ability 2": "Thick Fat",
+      "Hidden ability": "Healer"
+    }
+  },
+  "Posshell": {
+    "species_id": "SPECIES_POSSHELL",
+    "typing": "Normal",
+    "stage": 2,
+    "role": "Physical wall; contact punishment and reactive offense",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "DEFENSE_CURL"
+      ],
+      [
+        4,
+        "BITE"
+      ],
+      [
+        7,
+        "BABY_DOLL_EYES"
+      ],
+      [
+        10,
+        "HEADBUTT"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "COUNTER"
+      ],
+      [
+        19,
+        "BODY_SLAM"
+      ],
+      [
+        22,
+        "CRUNCH"
+      ],
+      [
+        26,
+        "IRON_DEFENSE"
+      ],
+      [
+        30,
+        "BODY_PRESS"
+      ],
+      [
+        34,
+        "REST"
+      ],
+      [
+        39,
+        "SLEEP_TALK"
+      ],
+      [
+        44,
+        "DOUBLE_EDGE"
+      ]
+    ],
+    "teachable": [
+      "BABY_DOLL_EYES",
+      "BITE",
+      "BODY_PRESS",
+      "BODY_SLAM",
+      "BULLDOZE",
+      "COUNTER",
+      "CRUNCH",
+      "DEFENSE_CURL",
+      "DIG",
+      "DOUBLE_EDGE",
+      "ENDURE",
+      "FACADE",
+      "HEADBUTT",
+      "HYPER_VOICE",
+      "ICE_PUNCH",
+      "IRON_DEFENSE",
+      "PROTECT",
+      "REST",
+      "ROAR",
+      "ROCK_SLIDE",
+      "ROCK_TOMB",
+      "SHADOW_CLAW",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SWIFT",
+      "TACKLE",
+      "THUNDER_PUNCH"
+    ],
+    "abilities": {
+      "Ability 1": "Gluttony",
+      "Ability 2": "Thick Fat",
+      "Hidden ability": "Healer"
+    }
+  },
+  "Matriossum": {
+    "species_id": "SPECIES_MATRIOSSUM",
+    "typing": "Normal",
+    "stage": 3,
+    "role": "Physical wall; contact punishment and reactive offense",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "DEFENSE_CURL"
+      ],
+      [
+        4,
+        "BITE"
+      ],
+      [
+        7,
+        "BABY_DOLL_EYES"
+      ],
+      [
+        10,
+        "HEADBUTT"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "COUNTER"
+      ],
+      [
+        19,
+        "BODY_SLAM"
+      ],
+      [
+        22,
+        "CRUNCH"
+      ],
+      [
+        26,
+        "IRON_DEFENSE"
+      ],
+      [
+        30,
+        "BODY_PRESS"
+      ],
+      [
+        34,
+        "REST"
+      ],
+      [
+        39,
+        "SLEEP_TALK"
+      ],
+      [
+        44,
+        "DOUBLE_EDGE"
+      ]
+    ],
+    "teachable": [
+      "BABY_DOLL_EYES",
+      "BITE",
+      "BODY_PRESS",
+      "BODY_SLAM",
+      "BULLDOZE",
+      "COUNTER",
+      "CRUNCH",
+      "DEFENSE_CURL",
+      "DIG",
+      "DOUBLE_EDGE",
+      "ENDURE",
+      "FACADE",
+      "HEADBUTT",
+      "HYPER_VOICE",
+      "ICE_PUNCH",
+      "IRON_DEFENSE",
+      "PROTECT",
+      "REST",
+      "ROAR",
+      "ROCK_SLIDE",
+      "ROCK_TOMB",
+      "SHADOW_CLAW",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SWIFT",
+      "TACKLE",
+      "THUNDER_PUNCH"
+    ],
+    "abilities": {
+      "Ability 1": "Gluttony",
+      "Ability 2": "Thick Fat",
+      "Hidden ability": "Healer"
+    }
+  },
+  "Piprairie": {
+    "species_id": "SPECIES_PIPRAIRIE",
+    "typing": "Normal",
+    "stage": 1,
+    "role": "Fast physical scout and noisy disruptor",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "QUICK_ATTACK"
+      ],
+      [
+        7,
+        "BITE"
+      ],
+      [
+        10,
+        "DOUBLE_KICK"
+      ],
+      [
+        13,
+        "HEADBUTT"
+      ],
+      [
+        16,
+        "THIEF"
+      ],
+      [
+        19,
+        "SLAM"
+      ],
+      [
+        22,
+        "U_TURN"
+      ],
+      [
+        26,
+        "CRUNCH"
+      ],
+      [
+        30,
+        "HYPER_FANG"
+      ],
+      [
+        34,
+        "TAUNT"
+      ],
+      [
+        39,
+        "DOUBLE_EDGE"
+      ],
+      [
+        44,
+        "ENCORE"
+      ]
+    ],
+    "teachable": [
+      "AERIAL_ACE",
+      "BITE",
+      "BODY_SLAM",
+      "CRUNCH",
+      "DIG",
+      "DOUBLE_EDGE",
+      "DOUBLE_KICK",
+      "ENCORE",
+      "ENDURE",
+      "FACADE",
+      "GROWL",
+      "HEADBUTT",
+      "HYPER_FANG",
+      "HYPER_VOICE",
+      "KNOCK_OFF",
+      "LOW_KICK",
+      "PROTECT",
+      "QUICK_ATTACK",
+      "REST",
+      "SEED_BOMB",
+      "SLAM",
+      "SLEEP_TALK",
+      "STOMPING_TANTRUM",
+      "SUBSTITUTE",
+      "SWIFT",
+      "TACKLE",
+      "TAUNT",
+      "THIEF",
+      "U_TURN"
+    ],
+    "abilities": {
+      "Ability 1": "Scrappy",
+      "Ability 2": "Soundproof",
+      "Hidden ability": "Stakeout"
+    }
+  },
+  "Holleroy": {
+    "species_id": "SPECIES_HOLLEROY",
+    "typing": "Normal",
+    "stage": 2,
+    "role": "Fast physical scout and noisy disruptor",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "QUICK_ATTACK"
+      ],
+      [
+        7,
+        "BITE"
+      ],
+      [
+        10,
+        "DOUBLE_KICK"
+      ],
+      [
+        13,
+        "HEADBUTT"
+      ],
+      [
+        16,
+        "THIEF"
+      ],
+      [
+        19,
+        "SLAM"
+      ],
+      [
+        22,
+        "U_TURN"
+      ],
+      [
+        26,
+        "CRUNCH"
+      ],
+      [
+        30,
+        "HYPER_FANG"
+      ],
+      [
+        34,
+        "TAUNT"
+      ],
+      [
+        39,
+        "DOUBLE_EDGE"
+      ],
+      [
+        44,
+        "ENCORE"
+      ]
+    ],
+    "teachable": [
+      "AERIAL_ACE",
+      "BITE",
+      "BODY_SLAM",
+      "CRUNCH",
+      "DIG",
+      "DOUBLE_EDGE",
+      "DOUBLE_KICK",
+      "ENCORE",
+      "ENDURE",
+      "FACADE",
+      "GROWL",
+      "HEADBUTT",
+      "HYPER_FANG",
+      "HYPER_VOICE",
+      "KNOCK_OFF",
+      "LOW_KICK",
+      "PROTECT",
+      "QUICK_ATTACK",
+      "REST",
+      "SEED_BOMB",
+      "SLAM",
+      "SLEEP_TALK",
+      "STOMPING_TANTRUM",
+      "SUBSTITUTE",
+      "SWIFT",
+      "TACKLE",
+      "TAUNT",
+      "THIEF",
+      "U_TURN"
+    ],
+    "abilities": {
+      "Ability 1": "Scrappy",
+      "Ability 2": "Soundproof",
+      "Hidden ability": "Stakeout"
+    }
+  },
+  "Matchlit": {
+    "species_id": "SPECIES_MATCHLIT",
+    "typing": "Fire",
+    "stage": 1,
+    "role": "Physical Fire speedster with offensive momentum",
+    "level_up": [
+      [
+        1,
+        "SCRATCH"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "EMBER"
+      ],
+      [
+        7,
+        "QUICK_ATTACK"
+      ],
+      [
+        10,
+        "FLAME_WHEEL"
+      ],
+      [
+        13,
+        "BITE"
+      ],
+      [
+        16,
+        "ROCK_SMASH"
+      ],
+      [
+        19,
+        "FLAME_CHARGE"
+      ],
+      [
+        22,
+        "SLASH"
+      ],
+      [
+        26,
+        "CRUNCH"
+      ],
+      [
+        30,
+        "FIRE_FANG"
+      ],
+      [
+        34,
+        "SWORDS_DANCE"
+      ],
+      [
+        39,
+        "FLARE_BLITZ"
+      ],
+      [
+        44,
+        "U_TURN"
+      ]
+    ],
+    "teachable": [
+      "AERIAL_ACE",
+      "BITE",
+      "CRUNCH",
+      "DIG",
+      "EMBER",
+      "ENDURE",
+      "FIRE_BLAST",
+      "FIRE_FANG",
+      "FLAMETHROWER",
+      "FLAME_CHARGE",
+      "FLAME_WHEEL",
+      "FLARE_BLITZ",
+      "LEER",
+      "LOW_KICK",
+      "OVERHEAT",
+      "POISON_JAB",
+      "PROTECT",
+      "QUICK_ATTACK",
+      "REST",
+      "ROCK_SMASH",
+      "SCRATCH",
+      "SHADOW_CLAW",
+      "SLASH",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SUNNY_DAY",
+      "SWORDS_DANCE",
+      "THUNDER_FANG",
+      "U_TURN"
+    ],
+    "abilities": {
+      "Ability 1": "Blaze",
+      "Ability 2": "Flash Fire",
+      "Hidden ability": "Hustle"
+    }
+  },
+  "Frillignite": {
+    "species_id": "SPECIES_FRILLIGNITE",
+    "typing": "Fire",
+    "stage": 2,
+    "role": "Physical Fire speedster with offensive momentum",
+    "level_up": [
+      [
+        1,
+        "SCRATCH"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "EMBER"
+      ],
+      [
+        7,
+        "QUICK_ATTACK"
+      ],
+      [
+        10,
+        "FLAME_WHEEL"
+      ],
+      [
+        13,
+        "BITE"
+      ],
+      [
+        16,
+        "ROCK_SMASH"
+      ],
+      [
+        19,
+        "FLAME_CHARGE"
+      ],
+      [
+        22,
+        "SLASH"
+      ],
+      [
+        26,
+        "CRUNCH"
+      ],
+      [
+        30,
+        "FIRE_FANG"
+      ],
+      [
+        34,
+        "SWORDS_DANCE"
+      ],
+      [
+        39,
+        "FLARE_BLITZ"
+      ],
+      [
+        44,
+        "U_TURN"
+      ]
+    ],
+    "teachable": [
+      "AERIAL_ACE",
+      "BITE",
+      "CRUNCH",
+      "DIG",
+      "EMBER",
+      "ENDURE",
+      "FIRE_BLAST",
+      "FIRE_FANG",
+      "FLAMETHROWER",
+      "FLAME_CHARGE",
+      "FLAME_WHEEL",
+      "FLARE_BLITZ",
+      "LEER",
+      "LOW_KICK",
+      "OVERHEAT",
+      "POISON_JAB",
+      "PROTECT",
+      "QUICK_ATTACK",
+      "REST",
+      "ROCK_SMASH",
+      "SCRATCH",
+      "SHADOW_CLAW",
+      "SLASH",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SUNNY_DAY",
+      "SWORDS_DANCE",
+      "THUNDER_FANG",
+      "U_TURN"
+    ],
+    "abilities": {
+      "Ability 1": "Blaze",
+      "Ability 2": "Flash Fire",
+      "Hidden ability": "Hustle"
+    }
+  },
+  "Cindillo": {
+    "species_id": "SPECIES_CINDILLO",
+    "typing": "Fire",
+    "stage": 1,
+    "role": "Armored physical Fire bruiser",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "DEFENSE_CURL"
+      ],
+      [
+        4,
+        "EMBER"
+      ],
+      [
+        7,
+        "ROLLOUT"
+      ],
+      [
+        10,
+        "FLAME_WHEEL"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "BULLDOZE"
+      ],
+      [
+        19,
+        "FIRE_FANG"
+      ],
+      [
+        22,
+        "IRON_DEFENSE"
+      ],
+      [
+        26,
+        "BODY_SLAM"
+      ],
+      [
+        30,
+        "FIRE_PUNCH"
+      ],
+      [
+        34,
+        "DRILL_RUN"
+      ],
+      [
+        39,
+        "FLARE_BLITZ"
+      ],
+      [
+        44,
+        "HEAVY_SLAM"
+      ]
+    ],
+    "teachable": [
+      "BODY_PRESS",
+      "BODY_SLAM",
+      "BULLDOZE",
+      "CRUNCH",
+      "DEFENSE_CURL",
+      "DRILL_RUN",
+      "EARTHQUAKE",
+      "EMBER",
+      "ENDURE",
+      "FIRE_BLAST",
+      "FIRE_FANG",
+      "FIRE_PUNCH",
+      "FLAMETHROWER",
+      "FLAME_WHEEL",
+      "FLARE_BLITZ",
+      "HEAVY_SLAM",
+      "IRON_DEFENSE",
+      "IRON_HEAD",
+      "OVERHEAT",
+      "PROTECT",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_TOMB",
+      "ROLLOUT",
+      "SLEEP_TALK",
+      "STONE_EDGE",
+      "SUBSTITUTE",
+      "SUNNY_DAY",
+      "TACKLE"
+    ],
+    "abilities": {
+      "Ability 1": "Flame Body",
+      "Ability 2": "Magma Armor",
+      "Hidden ability": "Stamina"
+    }
+  },
+  "Pyroscale": {
+    "species_id": "SPECIES_PYROSCALE",
+    "typing": "Fire",
+    "stage": 2,
+    "role": "Armored physical Fire bruiser",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "DEFENSE_CURL"
+      ],
+      [
+        4,
+        "EMBER"
+      ],
+      [
+        7,
+        "ROLLOUT"
+      ],
+      [
+        10,
+        "FLAME_WHEEL"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "BULLDOZE"
+      ],
+      [
+        19,
+        "FIRE_FANG"
+      ],
+      [
+        22,
+        "IRON_DEFENSE"
+      ],
+      [
+        26,
+        "BODY_SLAM"
+      ],
+      [
+        30,
+        "FIRE_PUNCH"
+      ],
+      [
+        34,
+        "DRILL_RUN"
+      ],
+      [
+        39,
+        "FLARE_BLITZ"
+      ],
+      [
+        44,
+        "HEAVY_SLAM"
+      ]
+    ],
+    "teachable": [
+      "BODY_PRESS",
+      "BODY_SLAM",
+      "BULLDOZE",
+      "CRUNCH",
+      "DEFENSE_CURL",
+      "DRILL_RUN",
+      "EARTHQUAKE",
+      "EMBER",
+      "ENDURE",
+      "FIRE_BLAST",
+      "FIRE_FANG",
+      "FIRE_PUNCH",
+      "FLAMETHROWER",
+      "FLAME_WHEEL",
+      "FLARE_BLITZ",
+      "HEAVY_SLAM",
+      "IRON_DEFENSE",
+      "IRON_HEAD",
+      "OVERHEAT",
+      "PROTECT",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_TOMB",
+      "ROLLOUT",
+      "SLEEP_TALK",
+      "STONE_EDGE",
+      "SUBSTITUTE",
+      "SUNNY_DAY",
+      "TACKLE"
+    ],
+    "abilities": {
+      "Ability 1": "Flame Body",
+      "Ability 2": "Magma Armor",
+      "Hidden ability": "Stamina"
+    }
+  },
+  "Dripir": {
+    "species_id": "SPECIES_DRIPIR",
+    "typing": "Water",
+    "stage": 1,
+    "role": "Bulky special Water attacker with drainage",
+    "level_up": [
+      [
+        1,
+        "WATER_GUN"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "CONFUSION"
+      ],
+      [
+        7,
+        "WATER_PULSE"
+      ],
+      [
+        10,
+        "DISABLE"
+      ],
+      [
+        13,
+        "PSYBEAM"
+      ],
+      [
+        16,
+        "BRINE"
+      ],
+      [
+        19,
+        "MEGA_DRAIN"
+      ],
+      [
+        22,
+        "AQUA_RING"
+      ],
+      [
+        26,
+        "SURF"
+      ],
+      [
+        30,
+        "GIGA_DRAIN"
+      ],
+      [
+        34,
+        "AMNESIA"
+      ],
+      [
+        39,
+        "HYDRO_PUMP"
+      ],
+      [
+        44,
+        "PSYCHIC"
+      ]
+    ],
+    "teachable": [
+      "AMNESIA",
+      "AQUA_RING",
+      "BRINE",
+      "CHILLING_WATER",
+      "CONFUSION",
+      "DISABLE",
+      "ENDURE",
+      "ENERGY_BALL",
+      "GIGA_DRAIN",
+      "GRASS_KNOT",
+      "GROWL",
+      "HYDRO_PUMP",
+      "ICE_BEAM",
+      "ICY_WIND",
+      "MEGA_DRAIN",
+      "PROTECT",
+      "PSYBEAM",
+      "PSYCHIC",
+      "RAIN_DANCE",
+      "REST",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SURF",
+      "WATER_GUN",
+      "WATER_PULSE"
+    ],
+    "abilities": {
+      "Ability 1": "Water Absorb",
+      "Ability 2": "Own Tempo",
+      "Hidden ability": "Rain Dish"
+    }
+  },
+  "Aquapir": {
+    "species_id": "SPECIES_AQUAPIR",
+    "typing": "Water",
+    "stage": 2,
+    "role": "Bulky special Water attacker with drainage",
+    "level_up": [
+      [
+        1,
+        "WATER_GUN"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "CONFUSION"
+      ],
+      [
+        7,
+        "WATER_PULSE"
+      ],
+      [
+        10,
+        "DISABLE"
+      ],
+      [
+        13,
+        "PSYBEAM"
+      ],
+      [
+        16,
+        "BRINE"
+      ],
+      [
+        19,
+        "MEGA_DRAIN"
+      ],
+      [
+        22,
+        "AQUA_RING"
+      ],
+      [
+        26,
+        "SURF"
+      ],
+      [
+        30,
+        "GIGA_DRAIN"
+      ],
+      [
+        34,
+        "AMNESIA"
+      ],
+      [
+        39,
+        "HYDRO_PUMP"
+      ],
+      [
+        44,
+        "PSYCHIC"
+      ]
+    ],
+    "teachable": [
+      "AMNESIA",
+      "AQUA_RING",
+      "BRINE",
+      "CHILLING_WATER",
+      "CONFUSION",
+      "DISABLE",
+      "ENDURE",
+      "ENERGY_BALL",
+      "GIGA_DRAIN",
+      "GRASS_KNOT",
+      "GROWL",
+      "HYDRO_PUMP",
+      "ICE_BEAM",
+      "ICY_WIND",
+      "MEGA_DRAIN",
+      "PROTECT",
+      "PSYBEAM",
+      "PSYCHIC",
+      "RAIN_DANCE",
+      "REST",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SURF",
+      "WATER_GUN",
+      "WATER_PULSE"
+    ],
+    "abilities": {
+      "Ability 1": "Water Absorb",
+      "Ability 2": "Own Tempo",
+      "Hidden ability": "Rain Dish"
+    }
+  },
+  "Siphlet": {
+    "species_id": "SPECIES_SIPHLET",
+    "typing": "Water",
+    "stage": 1,
+    "role": "Fast special aquatic pivot",
+    "level_up": [
+      [
+        1,
+        "WATER_GUN"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "WRAP"
+      ],
+      [
+        7,
+        "WATER_PULSE"
+      ],
+      [
+        10,
+        "ACID"
+      ],
+      [
+        13,
+        "AURORA_BEAM"
+      ],
+      [
+        16,
+        "BUBBLE_BEAM"
+      ],
+      [
+        19,
+        "ACID_SPRAY"
+      ],
+      [
+        22,
+        "FLIP_TURN"
+      ],
+      [
+        26,
+        "SURF"
+      ],
+      [
+        30,
+        "ICE_BEAM"
+      ],
+      [
+        34,
+        "HAZE"
+      ],
+      [
+        39,
+        "HYDRO_PUMP"
+      ],
+      [
+        44,
+        "DARK_PULSE"
+      ]
+    ],
+    "teachable": [
+      "ACID",
+      "ACID_SPRAY",
+      "AURORA_BEAM",
+      "BRINE",
+      "BUBBLE_BEAM",
+      "CHILLING_WATER",
+      "DARK_PULSE",
+      "ENDURE",
+      "FLIP_TURN",
+      "HAZE",
+      "HYDRO_PUMP",
+      "ICE_BEAM",
+      "ICY_WIND",
+      "LEER",
+      "PROTECT",
+      "RAIN_DANCE",
+      "REST",
+      "SHADOW_BALL",
+      "SIGNAL_BEAM",
+      "SLEEP_TALK",
+      "SLUDGE_BOMB",
+      "SUBSTITUTE",
+      "SURF",
+      "WATER_GUN",
+      "WATER_PULSE",
+      "WRAP"
+    ],
+    "abilities": {
+      "Ability 1": "Torrent",
+      "Ability 2": "Suction Cups",
+      "Hidden ability": "Mega Launcher"
+    }
+  },
+  "Nautalisk": {
+    "species_id": "SPECIES_NAUTALISK",
+    "typing": "Water",
+    "stage": 2,
+    "role": "Fast special aquatic pivot",
+    "level_up": [
+      [
+        1,
+        "WATER_GUN"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "WRAP"
+      ],
+      [
+        7,
+        "WATER_PULSE"
+      ],
+      [
+        10,
+        "ACID"
+      ],
+      [
+        13,
+        "AURORA_BEAM"
+      ],
+      [
+        16,
+        "BUBBLE_BEAM"
+      ],
+      [
+        19,
+        "ACID_SPRAY"
+      ],
+      [
+        22,
+        "FLIP_TURN"
+      ],
+      [
+        26,
+        "SURF"
+      ],
+      [
+        30,
+        "ICE_BEAM"
+      ],
+      [
+        34,
+        "HAZE"
+      ],
+      [
+        39,
+        "HYDRO_PUMP"
+      ],
+      [
+        44,
+        "DARK_PULSE"
+      ]
+    ],
+    "teachable": [
+      "ACID",
+      "ACID_SPRAY",
+      "AURORA_BEAM",
+      "BRINE",
+      "BUBBLE_BEAM",
+      "CHILLING_WATER",
+      "DARK_PULSE",
+      "ENDURE",
+      "FLIP_TURN",
+      "HAZE",
+      "HYDRO_PUMP",
+      "ICE_BEAM",
+      "ICY_WIND",
+      "LEER",
+      "PROTECT",
+      "RAIN_DANCE",
+      "REST",
+      "SHADOW_BALL",
+      "SIGNAL_BEAM",
+      "SLEEP_TALK",
+      "SLUDGE_BOMB",
+      "SUBSTITUTE",
+      "SURF",
+      "WATER_GUN",
+      "WATER_PULSE",
+      "WRAP"
+    ],
+    "abilities": {
+      "Ability 1": "Torrent",
+      "Ability 2": "Suction Cups",
+      "Hidden ability": "Mega Launcher"
+    }
+  },
+  "Quillvolt": {
+    "species_id": "SPECIES_QUILLVOLT",
+    "typing": "Electric",
+    "stage": 1,
+    "role": "Mixed wall with physical Electric attacks",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "DEFENSE_CURL"
+      ],
+      [
+        4,
+        "THUNDER_SHOCK"
+      ],
+      [
+        7,
+        "PIN_MISSILE"
+      ],
+      [
+        10,
+        "SPARK"
+      ],
+      [
+        13,
+        "ROLLOUT"
+      ],
+      [
+        16,
+        "THUNDER_WAVE"
+      ],
+      [
+        19,
+        "ROCK_TOMB"
+      ],
+      [
+        22,
+        "SPIKES"
+      ],
+      [
+        26,
+        "DISCHARGE"
+      ],
+      [
+        30,
+        "IRON_DEFENSE"
+      ],
+      [
+        34,
+        "BODY_PRESS"
+      ],
+      [
+        39,
+        "WILD_CHARGE"
+      ],
+      [
+        44,
+        "SPIKY_SHIELD"
+      ]
+    ],
+    "teachable": [
+      "BODY_PRESS",
+      "BULLDOZE",
+      "DEFENSE_CURL",
+      "DISCHARGE",
+      "ENDURE",
+      "GYRO_BALL",
+      "IRON_DEFENSE",
+      "PIN_MISSILE",
+      "POISON_JAB",
+      "PROTECT",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_TOMB",
+      "ROLLOUT",
+      "SHOCK_WAVE",
+      "SLEEP_TALK",
+      "SPARK",
+      "SPIKES",
+      "SPIKY_SHIELD",
+      "SUBSTITUTE",
+      "TACKLE",
+      "THUNDERBOLT",
+      "THUNDER_PUNCH",
+      "THUNDER_SHOCK",
+      "THUNDER_WAVE",
+      "VOLT_SWITCH",
+      "WILD_CHARGE"
+    ],
+    "abilities": {
+      "Ability 1": "Static",
+      "Ability 2": "Iron Barbs",
+      "Hidden ability": "White Smoke"
+    }
+  },
+  "Bristorm": {
+    "species_id": "SPECIES_BRISTORM",
+    "typing": "Electric",
+    "stage": 2,
+    "role": "Mixed wall with physical Electric attacks",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "DEFENSE_CURL"
+      ],
+      [
+        4,
+        "THUNDER_SHOCK"
+      ],
+      [
+        7,
+        "PIN_MISSILE"
+      ],
+      [
+        10,
+        "SPARK"
+      ],
+      [
+        13,
+        "ROLLOUT"
+      ],
+      [
+        16,
+        "THUNDER_WAVE"
+      ],
+      [
+        19,
+        "ROCK_TOMB"
+      ],
+      [
+        22,
+        "SPIKES"
+      ],
+      [
+        26,
+        "DISCHARGE"
+      ],
+      [
+        30,
+        "IRON_DEFENSE"
+      ],
+      [
+        34,
+        "BODY_PRESS"
+      ],
+      [
+        39,
+        "WILD_CHARGE"
+      ],
+      [
+        44,
+        "SPIKY_SHIELD"
+      ]
+    ],
+    "teachable": [
+      "BODY_PRESS",
+      "BULLDOZE",
+      "DEFENSE_CURL",
+      "DISCHARGE",
+      "ENDURE",
+      "GYRO_BALL",
+      "IRON_DEFENSE",
+      "PIN_MISSILE",
+      "POISON_JAB",
+      "PROTECT",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_TOMB",
+      "ROLLOUT",
+      "SHOCK_WAVE",
+      "SLEEP_TALK",
+      "SPARK",
+      "SPIKES",
+      "SPIKY_SHIELD",
+      "SUBSTITUTE",
+      "TACKLE",
+      "THUNDERBOLT",
+      "THUNDER_PUNCH",
+      "THUNDER_SHOCK",
+      "THUNDER_WAVE",
+      "VOLT_SWITCH",
+      "WILD_CHARGE"
+    ],
+    "abilities": {
+      "Ability 1": "Static",
+      "Ability 2": "Iron Barbs",
+      "Hidden ability": "White Smoke"
+    }
+  },
+  "Quillossus": {
+    "species_id": "SPECIES_QUILLOSSUS",
+    "typing": "Electric",
+    "stage": 3,
+    "role": "Mixed wall with physical Electric attacks",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "DEFENSE_CURL"
+      ],
+      [
+        4,
+        "THUNDER_SHOCK"
+      ],
+      [
+        7,
+        "PIN_MISSILE"
+      ],
+      [
+        10,
+        "SPARK"
+      ],
+      [
+        13,
+        "ROLLOUT"
+      ],
+      [
+        16,
+        "THUNDER_WAVE"
+      ],
+      [
+        19,
+        "ROCK_TOMB"
+      ],
+      [
+        22,
+        "SPIKES"
+      ],
+      [
+        26,
+        "DISCHARGE"
+      ],
+      [
+        30,
+        "IRON_DEFENSE"
+      ],
+      [
+        34,
+        "BODY_PRESS"
+      ],
+      [
+        39,
+        "WILD_CHARGE"
+      ],
+      [
+        44,
+        "SPIKY_SHIELD"
+      ]
+    ],
+    "teachable": [
+      "BODY_PRESS",
+      "BULLDOZE",
+      "DEFENSE_CURL",
+      "DISCHARGE",
+      "ENDURE",
+      "GYRO_BALL",
+      "IRON_DEFENSE",
+      "PIN_MISSILE",
+      "POISON_JAB",
+      "PROTECT",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_TOMB",
+      "ROLLOUT",
+      "SHOCK_WAVE",
+      "SLEEP_TALK",
+      "SPARK",
+      "SPIKES",
+      "SPIKY_SHIELD",
+      "SUBSTITUTE",
+      "TACKLE",
+      "THUNDERBOLT",
+      "THUNDER_PUNCH",
+      "THUNDER_SHOCK",
+      "THUNDER_WAVE",
+      "VOLT_SWITCH",
+      "WILD_CHARGE"
+    ],
+    "abilities": {
+      "Ability 1": "Static",
+      "Ability 2": "Iron Barbs",
+      "Hidden ability": "White Smoke"
+    }
+  },
+  "Gecklick": {
+    "species_id": "SPECIES_GECKLICK",
+    "typing": "Electric",
+    "stage": 1,
+    "role": "Fast physical Electric hunter",
+    "level_up": [
+      [
+        1,
+        "SCRATCH"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "THUNDER_SHOCK"
+      ],
+      [
+        7,
+        "QUICK_ATTACK"
+      ],
+      [
+        10,
+        "SPARK"
+      ],
+      [
+        13,
+        "BITE"
+      ],
+      [
+        16,
+        "THUNDER_FANG"
+      ],
+      [
+        19,
+        "DIG"
+      ],
+      [
+        22,
+        "ACROBATICS"
+      ],
+      [
+        26,
+        "THUNDER_PUNCH"
+      ],
+      [
+        30,
+        "CRUNCH"
+      ],
+      [
+        34,
+        "AGILITY"
+      ],
+      [
+        39,
+        "WILD_CHARGE"
+      ],
+      [
+        44,
+        "DRAGON_CLAW"
+      ]
+    ],
+    "teachable": [
+      "ACROBATICS",
+      "AGILITY",
+      "BITE",
+      "BRICK_BREAK",
+      "CRUNCH",
+      "DIG",
+      "DRAGON_CLAW",
+      "ENDURE",
+      "FIRE_FANG",
+      "ICE_FANG",
+      "IRON_TAIL",
+      "LEER",
+      "PROTECT",
+      "QUICK_ATTACK",
+      "REST",
+      "ROCK_TOMB",
+      "SCRATCH",
+      "SHOCK_WAVE",
+      "SLEEP_TALK",
+      "SPARK",
+      "SUBSTITUTE",
+      "THUNDERBOLT",
+      "THUNDER_FANG",
+      "THUNDER_PUNCH",
+      "THUNDER_SHOCK",
+      "THUNDER_WAVE",
+      "U_TURN",
+      "WILD_CHARGE"
+    ],
+    "abilities": {
+      "Ability 1": "Compound Eyes",
+      "Ability 2": "Limber",
+      "Hidden ability": "Strong Jaw"
+    }
+  },
+  "Dynomodo": {
+    "species_id": "SPECIES_DYNOMODO",
+    "typing": "Electric",
+    "stage": 2,
+    "role": "Fast physical Electric hunter",
+    "level_up": [
+      [
+        1,
+        "SCRATCH"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "THUNDER_SHOCK"
+      ],
+      [
+        7,
+        "QUICK_ATTACK"
+      ],
+      [
+        10,
+        "SPARK"
+      ],
+      [
+        13,
+        "BITE"
+      ],
+      [
+        16,
+        "THUNDER_FANG"
+      ],
+      [
+        19,
+        "DIG"
+      ],
+      [
+        22,
+        "ACROBATICS"
+      ],
+      [
+        26,
+        "THUNDER_PUNCH"
+      ],
+      [
+        30,
+        "CRUNCH"
+      ],
+      [
+        34,
+        "AGILITY"
+      ],
+      [
+        39,
+        "WILD_CHARGE"
+      ],
+      [
+        44,
+        "DRAGON_CLAW"
+      ]
+    ],
+    "teachable": [
+      "ACROBATICS",
+      "AGILITY",
+      "BITE",
+      "BRICK_BREAK",
+      "CRUNCH",
+      "DIG",
+      "DRAGON_CLAW",
+      "ENDURE",
+      "FIRE_FANG",
+      "ICE_FANG",
+      "IRON_TAIL",
+      "LEER",
+      "PROTECT",
+      "QUICK_ATTACK",
+      "REST",
+      "ROCK_TOMB",
+      "SCRATCH",
+      "SHOCK_WAVE",
+      "SLEEP_TALK",
+      "SPARK",
+      "SUBSTITUTE",
+      "THUNDERBOLT",
+      "THUNDER_FANG",
+      "THUNDER_PUNCH",
+      "THUNDER_SHOCK",
+      "THUNDER_WAVE",
+      "U_TURN",
+      "WILD_CHARGE"
+    ],
+    "abilities": {
+      "Ability 1": "Compound Eyes",
+      "Ability 2": "Limber",
+      "Hidden ability": "Strong Jaw"
+    }
+  },
+  "Tumblever": {
+    "species_id": "SPECIES_TUMBLEVER",
+    "typing": "Grass",
+    "stage": 1,
+    "role": "Physical Grass rabbit with hit-and-run attacks",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "TAIL_WHIP"
+      ],
+      [
+        4,
+        "LEAFAGE"
+      ],
+      [
+        7,
+        "QUICK_ATTACK"
+      ],
+      [
+        10,
+        "DOUBLE_KICK"
+      ],
+      [
+        13,
+        "RAZOR_LEAF"
+      ],
+      [
+        16,
+        "AERIAL_ACE"
+      ],
+      [
+        19,
+        "SEED_BOMB"
+      ],
+      [
+        22,
+        "U_TURN"
+      ],
+      [
+        26,
+        "JUMP_KICK"
+      ],
+      [
+        30,
+        "LEAF_BLADE"
+      ],
+      [
+        34,
+        "SWORDS_DANCE"
+      ],
+      [
+        39,
+        "WOOD_HAMMER"
+      ],
+      [
+        44,
+        "BOUNCE"
+      ]
+    ],
+    "teachable": [
+      "ACROBATICS",
+      "AERIAL_ACE",
+      "BOUNCE",
+      "DIG",
+      "DOUBLE_KICK",
+      "ENDURE",
+      "ENERGY_BALL",
+      "GRASS_KNOT",
+      "JUMP_KICK",
+      "LEAFAGE",
+      "LEAF_BLADE",
+      "LOW_KICK",
+      "POISON_JAB",
+      "PROTECT",
+      "QUICK_ATTACK",
+      "RAZOR_LEAF",
+      "REST",
+      "ROCK_TOMB",
+      "SEED_BOMB",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SUNNY_DAY",
+      "SWORDS_DANCE",
+      "TACKLE",
+      "TAIL_WHIP",
+      "THIEF",
+      "U_TURN",
+      "WOOD_HAMMER"
+    ],
+    "abilities": {
+      "Ability 1": "Overgrow",
+      "Ability 2": "Reckless",
+      "Hidden ability": "Infiltrator"
+    }
+  },
+  "Brambunny": {
+    "species_id": "SPECIES_BRAMBUNNY",
+    "typing": "Grass",
+    "stage": 2,
+    "role": "Physical Grass rabbit with hit-and-run attacks",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "TAIL_WHIP"
+      ],
+      [
+        4,
+        "LEAFAGE"
+      ],
+      [
+        7,
+        "QUICK_ATTACK"
+      ],
+      [
+        10,
+        "DOUBLE_KICK"
+      ],
+      [
+        13,
+        "RAZOR_LEAF"
+      ],
+      [
+        16,
+        "AERIAL_ACE"
+      ],
+      [
+        19,
+        "SEED_BOMB"
+      ],
+      [
+        22,
+        "U_TURN"
+      ],
+      [
+        26,
+        "JUMP_KICK"
+      ],
+      [
+        30,
+        "LEAF_BLADE"
+      ],
+      [
+        34,
+        "SWORDS_DANCE"
+      ],
+      [
+        39,
+        "WOOD_HAMMER"
+      ],
+      [
+        44,
+        "BOUNCE"
+      ]
+    ],
+    "teachable": [
+      "ACROBATICS",
+      "AERIAL_ACE",
+      "BOUNCE",
+      "DIG",
+      "DOUBLE_KICK",
+      "ENDURE",
+      "ENERGY_BALL",
+      "GRASS_KNOT",
+      "JUMP_KICK",
+      "LEAFAGE",
+      "LEAF_BLADE",
+      "LOW_KICK",
+      "POISON_JAB",
+      "PROTECT",
+      "QUICK_ATTACK",
+      "RAZOR_LEAF",
+      "REST",
+      "ROCK_TOMB",
+      "SEED_BOMB",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SUNNY_DAY",
+      "SWORDS_DANCE",
+      "TACKLE",
+      "TAIL_WHIP",
+      "THIEF",
+      "U_TURN",
+      "WOOD_HAMMER"
+    ],
+    "abilities": {
+      "Ability 1": "Overgrow",
+      "Ability 2": "Reckless",
+      "Hidden ability": "Infiltrator"
+    }
+  },
+  "Slovenleaf": {
+    "species_id": "SPECIES_SLOVENLEAF",
+    "typing": "Grass",
+    "stage": 1,
+    "role": "Defensive canopy support; disruption over sweeping",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "ABSORB"
+      ],
+      [
+        7,
+        "YAWN"
+      ],
+      [
+        10,
+        "MEGA_DRAIN"
+      ],
+      [
+        13,
+        "LEECH_SEED"
+      ],
+      [
+        16,
+        "ROCK_TOMB"
+      ],
+      [
+        19,
+        "MAGICAL_LEAF"
+      ],
+      [
+        22,
+        "INGRAIN"
+      ],
+      [
+        26,
+        "GIGA_DRAIN"
+      ],
+      [
+        30,
+        "BODY_SLAM"
+      ],
+      [
+        34,
+        "AMNESIA"
+      ],
+      [
+        39,
+        "SYNTHESIS"
+      ],
+      [
+        44,
+        "SEED_BOMB"
+      ]
+    ],
+    "teachable": [
+      "ABSORB",
+      "AMNESIA",
+      "BODY_PRESS",
+      "BODY_SLAM",
+      "BULLDOZE",
+      "EARTH_POWER",
+      "ENDURE",
+      "ENERGY_BALL",
+      "GIGA_DRAIN",
+      "GRASS_KNOT",
+      "GROWL",
+      "INGRAIN",
+      "LEECH_SEED",
+      "LIGHT_SCREEN",
+      "MAGICAL_LEAF",
+      "MEGA_DRAIN",
+      "PROTECT",
+      "REST",
+      "ROCK_TOMB",
+      "SAFEGUARD",
+      "SEED_BOMB",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SUNNY_DAY",
+      "SYNTHESIS",
+      "TACKLE",
+      "YAWN"
+    ],
+    "abilities": {
+      "Ability 1": "Leaf Guard",
+      "Ability 2": "Flower Veil",
+      "Hidden ability": "Unaware"
+    }
+  },
+  "Canopoth": {
+    "species_id": "SPECIES_CANOPOTH",
+    "typing": "Grass",
+    "stage": 2,
+    "role": "Defensive canopy support; disruption over sweeping",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "ABSORB"
+      ],
+      [
+        7,
+        "YAWN"
+      ],
+      [
+        10,
+        "MEGA_DRAIN"
+      ],
+      [
+        13,
+        "LEECH_SEED"
+      ],
+      [
+        16,
+        "ROCK_TOMB"
+      ],
+      [
+        19,
+        "MAGICAL_LEAF"
+      ],
+      [
+        22,
+        "INGRAIN"
+      ],
+      [
+        26,
+        "GIGA_DRAIN"
+      ],
+      [
+        30,
+        "BODY_SLAM"
+      ],
+      [
+        34,
+        "AMNESIA"
+      ],
+      [
+        39,
+        "SYNTHESIS"
+      ],
+      [
+        44,
+        "SEED_BOMB"
+      ]
+    ],
+    "teachable": [
+      "ABSORB",
+      "AMNESIA",
+      "BODY_PRESS",
+      "BODY_SLAM",
+      "BULLDOZE",
+      "EARTH_POWER",
+      "ENDURE",
+      "ENERGY_BALL",
+      "GIGA_DRAIN",
+      "GRASS_KNOT",
+      "GROWL",
+      "INGRAIN",
+      "LEECH_SEED",
+      "LIGHT_SCREEN",
+      "MAGICAL_LEAF",
+      "MEGA_DRAIN",
+      "PROTECT",
+      "REST",
+      "ROCK_TOMB",
+      "SAFEGUARD",
+      "SEED_BOMB",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SUNNY_DAY",
+      "SYNTHESIS",
+      "TACKLE",
+      "YAWN"
+    ],
+    "abilities": {
+      "Ability 1": "Leaf Guard",
+      "Ability 2": "Flower Veil",
+      "Hidden ability": "Unaware"
+    }
+  },
+  "Glintlet": {
+    "species_id": "SPECIES_GLINTLET",
+    "typing": "Ice",
+    "stage": 1,
+    "role": "Fast special Ice attacker with reflective utility",
+    "level_up": [
+      [
+        1,
+        "POWDER_SNOW"
+      ],
+      [
+        1,
+        "HARDEN"
+      ],
+      [
+        4,
+        "CONFUSION"
+      ],
+      [
+        7,
+        "ICY_WIND"
+      ],
+      [
+        10,
+        "SWIFT"
+      ],
+      [
+        13,
+        "MIRROR_SHOT"
+      ],
+      [
+        16,
+        "AURORA_BEAM"
+      ],
+      [
+        19,
+        "PSYBEAM"
+      ],
+      [
+        22,
+        "LIGHT_SCREEN"
+      ],
+      [
+        26,
+        "ICE_BEAM"
+      ],
+      [
+        30,
+        "FLASH_CANNON"
+      ],
+      [
+        34,
+        "CALM_MIND"
+      ],
+      [
+        39,
+        "BLIZZARD"
+      ],
+      [
+        44,
+        "MIRROR_COAT"
+      ]
+    ],
+    "teachable": [
+      "AURORA_BEAM",
+      "BLIZZARD",
+      "CALM_MIND",
+      "CONFUSION",
+      "DAZZLING_GLEAM",
+      "ENDURE",
+      "FLASH_CANNON",
+      "HARDEN",
+      "ICE_BEAM",
+      "ICY_WIND",
+      "LIGHT_SCREEN",
+      "MIRROR_COAT",
+      "MIRROR_SHOT",
+      "POWDER_SNOW",
+      "PROTECT",
+      "PSYBEAM",
+      "PSYCHIC",
+      "REST",
+      "SHADOW_BALL",
+      "SIGNAL_BEAM",
+      "SLEEP_TALK",
+      "SNOWSCAPE",
+      "SUBSTITUTE",
+      "SWIFT",
+      "WATER_PULSE"
+    ],
+    "abilities": {
+      "Ability 1": "Illuminate",
+      "Ability 2": "Snow Cloak",
+      "Hidden ability": "Magic Bounce"
+    }
+  },
+  "Rimeflect": {
+    "species_id": "SPECIES_RIMEFLECT",
+    "typing": "Ice",
+    "stage": 2,
+    "role": "Fast special Ice attacker with reflective utility",
+    "level_up": [
+      [
+        1,
+        "POWDER_SNOW"
+      ],
+      [
+        1,
+        "HARDEN"
+      ],
+      [
+        4,
+        "CONFUSION"
+      ],
+      [
+        7,
+        "ICY_WIND"
+      ],
+      [
+        10,
+        "SWIFT"
+      ],
+      [
+        13,
+        "MIRROR_SHOT"
+      ],
+      [
+        16,
+        "AURORA_BEAM"
+      ],
+      [
+        19,
+        "PSYBEAM"
+      ],
+      [
+        22,
+        "LIGHT_SCREEN"
+      ],
+      [
+        26,
+        "ICE_BEAM"
+      ],
+      [
+        30,
+        "FLASH_CANNON"
+      ],
+      [
+        34,
+        "CALM_MIND"
+      ],
+      [
+        39,
+        "BLIZZARD"
+      ],
+      [
+        44,
+        "MIRROR_COAT"
+      ]
+    ],
+    "teachable": [
+      "AURORA_BEAM",
+      "BLIZZARD",
+      "CALM_MIND",
+      "CONFUSION",
+      "DAZZLING_GLEAM",
+      "ENDURE",
+      "FLASH_CANNON",
+      "HARDEN",
+      "ICE_BEAM",
+      "ICY_WIND",
+      "LIGHT_SCREEN",
+      "MIRROR_COAT",
+      "MIRROR_SHOT",
+      "POWDER_SNOW",
+      "PROTECT",
+      "PSYBEAM",
+      "PSYCHIC",
+      "REST",
+      "SHADOW_BALL",
+      "SIGNAL_BEAM",
+      "SLEEP_TALK",
+      "SNOWSCAPE",
+      "SUBSTITUTE",
+      "SWIFT",
+      "WATER_PULSE"
+    ],
+    "abilities": {
+      "Ability 1": "Illuminate",
+      "Ability 2": "Snow Cloak",
+      "Hidden ability": "Magic Bounce"
+    }
+  },
+  "Snowbrick": {
+    "species_id": "SPECIES_SNOWBRICK",
+    "typing": "Ice",
+    "stage": 1,
+    "role": "Physical Ice fortress and hazard remover",
+    "level_up": [
+      [
+        1,
+        "POWDER_SNOW"
+      ],
+      [
+        1,
+        "HARDEN"
+      ],
+      [
+        4,
+        "TACKLE"
+      ],
+      [
+        7,
+        "ROCK_THROW"
+      ],
+      [
+        10,
+        "ICY_WIND"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "AVALANCHE"
+      ],
+      [
+        19,
+        "ICE_PUNCH"
+      ],
+      [
+        22,
+        "IRON_DEFENSE"
+      ],
+      [
+        26,
+        "BODY_PRESS"
+      ],
+      [
+        30,
+        "ICE_SPINNER"
+      ],
+      [
+        34,
+        "STEALTH_ROCK"
+      ],
+      [
+        39,
+        "HEAVY_SLAM"
+      ],
+      [
+        44,
+        "ICICLE_CRASH"
+      ]
+    ],
+    "teachable": [
+      "AVALANCHE",
+      "BLIZZARD",
+      "BODY_PRESS",
+      "BULLDOZE",
+      "CHILLING_WATER",
+      "ENDURE",
+      "FLASH_CANNON",
+      "GYRO_BALL",
+      "HARDEN",
+      "HAZE",
+      "HEAVY_SLAM",
+      "ICE_BEAM",
+      "ICE_PUNCH",
+      "ICE_SPINNER",
+      "ICICLE_CRASH",
+      "ICY_WIND",
+      "IRON_DEFENSE",
+      "POWDER_SNOW",
+      "PROTECT",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_THROW",
+      "ROCK_TOMB",
+      "SLEEP_TALK",
+      "SNOWSCAPE",
+      "STEALTH_ROCK",
+      "SUBSTITUTE",
+      "TACKLE"
+    ],
+    "abilities": {
+      "Ability 1": "Ice Body",
+      "Ability 2": "Battle Armor",
+      "Hidden ability": "Filter"
+    }
+  },
+  "Citadice": {
+    "species_id": "SPECIES_CITADICE",
+    "typing": "Ice",
+    "stage": 2,
+    "role": "Physical Ice fortress and hazard remover",
+    "level_up": [
+      [
+        1,
+        "POWDER_SNOW"
+      ],
+      [
+        1,
+        "HARDEN"
+      ],
+      [
+        4,
+        "TACKLE"
+      ],
+      [
+        7,
+        "ROCK_THROW"
+      ],
+      [
+        10,
+        "ICY_WIND"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "AVALANCHE"
+      ],
+      [
+        19,
+        "ICE_PUNCH"
+      ],
+      [
+        22,
+        "IRON_DEFENSE"
+      ],
+      [
+        26,
+        "BODY_PRESS"
+      ],
+      [
+        30,
+        "ICE_SPINNER"
+      ],
+      [
+        34,
+        "STEALTH_ROCK"
+      ],
+      [
+        39,
+        "HEAVY_SLAM"
+      ],
+      [
+        44,
+        "ICICLE_CRASH"
+      ]
+    ],
+    "teachable": [
+      "AVALANCHE",
+      "BLIZZARD",
+      "BODY_PRESS",
+      "BULLDOZE",
+      "CHILLING_WATER",
+      "ENDURE",
+      "FLASH_CANNON",
+      "GYRO_BALL",
+      "HARDEN",
+      "HAZE",
+      "HEAVY_SLAM",
+      "ICE_BEAM",
+      "ICE_PUNCH",
+      "ICE_SPINNER",
+      "ICICLE_CRASH",
+      "ICY_WIND",
+      "IRON_DEFENSE",
+      "POWDER_SNOW",
+      "PROTECT",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_THROW",
+      "ROCK_TOMB",
+      "SLEEP_TALK",
+      "SNOWSCAPE",
+      "STEALTH_ROCK",
+      "SUBSTITUTE",
+      "TACKLE"
+    ],
+    "abilities": {
+      "Ability 1": "Ice Body",
+      "Ability 2": "Battle Armor",
+      "Hidden ability": "Filter"
+    }
+  },
+  "Hopgrip": {
+    "species_id": "SPECIES_HOPGRIP",
+    "typing": "Fighting",
+    "stage": 1,
+    "role": "Fast physical spring-loaded fighter",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "LOW_KICK"
+      ],
+      [
+        7,
+        "QUICK_ATTACK"
+      ],
+      [
+        10,
+        "DOUBLE_KICK"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "ARM_THRUST"
+      ],
+      [
+        19,
+        "AERIAL_ACE"
+      ],
+      [
+        22,
+        "BRICK_BREAK"
+      ],
+      [
+        26,
+        "U_TURN"
+      ],
+      [
+        30,
+        "JUMP_KICK"
+      ],
+      [
+        34,
+        "BULK_UP"
+      ],
+      [
+        39,
+        "CLOSE_COMBAT"
+      ],
+      [
+        44,
+        "BOUNCE"
+      ]
+    ],
+    "teachable": [
+      "ACROBATICS",
+      "AERIAL_ACE",
+      "ARM_THRUST",
+      "BOUNCE",
+      "BRICK_BREAK",
+      "BULK_UP",
+      "CLOSE_COMBAT",
+      "DOUBLE_KICK",
+      "ENDURE",
+      "FIRE_PUNCH",
+      "FOCUS_BLAST",
+      "ICE_PUNCH",
+      "JUMP_KICK",
+      "KNOCK_OFF",
+      "LEER",
+      "LOW_KICK",
+      "POISON_JAB",
+      "PROTECT",
+      "QUICK_ATTACK",
+      "REST",
+      "ROCK_TOMB",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "TACKLE",
+      "THUNDER_PUNCH",
+      "U_TURN"
+    ],
+    "abilities": {
+      "Ability 1": "Iron Fist",
+      "Ability 2": "Limber",
+      "Hidden ability": "Reckless"
+    }
+  },
+  "Ratapult": {
+    "species_id": "SPECIES_RATAPULT",
+    "typing": "Fighting",
+    "stage": 2,
+    "role": "Fast physical spring-loaded fighter",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "LOW_KICK"
+      ],
+      [
+        7,
+        "QUICK_ATTACK"
+      ],
+      [
+        10,
+        "DOUBLE_KICK"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "ARM_THRUST"
+      ],
+      [
+        19,
+        "AERIAL_ACE"
+      ],
+      [
+        22,
+        "BRICK_BREAK"
+      ],
+      [
+        26,
+        "U_TURN"
+      ],
+      [
+        30,
+        "JUMP_KICK"
+      ],
+      [
+        34,
+        "BULK_UP"
+      ],
+      [
+        39,
+        "CLOSE_COMBAT"
+      ],
+      [
+        44,
+        "BOUNCE"
+      ]
+    ],
+    "teachable": [
+      "ACROBATICS",
+      "AERIAL_ACE",
+      "ARM_THRUST",
+      "BOUNCE",
+      "BRICK_BREAK",
+      "BULK_UP",
+      "CLOSE_COMBAT",
+      "DOUBLE_KICK",
+      "ENDURE",
+      "FIRE_PUNCH",
+      "FOCUS_BLAST",
+      "ICE_PUNCH",
+      "JUMP_KICK",
+      "KNOCK_OFF",
+      "LEER",
+      "LOW_KICK",
+      "POISON_JAB",
+      "PROTECT",
+      "QUICK_ATTACK",
+      "REST",
+      "ROCK_TOMB",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "TACKLE",
+      "THUNDER_PUNCH",
+      "U_TURN"
+    ],
+    "abilities": {
+      "Ability 1": "Iron Fist",
+      "Ability 2": "Limber",
+      "Hidden ability": "Reckless"
+    }
+  },
+  "Posenk": {
+    "species_id": "SPECIES_POSENK",
+    "typing": "Fighting",
+    "stage": 1,
+    "role": "Slow special Fighting mystic; early usable special STAB",
+    "level_up": [
+      [
+        1,
+        "POUND"
+      ],
+      [
+        1,
+        "MEDITATE"
+      ],
+      [
+        4,
+        "CONFUSION"
+      ],
+      [
+        7,
+        "VACUUM_WAVE"
+      ],
+      [
+        10,
+        "SWIFT"
+      ],
+      [
+        13,
+        "PSYBEAM"
+      ],
+      [
+        16,
+        "HIDDEN_POWER"
+      ],
+      [
+        19,
+        "AURA_SPHERE"
+      ],
+      [
+        22,
+        "DETECT"
+      ],
+      [
+        26,
+        "PSYSHOCK"
+      ],
+      [
+        30,
+        "ENERGY_BALL"
+      ],
+      [
+        34,
+        "CALM_MIND"
+      ],
+      [
+        39,
+        "FOCUS_BLAST"
+      ],
+      [
+        44,
+        "PSYCHIC"
+      ]
+    ],
+    "teachable": [
+      "AURA_SPHERE",
+      "BRICK_BREAK",
+      "CALM_MIND",
+      "CONFUSION",
+      "DAZZLING_GLEAM",
+      "DETECT",
+      "ENDURE",
+      "ENERGY_BALL",
+      "FOCUS_BLAST",
+      "GRASS_KNOT",
+      "HIDDEN_POWER",
+      "LIGHT_SCREEN",
+      "LOW_KICK",
+      "MEDITATE",
+      "POUND",
+      "PROTECT",
+      "PSYBEAM",
+      "PSYCHIC",
+      "PSYSHOCK",
+      "REFLECT",
+      "REST",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SWIFT",
+      "VACUUM_WAVE",
+      "WATER_PULSE"
+    ],
+    "abilities": {
+      "Ability 1": "Own Tempo",
+      "Ability 2": "Healer",
+      "Hidden ability": "Analytic"
+    }
+  },
+  "Yogamingo": {
+    "species_id": "SPECIES_YOGAMINGO",
+    "typing": "Fighting",
+    "stage": 2,
+    "role": "Slow special Fighting mystic; early usable special STAB",
+    "level_up": [
+      [
+        1,
+        "POUND"
+      ],
+      [
+        1,
+        "MEDITATE"
+      ],
+      [
+        4,
+        "CONFUSION"
+      ],
+      [
+        7,
+        "VACUUM_WAVE"
+      ],
+      [
+        10,
+        "SWIFT"
+      ],
+      [
+        13,
+        "PSYBEAM"
+      ],
+      [
+        16,
+        "HIDDEN_POWER"
+      ],
+      [
+        19,
+        "AURA_SPHERE"
+      ],
+      [
+        22,
+        "DETECT"
+      ],
+      [
+        26,
+        "PSYSHOCK"
+      ],
+      [
+        30,
+        "ENERGY_BALL"
+      ],
+      [
+        34,
+        "CALM_MIND"
+      ],
+      [
+        39,
+        "FOCUS_BLAST"
+      ],
+      [
+        44,
+        "PSYCHIC"
+      ]
+    ],
+    "teachable": [
+      "AURA_SPHERE",
+      "BRICK_BREAK",
+      "CALM_MIND",
+      "CONFUSION",
+      "DAZZLING_GLEAM",
+      "DETECT",
+      "ENDURE",
+      "ENERGY_BALL",
+      "FOCUS_BLAST",
+      "GRASS_KNOT",
+      "HIDDEN_POWER",
+      "LIGHT_SCREEN",
+      "LOW_KICK",
+      "MEDITATE",
+      "POUND",
+      "PROTECT",
+      "PSYBEAM",
+      "PSYCHIC",
+      "PSYSHOCK",
+      "REFLECT",
+      "REST",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SWIFT",
+      "VACUUM_WAVE",
+      "WATER_PULSE"
+    ],
+    "abilities": {
+      "Ability 1": "Own Tempo",
+      "Ability 2": "Healer",
+      "Hidden ability": "Analytic"
+    }
+  },
+  "Poislug": {
+    "species_id": "SPECIES_POISLUG",
+    "typing": "Poison",
+    "stage": 1,
+    "role": "Bulky special toxin artist; debuffs and varied pigments",
+    "level_up": [
+      [
+        1,
+        "POUND"
+      ],
+      [
+        1,
+        "POISON_GAS"
+      ],
+      [
+        4,
+        "ACID"
+      ],
+      [
+        7,
+        "WATER_GUN"
+      ],
+      [
+        10,
+        "CONFUSION"
+      ],
+      [
+        13,
+        "ACID_SPRAY"
+      ],
+      [
+        16,
+        "VENOSHOCK"
+      ],
+      [
+        19,
+        "WATER_PULSE"
+      ],
+      [
+        22,
+        "CLEAR_SMOG"
+      ],
+      [
+        26,
+        "SLUDGE_BOMB"
+      ],
+      [
+        30,
+        "PSYBEAM"
+      ],
+      [
+        34,
+        "AMNESIA"
+      ],
+      [
+        39,
+        "SLUDGE_WAVE"
+      ],
+      [
+        44,
+        "MUDDY_WATER"
+      ]
+    ],
+    "teachable": [
+      "ACID",
+      "ACID_SPRAY",
+      "AMNESIA",
+      "CHILLING_WATER",
+      "CLEAR_SMOG",
+      "CONFUSION",
+      "ENDURE",
+      "ENERGY_BALL",
+      "HAZE",
+      "ICE_BEAM",
+      "MUDDY_WATER",
+      "POISON_GAS",
+      "POISON_JAB",
+      "POUND",
+      "PROTECT",
+      "PSYBEAM",
+      "REST",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SLUDGE_BOMB",
+      "SLUDGE_WAVE",
+      "SUBSTITUTE",
+      "TOXIC",
+      "VENOSHOCK",
+      "WATER_GUN",
+      "WATER_PULSE"
+    ],
+    "abilities": {
+      "Ability 1": "Liquid Ooze",
+      "Ability 2": "Water Compaction",
+      "Hidden ability": "Corrosion"
+    }
+  },
+  "Chromatox": {
+    "species_id": "SPECIES_CHROMATOX",
+    "typing": "Poison",
+    "stage": 2,
+    "role": "Bulky special toxin artist; debuffs and varied pigments",
+    "level_up": [
+      [
+        1,
+        "POUND"
+      ],
+      [
+        1,
+        "POISON_GAS"
+      ],
+      [
+        4,
+        "ACID"
+      ],
+      [
+        7,
+        "WATER_GUN"
+      ],
+      [
+        10,
+        "CONFUSION"
+      ],
+      [
+        13,
+        "ACID_SPRAY"
+      ],
+      [
+        16,
+        "VENOSHOCK"
+      ],
+      [
+        19,
+        "WATER_PULSE"
+      ],
+      [
+        22,
+        "CLEAR_SMOG"
+      ],
+      [
+        26,
+        "SLUDGE_BOMB"
+      ],
+      [
+        30,
+        "PSYBEAM"
+      ],
+      [
+        34,
+        "AMNESIA"
+      ],
+      [
+        39,
+        "SLUDGE_WAVE"
+      ],
+      [
+        44,
+        "MUDDY_WATER"
+      ]
+    ],
+    "teachable": [
+      "ACID",
+      "ACID_SPRAY",
+      "AMNESIA",
+      "CHILLING_WATER",
+      "CLEAR_SMOG",
+      "CONFUSION",
+      "ENDURE",
+      "ENERGY_BALL",
+      "HAZE",
+      "ICE_BEAM",
+      "MUDDY_WATER",
+      "POISON_GAS",
+      "POISON_JAB",
+      "POUND",
+      "PROTECT",
+      "PSYBEAM",
+      "REST",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SLUDGE_BOMB",
+      "SLUDGE_WAVE",
+      "SUBSTITUTE",
+      "TOXIC",
+      "VENOSHOCK",
+      "WATER_GUN",
+      "WATER_PULSE"
+    ],
+    "abilities": {
+      "Ability 1": "Liquid Ooze",
+      "Ability 2": "Water Compaction",
+      "Hidden ability": "Corrosion"
+    }
+  },
+  "Nibnox": {
+    "species_id": "SPECIES_NIBNOX",
+    "typing": "Poison",
+    "stage": 1,
+    "role": "Fast physical venom attacker",
+    "level_up": [
+      [
+        1,
+        "SCRATCH"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "POISON_STING"
+      ],
+      [
+        7,
+        "BITE"
+      ],
+      [
+        10,
+        "FURY_SWIPES"
+      ],
+      [
+        13,
+        "POISON_FANG"
+      ],
+      [
+        16,
+        "DIG"
+      ],
+      [
+        19,
+        "SLASH"
+      ],
+      [
+        22,
+        "POISON_JAB"
+      ],
+      [
+        26,
+        "CRUNCH"
+      ],
+      [
+        30,
+        "CROSS_POISON"
+      ],
+      [
+        34,
+        "HONE_CLAWS"
+      ],
+      [
+        39,
+        "GUNK_SHOT"
+      ],
+      [
+        44,
+        "SUPER_FANG"
+      ]
+    ],
+    "teachable": [
+      "BITE",
+      "CROSS_POISON",
+      "CRUNCH",
+      "DIG",
+      "ENDURE",
+      "FURY_SWIPES",
+      "GUNK_SHOT",
+      "HONE_CLAWS",
+      "ICE_FANG",
+      "KNOCK_OFF",
+      "LEER",
+      "POISON_FANG",
+      "POISON_JAB",
+      "POISON_STING",
+      "PROTECT",
+      "REST",
+      "ROCK_TOMB",
+      "SCRATCH",
+      "SHADOW_CLAW",
+      "SLASH",
+      "SLEEP_TALK",
+      "SLUDGE_BOMB",
+      "SUBSTITUTE",
+      "SUPER_FANG",
+      "THIEF",
+      "THUNDER_FANG",
+      "TOXIC",
+      "VENOSHOCK"
+    ],
+    "abilities": {
+      "Ability 1": "Poison Touch",
+      "Ability 2": "Infiltrator",
+      "Hidden ability": "Strong Jaw"
+    }
+  },
+  "Venoshrew": {
+    "species_id": "SPECIES_VENOSHREW",
+    "typing": "Poison",
+    "stage": 2,
+    "role": "Fast physical venom attacker",
+    "level_up": [
+      [
+        1,
+        "SCRATCH"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "POISON_STING"
+      ],
+      [
+        7,
+        "BITE"
+      ],
+      [
+        10,
+        "FURY_SWIPES"
+      ],
+      [
+        13,
+        "POISON_FANG"
+      ],
+      [
+        16,
+        "DIG"
+      ],
+      [
+        19,
+        "SLASH"
+      ],
+      [
+        22,
+        "POISON_JAB"
+      ],
+      [
+        26,
+        "CRUNCH"
+      ],
+      [
+        30,
+        "CROSS_POISON"
+      ],
+      [
+        34,
+        "HONE_CLAWS"
+      ],
+      [
+        39,
+        "GUNK_SHOT"
+      ],
+      [
+        44,
+        "SUPER_FANG"
+      ]
+    ],
+    "teachable": [
+      "BITE",
+      "CROSS_POISON",
+      "CRUNCH",
+      "DIG",
+      "ENDURE",
+      "FURY_SWIPES",
+      "GUNK_SHOT",
+      "HONE_CLAWS",
+      "ICE_FANG",
+      "KNOCK_OFF",
+      "LEER",
+      "POISON_FANG",
+      "POISON_JAB",
+      "POISON_STING",
+      "PROTECT",
+      "REST",
+      "ROCK_TOMB",
+      "SCRATCH",
+      "SHADOW_CLAW",
+      "SLASH",
+      "SLEEP_TALK",
+      "SLUDGE_BOMB",
+      "SUBSTITUTE",
+      "SUPER_FANG",
+      "THIEF",
+      "THUNDER_FANG",
+      "TOXIC",
+      "VENOSHOCK"
+    ],
+    "abilities": {
+      "Ability 1": "Poison Touch",
+      "Ability 2": "Infiltrator",
+      "Hidden ability": "Strong Jaw"
+    }
+  },
+  "Grainamel": {
+    "species_id": "SPECIES_GRAINAMEL",
+    "typing": "Ground",
+    "stage": 1,
+    "role": "Fast special sand and glass attacker",
+    "level_up": [
+      [
+        1,
+        "MUD_SLAP"
+      ],
+      [
+        1,
+        "HARDEN"
+      ],
+      [
+        4,
+        "SWIFT"
+      ],
+      [
+        7,
+        "MUD_SHOT"
+      ],
+      [
+        10,
+        "CONFUSION"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "MUD_BOMB"
+      ],
+      [
+        19,
+        "PSYBEAM"
+      ],
+      [
+        22,
+        "SANDSTORM"
+      ],
+      [
+        26,
+        "EARTH_POWER"
+      ],
+      [
+        30,
+        "POWER_GEM"
+      ],
+      [
+        34,
+        "LIGHT_SCREEN"
+      ],
+      [
+        39,
+        "PSYCHIC"
+      ],
+      [
+        44,
+        "FLASH_CANNON"
+      ]
+    ],
+    "teachable": [
+      "BULLDOZE",
+      "CONFUSION",
+      "DAZZLING_GLEAM",
+      "DIG",
+      "EARTH_POWER",
+      "ENDURE",
+      "ENERGY_BALL",
+      "FLASH_CANNON",
+      "GRASS_KNOT",
+      "HARDEN",
+      "LIGHT_SCREEN",
+      "MUD_BOMB",
+      "MUD_SHOT",
+      "MUD_SLAP",
+      "POWER_GEM",
+      "PROTECT",
+      "PSYBEAM",
+      "PSYCHIC",
+      "REST",
+      "ROCK_TOMB",
+      "SANDSTORM",
+      "SCORCHING_SANDS",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SWIFT"
+    ],
+    "abilities": {
+      "Ability 1": "Sand Stream",
+      "Ability 2": "Sand Rush",
+      "Hidden ability": "Unrestrained"
+    }
+  },
+  "Sandglassel": {
+    "species_id": "SPECIES_SANDGLASSEL",
+    "typing": "Ground",
+    "stage": 2,
+    "role": "Fast special sand and glass attacker",
+    "level_up": [
+      [
+        1,
+        "MUD_SLAP"
+      ],
+      [
+        1,
+        "HARDEN"
+      ],
+      [
+        4,
+        "SWIFT"
+      ],
+      [
+        7,
+        "MUD_SHOT"
+      ],
+      [
+        10,
+        "CONFUSION"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "MUD_BOMB"
+      ],
+      [
+        19,
+        "PSYBEAM"
+      ],
+      [
+        22,
+        "SANDSTORM"
+      ],
+      [
+        26,
+        "EARTH_POWER"
+      ],
+      [
+        30,
+        "POWER_GEM"
+      ],
+      [
+        34,
+        "LIGHT_SCREEN"
+      ],
+      [
+        39,
+        "PSYCHIC"
+      ],
+      [
+        44,
+        "FLASH_CANNON"
+      ]
+    ],
+    "teachable": [
+      "BULLDOZE",
+      "CONFUSION",
+      "DAZZLING_GLEAM",
+      "DIG",
+      "EARTH_POWER",
+      "ENDURE",
+      "ENERGY_BALL",
+      "FLASH_CANNON",
+      "GRASS_KNOT",
+      "HARDEN",
+      "LIGHT_SCREEN",
+      "MUD_BOMB",
+      "MUD_SHOT",
+      "MUD_SLAP",
+      "POWER_GEM",
+      "PROTECT",
+      "PSYBEAM",
+      "PSYCHIC",
+      "REST",
+      "ROCK_TOMB",
+      "SANDSTORM",
+      "SCORCHING_SANDS",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SWIFT"
+    ],
+    "abilities": {
+      "Ability 1": "Sand Stream",
+      "Ability 2": "Sand Rush",
+      "Hidden ability": "Unrestrained"
+    }
+  },
+  "Clodlet": {
+    "species_id": "SPECIES_CLODLET",
+    "typing": "Ground",
+    "stage": 1,
+    "role": "Physical earthen wall and hazard setter",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "HARDEN"
+      ],
+      [
+        4,
+        "MUD_SLAP"
+      ],
+      [
+        7,
+        "ROCK_THROW"
+      ],
+      [
+        10,
+        "BULLDOZE"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "DIG"
+      ],
+      [
+        19,
+        "HEADBUTT"
+      ],
+      [
+        22,
+        "STEALTH_ROCK"
+      ],
+      [
+        26,
+        "BODY_PRESS"
+      ],
+      [
+        30,
+        "ROCK_SLIDE"
+      ],
+      [
+        34,
+        "IRON_DEFENSE"
+      ],
+      [
+        39,
+        "EARTHQUAKE"
+      ],
+      [
+        44,
+        "HEAVY_SLAM"
+      ]
+    ],
+    "teachable": [
+      "BODY_PRESS",
+      "BODY_SLAM",
+      "BULLDOZE",
+      "DIG",
+      "EARTHQUAKE",
+      "EARTH_POWER",
+      "ENDURE",
+      "HARDEN",
+      "HEADBUTT",
+      "HEAVY_SLAM",
+      "IRON_DEFENSE",
+      "MUD_SLAP",
+      "PROTECT",
+      "REST",
+      "ROAR",
+      "ROCK_SLIDE",
+      "ROCK_THROW",
+      "ROCK_TOMB",
+      "SANDSTORM",
+      "SAND_TOMB",
+      "SEED_BOMB",
+      "SLEEP_TALK",
+      "STEALTH_ROCK",
+      "STONE_EDGE",
+      "SUBSTITUTE",
+      "TACKLE"
+    ],
+    "abilities": {
+      "Ability 1": "Stamina",
+      "Ability 2": "Sap Sipper",
+      "Hidden ability": "Water Absorb"
+    }
+  },
+  "Fallowark": {
+    "species_id": "SPECIES_FALLOWARK",
+    "typing": "Ground",
+    "stage": 2,
+    "role": "Physical earthen wall and hazard setter",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "HARDEN"
+      ],
+      [
+        4,
+        "MUD_SLAP"
+      ],
+      [
+        7,
+        "ROCK_THROW"
+      ],
+      [
+        10,
+        "BULLDOZE"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "DIG"
+      ],
+      [
+        19,
+        "HEADBUTT"
+      ],
+      [
+        22,
+        "STEALTH_ROCK"
+      ],
+      [
+        26,
+        "BODY_PRESS"
+      ],
+      [
+        30,
+        "ROCK_SLIDE"
+      ],
+      [
+        34,
+        "IRON_DEFENSE"
+      ],
+      [
+        39,
+        "EARTHQUAKE"
+      ],
+      [
+        44,
+        "HEAVY_SLAM"
+      ]
+    ],
+    "teachable": [
+      "BODY_PRESS",
+      "BODY_SLAM",
+      "BULLDOZE",
+      "DIG",
+      "EARTHQUAKE",
+      "EARTH_POWER",
+      "ENDURE",
+      "HARDEN",
+      "HEADBUTT",
+      "HEAVY_SLAM",
+      "IRON_DEFENSE",
+      "MUD_SLAP",
+      "PROTECT",
+      "REST",
+      "ROAR",
+      "ROCK_SLIDE",
+      "ROCK_THROW",
+      "ROCK_TOMB",
+      "SANDSTORM",
+      "SAND_TOMB",
+      "SEED_BOMB",
+      "SLEEP_TALK",
+      "STEALTH_ROCK",
+      "STONE_EDGE",
+      "SUBSTITUTE",
+      "TACKLE"
+    ],
+    "abilities": {
+      "Ability 1": "Stamina",
+      "Ability 2": "Sap Sipper",
+      "Hidden ability": "Water Absorb"
+    }
+  },
+  "Breezray": {
+    "species_id": "SPECIES_BREEZRAY",
+    "typing": "Flying",
+    "stage": 1,
+    "role": "Fast special wind and storm attacker",
+    "level_up": [
+      [
+        1,
+        "GUST"
+      ],
+      [
+        1,
+        "TAIL_WHIP"
+      ],
+      [
+        4,
+        "THUNDER_SHOCK"
+      ],
+      [
+        7,
+        "SWIFT"
+      ],
+      [
+        10,
+        "AIR_CUTTER"
+      ],
+      [
+        13,
+        "SHOCK_WAVE"
+      ],
+      [
+        16,
+        "WATER_PULSE"
+      ],
+      [
+        19,
+        "AIR_SLASH"
+      ],
+      [
+        22,
+        "TAILWIND"
+      ],
+      [
+        26,
+        "THUNDERBOLT"
+      ],
+      [
+        30,
+        "WEATHER_BALL"
+      ],
+      [
+        34,
+        "ROOST"
+      ],
+      [
+        39,
+        "HURRICANE"
+      ],
+      [
+        44,
+        "THUNDER"
+      ]
+    ],
+    "teachable": [
+      "ACROBATICS",
+      "AERIAL_ACE",
+      "AIR_CUTTER",
+      "AIR_SLASH",
+      "DEFOG",
+      "ENDURE",
+      "ENERGY_BALL",
+      "GUST",
+      "HURRICANE",
+      "ICE_BEAM",
+      "ICY_WIND",
+      "PROTECT",
+      "RAIN_DANCE",
+      "REST",
+      "ROOST",
+      "SHOCK_WAVE",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SUNNY_DAY",
+      "SURF",
+      "SWIFT",
+      "TAILWIND",
+      "TAIL_WHIP",
+      "THUNDER",
+      "THUNDERBOLT",
+      "THUNDER_SHOCK",
+      "WATER_PULSE",
+      "WEATHER_BALL"
+    ],
+    "abilities": {
+      "Ability 1": "Wind Power",
+      "Ability 2": "Cloud Nine",
+      "Hidden ability": "Aerilate"
+    }
+  },
+  "Mantakite": {
+    "species_id": "SPECIES_MANTAKITE",
+    "typing": "Flying",
+    "stage": 2,
+    "role": "Fast special wind and storm attacker",
+    "level_up": [
+      [
+        1,
+        "GUST"
+      ],
+      [
+        1,
+        "TAIL_WHIP"
+      ],
+      [
+        4,
+        "THUNDER_SHOCK"
+      ],
+      [
+        7,
+        "SWIFT"
+      ],
+      [
+        10,
+        "AIR_CUTTER"
+      ],
+      [
+        13,
+        "SHOCK_WAVE"
+      ],
+      [
+        16,
+        "WATER_PULSE"
+      ],
+      [
+        19,
+        "AIR_SLASH"
+      ],
+      [
+        22,
+        "TAILWIND"
+      ],
+      [
+        26,
+        "THUNDERBOLT"
+      ],
+      [
+        30,
+        "WEATHER_BALL"
+      ],
+      [
+        34,
+        "ROOST"
+      ],
+      [
+        39,
+        "HURRICANE"
+      ],
+      [
+        44,
+        "THUNDER"
+      ]
+    ],
+    "teachable": [
+      "ACROBATICS",
+      "AERIAL_ACE",
+      "AIR_CUTTER",
+      "AIR_SLASH",
+      "DEFOG",
+      "ENDURE",
+      "ENERGY_BALL",
+      "GUST",
+      "HURRICANE",
+      "ICE_BEAM",
+      "ICY_WIND",
+      "PROTECT",
+      "RAIN_DANCE",
+      "REST",
+      "ROOST",
+      "SHOCK_WAVE",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SUNNY_DAY",
+      "SURF",
+      "SWIFT",
+      "TAILWIND",
+      "TAIL_WHIP",
+      "THUNDER",
+      "THUNDERBOLT",
+      "THUNDER_SHOCK",
+      "WATER_PULSE",
+      "WEATHER_BALL"
+    ],
+    "abilities": {
+      "Ability 1": "Wind Power",
+      "Ability 2": "Cloud Nine",
+      "Hidden ability": "Aerilate"
+    }
+  },
+  "Pufferig": {
+    "species_id": "SPECIES_PUFFERIG",
+    "typing": "Flying",
+    "stage": 1,
+    "role": "Defensive wind barrier; debuffs and phazing",
+    "level_up": [
+      [
+        1,
+        "GUST"
+      ],
+      [
+        1,
+        "HARDEN"
+      ],
+      [
+        4,
+        "WATER_GUN"
+      ],
+      [
+        7,
+        "WHIRLWIND"
+      ],
+      [
+        10,
+        "AIR_CUTTER"
+      ],
+      [
+        13,
+        "WATER_PULSE"
+      ],
+      [
+        16,
+        "FEATHER_DANCE"
+      ],
+      [
+        19,
+        "AIR_SLASH"
+      ],
+      [
+        22,
+        "LIGHT_SCREEN"
+      ],
+      [
+        26,
+        "BODY_PRESS"
+      ],
+      [
+        30,
+        "CHILLING_WATER"
+      ],
+      [
+        34,
+        "ROOST"
+      ],
+      [
+        39,
+        "HURRICANE"
+      ],
+      [
+        44,
+        "HAZE"
+      ]
+    ],
+    "teachable": [
+      "ACROBATICS",
+      "AERIAL_ACE",
+      "AIR_CUTTER",
+      "AIR_SLASH",
+      "BODY_PRESS",
+      "CHILLING_WATER",
+      "DEFOG",
+      "ENDURE",
+      "FEATHER_DANCE",
+      "GUST",
+      "HARDEN",
+      "HAZE",
+      "HURRICANE",
+      "ICE_BEAM",
+      "ICY_WIND",
+      "LIGHT_SCREEN",
+      "PROTECT",
+      "REFLECT",
+      "REST",
+      "ROOST",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "TAILWIND",
+      "WATER_GUN",
+      "WATER_PULSE",
+      "WHIRLWIND"
+    ],
+    "abilities": {
+      "Ability 1": "Fluffy",
+      "Ability 2": "Overcoat",
+      "Hidden ability": "White Smoke"
+    }
+  },
+  "Aerogate": {
+    "species_id": "SPECIES_AEROGATE",
+    "typing": "Flying",
+    "stage": 2,
+    "role": "Defensive wind barrier; debuffs and phazing",
+    "level_up": [
+      [
+        1,
+        "GUST"
+      ],
+      [
+        1,
+        "HARDEN"
+      ],
+      [
+        4,
+        "WATER_GUN"
+      ],
+      [
+        7,
+        "WHIRLWIND"
+      ],
+      [
+        10,
+        "AIR_CUTTER"
+      ],
+      [
+        13,
+        "WATER_PULSE"
+      ],
+      [
+        16,
+        "FEATHER_DANCE"
+      ],
+      [
+        19,
+        "AIR_SLASH"
+      ],
+      [
+        22,
+        "LIGHT_SCREEN"
+      ],
+      [
+        26,
+        "BODY_PRESS"
+      ],
+      [
+        30,
+        "CHILLING_WATER"
+      ],
+      [
+        34,
+        "ROOST"
+      ],
+      [
+        39,
+        "HURRICANE"
+      ],
+      [
+        44,
+        "HAZE"
+      ]
+    ],
+    "teachable": [
+      "ACROBATICS",
+      "AERIAL_ACE",
+      "AIR_CUTTER",
+      "AIR_SLASH",
+      "BODY_PRESS",
+      "CHILLING_WATER",
+      "DEFOG",
+      "ENDURE",
+      "FEATHER_DANCE",
+      "GUST",
+      "HARDEN",
+      "HAZE",
+      "HURRICANE",
+      "ICE_BEAM",
+      "ICY_WIND",
+      "LIGHT_SCREEN",
+      "PROTECT",
+      "REFLECT",
+      "REST",
+      "ROOST",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "TAILWIND",
+      "WATER_GUN",
+      "WATER_PULSE",
+      "WHIRLWIND"
+    ],
+    "abilities": {
+      "Ability 1": "Fluffy",
+      "Ability 2": "Overcoat",
+      "Hidden ability": "White Smoke"
+    }
+  },
+  "Starglim": {
+    "species_id": "SPECIES_STARGLIM",
+    "typing": "Psychic",
+    "stage": 1,
+    "role": "Fast special cosmic attacker",
+    "level_up": [
+      [
+        1,
+        "CONFUSION"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "SWIFT"
+      ],
+      [
+        7,
+        "FAIRY_WIND"
+      ],
+      [
+        10,
+        "PSYBEAM"
+      ],
+      [
+        13,
+        "SHOCK_WAVE"
+      ],
+      [
+        16,
+        "DISARMING_VOICE"
+      ],
+      [
+        19,
+        "PSYSHOCK"
+      ],
+      [
+        22,
+        "LIGHT_SCREEN"
+      ],
+      [
+        26,
+        "DAZZLING_GLEAM"
+      ],
+      [
+        30,
+        "PSYCHIC"
+      ],
+      [
+        34,
+        "CALM_MIND"
+      ],
+      [
+        39,
+        "FUTURE_SIGHT"
+      ],
+      [
+        44,
+        "MOONBLAST"
+      ]
+    ],
+    "teachable": [
+      "CALM_MIND",
+      "CONFUSION",
+      "DAZZLING_GLEAM",
+      "DISARMING_VOICE",
+      "ENDURE",
+      "ENERGY_BALL",
+      "FAIRY_WIND",
+      "FUTURE_SIGHT",
+      "GRASS_KNOT",
+      "GROWL",
+      "LIGHT_SCREEN",
+      "MOONBLAST",
+      "PROTECT",
+      "PSYBEAM",
+      "PSYCHIC",
+      "PSYSHOCK",
+      "REFLECT",
+      "REST",
+      "SHADOW_BALL",
+      "SHOCK_WAVE",
+      "SIGNAL_BEAM",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SWIFT",
+      "THUNDERBOLT",
+      "TRICK",
+      "TRICK_ROOM"
+    ],
+    "abilities": {
+      "Ability 1": "Illuminate",
+      "Ability 2": "Trace",
+      "Hidden ability": "Competitive"
+    }
+  },
+  "Asteraye": {
+    "species_id": "SPECIES_ASTERAYE",
+    "typing": "Psychic",
+    "stage": 2,
+    "role": "Fast special cosmic attacker",
+    "level_up": [
+      [
+        1,
+        "CONFUSION"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "SWIFT"
+      ],
+      [
+        7,
+        "FAIRY_WIND"
+      ],
+      [
+        10,
+        "PSYBEAM"
+      ],
+      [
+        13,
+        "SHOCK_WAVE"
+      ],
+      [
+        16,
+        "DISARMING_VOICE"
+      ],
+      [
+        19,
+        "PSYSHOCK"
+      ],
+      [
+        22,
+        "LIGHT_SCREEN"
+      ],
+      [
+        26,
+        "DAZZLING_GLEAM"
+      ],
+      [
+        30,
+        "PSYCHIC"
+      ],
+      [
+        34,
+        "CALM_MIND"
+      ],
+      [
+        39,
+        "FUTURE_SIGHT"
+      ],
+      [
+        44,
+        "MOONBLAST"
+      ]
+    ],
+    "teachable": [
+      "CALM_MIND",
+      "CONFUSION",
+      "DAZZLING_GLEAM",
+      "DISARMING_VOICE",
+      "ENDURE",
+      "ENERGY_BALL",
+      "FAIRY_WIND",
+      "FUTURE_SIGHT",
+      "GRASS_KNOT",
+      "GROWL",
+      "LIGHT_SCREEN",
+      "MOONBLAST",
+      "PROTECT",
+      "PSYBEAM",
+      "PSYCHIC",
+      "PSYSHOCK",
+      "REFLECT",
+      "REST",
+      "SHADOW_BALL",
+      "SHOCK_WAVE",
+      "SIGNAL_BEAM",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SWIFT",
+      "THUNDERBOLT",
+      "TRICK",
+      "TRICK_ROOM"
+    ],
+    "abilities": {
+      "Ability 1": "Illuminate",
+      "Ability 2": "Trace",
+      "Hidden ability": "Competitive"
+    }
+  },
+  "Remephant": {
+    "species_id": "SPECIES_REMEPHANT",
+    "typing": "Psychic",
+    "stage": 1,
+    "role": "Slow physical Psychic elephant; memory and force",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "CONFUSION"
+      ],
+      [
+        7,
+        "ROCK_SMASH"
+      ],
+      [
+        10,
+        "HEADBUTT"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "BULLDOZE"
+      ],
+      [
+        19,
+        "STOMP"
+      ],
+      [
+        22,
+        "PSYCHO_CUT"
+      ],
+      [
+        26,
+        "KNOCK_OFF"
+      ],
+      [
+        30,
+        "ZEN_HEADBUTT"
+      ],
+      [
+        34,
+        "AMNESIA"
+      ],
+      [
+        39,
+        "EARTHQUAKE"
+      ],
+      [
+        44,
+        "MEGAHORN"
+      ]
+    ],
+    "teachable": [
+      "AMNESIA",
+      "BODY_PRESS",
+      "BULLDOZE",
+      "CONFUSION",
+      "EARTHQUAKE",
+      "ENDURE",
+      "GROWL",
+      "HEADBUTT",
+      "ICE_FANG",
+      "IRON_HEAD",
+      "KNOCK_OFF",
+      "LIGHT_SCREEN",
+      "MEGAHORN",
+      "PROTECT",
+      "PSYCHIC",
+      "PSYCHO_CUT",
+      "PSYSHOCK",
+      "REFLECT",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_SMASH",
+      "ROCK_TOMB",
+      "SLEEP_TALK",
+      "STOMP",
+      "SUBSTITUTE",
+      "TACKLE",
+      "THUNDER_FANG",
+      "TRICK_ROOM",
+      "ZEN_HEADBUTT"
+    ],
+    "abilities": {
+      "Ability 1": "Own Tempo",
+      "Ability 2": "Thick Fat",
+      "Hidden ability": "Analytic"
+    }
+  },
+  "Loxocall": {
+    "species_id": "SPECIES_LOXOCALL",
+    "typing": "Psychic",
+    "stage": 2,
+    "role": "Slow physical Psychic elephant; memory and force",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "CONFUSION"
+      ],
+      [
+        7,
+        "ROCK_SMASH"
+      ],
+      [
+        10,
+        "HEADBUTT"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "BULLDOZE"
+      ],
+      [
+        19,
+        "STOMP"
+      ],
+      [
+        22,
+        "PSYCHO_CUT"
+      ],
+      [
+        26,
+        "KNOCK_OFF"
+      ],
+      [
+        30,
+        "ZEN_HEADBUTT"
+      ],
+      [
+        34,
+        "AMNESIA"
+      ],
+      [
+        39,
+        "EARTHQUAKE"
+      ],
+      [
+        44,
+        "MEGAHORN"
+      ]
+    ],
+    "teachable": [
+      "AMNESIA",
+      "BODY_PRESS",
+      "BULLDOZE",
+      "CONFUSION",
+      "EARTHQUAKE",
+      "ENDURE",
+      "GROWL",
+      "HEADBUTT",
+      "ICE_FANG",
+      "IRON_HEAD",
+      "KNOCK_OFF",
+      "LIGHT_SCREEN",
+      "MEGAHORN",
+      "PROTECT",
+      "PSYCHIC",
+      "PSYCHO_CUT",
+      "PSYSHOCK",
+      "REFLECT",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_SMASH",
+      "ROCK_TOMB",
+      "SLEEP_TALK",
+      "STOMP",
+      "SUBSTITUTE",
+      "TACKLE",
+      "THUNDER_FANG",
+      "TRICK_ROOM",
+      "ZEN_HEADBUTT"
+    ],
+    "abilities": {
+      "Ability 1": "Own Tempo",
+      "Ability 2": "Thick Fat",
+      "Hidden ability": "Analytic"
+    }
+  },
+  "Mnemonarch": {
+    "species_id": "SPECIES_MNEMONARCH",
+    "typing": "Psychic",
+    "stage": 3,
+    "role": "Slow physical Psychic elephant; memory and force",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "CONFUSION"
+      ],
+      [
+        7,
+        "ROCK_SMASH"
+      ],
+      [
+        10,
+        "HEADBUTT"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "BULLDOZE"
+      ],
+      [
+        19,
+        "STOMP"
+      ],
+      [
+        22,
+        "PSYCHO_CUT"
+      ],
+      [
+        26,
+        "KNOCK_OFF"
+      ],
+      [
+        30,
+        "ZEN_HEADBUTT"
+      ],
+      [
+        34,
+        "AMNESIA"
+      ],
+      [
+        39,
+        "EARTHQUAKE"
+      ],
+      [
+        44,
+        "MEGAHORN"
+      ]
+    ],
+    "teachable": [
+      "AMNESIA",
+      "BODY_PRESS",
+      "BULLDOZE",
+      "CONFUSION",
+      "EARTHQUAKE",
+      "ENDURE",
+      "GROWL",
+      "HEADBUTT",
+      "ICE_FANG",
+      "IRON_HEAD",
+      "KNOCK_OFF",
+      "LIGHT_SCREEN",
+      "MEGAHORN",
+      "PROTECT",
+      "PSYCHIC",
+      "PSYCHO_CUT",
+      "PSYSHOCK",
+      "REFLECT",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_SMASH",
+      "ROCK_TOMB",
+      "SLEEP_TALK",
+      "STOMP",
+      "SUBSTITUTE",
+      "TACKLE",
+      "THUNDER_FANG",
+      "TRICK_ROOM",
+      "ZEN_HEADBUTT"
+    ],
+    "abilities": {
+      "Ability 1": "Own Tempo",
+      "Ability 2": "Thick Fat",
+      "Hidden ability": "Analytic"
+    }
+  },
+  "Foldidge": {
+    "species_id": "SPECIES_FOLDIDGE",
+    "typing": "Bug",
+    "stage": 1,
+    "role": "Fast slicing Bug; utility then critical attacks",
+    "level_up": [
+      [
+        1,
+        "SCRATCH"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "FURY_CUTTER"
+      ],
+      [
+        7,
+        "QUICK_ATTACK"
+      ],
+      [
+        10,
+        "BUG_BITE"
+      ],
+      [
+        13,
+        "AERIAL_ACE"
+      ],
+      [
+        16,
+        "FALSE_SWIPE"
+      ],
+      [
+        19,
+        "SLASH"
+      ],
+      [
+        22,
+        "X_SCISSOR"
+      ],
+      [
+        26,
+        "NIGHT_SLASH"
+      ],
+      [
+        30,
+        "LEAF_BLADE"
+      ],
+      [
+        34,
+        "SWORDS_DANCE"
+      ],
+      [
+        39,
+        "SACRED_SWORD"
+      ],
+      [
+        44,
+        "U_TURN"
+      ]
+    ],
+    "teachable": [
+      "ACROBATICS",
+      "AERIAL_ACE",
+      "BRICK_BREAK",
+      "BUG_BITE",
+      "ENDURE",
+      "FALSE_SWIPE",
+      "FURY_CUTTER",
+      "KNOCK_OFF",
+      "LEAF_BLADE",
+      "LEER",
+      "NIGHT_SLASH",
+      "PROTECT",
+      "PSYCHO_CUT",
+      "QUICK_ATTACK",
+      "REST",
+      "SACRED_SWORD",
+      "SCRATCH",
+      "SIGNAL_BEAM",
+      "SLASH",
+      "SLEEP_TALK",
+      "SMART_STRIKE",
+      "STRUGGLE_BUG",
+      "SUBSTITUTE",
+      "SWORDS_DANCE",
+      "U_TURN",
+      "X_SCISSOR"
+    ],
+    "abilities": {
+      "Ability 1": "Sharpness",
+      "Ability 2": "Swarm",
+      "Hidden ability": "Super Luck"
+    }
+  },
+  "Creascythe": {
+    "species_id": "SPECIES_CREASCYTHE",
+    "typing": "Bug",
+    "stage": 2,
+    "role": "Fast slicing Bug; utility then critical attacks",
+    "level_up": [
+      [
+        1,
+        "SCRATCH"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "FURY_CUTTER"
+      ],
+      [
+        7,
+        "QUICK_ATTACK"
+      ],
+      [
+        10,
+        "BUG_BITE"
+      ],
+      [
+        13,
+        "AERIAL_ACE"
+      ],
+      [
+        16,
+        "FALSE_SWIPE"
+      ],
+      [
+        19,
+        "SLASH"
+      ],
+      [
+        22,
+        "X_SCISSOR"
+      ],
+      [
+        26,
+        "NIGHT_SLASH"
+      ],
+      [
+        30,
+        "LEAF_BLADE"
+      ],
+      [
+        34,
+        "SWORDS_DANCE"
+      ],
+      [
+        39,
+        "SACRED_SWORD"
+      ],
+      [
+        44,
+        "U_TURN"
+      ]
+    ],
+    "teachable": [
+      "ACROBATICS",
+      "AERIAL_ACE",
+      "BRICK_BREAK",
+      "BUG_BITE",
+      "ENDURE",
+      "FALSE_SWIPE",
+      "FURY_CUTTER",
+      "KNOCK_OFF",
+      "LEAF_BLADE",
+      "LEER",
+      "NIGHT_SLASH",
+      "PROTECT",
+      "PSYCHO_CUT",
+      "QUICK_ATTACK",
+      "REST",
+      "SACRED_SWORD",
+      "SCRATCH",
+      "SIGNAL_BEAM",
+      "SLASH",
+      "SLEEP_TALK",
+      "SMART_STRIKE",
+      "STRUGGLE_BUG",
+      "SUBSTITUTE",
+      "SWORDS_DANCE",
+      "U_TURN",
+      "X_SCISSOR"
+    ],
+    "abilities": {
+      "Ability 1": "Sharpness",
+      "Ability 2": "Swarm",
+      "Hidden ability": "Super Luck"
+    }
+  },
+  "Spoolit": {
+    "species_id": "SPECIES_SPOOLIT",
+    "typing": "Bug",
+    "stage": 1,
+    "role": "Defensive textile Bug; webs and special coverage",
+    "level_up": [
+      [
+        1,
+        "STRUGGLE_BUG"
+      ],
+      [
+        1,
+        "STRING_SHOT"
+      ],
+      [
+        4,
+        "ABSORB"
+      ],
+      [
+        7,
+        "CONFUSION"
+      ],
+      [
+        10,
+        "SILVER_WIND"
+      ],
+      [
+        13,
+        "STUN_SPORE"
+      ],
+      [
+        16,
+        "MEGA_DRAIN"
+      ],
+      [
+        19,
+        "SIGNAL_BEAM"
+      ],
+      [
+        22,
+        "STICKY_WEB"
+      ],
+      [
+        26,
+        "GIGA_DRAIN"
+      ],
+      [
+        30,
+        "BUG_BUZZ"
+      ],
+      [
+        34,
+        "LIGHT_SCREEN"
+      ],
+      [
+        39,
+        "PSYCHIC"
+      ],
+      [
+        44,
+        "PAIN_SPLIT"
+      ]
+    ],
+    "teachable": [
+      "ABSORB",
+      "BUG_BUZZ",
+      "CONFUSION",
+      "DAZZLING_GLEAM",
+      "ELECTROWEB",
+      "ENDURE",
+      "ENERGY_BALL",
+      "GIGA_DRAIN",
+      "INFESTATION",
+      "LIGHT_SCREEN",
+      "MEGA_DRAIN",
+      "PAIN_SPLIT",
+      "PROTECT",
+      "PSYCHIC",
+      "REFLECT",
+      "REST",
+      "SHADOW_BALL",
+      "SIGNAL_BEAM",
+      "SILVER_WIND",
+      "SLEEP_TALK",
+      "STICKY_WEB",
+      "STRING_SHOT",
+      "STRUGGLE_BUG",
+      "STUN_SPORE",
+      "SUBSTITUTE",
+      "U_TURN",
+      "X_SCISSOR"
+    ],
+    "abilities": {
+      "Ability 1": "Shield Dust",
+      "Ability 2": "Soundproof",
+      "Hidden ability": "Prankster"
+    }
+  },
+  "Tapestrix": {
+    "species_id": "SPECIES_TAPESTRIX",
+    "typing": "Bug",
+    "stage": 2,
+    "role": "Defensive textile Bug; webs and special coverage",
+    "level_up": [
+      [
+        1,
+        "STRUGGLE_BUG"
+      ],
+      [
+        1,
+        "STRING_SHOT"
+      ],
+      [
+        4,
+        "ABSORB"
+      ],
+      [
+        7,
+        "CONFUSION"
+      ],
+      [
+        10,
+        "SILVER_WIND"
+      ],
+      [
+        13,
+        "STUN_SPORE"
+      ],
+      [
+        16,
+        "MEGA_DRAIN"
+      ],
+      [
+        19,
+        "SIGNAL_BEAM"
+      ],
+      [
+        22,
+        "STICKY_WEB"
+      ],
+      [
+        26,
+        "GIGA_DRAIN"
+      ],
+      [
+        30,
+        "BUG_BUZZ"
+      ],
+      [
+        34,
+        "LIGHT_SCREEN"
+      ],
+      [
+        39,
+        "PSYCHIC"
+      ],
+      [
+        44,
+        "PAIN_SPLIT"
+      ]
+    ],
+    "teachable": [
+      "ABSORB",
+      "BUG_BUZZ",
+      "CONFUSION",
+      "DAZZLING_GLEAM",
+      "ELECTROWEB",
+      "ENDURE",
+      "ENERGY_BALL",
+      "GIGA_DRAIN",
+      "INFESTATION",
+      "LIGHT_SCREEN",
+      "MEGA_DRAIN",
+      "PAIN_SPLIT",
+      "PROTECT",
+      "PSYCHIC",
+      "REFLECT",
+      "REST",
+      "SHADOW_BALL",
+      "SIGNAL_BEAM",
+      "SILVER_WIND",
+      "SLEEP_TALK",
+      "STICKY_WEB",
+      "STRING_SHOT",
+      "STRUGGLE_BUG",
+      "STUN_SPORE",
+      "SUBSTITUTE",
+      "U_TURN",
+      "X_SCISSOR"
+    ],
+    "abilities": {
+      "Ability 1": "Shield Dust",
+      "Ability 2": "Soundproof",
+      "Hidden ability": "Prankster"
+    }
+  },
+  "Cobblub": {
+    "species_id": "SPECIES_COBBLUB",
+    "typing": "Rock",
+    "stage": 1,
+    "role": "Physical Rock wall; solid attacks and Body Press",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "HARDEN"
+      ],
+      [
+        4,
+        "ROCK_THROW"
+      ],
+      [
+        7,
+        "MUD_SLAP"
+      ],
+      [
+        10,
+        "ROLLOUT"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "BULLDOZE"
+      ],
+      [
+        19,
+        "HEADBUTT"
+      ],
+      [
+        22,
+        "STEALTH_ROCK"
+      ],
+      [
+        26,
+        "ROCK_SLIDE"
+      ],
+      [
+        30,
+        "BODY_PRESS"
+      ],
+      [
+        34,
+        "IRON_DEFENSE"
+      ],
+      [
+        39,
+        "STONE_EDGE"
+      ],
+      [
+        44,
+        "HEAVY_SLAM"
+      ]
+    ],
+    "teachable": [
+      "BODY_PRESS",
+      "BULLDOZE",
+      "CRUNCH",
+      "EARTHQUAKE",
+      "ENDURE",
+      "GYRO_BALL",
+      "HARDEN",
+      "HEADBUTT",
+      "HEAVY_SLAM",
+      "IRON_DEFENSE",
+      "IRON_HEAD",
+      "MUD_SLAP",
+      "POWER_GEM",
+      "PROTECT",
+      "REST",
+      "ROAR",
+      "ROCK_SLIDE",
+      "ROCK_THROW",
+      "ROCK_TOMB",
+      "ROLLOUT",
+      "SANDSTORM",
+      "SLEEP_TALK",
+      "STEALTH_ROCK",
+      "STONE_EDGE",
+      "SUBSTITUTE",
+      "TACKLE"
+    ],
+    "abilities": {
+      "Ability 1": "Sturdy",
+      "Ability 2": "Solid Rock",
+      "Hidden ability": "Sand Stream"
+    }
+  },
+  "Basaltrum": {
+    "species_id": "SPECIES_BASALTRUM",
+    "typing": "Rock",
+    "stage": 2,
+    "role": "Physical Rock wall; solid attacks and Body Press",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "HARDEN"
+      ],
+      [
+        4,
+        "ROCK_THROW"
+      ],
+      [
+        7,
+        "MUD_SLAP"
+      ],
+      [
+        10,
+        "ROLLOUT"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "BULLDOZE"
+      ],
+      [
+        19,
+        "HEADBUTT"
+      ],
+      [
+        22,
+        "STEALTH_ROCK"
+      ],
+      [
+        26,
+        "ROCK_SLIDE"
+      ],
+      [
+        30,
+        "BODY_PRESS"
+      ],
+      [
+        34,
+        "IRON_DEFENSE"
+      ],
+      [
+        39,
+        "STONE_EDGE"
+      ],
+      [
+        44,
+        "HEAVY_SLAM"
+      ]
+    ],
+    "teachable": [
+      "BODY_PRESS",
+      "BULLDOZE",
+      "CRUNCH",
+      "EARTHQUAKE",
+      "ENDURE",
+      "GYRO_BALL",
+      "HARDEN",
+      "HEADBUTT",
+      "HEAVY_SLAM",
+      "IRON_DEFENSE",
+      "IRON_HEAD",
+      "MUD_SLAP",
+      "POWER_GEM",
+      "PROTECT",
+      "REST",
+      "ROAR",
+      "ROCK_SLIDE",
+      "ROCK_THROW",
+      "ROCK_TOMB",
+      "ROLLOUT",
+      "SANDSTORM",
+      "SLEEP_TALK",
+      "STEALTH_ROCK",
+      "STONE_EDGE",
+      "SUBSTITUTE",
+      "TACKLE"
+    ],
+    "abilities": {
+      "Ability 1": "Sturdy",
+      "Ability 2": "Solid Rock",
+      "Hidden ability": "Sand Stream"
+    }
+  },
+  "Clinkstone": {
+    "species_id": "SPECIES_CLINKSTONE",
+    "typing": "Rock",
+    "stage": 1,
+    "role": "Special Rock wall; mystical coverage and support",
+    "level_up": [
+      [
+        1,
+        "ASTONISH"
+      ],
+      [
+        1,
+        "HARDEN"
+      ],
+      [
+        4,
+        "ROCK_THROW"
+      ],
+      [
+        7,
+        "CONFUSION"
+      ],
+      [
+        10,
+        "ANCIENT_POWER"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "PSYBEAM"
+      ],
+      [
+        19,
+        "POWER_GEM"
+      ],
+      [
+        22,
+        "SAFEGUARD"
+      ],
+      [
+        26,
+        "SHADOW_BALL"
+      ],
+      [
+        30,
+        "EARTH_POWER"
+      ],
+      [
+        34,
+        "LIGHT_SCREEN"
+      ],
+      [
+        39,
+        "METEOR_BEAM"
+      ],
+      [
+        44,
+        "PSYCHIC"
+      ]
+    ],
+    "teachable": [
+      "ANCIENT_POWER",
+      "ASTONISH",
+      "BODY_PRESS",
+      "CONFUSION",
+      "DAZZLING_GLEAM",
+      "EARTH_POWER",
+      "ENDURE",
+      "FLASH_CANNON",
+      "GRAVITY",
+      "HARDEN",
+      "LIGHT_SCREEN",
+      "METEOR_BEAM",
+      "POWER_GEM",
+      "PROTECT",
+      "PSYBEAM",
+      "PSYCHIC",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_THROW",
+      "ROCK_TOMB",
+      "SAFEGUARD",
+      "SANDSTORM",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "STEALTH_ROCK",
+      "SUBSTITUTE",
+      "TRICK_ROOM"
+    ],
+    "abilities": {
+      "Ability 1": "Soundproof",
+      "Ability 2": "Pressure",
+      "Hidden ability": "Levitate"
+    }
+  },
+  "Monolyth": {
+    "species_id": "SPECIES_MONOLYTH",
+    "typing": "Rock",
+    "stage": 2,
+    "role": "Special Rock wall; mystical coverage and support",
+    "level_up": [
+      [
+        1,
+        "ASTONISH"
+      ],
+      [
+        1,
+        "HARDEN"
+      ],
+      [
+        4,
+        "ROCK_THROW"
+      ],
+      [
+        7,
+        "CONFUSION"
+      ],
+      [
+        10,
+        "ANCIENT_POWER"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "PSYBEAM"
+      ],
+      [
+        19,
+        "POWER_GEM"
+      ],
+      [
+        22,
+        "SAFEGUARD"
+      ],
+      [
+        26,
+        "SHADOW_BALL"
+      ],
+      [
+        30,
+        "EARTH_POWER"
+      ],
+      [
+        34,
+        "LIGHT_SCREEN"
+      ],
+      [
+        39,
+        "METEOR_BEAM"
+      ],
+      [
+        44,
+        "PSYCHIC"
+      ]
+    ],
+    "teachable": [
+      "ANCIENT_POWER",
+      "ASTONISH",
+      "BODY_PRESS",
+      "CONFUSION",
+      "DAZZLING_GLEAM",
+      "EARTH_POWER",
+      "ENDURE",
+      "FLASH_CANNON",
+      "GRAVITY",
+      "HARDEN",
+      "LIGHT_SCREEN",
+      "METEOR_BEAM",
+      "POWER_GEM",
+      "PROTECT",
+      "PSYBEAM",
+      "PSYCHIC",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_THROW",
+      "ROCK_TOMB",
+      "SAFEGUARD",
+      "SANDSTORM",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "STEALTH_ROCK",
+      "SUBSTITUTE",
+      "TRICK_ROOM"
+    ],
+    "abilities": {
+      "Ability 1": "Soundproof",
+      "Ability 2": "Pressure",
+      "Hidden ability": "Levitate"
+    }
+  },
+  "Napparition": {
+    "species_id": "SPECIES_NAPPARITION",
+    "typing": "Ghost",
+    "stage": 1,
+    "role": "Special wall; sleep theme and reactive Ghost offense",
+    "level_up": [
+      [
+        1,
+        "ASTONISH"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "LICK"
+      ],
+      [
+        7,
+        "YAWN"
+      ],
+      [
+        10,
+        "NIGHT_SHADE"
+      ],
+      [
+        13,
+        "DISABLE"
+      ],
+      [
+        16,
+        "HEX"
+      ],
+      [
+        19,
+        "SHADOW_SNEAK"
+      ],
+      [
+        22,
+        "CONFUSE_RAY"
+      ],
+      [
+        26,
+        "SHADOW_CLAW"
+      ],
+      [
+        30,
+        "CRUNCH"
+      ],
+      [
+        34,
+        "REST"
+      ],
+      [
+        39,
+        "SLEEP_TALK"
+      ],
+      [
+        44,
+        "POLTERGEIST"
+      ]
+    ],
+    "teachable": [
+      "ASTONISH",
+      "BODY_SLAM",
+      "CONFUSE_RAY",
+      "CRUNCH",
+      "DARK_PULSE",
+      "DISABLE",
+      "ENDURE",
+      "GROWL",
+      "HEX",
+      "LICK",
+      "NIGHT_SHADE",
+      "PAIN_SPLIT",
+      "POLTERGEIST",
+      "PROTECT",
+      "REST",
+      "SHADOW_BALL",
+      "SHADOW_CLAW",
+      "SHADOW_SNEAK",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "TAUNT",
+      "WILL_O_WISP",
+      "YAWN"
+    ],
+    "abilities": {
+      "Ability 1": "Comatose",
+      "Ability 2": "Cursed Body",
+      "Hidden ability": "Fluffy"
+    }
+  },
+  "Slumberwight": {
+    "species_id": "SPECIES_SLUMBERWIGHT",
+    "typing": "Ghost",
+    "stage": 2,
+    "role": "Special wall; sleep theme and reactive Ghost offense",
+    "level_up": [
+      [
+        1,
+        "ASTONISH"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "LICK"
+      ],
+      [
+        7,
+        "YAWN"
+      ],
+      [
+        10,
+        "NIGHT_SHADE"
+      ],
+      [
+        13,
+        "DISABLE"
+      ],
+      [
+        16,
+        "HEX"
+      ],
+      [
+        19,
+        "SHADOW_SNEAK"
+      ],
+      [
+        22,
+        "CONFUSE_RAY"
+      ],
+      [
+        26,
+        "SHADOW_CLAW"
+      ],
+      [
+        30,
+        "CRUNCH"
+      ],
+      [
+        34,
+        "REST"
+      ],
+      [
+        39,
+        "SLEEP_TALK"
+      ],
+      [
+        44,
+        "POLTERGEIST"
+      ]
+    ],
+    "teachable": [
+      "ASTONISH",
+      "BODY_SLAM",
+      "CONFUSE_RAY",
+      "CRUNCH",
+      "DARK_PULSE",
+      "DISABLE",
+      "ENDURE",
+      "GROWL",
+      "HEX",
+      "LICK",
+      "NIGHT_SHADE",
+      "PAIN_SPLIT",
+      "POLTERGEIST",
+      "PROTECT",
+      "REST",
+      "SHADOW_BALL",
+      "SHADOW_CLAW",
+      "SHADOW_SNEAK",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "TAUNT",
+      "WILL_O_WISP",
+      "YAWN"
+    ],
+    "abilities": {
+      "Ability 1": "Comatose",
+      "Ability 2": "Cursed Body",
+      "Hidden ability": "Fluffy"
+    }
+  },
+  "Chimefawn": {
+    "species_id": "SPECIES_CHIMEFAWN",
+    "typing": "Ghost",
+    "stage": 1,
+    "role": "Physical spectral bell; later Steel STAB on evolution",
+    "level_up": [
+      [
+        1,
+        "ASTONISH"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "ECHOED_VOICE"
+      ],
+      [
+        7,
+        "METAL_CLAW"
+      ],
+      [
+        10,
+        "SHADOW_SNEAK"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "HEX"
+      ],
+      [
+        19,
+        "SMART_STRIKE"
+      ],
+      [
+        22,
+        "CONFUSE_RAY"
+      ],
+      [
+        26,
+        "SHADOW_CLAW"
+      ],
+      [
+        30,
+        "IRON_HEAD"
+      ],
+      [
+        34,
+        "PERISH_SONG"
+      ],
+      [
+        39,
+        "PHANTOM_FORCE"
+      ],
+      [
+        44,
+        "POLTERGEIST"
+      ]
+    ],
+    "teachable": [
+      "ASTONISH",
+      "BODY_PRESS",
+      "BRICK_BREAK",
+      "CONFUSE_RAY",
+      "ECHOED_VOICE",
+      "ENDURE",
+      "GROWL",
+      "HEAVY_SLAM",
+      "HEX",
+      "IRON_DEFENSE",
+      "IRON_HEAD",
+      "METAL_CLAW",
+      "PERISH_SONG",
+      "PHANTOM_FORCE",
+      "POLTERGEIST",
+      "PROTECT",
+      "REST",
+      "ROCK_TOMB",
+      "SHADOW_BALL",
+      "SHADOW_CLAW",
+      "SHADOW_SNEAK",
+      "SLEEP_TALK",
+      "SMART_STRIKE",
+      "SUBSTITUTE",
+      "THROAT_CHOP",
+      "WILL_O_WISP",
+      "ZEN_HEADBUTT"
+    ],
+    "abilities": {
+      "Ability 1": "Soundproof",
+      "Ability 2": "None",
+      "Hidden ability": "None"
+    }
+  },
+  "Knellhart": {
+    "species_id": "SPECIES_KNELLHART",
+    "typing": "Ghost/Steel",
+    "stage": 2,
+    "role": "Physical spectral bell; later Steel STAB on evolution",
+    "level_up": [
+      [
+        0,
+        "IRON_HEAD"
+      ],
+      [
+        1,
+        "ASTONISH"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "ECHOED_VOICE"
+      ],
+      [
+        7,
+        "METAL_CLAW"
+      ],
+      [
+        10,
+        "SHADOW_SNEAK"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "HEX"
+      ],
+      [
+        19,
+        "SMART_STRIKE"
+      ],
+      [
+        22,
+        "CONFUSE_RAY"
+      ],
+      [
+        26,
+        "SHADOW_CLAW"
+      ],
+      [
+        30,
+        "IRON_HEAD"
+      ],
+      [
+        34,
+        "PERISH_SONG"
+      ],
+      [
+        39,
+        "PHANTOM_FORCE"
+      ],
+      [
+        44,
+        "POLTERGEIST"
+      ]
+    ],
+    "teachable": [
+      "ASTONISH",
+      "BODY_PRESS",
+      "BRICK_BREAK",
+      "CONFUSE_RAY",
+      "ECHOED_VOICE",
+      "ENDURE",
+      "FLASH_CANNON",
+      "GROWL",
+      "HEAVY_SLAM",
+      "HEX",
+      "IRON_DEFENSE",
+      "IRON_HEAD",
+      "METAL_CLAW",
+      "PERISH_SONG",
+      "PHANTOM_FORCE",
+      "POLTERGEIST",
+      "PROTECT",
+      "REST",
+      "ROCK_TOMB",
+      "SHADOW_BALL",
+      "SHADOW_CLAW",
+      "SHADOW_SNEAK",
+      "SLEEP_TALK",
+      "SMART_STRIKE",
+      "SUBSTITUTE",
+      "THROAT_CHOP",
+      "WILL_O_WISP",
+      "ZEN_HEADBUTT"
+    ],
+    "abilities": {
+      "Ability 1": "Death Knell",
+      "Ability 2": "None",
+      "Hidden ability": "None"
+    }
+  },
+  "Broodlet": {
+    "species_id": "SPECIES_BROODLET",
+    "typing": "Dragon",
+    "stage": 1,
+    "role": "Physical hydra; bites and Dragon progression",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "TWISTER"
+      ],
+      [
+        7,
+        "BITE"
+      ],
+      [
+        10,
+        "DRAGON_BREATH"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "DRAGON_TAIL"
+      ],
+      [
+        19,
+        "DRAGON_CLAW"
+      ],
+      [
+        22,
+        "SCARY_FACE"
+      ],
+      [
+        26,
+        "CRUNCH"
+      ],
+      [
+        30,
+        "DRAGON_RUSH"
+      ],
+      [
+        34,
+        "WORK_UP"
+      ],
+      [
+        39,
+        "OUTRAGE"
+      ],
+      [
+        44,
+        "DOUBLE_EDGE"
+      ]
+    ],
+    "teachable": [
+      "AQUA_TAIL",
+      "BITE",
+      "CRUNCH",
+      "DOUBLE_EDGE",
+      "DRAGON_BREATH",
+      "DRAGON_CLAW",
+      "DRAGON_PULSE",
+      "DRAGON_RUSH",
+      "DRAGON_TAIL",
+      "EARTHQUAKE",
+      "ENDURE",
+      "FIRE_FANG",
+      "ICE_FANG",
+      "IRON_HEAD",
+      "LEER",
+      "OUTRAGE",
+      "PROTECT",
+      "REST",
+      "ROCK_TOMB",
+      "SCARY_FACE",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "TACKLE",
+      "THUNDER_FANG",
+      "TWISTER",
+      "WORK_UP"
+    ],
+    "abilities": {
+      "Ability 1": "Strong Jaw",
+      "Ability 2": "Own Tempo",
+      "Hidden ability": "Mold Breaker"
+    }
+  },
+  "Hatchydra": {
+    "species_id": "SPECIES_HATCHYDRA",
+    "typing": "Dragon",
+    "stage": 2,
+    "role": "Physical hydra; bites and Dragon progression",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "TWISTER"
+      ],
+      [
+        7,
+        "BITE"
+      ],
+      [
+        10,
+        "DRAGON_BREATH"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "DRAGON_TAIL"
+      ],
+      [
+        19,
+        "DRAGON_CLAW"
+      ],
+      [
+        22,
+        "SCARY_FACE"
+      ],
+      [
+        26,
+        "CRUNCH"
+      ],
+      [
+        30,
+        "DRAGON_RUSH"
+      ],
+      [
+        34,
+        "WORK_UP"
+      ],
+      [
+        39,
+        "OUTRAGE"
+      ],
+      [
+        44,
+        "DOUBLE_EDGE"
+      ]
+    ],
+    "teachable": [
+      "AQUA_TAIL",
+      "BITE",
+      "CRUNCH",
+      "DOUBLE_EDGE",
+      "DRAGON_BREATH",
+      "DRAGON_CLAW",
+      "DRAGON_PULSE",
+      "DRAGON_RUSH",
+      "DRAGON_TAIL",
+      "EARTHQUAKE",
+      "ENDURE",
+      "FIRE_FANG",
+      "ICE_FANG",
+      "IRON_HEAD",
+      "LEER",
+      "OUTRAGE",
+      "PROTECT",
+      "REST",
+      "ROCK_TOMB",
+      "SCARY_FACE",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "TACKLE",
+      "THUNDER_FANG",
+      "TWISTER",
+      "WORK_UP"
+    ],
+    "abilities": {
+      "Ability 1": "Strong Jaw",
+      "Ability 2": "Own Tempo",
+      "Hidden ability": "Mold Breaker"
+    }
+  },
+  "Hydrantics": {
+    "species_id": "SPECIES_HYDRANTICS",
+    "typing": "Dragon",
+    "stage": 3,
+    "role": "Physical hydra; bites and Dragon progression",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "TWISTER"
+      ],
+      [
+        7,
+        "BITE"
+      ],
+      [
+        10,
+        "DRAGON_BREATH"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "DRAGON_TAIL"
+      ],
+      [
+        19,
+        "DRAGON_CLAW"
+      ],
+      [
+        22,
+        "SCARY_FACE"
+      ],
+      [
+        26,
+        "CRUNCH"
+      ],
+      [
+        30,
+        "DRAGON_RUSH"
+      ],
+      [
+        34,
+        "WORK_UP"
+      ],
+      [
+        39,
+        "OUTRAGE"
+      ],
+      [
+        44,
+        "DOUBLE_EDGE"
+      ]
+    ],
+    "teachable": [
+      "AQUA_TAIL",
+      "BITE",
+      "CRUNCH",
+      "DOUBLE_EDGE",
+      "DRAGON_BREATH",
+      "DRAGON_CLAW",
+      "DRAGON_PULSE",
+      "DRAGON_RUSH",
+      "DRAGON_TAIL",
+      "EARTHQUAKE",
+      "ENDURE",
+      "FIRE_FANG",
+      "ICE_FANG",
+      "IRON_HEAD",
+      "LEER",
+      "OUTRAGE",
+      "PROTECT",
+      "REST",
+      "ROCK_TOMB",
+      "SCARY_FACE",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "TACKLE",
+      "THUNDER_FANG",
+      "TWISTER",
+      "WORK_UP"
+    ],
+    "abilities": {
+      "Ability 1": "Strong Jaw",
+      "Ability 2": "Own Tempo",
+      "Hidden ability": "Mold Breaker"
+    }
+  },
+  "Pennant": {
+    "species_id": "SPECIES_PENNANT",
+    "typing": "Dragon",
+    "stage": 1,
+    "role": "Physical dragon standard; Steel coverage and rallying",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "TWISTER"
+      ],
+      [
+        7,
+        "METAL_CLAW"
+      ],
+      [
+        10,
+        "DRAGON_BREATH"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "SMART_STRIKE"
+      ],
+      [
+        19,
+        "DRAGON_CLAW"
+      ],
+      [
+        22,
+        "SCARY_FACE"
+      ],
+      [
+        26,
+        "IRON_HEAD"
+      ],
+      [
+        30,
+        "DRAGON_RUSH"
+      ],
+      [
+        34,
+        "BULK_UP"
+      ],
+      [
+        39,
+        "OUTRAGE"
+      ],
+      [
+        44,
+        "HEAVY_SLAM"
+      ]
+    ],
+    "teachable": [
+      "BRICK_BREAK",
+      "BULK_UP",
+      "DRAGON_BREATH",
+      "DRAGON_CLAW",
+      "DRAGON_PULSE",
+      "DRAGON_RUSH",
+      "DRAGON_TAIL",
+      "EARTHQUAKE",
+      "ENDURE",
+      "FIRE_FANG",
+      "HEAVY_SLAM",
+      "IRON_HEAD",
+      "LEER",
+      "METAL_CLAW",
+      "OUTRAGE",
+      "PROTECT",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_TOMB",
+      "SCARY_FACE",
+      "SLEEP_TALK",
+      "SMART_STRIKE",
+      "SUBSTITUTE",
+      "TACKLE",
+      "TAUNT",
+      "THUNDER_FANG",
+      "TWISTER"
+    ],
+    "abilities": {
+      "Ability 1": "Inner Focus",
+      "Ability 2": "None",
+      "Hidden ability": "None"
+    }
+  },
+  "Regabanner": {
+    "species_id": "SPECIES_REGABANNER",
+    "typing": "Dragon/Steel",
+    "stage": 2,
+    "role": "Physical dragon standard; Steel coverage and rallying",
+    "level_up": [
+      [
+        0,
+        "IRON_HEAD"
+      ],
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "TWISTER"
+      ],
+      [
+        7,
+        "METAL_CLAW"
+      ],
+      [
+        10,
+        "DRAGON_BREATH"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "SMART_STRIKE"
+      ],
+      [
+        19,
+        "DRAGON_CLAW"
+      ],
+      [
+        22,
+        "SCARY_FACE"
+      ],
+      [
+        26,
+        "IRON_HEAD"
+      ],
+      [
+        30,
+        "DRAGON_RUSH"
+      ],
+      [
+        34,
+        "BULK_UP"
+      ],
+      [
+        39,
+        "OUTRAGE"
+      ],
+      [
+        44,
+        "HEAVY_SLAM"
+      ]
+    ],
+    "teachable": [
+      "BRICK_BREAK",
+      "BULK_UP",
+      "DRAGON_BREATH",
+      "DRAGON_CLAW",
+      "DRAGON_PULSE",
+      "DRAGON_RUSH",
+      "DRAGON_TAIL",
+      "EARTHQUAKE",
+      "ENDURE",
+      "FIRE_FANG",
+      "FLASH_CANNON",
+      "HEAVY_SLAM",
+      "IRON_DEFENSE",
+      "IRON_HEAD",
+      "LEER",
+      "METAL_CLAW",
+      "OUTRAGE",
+      "PROTECT",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_TOMB",
+      "SCARY_FACE",
+      "SLEEP_TALK",
+      "SMART_STRIKE",
+      "SUBSTITUTE",
+      "TACKLE",
+      "TAUNT",
+      "THUNDER_FANG",
+      "TWISTER"
+    ],
+    "abilities": {
+      "Ability 1": "Unfallen Banner",
+      "Ability 2": "None",
+      "Hidden ability": "None"
+    }
+  },
+  "Baitkit": {
+    "species_id": "SPECIES_BAITKIT",
+    "typing": "Dark",
+    "stage": 1,
+    "role": "Fast special ambush trickster",
+    "level_up": [
+      [
+        1,
+        "SCRATCH"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "SNARL"
+      ],
+      [
+        7,
+        "CONFUSION"
+      ],
+      [
+        10,
+        "FAKE_TEARS"
+      ],
+      [
+        13,
+        "WATER_PULSE"
+      ],
+      [
+        16,
+        "FEINT_ATTACK"
+      ],
+      [
+        19,
+        "PSYBEAM"
+      ],
+      [
+        22,
+        "TAUNT"
+      ],
+      [
+        26,
+        "DARK_PULSE"
+      ],
+      [
+        30,
+        "SHADOW_BALL"
+      ],
+      [
+        34,
+        "NASTY_PLOT"
+      ],
+      [
+        39,
+        "PSYCHIC"
+      ],
+      [
+        44,
+        "PARTING_SHOT"
+      ]
+    ],
+    "teachable": [
+      "CONFUSION",
+      "DARK_PULSE",
+      "DAZZLING_GLEAM",
+      "ENDURE",
+      "ENERGY_BALL",
+      "FAKE_TEARS",
+      "FEINT_ATTACK",
+      "FLAMETHROWER",
+      "LEER",
+      "NASTY_PLOT",
+      "PARTING_SHOT",
+      "PROTECT",
+      "PSYBEAM",
+      "PSYCHIC",
+      "REST",
+      "SCRATCH",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SLUDGE_BOMB",
+      "SNARL",
+      "SUBSTITUTE",
+      "TAUNT",
+      "THIEF",
+      "TRICK",
+      "WATER_PULSE"
+    ],
+    "abilities": {
+      "Ability 1": "Stakeout",
+      "Ability 2": "Infiltrator",
+      "Hidden ability": "Illusion"
+    }
+  },
+  "Lurkinger": {
+    "species_id": "SPECIES_LURKINGER",
+    "typing": "Dark",
+    "stage": 2,
+    "role": "Fast special ambush trickster",
+    "level_up": [
+      [
+        1,
+        "SCRATCH"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "SNARL"
+      ],
+      [
+        7,
+        "CONFUSION"
+      ],
+      [
+        10,
+        "FAKE_TEARS"
+      ],
+      [
+        13,
+        "WATER_PULSE"
+      ],
+      [
+        16,
+        "FEINT_ATTACK"
+      ],
+      [
+        19,
+        "PSYBEAM"
+      ],
+      [
+        22,
+        "TAUNT"
+      ],
+      [
+        26,
+        "DARK_PULSE"
+      ],
+      [
+        30,
+        "SHADOW_BALL"
+      ],
+      [
+        34,
+        "NASTY_PLOT"
+      ],
+      [
+        39,
+        "PSYCHIC"
+      ],
+      [
+        44,
+        "PARTING_SHOT"
+      ]
+    ],
+    "teachable": [
+      "CONFUSION",
+      "DARK_PULSE",
+      "DAZZLING_GLEAM",
+      "ENDURE",
+      "ENERGY_BALL",
+      "FAKE_TEARS",
+      "FEINT_ATTACK",
+      "FLAMETHROWER",
+      "LEER",
+      "NASTY_PLOT",
+      "PARTING_SHOT",
+      "PROTECT",
+      "PSYBEAM",
+      "PSYCHIC",
+      "REST",
+      "SCRATCH",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SLUDGE_BOMB",
+      "SNARL",
+      "SUBSTITUTE",
+      "TAUNT",
+      "THIEF",
+      "TRICK",
+      "WATER_PULSE"
+    ],
+    "abilities": {
+      "Ability 1": "Stakeout",
+      "Ability 2": "Infiltrator",
+      "Hidden ability": "Illusion"
+    }
+  },
+  "Mimask": {
+    "species_id": "SPECIES_MIMASK",
+    "typing": "Dark",
+    "stage": 1,
+    "role": "Defensive puppet; disruption, reflection and modest offense",
+    "level_up": [
+      [
+        1,
+        "ASTONISH"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "BITE"
+      ],
+      [
+        7,
+        "CONFUSE_RAY"
+      ],
+      [
+        10,
+        "SNARL"
+      ],
+      [
+        13,
+        "DISABLE"
+      ],
+      [
+        16,
+        "NIGHT_SHADE"
+      ],
+      [
+        19,
+        "FEINT_ATTACK"
+      ],
+      [
+        22,
+        "ENCORE"
+      ],
+      [
+        26,
+        "FOUL_PLAY"
+      ],
+      [
+        30,
+        "SHADOW_BALL"
+      ],
+      [
+        34,
+        "LIGHT_SCREEN"
+      ],
+      [
+        39,
+        "PAIN_SPLIT"
+      ],
+      [
+        44,
+        "PARTING_SHOT"
+      ]
+    ],
+    "teachable": [
+      "ASTONISH",
+      "BITE",
+      "CONFUSE_RAY",
+      "DARK_PULSE",
+      "DAZZLING_GLEAM",
+      "DISABLE",
+      "ENCORE",
+      "ENDURE",
+      "FEINT_ATTACK",
+      "FOUL_PLAY",
+      "LEER",
+      "LIGHT_SCREEN",
+      "NIGHT_SHADE",
+      "PAIN_SPLIT",
+      "PARTING_SHOT",
+      "PROTECT",
+      "PSYCHIC",
+      "REFLECT",
+      "REST",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SNARL",
+      "SUBSTITUTE",
+      "TAUNT",
+      "THIEF",
+      "THUNDER_WAVE",
+      "WILL_O_WISP"
+    ],
+    "abilities": {
+      "Ability 1": "Cursed Body",
+      "Ability 2": "Wandering Spirit",
+      "Hidden ability": "Prankster"
+    }
+  },
+  "Marionox": {
+    "species_id": "SPECIES_MARIONOX",
+    "typing": "Dark",
+    "stage": 2,
+    "role": "Defensive puppet; disruption, reflection and modest offense",
+    "level_up": [
+      [
+        1,
+        "ASTONISH"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "BITE"
+      ],
+      [
+        7,
+        "CONFUSE_RAY"
+      ],
+      [
+        10,
+        "SNARL"
+      ],
+      [
+        13,
+        "DISABLE"
+      ],
+      [
+        16,
+        "NIGHT_SHADE"
+      ],
+      [
+        19,
+        "FEINT_ATTACK"
+      ],
+      [
+        22,
+        "ENCORE"
+      ],
+      [
+        26,
+        "FOUL_PLAY"
+      ],
+      [
+        30,
+        "SHADOW_BALL"
+      ],
+      [
+        34,
+        "LIGHT_SCREEN"
+      ],
+      [
+        39,
+        "PAIN_SPLIT"
+      ],
+      [
+        44,
+        "PARTING_SHOT"
+      ]
+    ],
+    "teachable": [
+      "ASTONISH",
+      "BITE",
+      "CONFUSE_RAY",
+      "DARK_PULSE",
+      "DAZZLING_GLEAM",
+      "DISABLE",
+      "ENCORE",
+      "ENDURE",
+      "FEINT_ATTACK",
+      "FOUL_PLAY",
+      "LEER",
+      "LIGHT_SCREEN",
+      "NIGHT_SHADE",
+      "PAIN_SPLIT",
+      "PARTING_SHOT",
+      "PROTECT",
+      "PSYCHIC",
+      "REFLECT",
+      "REST",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SNARL",
+      "SUBSTITUTE",
+      "TAUNT",
+      "THIEF",
+      "THUNDER_WAVE",
+      "WILL_O_WISP"
+    ],
+    "abilities": {
+      "Ability 1": "Cursed Body",
+      "Ability 2": "Wandering Spirit",
+      "Hidden ability": "Prankster"
+    }
+  },
+  "Puppetrick": {
+    "species_id": "SPECIES_PUPPETRICK",
+    "typing": "Dark",
+    "stage": 3,
+    "role": "Defensive puppet; disruption, reflection and modest offense",
+    "level_up": [
+      [
+        1,
+        "ASTONISH"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "BITE"
+      ],
+      [
+        7,
+        "CONFUSE_RAY"
+      ],
+      [
+        10,
+        "SNARL"
+      ],
+      [
+        13,
+        "DISABLE"
+      ],
+      [
+        16,
+        "NIGHT_SHADE"
+      ],
+      [
+        19,
+        "FEINT_ATTACK"
+      ],
+      [
+        22,
+        "ENCORE"
+      ],
+      [
+        26,
+        "FOUL_PLAY"
+      ],
+      [
+        30,
+        "SHADOW_BALL"
+      ],
+      [
+        34,
+        "LIGHT_SCREEN"
+      ],
+      [
+        39,
+        "PAIN_SPLIT"
+      ],
+      [
+        44,
+        "PARTING_SHOT"
+      ]
+    ],
+    "teachable": [
+      "ASTONISH",
+      "BITE",
+      "CONFUSE_RAY",
+      "DARK_PULSE",
+      "DAZZLING_GLEAM",
+      "DISABLE",
+      "ENCORE",
+      "ENDURE",
+      "FEINT_ATTACK",
+      "FOUL_PLAY",
+      "LEER",
+      "LIGHT_SCREEN",
+      "NIGHT_SHADE",
+      "PAIN_SPLIT",
+      "PARTING_SHOT",
+      "PROTECT",
+      "PSYCHIC",
+      "REFLECT",
+      "REST",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SNARL",
+      "SUBSTITUTE",
+      "TAUNT",
+      "THIEF",
+      "THUNDER_WAVE",
+      "WILL_O_WISP"
+    ],
+    "abilities": {
+      "Ability 1": "Cursed Body",
+      "Ability 2": "Wandering Spirit",
+      "Hidden ability": "Prankster"
+    }
+  },
+  "Ferrule": {
+    "species_id": "SPECIES_FERRULE",
+    "typing": "Steel",
+    "stage": 1,
+    "role": "Steel physical wall; Iron Defense and Body Press",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "HARDEN"
+      ],
+      [
+        4,
+        "METAL_CLAW"
+      ],
+      [
+        7,
+        "ROCK_SMASH"
+      ],
+      [
+        10,
+        "ROLLOUT"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "SMART_STRIKE"
+      ],
+      [
+        19,
+        "HEADBUTT"
+      ],
+      [
+        22,
+        "IRON_DEFENSE"
+      ],
+      [
+        26,
+        "IRON_HEAD"
+      ],
+      [
+        30,
+        "BODY_PRESS"
+      ],
+      [
+        34,
+        "STEALTH_ROCK"
+      ],
+      [
+        39,
+        "HEAVY_SLAM"
+      ],
+      [
+        44,
+        "GYRO_BALL"
+      ]
+    ],
+    "teachable": [
+      "BODY_PRESS",
+      "BULLDOZE",
+      "CRUNCH",
+      "EARTHQUAKE",
+      "ENDURE",
+      "FLASH_CANNON",
+      "GYRO_BALL",
+      "HARDEN",
+      "HEADBUTT",
+      "HEAVY_SLAM",
+      "IRON_DEFENSE",
+      "IRON_HEAD",
+      "METAL_CLAW",
+      "PROTECT",
+      "REST",
+      "ROAR",
+      "ROCK_SLIDE",
+      "ROCK_SMASH",
+      "ROCK_TOMB",
+      "ROLLOUT",
+      "SLEEP_TALK",
+      "SMART_STRIKE",
+      "STEALTH_ROCK",
+      "SUBSTITUTE",
+      "TACKLE",
+      "THUNDER_FANG"
+    ],
+    "abilities": {
+      "Ability 1": "Battle Armor",
+      "Ability 2": "Heatproof",
+      "Hidden ability": "Stamina"
+    }
+  },
+  "Temperion": {
+    "species_id": "SPECIES_TEMPERION",
+    "typing": "Steel",
+    "stage": 2,
+    "role": "Steel physical wall; Iron Defense and Body Press",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "HARDEN"
+      ],
+      [
+        4,
+        "METAL_CLAW"
+      ],
+      [
+        7,
+        "ROCK_SMASH"
+      ],
+      [
+        10,
+        "ROLLOUT"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "SMART_STRIKE"
+      ],
+      [
+        19,
+        "HEADBUTT"
+      ],
+      [
+        22,
+        "IRON_DEFENSE"
+      ],
+      [
+        26,
+        "IRON_HEAD"
+      ],
+      [
+        30,
+        "BODY_PRESS"
+      ],
+      [
+        34,
+        "STEALTH_ROCK"
+      ],
+      [
+        39,
+        "HEAVY_SLAM"
+      ],
+      [
+        44,
+        "GYRO_BALL"
+      ]
+    ],
+    "teachable": [
+      "BODY_PRESS",
+      "BULLDOZE",
+      "CRUNCH",
+      "EARTHQUAKE",
+      "ENDURE",
+      "FLASH_CANNON",
+      "GYRO_BALL",
+      "HARDEN",
+      "HEADBUTT",
+      "HEAVY_SLAM",
+      "IRON_DEFENSE",
+      "IRON_HEAD",
+      "METAL_CLAW",
+      "PROTECT",
+      "REST",
+      "ROAR",
+      "ROCK_SLIDE",
+      "ROCK_SMASH",
+      "ROCK_TOMB",
+      "ROLLOUT",
+      "SLEEP_TALK",
+      "SMART_STRIKE",
+      "STEALTH_ROCK",
+      "SUBSTITUTE",
+      "TACKLE",
+      "THUNDER_FANG"
+    ],
+    "abilities": {
+      "Ability 1": "Battle Armor",
+      "Ability 2": "Heatproof",
+      "Hidden ability": "Stamina"
+    }
+  },
+  "Clipjaw": {
+    "species_id": "SPECIES_CLIPJAW",
+    "typing": "Steel",
+    "stage": 1,
+    "role": "Special Steel attacker; beam and jaw contrast",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "MIRROR_SHOT"
+      ],
+      [
+        7,
+        "WATER_GUN"
+      ],
+      [
+        10,
+        "BITE"
+      ],
+      [
+        13,
+        "SHOCK_WAVE"
+      ],
+      [
+        16,
+        "ACID_SPRAY"
+      ],
+      [
+        19,
+        "WATER_PULSE"
+      ],
+      [
+        22,
+        "METAL_SOUND"
+      ],
+      [
+        26,
+        "FLASH_CANNON"
+      ],
+      [
+        30,
+        "DRAGON_PULSE"
+      ],
+      [
+        34,
+        "AGILITY"
+      ],
+      [
+        39,
+        "STEEL_BEAM"
+      ],
+      [
+        44,
+        "THUNDERBOLT"
+      ]
+    ],
+    "teachable": [
+      "ACID_SPRAY",
+      "AGILITY",
+      "BITE",
+      "DARK_PULSE",
+      "DRAGON_PULSE",
+      "EARTH_POWER",
+      "ENDURE",
+      "FLASH_CANNON",
+      "ICE_BEAM",
+      "IRON_DEFENSE",
+      "IRON_HEAD",
+      "LEER",
+      "METAL_SOUND",
+      "MIRROR_SHOT",
+      "POWER_GEM",
+      "PROTECT",
+      "REST",
+      "SHOCK_WAVE",
+      "SIGNAL_BEAM",
+      "SLEEP_TALK",
+      "SMART_STRIKE",
+      "STEEL_BEAM",
+      "SUBSTITUTE",
+      "SURF",
+      "TACKLE",
+      "THUNDERBOLT",
+      "WATER_GUN",
+      "WATER_PULSE"
+    ],
+    "abilities": {
+      "Ability 1": "Light Metal",
+      "Ability 2": "Bulletproof",
+      "Hidden ability": "Sheer Force"
+    }
+  },
+  "Rivetile": {
+    "species_id": "SPECIES_RIVETILE",
+    "typing": "Steel",
+    "stage": 2,
+    "role": "Special Steel attacker; beam and jaw contrast",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "MIRROR_SHOT"
+      ],
+      [
+        7,
+        "WATER_GUN"
+      ],
+      [
+        10,
+        "BITE"
+      ],
+      [
+        13,
+        "SHOCK_WAVE"
+      ],
+      [
+        16,
+        "ACID_SPRAY"
+      ],
+      [
+        19,
+        "WATER_PULSE"
+      ],
+      [
+        22,
+        "METAL_SOUND"
+      ],
+      [
+        26,
+        "FLASH_CANNON"
+      ],
+      [
+        30,
+        "DRAGON_PULSE"
+      ],
+      [
+        34,
+        "AGILITY"
+      ],
+      [
+        39,
+        "STEEL_BEAM"
+      ],
+      [
+        44,
+        "THUNDERBOLT"
+      ]
+    ],
+    "teachable": [
+      "ACID_SPRAY",
+      "AGILITY",
+      "BITE",
+      "DARK_PULSE",
+      "DRAGON_PULSE",
+      "EARTH_POWER",
+      "ENDURE",
+      "FLASH_CANNON",
+      "ICE_BEAM",
+      "IRON_DEFENSE",
+      "IRON_HEAD",
+      "LEER",
+      "METAL_SOUND",
+      "MIRROR_SHOT",
+      "POWER_GEM",
+      "PROTECT",
+      "REST",
+      "SHOCK_WAVE",
+      "SIGNAL_BEAM",
+      "SLEEP_TALK",
+      "SMART_STRIKE",
+      "STEEL_BEAM",
+      "SUBSTITUTE",
+      "SURF",
+      "TACKLE",
+      "THUNDERBOLT",
+      "WATER_GUN",
+      "WATER_PULSE"
+    ],
+    "abilities": {
+      "Ability 1": "Light Metal",
+      "Ability 2": "Bulletproof",
+      "Hidden ability": "Sheer Force"
+    }
+  },
+  "Wishawn": {
+    "species_id": "SPECIES_WISHAWN",
+    "typing": "Fairy",
+    "stage": 1,
+    "role": "Special fairy wall; healing and restrained coverage",
+    "level_up": [
+      [
+        1,
+        "FAIRY_WIND"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "DISARMING_VOICE"
+      ],
+      [
+        7,
+        "CONFUSION"
+      ],
+      [
+        10,
+        "CHARM"
+      ],
+      [
+        13,
+        "PSYBEAM"
+      ],
+      [
+        16,
+        "DRAINING_KISS"
+      ],
+      [
+        19,
+        "SWIFT"
+      ],
+      [
+        22,
+        "LIGHT_SCREEN"
+      ],
+      [
+        26,
+        "DAZZLING_GLEAM"
+      ],
+      [
+        30,
+        "PSYCHIC"
+      ],
+      [
+        34,
+        "WISH"
+      ],
+      [
+        39,
+        "MOONBLAST"
+      ],
+      [
+        44,
+        "HEAL_BELL"
+      ]
+    ],
+    "teachable": [
+      "CHARM",
+      "CONFUSION",
+      "DAZZLING_GLEAM",
+      "DISARMING_VOICE",
+      "DRAINING_KISS",
+      "ENDURE",
+      "ENERGY_BALL",
+      "FAIRY_WIND",
+      "GRASS_KNOT",
+      "GROWL",
+      "HEAL_BELL",
+      "LIGHT_SCREEN",
+      "MOONBLAST",
+      "MYSTICAL_FIRE",
+      "PROTECT",
+      "PSYBEAM",
+      "PSYCHIC",
+      "REFLECT",
+      "REST",
+      "SAFEGUARD",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SWIFT",
+      "WISH"
+    ],
+    "abilities": {
+      "Ability 1": "Healer",
+      "Ability 2": "Natural Cure",
+      "Hidden ability": "Magic Bounce"
+    }
+  },
+  "Whimsiwish": {
+    "species_id": "SPECIES_WHIMSIWISH",
+    "typing": "Fairy",
+    "stage": 2,
+    "role": "Special fairy wall; healing and restrained coverage",
+    "level_up": [
+      [
+        1,
+        "FAIRY_WIND"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "DISARMING_VOICE"
+      ],
+      [
+        7,
+        "CONFUSION"
+      ],
+      [
+        10,
+        "CHARM"
+      ],
+      [
+        13,
+        "PSYBEAM"
+      ],
+      [
+        16,
+        "DRAINING_KISS"
+      ],
+      [
+        19,
+        "SWIFT"
+      ],
+      [
+        22,
+        "LIGHT_SCREEN"
+      ],
+      [
+        26,
+        "DAZZLING_GLEAM"
+      ],
+      [
+        30,
+        "PSYCHIC"
+      ],
+      [
+        34,
+        "WISH"
+      ],
+      [
+        39,
+        "MOONBLAST"
+      ],
+      [
+        44,
+        "HEAL_BELL"
+      ]
+    ],
+    "teachable": [
+      "CHARM",
+      "CONFUSION",
+      "DAZZLING_GLEAM",
+      "DISARMING_VOICE",
+      "DRAINING_KISS",
+      "ENDURE",
+      "ENERGY_BALL",
+      "FAIRY_WIND",
+      "GRASS_KNOT",
+      "GROWL",
+      "HEAL_BELL",
+      "LIGHT_SCREEN",
+      "MOONBLAST",
+      "MYSTICAL_FIRE",
+      "PROTECT",
+      "PSYBEAM",
+      "PSYCHIC",
+      "REFLECT",
+      "REST",
+      "SAFEGUARD",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SWIFT",
+      "WISH"
+    ],
+    "abilities": {
+      "Ability 1": "Healer",
+      "Ability 2": "Natural Cure",
+      "Hidden ability": "Magic Bounce"
+    }
+  },
+  "Serenhart": {
+    "species_id": "SPECIES_SERENHART",
+    "typing": "Fairy",
+    "stage": 3,
+    "role": "Special fairy wall; healing and restrained coverage",
+    "level_up": [
+      [
+        1,
+        "FAIRY_WIND"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "DISARMING_VOICE"
+      ],
+      [
+        7,
+        "CONFUSION"
+      ],
+      [
+        10,
+        "CHARM"
+      ],
+      [
+        13,
+        "PSYBEAM"
+      ],
+      [
+        16,
+        "DRAINING_KISS"
+      ],
+      [
+        19,
+        "SWIFT"
+      ],
+      [
+        22,
+        "LIGHT_SCREEN"
+      ],
+      [
+        26,
+        "DAZZLING_GLEAM"
+      ],
+      [
+        30,
+        "PSYCHIC"
+      ],
+      [
+        34,
+        "WISH"
+      ],
+      [
+        39,
+        "MOONBLAST"
+      ],
+      [
+        44,
+        "HEAL_BELL"
+      ]
+    ],
+    "teachable": [
+      "CHARM",
+      "CONFUSION",
+      "DAZZLING_GLEAM",
+      "DISARMING_VOICE",
+      "DRAINING_KISS",
+      "ENDURE",
+      "ENERGY_BALL",
+      "FAIRY_WIND",
+      "GRASS_KNOT",
+      "GROWL",
+      "HEAL_BELL",
+      "LIGHT_SCREEN",
+      "MOONBLAST",
+      "MYSTICAL_FIRE",
+      "PROTECT",
+      "PSYBEAM",
+      "PSYCHIC",
+      "REFLECT",
+      "REST",
+      "SAFEGUARD",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SWIFT",
+      "WISH"
+    ],
+    "abilities": {
+      "Ability 1": "Healer",
+      "Ability 2": "Natural Cure",
+      "Hidden ability": "Magic Bounce"
+    }
+  },
+  "Dustbun": {
+    "species_id": "SPECIES_DUSTBUN",
+    "typing": "Fairy",
+    "stage": 1,
+    "role": "Bulky special Fairy; dusty disruption and warm coverage",
+    "level_up": [
+      [
+        1,
+        "FAIRY_WIND"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "EMBER"
+      ],
+      [
+        7,
+        "SAND_ATTACK"
+      ],
+      [
+        10,
+        "DISARMING_VOICE"
+      ],
+      [
+        13,
+        "INCINERATE"
+      ],
+      [
+        16,
+        "DRAINING_KISS"
+      ],
+      [
+        19,
+        "MUD_SHOT"
+      ],
+      [
+        22,
+        "CHARM"
+      ],
+      [
+        26,
+        "DAZZLING_GLEAM"
+      ],
+      [
+        30,
+        "FLAMETHROWER"
+      ],
+      [
+        34,
+        "LIGHT_SCREEN"
+      ],
+      [
+        39,
+        "MOONBLAST"
+      ],
+      [
+        44,
+        "EARTH_POWER"
+      ]
+    ],
+    "teachable": [
+      "CHARM",
+      "DAZZLING_GLEAM",
+      "DISARMING_VOICE",
+      "DRAINING_KISS",
+      "EARTH_POWER",
+      "EMBER",
+      "ENDURE",
+      "ENERGY_BALL",
+      "FAIRY_WIND",
+      "FLAMETHROWER",
+      "GRASS_KNOT",
+      "GROWL",
+      "HEAL_BELL",
+      "INCINERATE",
+      "LIGHT_SCREEN",
+      "MOONBLAST",
+      "MUD_SHOT",
+      "PROTECT",
+      "PSYCHIC",
+      "REST",
+      "SAFEGUARD",
+      "SAND_ATTACK",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "WILL_O_WISP"
+    ],
+    "abilities": {
+      "Ability 1": "Fluffy",
+      "Ability 2": "Flame Body",
+      "Hidden ability": "Triage"
+    }
+  },
+  "Hearthare": {
+    "species_id": "SPECIES_HEARTHARE",
+    "typing": "Fairy",
+    "stage": 2,
+    "role": "Bulky special Fairy; dusty disruption and warm coverage",
+    "level_up": [
+      [
+        1,
+        "FAIRY_WIND"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "EMBER"
+      ],
+      [
+        7,
+        "SAND_ATTACK"
+      ],
+      [
+        10,
+        "DISARMING_VOICE"
+      ],
+      [
+        13,
+        "INCINERATE"
+      ],
+      [
+        16,
+        "DRAINING_KISS"
+      ],
+      [
+        19,
+        "MUD_SHOT"
+      ],
+      [
+        22,
+        "CHARM"
+      ],
+      [
+        26,
+        "DAZZLING_GLEAM"
+      ],
+      [
+        30,
+        "FLAMETHROWER"
+      ],
+      [
+        34,
+        "LIGHT_SCREEN"
+      ],
+      [
+        39,
+        "MOONBLAST"
+      ],
+      [
+        44,
+        "EARTH_POWER"
+      ]
+    ],
+    "teachable": [
+      "CHARM",
+      "DAZZLING_GLEAM",
+      "DISARMING_VOICE",
+      "DRAINING_KISS",
+      "EARTH_POWER",
+      "EMBER",
+      "ENDURE",
+      "ENERGY_BALL",
+      "FAIRY_WIND",
+      "FLAMETHROWER",
+      "GRASS_KNOT",
+      "GROWL",
+      "HEAL_BELL",
+      "INCINERATE",
+      "LIGHT_SCREEN",
+      "MOONBLAST",
+      "MUD_SHOT",
+      "PROTECT",
+      "PSYCHIC",
+      "REST",
+      "SAFEGUARD",
+      "SAND_ATTACK",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "WILL_O_WISP"
+    ],
+    "abilities": {
+      "Ability 1": "Fluffy",
+      "Ability 2": "Flame Body",
+      "Hidden ability": "Triage"
+    }
+  },
+  "Sleetip": {
+    "species_id": "SPECIES_SLEETIP",
+    "typing": "Water/Ice",
+    "stage": 1,
+    "role": "Bulky special Water/Ice with spear-like beams",
+    "level_up": [
+      [
+        1,
+        "WATER_GUN"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "POWDER_SNOW"
+      ],
+      [
+        7,
+        "ICY_WIND"
+      ],
+      [
+        10,
+        "WATER_PULSE"
+      ],
+      [
+        13,
+        "AURORA_BEAM"
+      ],
+      [
+        16,
+        "BRINE"
+      ],
+      [
+        19,
+        "ANCIENT_POWER"
+      ],
+      [
+        22,
+        "HAZE"
+      ],
+      [
+        26,
+        "ICE_BEAM"
+      ],
+      [
+        30,
+        "SURF"
+      ],
+      [
+        34,
+        "IRON_DEFENSE"
+      ],
+      [
+        39,
+        "BLIZZARD"
+      ],
+      [
+        44,
+        "HYDRO_PUMP"
+      ]
+    ],
+    "teachable": [
+      "ANCIENT_POWER",
+      "AURORA_BEAM",
+      "BLIZZARD",
+      "BRINE",
+      "CHILLING_WATER",
+      "DIVE",
+      "DRAGON_PULSE",
+      "EARTH_POWER",
+      "ENDURE",
+      "FLASH_CANNON",
+      "GROWL",
+      "HAZE",
+      "HYDRO_PUMP",
+      "ICE_BEAM",
+      "ICY_WIND",
+      "IRON_DEFENSE",
+      "POWDER_SNOW",
+      "PROTECT",
+      "RAIN_DANCE",
+      "REST",
+      "SLEEP_TALK",
+      "SNOWSCAPE",
+      "SUBSTITUTE",
+      "SURF",
+      "WATERFALL",
+      "WATER_GUN",
+      "WATER_PULSE"
+    ],
+    "abilities": {
+      "Ability 1": "Torrent",
+      "Ability 2": "Ice Body",
+      "Hidden ability": "Slush Rush"
+    }
+  },
+  "Glacilance": {
+    "species_id": "SPECIES_GLACILANCE",
+    "typing": "Water/Ice",
+    "stage": 2,
+    "role": "Bulky special Water/Ice with spear-like beams",
+    "level_up": [
+      [
+        1,
+        "WATER_GUN"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "POWDER_SNOW"
+      ],
+      [
+        7,
+        "ICY_WIND"
+      ],
+      [
+        10,
+        "WATER_PULSE"
+      ],
+      [
+        13,
+        "AURORA_BEAM"
+      ],
+      [
+        16,
+        "BRINE"
+      ],
+      [
+        19,
+        "ANCIENT_POWER"
+      ],
+      [
+        22,
+        "HAZE"
+      ],
+      [
+        26,
+        "ICE_BEAM"
+      ],
+      [
+        30,
+        "SURF"
+      ],
+      [
+        34,
+        "IRON_DEFENSE"
+      ],
+      [
+        39,
+        "BLIZZARD"
+      ],
+      [
+        44,
+        "HYDRO_PUMP"
+      ]
+    ],
+    "teachable": [
+      "ANCIENT_POWER",
+      "AURORA_BEAM",
+      "BLIZZARD",
+      "BRINE",
+      "CHILLING_WATER",
+      "DIVE",
+      "DRAGON_PULSE",
+      "EARTH_POWER",
+      "ENDURE",
+      "FLASH_CANNON",
+      "GROWL",
+      "HAZE",
+      "HYDRO_PUMP",
+      "ICE_BEAM",
+      "ICY_WIND",
+      "IRON_DEFENSE",
+      "POWDER_SNOW",
+      "PROTECT",
+      "RAIN_DANCE",
+      "REST",
+      "SLEEP_TALK",
+      "SNOWSCAPE",
+      "SUBSTITUTE",
+      "SURF",
+      "WATERFALL",
+      "WATER_GUN",
+      "WATER_PULSE"
+    ],
+    "abilities": {
+      "Ability 1": "Torrent",
+      "Ability 2": "Ice Body",
+      "Hidden ability": "Slush Rush"
+    }
+  },
+  "Borealisk": {
+    "species_id": "SPECIES_BOREALISK",
+    "typing": "Water/Ice",
+    "stage": 3,
+    "role": "Bulky special Water/Ice with spear-like beams",
+    "level_up": [
+      [
+        1,
+        "WATER_GUN"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "POWDER_SNOW"
+      ],
+      [
+        7,
+        "ICY_WIND"
+      ],
+      [
+        10,
+        "WATER_PULSE"
+      ],
+      [
+        13,
+        "AURORA_BEAM"
+      ],
+      [
+        16,
+        "BRINE"
+      ],
+      [
+        19,
+        "ANCIENT_POWER"
+      ],
+      [
+        22,
+        "HAZE"
+      ],
+      [
+        26,
+        "ICE_BEAM"
+      ],
+      [
+        30,
+        "SURF"
+      ],
+      [
+        34,
+        "IRON_DEFENSE"
+      ],
+      [
+        39,
+        "BLIZZARD"
+      ],
+      [
+        44,
+        "HYDRO_PUMP"
+      ]
+    ],
+    "teachable": [
+      "ANCIENT_POWER",
+      "AURORA_BEAM",
+      "BLIZZARD",
+      "BRINE",
+      "CHILLING_WATER",
+      "DIVE",
+      "DRAGON_PULSE",
+      "EARTH_POWER",
+      "ENDURE",
+      "FLASH_CANNON",
+      "GROWL",
+      "HAZE",
+      "HYDRO_PUMP",
+      "ICE_BEAM",
+      "ICY_WIND",
+      "IRON_DEFENSE",
+      "POWDER_SNOW",
+      "PROTECT",
+      "RAIN_DANCE",
+      "REST",
+      "SLEEP_TALK",
+      "SNOWSCAPE",
+      "SUBSTITUTE",
+      "SURF",
+      "WATERFALL",
+      "WATER_GUN",
+      "WATER_PULSE"
+    ],
+    "abilities": {
+      "Ability 1": "Torrent",
+      "Ability 2": "Ice Body",
+      "Hidden ability": "Slush Rush"
+    }
+  },
+  "Clay Grub": {
+    "species_id": "SPECIES_CLAY_GRUB",
+    "typing": "Bug/Ground",
+    "stage": 1,
+    "role": "Physical Bug/Ground fortress",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "HARDEN"
+      ],
+      [
+        4,
+        "STRUGGLE_BUG"
+      ],
+      [
+        7,
+        "MUD_SLAP"
+      ],
+      [
+        10,
+        "BUG_BITE"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "BULLDOZE"
+      ],
+      [
+        19,
+        "DIG"
+      ],
+      [
+        22,
+        "IRON_DEFENSE"
+      ],
+      [
+        26,
+        "X_SCISSOR"
+      ],
+      [
+        30,
+        "BODY_PRESS"
+      ],
+      [
+        34,
+        "STEALTH_ROCK"
+      ],
+      [
+        39,
+        "EARTHQUAKE"
+      ],
+      [
+        44,
+        "MEGAHORN"
+      ]
+    ],
+    "teachable": [
+      "BODY_PRESS",
+      "BUG_BITE",
+      "BULLDOZE",
+      "DIG",
+      "EARTHQUAKE",
+      "EARTH_POWER",
+      "ENDURE",
+      "GYRO_BALL",
+      "HARDEN",
+      "HEAVY_SLAM",
+      "IRON_DEFENSE",
+      "KNOCK_OFF",
+      "MEGAHORN",
+      "MUD_SLAP",
+      "PROTECT",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_TOMB",
+      "SANDSTORM",
+      "SIGNAL_BEAM",
+      "SLEEP_TALK",
+      "SPIKES",
+      "STEALTH_ROCK",
+      "STONE_EDGE",
+      "STRUGGLE_BUG",
+      "SUBSTITUTE",
+      "TACKLE",
+      "U_TURN",
+      "X_SCISSOR"
+    ],
+    "abilities": {
+      "Ability 1": "Sturdy",
+      "Ability 2": "Battle Armor",
+      "Hidden ability": "Water Absorb"
+    }
+  },
+  "Kilnscarab": {
+    "species_id": "SPECIES_KILNSCARAB",
+    "typing": "Bug/Ground",
+    "stage": 2,
+    "role": "Physical Bug/Ground fortress",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "HARDEN"
+      ],
+      [
+        4,
+        "STRUGGLE_BUG"
+      ],
+      [
+        7,
+        "MUD_SLAP"
+      ],
+      [
+        10,
+        "BUG_BITE"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "BULLDOZE"
+      ],
+      [
+        19,
+        "DIG"
+      ],
+      [
+        22,
+        "IRON_DEFENSE"
+      ],
+      [
+        26,
+        "X_SCISSOR"
+      ],
+      [
+        30,
+        "BODY_PRESS"
+      ],
+      [
+        34,
+        "STEALTH_ROCK"
+      ],
+      [
+        39,
+        "EARTHQUAKE"
+      ],
+      [
+        44,
+        "MEGAHORN"
+      ]
+    ],
+    "teachable": [
+      "BODY_PRESS",
+      "BUG_BITE",
+      "BULLDOZE",
+      "DIG",
+      "EARTHQUAKE",
+      "EARTH_POWER",
+      "ENDURE",
+      "GYRO_BALL",
+      "HARDEN",
+      "HEAVY_SLAM",
+      "IRON_DEFENSE",
+      "KNOCK_OFF",
+      "MEGAHORN",
+      "MUD_SLAP",
+      "PROTECT",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_TOMB",
+      "SANDSTORM",
+      "SIGNAL_BEAM",
+      "SLEEP_TALK",
+      "SPIKES",
+      "STEALTH_ROCK",
+      "STONE_EDGE",
+      "STRUGGLE_BUG",
+      "SUBSTITUTE",
+      "TACKLE",
+      "U_TURN",
+      "X_SCISSOR"
+    ],
+    "abilities": {
+      "Ability 1": "Sturdy",
+      "Ability 2": "Battle Armor",
+      "Hidden ability": "Water Absorb"
+    }
+  },
+  "Bastibeetle": {
+    "species_id": "SPECIES_BASTIBEETLE",
+    "typing": "Bug/Ground",
+    "stage": 3,
+    "role": "Physical Bug/Ground fortress",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "HARDEN"
+      ],
+      [
+        4,
+        "STRUGGLE_BUG"
+      ],
+      [
+        7,
+        "MUD_SLAP"
+      ],
+      [
+        10,
+        "BUG_BITE"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "BULLDOZE"
+      ],
+      [
+        19,
+        "DIG"
+      ],
+      [
+        22,
+        "IRON_DEFENSE"
+      ],
+      [
+        26,
+        "X_SCISSOR"
+      ],
+      [
+        30,
+        "BODY_PRESS"
+      ],
+      [
+        34,
+        "STEALTH_ROCK"
+      ],
+      [
+        39,
+        "EARTHQUAKE"
+      ],
+      [
+        44,
+        "MEGAHORN"
+      ]
+    ],
+    "teachable": [
+      "BODY_PRESS",
+      "BUG_BITE",
+      "BULLDOZE",
+      "DIG",
+      "EARTHQUAKE",
+      "EARTH_POWER",
+      "ENDURE",
+      "GYRO_BALL",
+      "HARDEN",
+      "HEAVY_SLAM",
+      "IRON_DEFENSE",
+      "KNOCK_OFF",
+      "MEGAHORN",
+      "MUD_SLAP",
+      "PROTECT",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_TOMB",
+      "SANDSTORM",
+      "SIGNAL_BEAM",
+      "SLEEP_TALK",
+      "SPIKES",
+      "STEALTH_ROCK",
+      "STONE_EDGE",
+      "STRUGGLE_BUG",
+      "SUBSTITUTE",
+      "TACKLE",
+      "U_TURN",
+      "X_SCISSOR"
+    ],
+    "abilities": {
+      "Ability 1": "Sturdy",
+      "Ability 2": "Battle Armor",
+      "Hidden ability": "Water Absorb"
+    }
+  },
+  "Velvittle": {
+    "species_id": "SPECIES_VELVITTLE",
+    "typing": "Bug/Poison",
+    "stage": 1,
+    "role": "Bulky physical venom moth; poison pressure and drainage",
+    "level_up": [
+      [
+        1,
+        "POISON_STING"
+      ],
+      [
+        1,
+        "STRING_SHOT"
+      ],
+      [
+        4,
+        "ABSORB"
+      ],
+      [
+        7,
+        "BUG_BITE"
+      ],
+      [
+        10,
+        "POISON_FANG"
+      ],
+      [
+        13,
+        "AERIAL_ACE"
+      ],
+      [
+        16,
+        "VENOSHOCK"
+      ],
+      [
+        19,
+        "PIN_MISSILE"
+      ],
+      [
+        22,
+        "TOXIC_SPIKES"
+      ],
+      [
+        26,
+        "POISON_JAB"
+      ],
+      [
+        30,
+        "X_SCISSOR"
+      ],
+      [
+        34,
+        "COIL"
+      ],
+      [
+        39,
+        "LEECH_LIFE"
+      ],
+      [
+        44,
+        "GUNK_SHOT"
+      ]
+    ],
+    "teachable": [
+      "ABSORB",
+      "ACROBATICS",
+      "AERIAL_ACE",
+      "BUG_BITE",
+      "COIL",
+      "CROSS_POISON",
+      "CRUNCH",
+      "ENDURE",
+      "GUNK_SHOT",
+      "LEECH_LIFE",
+      "PIN_MISSILE",
+      "POISON_FANG",
+      "POISON_JAB",
+      "POISON_STING",
+      "PROTECT",
+      "PSYCHIC_FANGS",
+      "REST",
+      "SHADOW_CLAW",
+      "SIGNAL_BEAM",
+      "SLEEP_TALK",
+      "SLUDGE_BOMB",
+      "STRING_SHOT",
+      "STRUGGLE_BUG",
+      "SUBSTITUTE",
+      "TOXIC",
+      "TOXIC_SPIKES",
+      "U_TURN",
+      "VENOSHOCK",
+      "X_SCISSOR"
+    ],
+    "abilities": {
+      "Ability 1": "Shield Dust",
+      "Ability 2": "Poison Touch",
+      "Hidden ability": "Tinted Lens"
+    }
+  },
+  "Velvenom": {
+    "species_id": "SPECIES_VELVENOM",
+    "typing": "Bug/Poison",
+    "stage": 2,
+    "role": "Bulky physical venom moth; poison pressure and drainage",
+    "level_up": [
+      [
+        1,
+        "POISON_STING"
+      ],
+      [
+        1,
+        "STRING_SHOT"
+      ],
+      [
+        4,
+        "ABSORB"
+      ],
+      [
+        7,
+        "BUG_BITE"
+      ],
+      [
+        10,
+        "POISON_FANG"
+      ],
+      [
+        13,
+        "AERIAL_ACE"
+      ],
+      [
+        16,
+        "VENOSHOCK"
+      ],
+      [
+        19,
+        "PIN_MISSILE"
+      ],
+      [
+        22,
+        "TOXIC_SPIKES"
+      ],
+      [
+        26,
+        "POISON_JAB"
+      ],
+      [
+        30,
+        "X_SCISSOR"
+      ],
+      [
+        34,
+        "COIL"
+      ],
+      [
+        39,
+        "LEECH_LIFE"
+      ],
+      [
+        44,
+        "GUNK_SHOT"
+      ]
+    ],
+    "teachable": [
+      "ABSORB",
+      "ACROBATICS",
+      "AERIAL_ACE",
+      "BUG_BITE",
+      "COIL",
+      "CROSS_POISON",
+      "CRUNCH",
+      "ENDURE",
+      "GUNK_SHOT",
+      "LEECH_LIFE",
+      "PIN_MISSILE",
+      "POISON_FANG",
+      "POISON_JAB",
+      "POISON_STING",
+      "PROTECT",
+      "PSYCHIC_FANGS",
+      "REST",
+      "SHADOW_CLAW",
+      "SIGNAL_BEAM",
+      "SLEEP_TALK",
+      "SLUDGE_BOMB",
+      "STRING_SHOT",
+      "STRUGGLE_BUG",
+      "SUBSTITUTE",
+      "TOXIC",
+      "TOXIC_SPIKES",
+      "U_TURN",
+      "VENOSHOCK",
+      "X_SCISSOR"
+    ],
+    "abilities": {
+      "Ability 1": "Shield Dust",
+      "Ability 2": "Poison Touch",
+      "Hidden ability": "Tinted Lens"
+    }
+  },
+  "Whiffet": {
+    "species_id": "SPECIES_WHIFFET",
+    "typing": "Poison/Normal",
+    "stage": 1,
+    "role": "Mixed wall; scent debuffs and special poison offense",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "SWEET_SCENT"
+      ],
+      [
+        4,
+        "SMOG"
+      ],
+      [
+        7,
+        "ECHOED_VOICE"
+      ],
+      [
+        10,
+        "ACID"
+      ],
+      [
+        13,
+        "CLEAR_SMOG"
+      ],
+      [
+        16,
+        "ROUND"
+      ],
+      [
+        19,
+        "ACID_SPRAY"
+      ],
+      [
+        22,
+        "SAFEGUARD"
+      ],
+      [
+        26,
+        "SLUDGE_BOMB"
+      ],
+      [
+        30,
+        "HYPER_VOICE"
+      ],
+      [
+        34,
+        "AMNESIA"
+      ],
+      [
+        39,
+        "TOXIC"
+      ],
+      [
+        44,
+        "SLUDGE_WAVE"
+      ]
+    ],
+    "teachable": [
+      "ACID",
+      "ACID_SPRAY",
+      "AMNESIA",
+      "BODY_SLAM",
+      "CLEAR_SMOG",
+      "DARK_PULSE",
+      "ECHOED_VOICE",
+      "ENDURE",
+      "FACADE",
+      "FLAMETHROWER",
+      "HAZE",
+      "HYPER_VOICE",
+      "POISON_JAB",
+      "PROTECT",
+      "REST",
+      "ROUND",
+      "SAFEGUARD",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SLUDGE_BOMB",
+      "SLUDGE_WAVE",
+      "SMOG",
+      "SUBSTITUTE",
+      "SWEET_SCENT",
+      "SWIFT",
+      "TACKLE",
+      "THUNDERBOLT",
+      "TOXIC",
+      "VENOSHOCK"
+    ],
+    "abilities": {
+      "Ability 1": "Stench",
+      "Ability 2": "Aroma Veil",
+      "Hidden ability": "Neutralizing Gas"
+    }
+  },
+  "Toxique": {
+    "species_id": "SPECIES_TOXIQUE",
+    "typing": "Poison/Normal",
+    "stage": 2,
+    "role": "Mixed wall; scent debuffs and special poison offense",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "SWEET_SCENT"
+      ],
+      [
+        4,
+        "SMOG"
+      ],
+      [
+        7,
+        "ECHOED_VOICE"
+      ],
+      [
+        10,
+        "ACID"
+      ],
+      [
+        13,
+        "CLEAR_SMOG"
+      ],
+      [
+        16,
+        "ROUND"
+      ],
+      [
+        19,
+        "ACID_SPRAY"
+      ],
+      [
+        22,
+        "SAFEGUARD"
+      ],
+      [
+        26,
+        "SLUDGE_BOMB"
+      ],
+      [
+        30,
+        "HYPER_VOICE"
+      ],
+      [
+        34,
+        "AMNESIA"
+      ],
+      [
+        39,
+        "TOXIC"
+      ],
+      [
+        44,
+        "SLUDGE_WAVE"
+      ]
+    ],
+    "teachable": [
+      "ACID",
+      "ACID_SPRAY",
+      "AMNESIA",
+      "BODY_SLAM",
+      "CLEAR_SMOG",
+      "DARK_PULSE",
+      "ECHOED_VOICE",
+      "ENDURE",
+      "FACADE",
+      "FLAMETHROWER",
+      "HAZE",
+      "HYPER_VOICE",
+      "POISON_JAB",
+      "PROTECT",
+      "REST",
+      "ROUND",
+      "SAFEGUARD",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SLUDGE_BOMB",
+      "SLUDGE_WAVE",
+      "SMOG",
+      "SUBSTITUTE",
+      "SWEET_SCENT",
+      "SWIFT",
+      "TACKLE",
+      "THUNDERBOLT",
+      "TOXIC",
+      "VENOSHOCK"
+    ],
+    "abilities": {
+      "Ability 1": "Stench",
+      "Ability 2": "Aroma Veil",
+      "Hidden ability": "Neutralizing Gas"
+    }
+  },
+  "Rimelet": {
+    "species_id": "SPECIES_RIMELET",
+    "typing": "Ice/Bug",
+    "stage": 1,
+    "role": "Fast physical ice spider; slicing and webs",
+    "level_up": [
+      [
+        1,
+        "POWDER_SNOW"
+      ],
+      [
+        1,
+        "STRING_SHOT"
+      ],
+      [
+        4,
+        "FURY_CUTTER"
+      ],
+      [
+        7,
+        "BITE"
+      ],
+      [
+        10,
+        "BUG_BITE"
+      ],
+      [
+        13,
+        "ICE_FANG"
+      ],
+      [
+        16,
+        "AERIAL_ACE"
+      ],
+      [
+        19,
+        "ICICLE_SPEAR"
+      ],
+      [
+        22,
+        "STICKY_WEB"
+      ],
+      [
+        26,
+        "X_SCISSOR"
+      ],
+      [
+        30,
+        "ICE_SPINNER"
+      ],
+      [
+        34,
+        "HONE_CLAWS"
+      ],
+      [
+        39,
+        "LEECH_LIFE"
+      ],
+      [
+        44,
+        "ICICLE_CRASH"
+      ]
+    ],
+    "teachable": [
+      "ACROBATICS",
+      "AERIAL_ACE",
+      "BITE",
+      "BLIZZARD",
+      "BUG_BITE",
+      "CROSS_POISON",
+      "ENDURE",
+      "FURY_CUTTER",
+      "HONE_CLAWS",
+      "ICE_BEAM",
+      "ICE_FANG",
+      "ICE_SPINNER",
+      "ICICLE_CRASH",
+      "ICICLE_SPEAR",
+      "ICY_WIND",
+      "LEECH_LIFE",
+      "NIGHT_SLASH",
+      "POISON_JAB",
+      "POWDER_SNOW",
+      "PROTECT",
+      "REST",
+      "SHADOW_CLAW",
+      "SIGNAL_BEAM",
+      "SLEEP_TALK",
+      "SNOWSCAPE",
+      "STICKY_WEB",
+      "STRING_SHOT",
+      "STRUGGLE_BUG",
+      "SUBSTITUTE",
+      "U_TURN",
+      "X_SCISSOR"
+    ],
+    "abilities": {
+      "Ability 1": "Swarm",
+      "Ability 2": "Compound Eyes",
+      "Hidden ability": "Sniper"
+    }
+  },
+  "Lacearach": {
+    "species_id": "SPECIES_LACEARACH",
+    "typing": "Ice/Bug",
+    "stage": 2,
+    "role": "Fast physical ice spider; slicing and webs",
+    "level_up": [
+      [
+        1,
+        "POWDER_SNOW"
+      ],
+      [
+        1,
+        "STRING_SHOT"
+      ],
+      [
+        4,
+        "FURY_CUTTER"
+      ],
+      [
+        7,
+        "BITE"
+      ],
+      [
+        10,
+        "BUG_BITE"
+      ],
+      [
+        13,
+        "ICE_FANG"
+      ],
+      [
+        16,
+        "AERIAL_ACE"
+      ],
+      [
+        19,
+        "ICICLE_SPEAR"
+      ],
+      [
+        22,
+        "STICKY_WEB"
+      ],
+      [
+        26,
+        "X_SCISSOR"
+      ],
+      [
+        30,
+        "ICE_SPINNER"
+      ],
+      [
+        34,
+        "HONE_CLAWS"
+      ],
+      [
+        39,
+        "LEECH_LIFE"
+      ],
+      [
+        44,
+        "ICICLE_CRASH"
+      ]
+    ],
+    "teachable": [
+      "ACROBATICS",
+      "AERIAL_ACE",
+      "BITE",
+      "BLIZZARD",
+      "BUG_BITE",
+      "CROSS_POISON",
+      "ENDURE",
+      "FURY_CUTTER",
+      "HONE_CLAWS",
+      "ICE_BEAM",
+      "ICE_FANG",
+      "ICE_SPINNER",
+      "ICICLE_CRASH",
+      "ICICLE_SPEAR",
+      "ICY_WIND",
+      "LEECH_LIFE",
+      "NIGHT_SLASH",
+      "POISON_JAB",
+      "POWDER_SNOW",
+      "PROTECT",
+      "REST",
+      "SHADOW_CLAW",
+      "SIGNAL_BEAM",
+      "SLEEP_TALK",
+      "SNOWSCAPE",
+      "STICKY_WEB",
+      "STRING_SHOT",
+      "STRUGGLE_BUG",
+      "SUBSTITUTE",
+      "U_TURN",
+      "X_SCISSOR"
+    ],
+    "abilities": {
+      "Ability 1": "Swarm",
+      "Ability 2": "Compound Eyes",
+      "Hidden ability": "Sniper"
+    }
+  },
+  "Coilkind": {
+    "species_id": "SPECIES_COILKIND",
+    "typing": "Fire/Electric",
+    "stage": 1,
+    "role": "Slow mixed forge; both Fire and Electric offense",
+    "level_up": [
+      [
+        1,
+        "EMBER"
+      ],
+      [
+        1,
+        "CHARGE"
+      ],
+      [
+        4,
+        "THUNDER_SHOCK"
+      ],
+      [
+        7,
+        "SMOG"
+      ],
+      [
+        10,
+        "SPARK"
+      ],
+      [
+        13,
+        "FLAME_WHEEL"
+      ],
+      [
+        16,
+        "SHOCK_WAVE"
+      ],
+      [
+        19,
+        "FIRE_FANG"
+      ],
+      [
+        22,
+        "METAL_SOUND"
+      ],
+      [
+        26,
+        "DISCHARGE"
+      ],
+      [
+        30,
+        "FIRE_PUNCH"
+      ],
+      [
+        34,
+        "IRON_DEFENSE"
+      ],
+      [
+        39,
+        "WILD_CHARGE"
+      ],
+      [
+        44,
+        "FIRE_BLAST"
+      ]
+    ],
+    "teachable": [
+      "BODY_PRESS",
+      "CHARGE",
+      "DISCHARGE",
+      "EARTH_POWER",
+      "EMBER",
+      "ENDURE",
+      "FIRE_BLAST",
+      "FIRE_FANG",
+      "FIRE_PUNCH",
+      "FLAMETHROWER",
+      "FLAME_WHEEL",
+      "FLASH_CANNON",
+      "IRON_DEFENSE",
+      "METAL_SOUND",
+      "OVERHEAT",
+      "PROTECT",
+      "REST",
+      "SHOCK_WAVE",
+      "SLEEP_TALK",
+      "SMOG",
+      "SPARK",
+      "SUBSTITUTE",
+      "SUNNY_DAY",
+      "THUNDERBOLT",
+      "THUNDER_PUNCH",
+      "THUNDER_SHOCK",
+      "THUNDER_WAVE",
+      "WILD_CHARGE"
+    ],
+    "abilities": {
+      "Ability 1": "Flash Fire",
+      "Ability 2": "Electromorphosis",
+      "Hidden ability": "Magma Armor"
+    }
+  },
+  "Voltforge": {
+    "species_id": "SPECIES_VOLTFORGE",
+    "typing": "Fire/Electric",
+    "stage": 2,
+    "role": "Slow mixed forge; both Fire and Electric offense",
+    "level_up": [
+      [
+        1,
+        "EMBER"
+      ],
+      [
+        1,
+        "CHARGE"
+      ],
+      [
+        4,
+        "THUNDER_SHOCK"
+      ],
+      [
+        7,
+        "SMOG"
+      ],
+      [
+        10,
+        "SPARK"
+      ],
+      [
+        13,
+        "FLAME_WHEEL"
+      ],
+      [
+        16,
+        "SHOCK_WAVE"
+      ],
+      [
+        19,
+        "FIRE_FANG"
+      ],
+      [
+        22,
+        "METAL_SOUND"
+      ],
+      [
+        26,
+        "DISCHARGE"
+      ],
+      [
+        30,
+        "FIRE_PUNCH"
+      ],
+      [
+        34,
+        "IRON_DEFENSE"
+      ],
+      [
+        39,
+        "WILD_CHARGE"
+      ],
+      [
+        44,
+        "FIRE_BLAST"
+      ]
+    ],
+    "teachable": [
+      "BODY_PRESS",
+      "CHARGE",
+      "DISCHARGE",
+      "EARTH_POWER",
+      "EMBER",
+      "ENDURE",
+      "FIRE_BLAST",
+      "FIRE_FANG",
+      "FIRE_PUNCH",
+      "FLAMETHROWER",
+      "FLAME_WHEEL",
+      "FLASH_CANNON",
+      "IRON_DEFENSE",
+      "METAL_SOUND",
+      "OVERHEAT",
+      "PROTECT",
+      "REST",
+      "SHOCK_WAVE",
+      "SLEEP_TALK",
+      "SMOG",
+      "SPARK",
+      "SUBSTITUTE",
+      "SUNNY_DAY",
+      "THUNDERBOLT",
+      "THUNDER_PUNCH",
+      "THUNDER_SHOCK",
+      "THUNDER_WAVE",
+      "WILD_CHARGE"
+    ],
+    "abilities": {
+      "Ability 1": "Flash Fire",
+      "Ability 2": "Electromorphosis",
+      "Hidden ability": "Magma Armor"
+    }
+  },
+  "Hissper": {
+    "species_id": "SPECIES_HISSPER",
+    "typing": "Ghost/Electric",
+    "stage": 1,
+    "role": "Fast special haunted radio; sound and Electric/Ghost",
+    "level_up": [
+      [
+        1,
+        "ASTONISH"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "THUNDER_SHOCK"
+      ],
+      [
+        7,
+        "ECHOED_VOICE"
+      ],
+      [
+        10,
+        "CHARGE_BEAM"
+      ],
+      [
+        13,
+        "HEX"
+      ],
+      [
+        16,
+        "SHOCK_WAVE"
+      ],
+      [
+        19,
+        "ROUND"
+      ],
+      [
+        22,
+        "CONFUSE_RAY"
+      ],
+      [
+        26,
+        "SHADOW_BALL"
+      ],
+      [
+        30,
+        "DISCHARGE"
+      ],
+      [
+        34,
+        "NASTY_PLOT"
+      ],
+      [
+        39,
+        "THUNDERBOLT"
+      ],
+      [
+        44,
+        "HYPER_VOICE"
+      ]
+    ],
+    "teachable": [
+      "ASTONISH",
+      "CHARGE_BEAM",
+      "CONFUSE_RAY",
+      "DARK_PULSE",
+      "DAZZLING_GLEAM",
+      "DISCHARGE",
+      "ECHOED_VOICE",
+      "ENDURE",
+      "GROWL",
+      "HEX",
+      "HYPER_VOICE",
+      "NASTY_PLOT",
+      "PROTECT",
+      "PSYCHIC",
+      "REST",
+      "ROUND",
+      "SHADOW_BALL",
+      "SHADOW_CLAW",
+      "SHOCK_WAVE",
+      "SIGNAL_BEAM",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "THUNDERBOLT",
+      "THUNDER_SHOCK",
+      "THUNDER_WAVE",
+      "VOLT_SWITCH",
+      "WILL_O_WISP"
+    ],
+    "abilities": {
+      "Ability 1": "Illuminate",
+      "Ability 2": "Infiltrator",
+      "Hidden ability": "Drought"
+    }
+  },
+  "Nightwight": {
+    "species_id": "SPECIES_NIGHTWIGHT",
+    "typing": "Ghost/Electric",
+    "stage": 2,
+    "role": "Fast special haunted radio; sound and Electric/Ghost",
+    "level_up": [
+      [
+        1,
+        "ASTONISH"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "THUNDER_SHOCK"
+      ],
+      [
+        7,
+        "ECHOED_VOICE"
+      ],
+      [
+        10,
+        "CHARGE_BEAM"
+      ],
+      [
+        13,
+        "HEX"
+      ],
+      [
+        16,
+        "SHOCK_WAVE"
+      ],
+      [
+        19,
+        "ROUND"
+      ],
+      [
+        22,
+        "CONFUSE_RAY"
+      ],
+      [
+        26,
+        "SHADOW_BALL"
+      ],
+      [
+        30,
+        "DISCHARGE"
+      ],
+      [
+        34,
+        "NASTY_PLOT"
+      ],
+      [
+        39,
+        "THUNDERBOLT"
+      ],
+      [
+        44,
+        "HYPER_VOICE"
+      ]
+    ],
+    "teachable": [
+      "ASTONISH",
+      "CHARGE_BEAM",
+      "CONFUSE_RAY",
+      "DARK_PULSE",
+      "DAZZLING_GLEAM",
+      "DISCHARGE",
+      "ECHOED_VOICE",
+      "ENDURE",
+      "GROWL",
+      "HEX",
+      "HYPER_VOICE",
+      "NASTY_PLOT",
+      "PROTECT",
+      "PSYCHIC",
+      "REST",
+      "ROUND",
+      "SHADOW_BALL",
+      "SHADOW_CLAW",
+      "SHOCK_WAVE",
+      "SIGNAL_BEAM",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "THUNDERBOLT",
+      "THUNDER_SHOCK",
+      "THUNDER_WAVE",
+      "VOLT_SWITCH",
+      "WILL_O_WISP"
+    ],
+    "abilities": {
+      "Ability 1": "Illuminate",
+      "Ability 2": "Infiltrator",
+      "Hidden ability": "Drought"
+    }
+  },
+  "Sprar": {
+    "species_id": "SPECIES_SPRAR",
+    "typing": "Fighting/Grass",
+    "stage": 1,
+    "role": "Physical bamboo martial artist",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "LEAFAGE"
+      ],
+      [
+        7,
+        "ROCK_SMASH"
+      ],
+      [
+        10,
+        "LOW_KICK"
+      ],
+      [
+        13,
+        "RAZOR_LEAF"
+      ],
+      [
+        16,
+        "AERIAL_ACE"
+      ],
+      [
+        19,
+        "BRICK_BREAK"
+      ],
+      [
+        22,
+        "BULK_UP"
+      ],
+      [
+        26,
+        "SEED_BOMB"
+      ],
+      [
+        30,
+        "DRAIN_PUNCH"
+      ],
+      [
+        34,
+        "LEAF_BLADE"
+      ],
+      [
+        39,
+        "CLOSE_COMBAT"
+      ],
+      [
+        44,
+        "WOOD_HAMMER"
+      ]
+    ],
+    "teachable": [
+      "AERIAL_ACE",
+      "BRICK_BREAK",
+      "BULK_UP",
+      "CLOSE_COMBAT",
+      "DRAIN_PUNCH",
+      "ENDURE",
+      "ENERGY_BALL",
+      "FOCUS_BLAST",
+      "GRASS_KNOT",
+      "ICE_PUNCH",
+      "KNOCK_OFF",
+      "LEAFAGE",
+      "LEAF_BLADE",
+      "LEER",
+      "LOW_KICK",
+      "POISON_JAB",
+      "PROTECT",
+      "RAZOR_LEAF",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_SMASH",
+      "ROCK_TOMB",
+      "SEED_BOMB",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SUNNY_DAY",
+      "TACKLE",
+      "THUNDER_PUNCH",
+      "WOOD_HAMMER"
+    ],
+    "abilities": {
+      "Ability 1": "Inner Focus",
+      "Ability 2": "Sharpness",
+      "Hidden ability": "Scrappy"
+    }
+  },
+  "Bambutsu": {
+    "species_id": "SPECIES_BAMBUTSU",
+    "typing": "Fighting/Grass",
+    "stage": 2,
+    "role": "Physical bamboo martial artist",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "LEER"
+      ],
+      [
+        4,
+        "LEAFAGE"
+      ],
+      [
+        7,
+        "ROCK_SMASH"
+      ],
+      [
+        10,
+        "LOW_KICK"
+      ],
+      [
+        13,
+        "RAZOR_LEAF"
+      ],
+      [
+        16,
+        "AERIAL_ACE"
+      ],
+      [
+        19,
+        "BRICK_BREAK"
+      ],
+      [
+        22,
+        "BULK_UP"
+      ],
+      [
+        26,
+        "SEED_BOMB"
+      ],
+      [
+        30,
+        "DRAIN_PUNCH"
+      ],
+      [
+        34,
+        "LEAF_BLADE"
+      ],
+      [
+        39,
+        "CLOSE_COMBAT"
+      ],
+      [
+        44,
+        "WOOD_HAMMER"
+      ]
+    ],
+    "teachable": [
+      "AERIAL_ACE",
+      "BRICK_BREAK",
+      "BULK_UP",
+      "CLOSE_COMBAT",
+      "DRAIN_PUNCH",
+      "ENDURE",
+      "ENERGY_BALL",
+      "FOCUS_BLAST",
+      "GRASS_KNOT",
+      "ICE_PUNCH",
+      "KNOCK_OFF",
+      "LEAFAGE",
+      "LEAF_BLADE",
+      "LEER",
+      "LOW_KICK",
+      "POISON_JAB",
+      "PROTECT",
+      "RAZOR_LEAF",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_SMASH",
+      "ROCK_TOMB",
+      "SEED_BOMB",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SUNNY_DAY",
+      "TACKLE",
+      "THUNDER_PUNCH",
+      "WOOD_HAMMER"
+    ],
+    "abilities": {
+      "Ability 1": "Inner Focus",
+      "Ability 2": "Sharpness",
+      "Hidden ability": "Scrappy"
+    }
+  },
+  "Wickrime": {
+    "species_id": "SPECIES_WICKRIME",
+    "typing": "Fire/Ice",
+    "stage": 1,
+    "role": "Fast special thermal attacker; candles and cold light",
+    "level_up": [
+      [
+        1,
+        "EMBER"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "POWDER_SNOW"
+      ],
+      [
+        7,
+        "CONFUSE_RAY"
+      ],
+      [
+        10,
+        "INCINERATE"
+      ],
+      [
+        13,
+        "ICY_WIND"
+      ],
+      [
+        16,
+        "HEX"
+      ],
+      [
+        19,
+        "FLAME_BURST"
+      ],
+      [
+        22,
+        "LIGHT_SCREEN"
+      ],
+      [
+        26,
+        "ICE_BEAM"
+      ],
+      [
+        30,
+        "FLAMETHROWER"
+      ],
+      [
+        34,
+        "WILL_O_WISP"
+      ],
+      [
+        39,
+        "BLIZZARD"
+      ],
+      [
+        44,
+        "FIRE_BLAST"
+      ]
+    ],
+    "teachable": [
+      "BLIZZARD",
+      "CONFUSE_RAY",
+      "DARK_PULSE",
+      "DAZZLING_GLEAM",
+      "EMBER",
+      "ENDURE",
+      "ENERGY_BALL",
+      "FIRE_BLAST",
+      "FLAMETHROWER",
+      "FLAME_BURST",
+      "GROWL",
+      "HEX",
+      "ICE_BEAM",
+      "ICY_WIND",
+      "INCINERATE",
+      "LIGHT_SCREEN",
+      "OVERHEAT",
+      "POWDER_SNOW",
+      "PROTECT",
+      "REST",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SNOWSCAPE",
+      "SUBSTITUTE",
+      "SUNNY_DAY",
+      "WATER_PULSE",
+      "WILL_O_WISP"
+    ],
+    "abilities": {
+      "Ability 1": "Blaze",
+      "Ability 2": "Ice Body",
+      "Hidden ability": "Magic Guard"
+    }
+  },
+  "Frostern": {
+    "species_id": "SPECIES_FROSTERN",
+    "typing": "Fire/Ice",
+    "stage": 2,
+    "role": "Fast special thermal attacker; candles and cold light",
+    "level_up": [
+      [
+        1,
+        "EMBER"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "POWDER_SNOW"
+      ],
+      [
+        7,
+        "CONFUSE_RAY"
+      ],
+      [
+        10,
+        "INCINERATE"
+      ],
+      [
+        13,
+        "ICY_WIND"
+      ],
+      [
+        16,
+        "HEX"
+      ],
+      [
+        19,
+        "FLAME_BURST"
+      ],
+      [
+        22,
+        "LIGHT_SCREEN"
+      ],
+      [
+        26,
+        "ICE_BEAM"
+      ],
+      [
+        30,
+        "FLAMETHROWER"
+      ],
+      [
+        34,
+        "WILL_O_WISP"
+      ],
+      [
+        39,
+        "BLIZZARD"
+      ],
+      [
+        44,
+        "FIRE_BLAST"
+      ]
+    ],
+    "teachable": [
+      "BLIZZARD",
+      "CONFUSE_RAY",
+      "DARK_PULSE",
+      "DAZZLING_GLEAM",
+      "EMBER",
+      "ENDURE",
+      "ENERGY_BALL",
+      "FIRE_BLAST",
+      "FLAMETHROWER",
+      "FLAME_BURST",
+      "GROWL",
+      "HEX",
+      "ICE_BEAM",
+      "ICY_WIND",
+      "INCINERATE",
+      "LIGHT_SCREEN",
+      "OVERHEAT",
+      "POWDER_SNOW",
+      "PROTECT",
+      "REST",
+      "SHADOW_BALL",
+      "SLEEP_TALK",
+      "SNOWSCAPE",
+      "SUBSTITUTE",
+      "SUNNY_DAY",
+      "WATER_PULSE",
+      "WILL_O_WISP"
+    ],
+    "abilities": {
+      "Ability 1": "Blaze",
+      "Ability 2": "Ice Body",
+      "Hidden ability": "Magic Guard"
+    }
+  },
+  "Twirlace": {
+    "species_id": "SPECIES_TWIRLACE",
+    "typing": "Fighting/Fairy",
+    "stage": 1,
+    "role": "Physical ribbon dancer; Fighting/Fairy and selective slicing",
+    "level_up": [
+      [
+        1,
+        "POUND"
+      ],
+      [
+        1,
+        "CHARM"
+      ],
+      [
+        4,
+        "FAIRY_WIND"
+      ],
+      [
+        7,
+        "ROCK_SMASH"
+      ],
+      [
+        10,
+        "DISARMING_VOICE"
+      ],
+      [
+        13,
+        "DOUBLE_KICK"
+      ],
+      [
+        16,
+        "AERIAL_ACE"
+      ],
+      [
+        19,
+        "DRAINING_KISS"
+      ],
+      [
+        22,
+        "BULK_UP"
+      ],
+      [
+        26,
+        "BRICK_BREAK"
+      ],
+      [
+        30,
+        "PLAY_ROUGH"
+      ],
+      [
+        34,
+        "ACROBATICS"
+      ],
+      [
+        39,
+        "CLOSE_COMBAT"
+      ],
+      [
+        44,
+        "SACRED_SWORD"
+      ]
+    ],
+    "teachable": [
+      "ACROBATICS",
+      "AERIAL_ACE",
+      "BRICK_BREAK",
+      "BULK_UP",
+      "CHARM",
+      "CLOSE_COMBAT",
+      "DAZZLING_GLEAM",
+      "DISARMING_VOICE",
+      "DOUBLE_KICK",
+      "DRAINING_KISS",
+      "ENDURE",
+      "FAIRY_WIND",
+      "FOCUS_BLAST",
+      "ICE_PUNCH",
+      "LOW_KICK",
+      "PLAY_ROUGH",
+      "POISON_JAB",
+      "POUND",
+      "PROTECT",
+      "PSYCHO_CUT",
+      "REST",
+      "ROCK_SMASH",
+      "SACRED_SWORD",
+      "SAFEGUARD",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "TAUNT",
+      "THUNDER_PUNCH",
+      "U_TURN"
+    ],
+    "abilities": {
+      "Ability 1": "Cute Charm",
+      "Ability 2": "Own Tempo",
+      "Hidden ability": "Technician"
+    }
+  },
+  "Grandribbon": {
+    "species_id": "SPECIES_GRANDRIBBON",
+    "typing": "Fighting/Fairy",
+    "stage": 2,
+    "role": "Physical ribbon dancer; Fighting/Fairy and selective slicing",
+    "level_up": [
+      [
+        1,
+        "POUND"
+      ],
+      [
+        1,
+        "CHARM"
+      ],
+      [
+        4,
+        "FAIRY_WIND"
+      ],
+      [
+        7,
+        "ROCK_SMASH"
+      ],
+      [
+        10,
+        "DISARMING_VOICE"
+      ],
+      [
+        13,
+        "DOUBLE_KICK"
+      ],
+      [
+        16,
+        "AERIAL_ACE"
+      ],
+      [
+        19,
+        "DRAINING_KISS"
+      ],
+      [
+        22,
+        "BULK_UP"
+      ],
+      [
+        26,
+        "BRICK_BREAK"
+      ],
+      [
+        30,
+        "PLAY_ROUGH"
+      ],
+      [
+        34,
+        "ACROBATICS"
+      ],
+      [
+        39,
+        "CLOSE_COMBAT"
+      ],
+      [
+        44,
+        "SACRED_SWORD"
+      ]
+    ],
+    "teachable": [
+      "ACROBATICS",
+      "AERIAL_ACE",
+      "BRICK_BREAK",
+      "BULK_UP",
+      "CHARM",
+      "CLOSE_COMBAT",
+      "DAZZLING_GLEAM",
+      "DISARMING_VOICE",
+      "DOUBLE_KICK",
+      "DRAINING_KISS",
+      "ENDURE",
+      "FAIRY_WIND",
+      "FOCUS_BLAST",
+      "ICE_PUNCH",
+      "LOW_KICK",
+      "PLAY_ROUGH",
+      "POISON_JAB",
+      "POUND",
+      "PROTECT",
+      "PSYCHO_CUT",
+      "REST",
+      "ROCK_SMASH",
+      "SACRED_SWORD",
+      "SAFEGUARD",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "TAUNT",
+      "THUNDER_PUNCH",
+      "U_TURN"
+    ],
+    "abilities": {
+      "Ability 1": "Cute Charm",
+      "Ability 2": "Own Tempo",
+      "Hidden ability": "Technician"
+    }
+  },
+  "Bagrit": {
+    "species_id": "SPECIES_BAGRIT",
+    "typing": "Fighting/Ground",
+    "stage": 1,
+    "role": "Bulky sumo fighter; Ground coverage and sustained offense",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "FOCUS_ENERGY"
+      ],
+      [
+        4,
+        "MUD_SLAP"
+      ],
+      [
+        7,
+        "ARM_THRUST"
+      ],
+      [
+        10,
+        "FORCE_PALM"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "BULLDOZE"
+      ],
+      [
+        19,
+        "BRICK_BREAK"
+      ],
+      [
+        22,
+        "WHIRLWIND"
+      ],
+      [
+        26,
+        "BODY_SLAM"
+      ],
+      [
+        30,
+        "DRAIN_PUNCH"
+      ],
+      [
+        34,
+        "BULK_UP"
+      ],
+      [
+        39,
+        "EARTHQUAKE"
+      ],
+      [
+        44,
+        "CLOSE_COMBAT"
+      ]
+    ],
+    "teachable": [
+      "ARM_THRUST",
+      "BODY_SLAM",
+      "BRICK_BREAK",
+      "BULK_UP",
+      "BULLDOZE",
+      "CLOSE_COMBAT",
+      "DIG",
+      "DRAIN_PUNCH",
+      "EARTHQUAKE",
+      "EARTH_POWER",
+      "ENDURE",
+      "FIRE_PUNCH",
+      "FOCUS_BLAST",
+      "FOCUS_ENERGY",
+      "FORCE_PALM",
+      "HEAVY_SLAM",
+      "ICE_PUNCH",
+      "KNOCK_OFF",
+      "LOW_KICK",
+      "MUD_SLAP",
+      "PROTECT",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_TOMB",
+      "SANDSTORM",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "TACKLE",
+      "THUNDER_PUNCH",
+      "WHIRLWIND"
+    ],
+    "abilities": {
+      "Ability 1": "Guts",
+      "Ability 2": "Thick Fat",
+      "Hidden ability": "Iron Fist"
+    }
+  },
+  "Dojoyama": {
+    "species_id": "SPECIES_DOJOYAMA",
+    "typing": "Fighting/Ground",
+    "stage": 2,
+    "role": "Bulky sumo fighter; Ground coverage and sustained offense",
+    "level_up": [
+      [
+        1,
+        "TACKLE"
+      ],
+      [
+        1,
+        "FOCUS_ENERGY"
+      ],
+      [
+        4,
+        "MUD_SLAP"
+      ],
+      [
+        7,
+        "ARM_THRUST"
+      ],
+      [
+        10,
+        "FORCE_PALM"
+      ],
+      [
+        13,
+        "ROCK_TOMB"
+      ],
+      [
+        16,
+        "BULLDOZE"
+      ],
+      [
+        19,
+        "BRICK_BREAK"
+      ],
+      [
+        22,
+        "WHIRLWIND"
+      ],
+      [
+        26,
+        "BODY_SLAM"
+      ],
+      [
+        30,
+        "DRAIN_PUNCH"
+      ],
+      [
+        34,
+        "BULK_UP"
+      ],
+      [
+        39,
+        "EARTHQUAKE"
+      ],
+      [
+        44,
+        "CLOSE_COMBAT"
+      ]
+    ],
+    "teachable": [
+      "ARM_THRUST",
+      "BODY_SLAM",
+      "BRICK_BREAK",
+      "BULK_UP",
+      "BULLDOZE",
+      "CLOSE_COMBAT",
+      "DIG",
+      "DRAIN_PUNCH",
+      "EARTHQUAKE",
+      "EARTH_POWER",
+      "ENDURE",
+      "FIRE_PUNCH",
+      "FOCUS_BLAST",
+      "FOCUS_ENERGY",
+      "FORCE_PALM",
+      "HEAVY_SLAM",
+      "ICE_PUNCH",
+      "KNOCK_OFF",
+      "LOW_KICK",
+      "MUD_SLAP",
+      "PROTECT",
+      "REST",
+      "ROCK_SLIDE",
+      "ROCK_TOMB",
+      "SANDSTORM",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "TACKLE",
+      "THUNDER_PUNCH",
+      "WHIRLWIND"
+    ],
+    "abilities": {
+      "Ability 1": "Guts",
+      "Ability 2": "Thick Fat",
+      "Hidden ability": "Iron Fist"
+    }
+  },
+  "Drizzlet": {
+    "species_id": "SPECIES_DRIZZLET",
+    "typing": "Water/Flying",
+    "stage": 1,
+    "role": "Defensive umbrella flyer; Water/wind and weather support",
+    "level_up": [
+      [
+        1,
+        "WATER_GUN"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "GUST"
+      ],
+      [
+        7,
+        "MIST"
+      ],
+      [
+        10,
+        "WATER_PULSE"
+      ],
+      [
+        13,
+        "AIR_CUTTER"
+      ],
+      [
+        16,
+        "ICY_WIND"
+      ],
+      [
+        19,
+        "BRINE"
+      ],
+      [
+        22,
+        "LIGHT_SCREEN"
+      ],
+      [
+        26,
+        "AIR_SLASH"
+      ],
+      [
+        30,
+        "SURF"
+      ],
+      [
+        34,
+        "ROOST"
+      ],
+      [
+        39,
+        "HURRICANE"
+      ],
+      [
+        44,
+        "HYDRO_PUMP"
+      ]
+    ],
+    "teachable": [
+      "ACROBATICS",
+      "AERIAL_ACE",
+      "AIR_CUTTER",
+      "AIR_SLASH",
+      "BRINE",
+      "CHILLING_WATER",
+      "DEFOG",
+      "ENDURE",
+      "GROWL",
+      "GUST",
+      "HURRICANE",
+      "HYDRO_PUMP",
+      "ICE_BEAM",
+      "ICY_WIND",
+      "LIGHT_SCREEN",
+      "MIST",
+      "PROTECT",
+      "RAIN_DANCE",
+      "REST",
+      "ROOST",
+      "SHOCK_WAVE",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SURF",
+      "TAILWIND",
+      "WATER_GUN",
+      "WATER_PULSE",
+      "WEATHER_BALL"
+    ],
+    "abilities": {
+      "Ability 1": "Drizzle",
+      "Ability 2": "Cloud Nine",
+      "Hidden ability": "Rain Dish"
+    }
+  },
+  "Parasolus": {
+    "species_id": "SPECIES_PARASOLUS",
+    "typing": "Water/Flying",
+    "stage": 2,
+    "role": "Defensive umbrella flyer; Water/wind and weather support",
+    "level_up": [
+      [
+        1,
+        "WATER_GUN"
+      ],
+      [
+        1,
+        "GROWL"
+      ],
+      [
+        4,
+        "GUST"
+      ],
+      [
+        7,
+        "MIST"
+      ],
+      [
+        10,
+        "WATER_PULSE"
+      ],
+      [
+        13,
+        "AIR_CUTTER"
+      ],
+      [
+        16,
+        "ICY_WIND"
+      ],
+      [
+        19,
+        "BRINE"
+      ],
+      [
+        22,
+        "LIGHT_SCREEN"
+      ],
+      [
+        26,
+        "AIR_SLASH"
+      ],
+      [
+        30,
+        "SURF"
+      ],
+      [
+        34,
+        "ROOST"
+      ],
+      [
+        39,
+        "HURRICANE"
+      ],
+      [
+        44,
+        "HYDRO_PUMP"
+      ]
+    ],
+    "teachable": [
+      "ACROBATICS",
+      "AERIAL_ACE",
+      "AIR_CUTTER",
+      "AIR_SLASH",
+      "BRINE",
+      "CHILLING_WATER",
+      "DEFOG",
+      "ENDURE",
+      "GROWL",
+      "GUST",
+      "HURRICANE",
+      "HYDRO_PUMP",
+      "ICE_BEAM",
+      "ICY_WIND",
+      "LIGHT_SCREEN",
+      "MIST",
+      "PROTECT",
+      "RAIN_DANCE",
+      "REST",
+      "ROOST",
+      "SHOCK_WAVE",
+      "SLEEP_TALK",
+      "SUBSTITUTE",
+      "SURF",
+      "TAILWIND",
+      "WATER_GUN",
+      "WATER_PULSE",
+      "WEATHER_BALL"
+    ],
+    "abilities": {
+      "Ability 1": "Drizzle",
+      "Ability 2": "Cloud Nine",
+      "Hidden ability": "Rain Dish"
+    }
+  }
+}

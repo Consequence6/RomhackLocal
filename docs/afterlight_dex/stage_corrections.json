@@ -1,0 +1,1427 @@
+[
+  {
+    "map": "MAP_VICTORY_ROAD_1F",
+    "method": "land_mons",
+    "slot": 7,
+    "before": {
+      "min_level": 42,
+      "max_level": 43,
+      "species": "SPECIES_REGABANNER"
+    },
+    "after": {
+      "min_level": 42,
+      "max_level": 43,
+      "species": "SPECIES_PENNANT"
+    }
+  },
+  {
+    "map": "MAP_ROUTE115",
+    "method": "land_mons",
+    "slot": 2,
+    "before": {
+      "min_level": 26,
+      "max_level": 26,
+      "species": "SPECIES_MANTAKITE"
+    },
+    "after": {
+      "min_level": 26,
+      "max_level": 26,
+      "species": "SPECIES_BREEZRAY"
+    }
+  },
+  {
+    "map": "MAP_ROUTE119",
+    "method": "land_mons",
+    "slot": 1,
+    "before": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_CHROMATOX"
+    },
+    "after": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_POISLUG"
+    }
+  },
+  {
+    "map": "MAP_ROUTE119",
+    "method": "land_mons",
+    "slot": 3,
+    "before": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_CHROMATOX"
+    },
+    "after": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_POISLUG"
+    }
+  },
+  {
+    "map": "MAP_ROUTE119",
+    "method": "land_mons",
+    "slot": 4,
+    "before": {
+      "min_level": 25,
+      "max_level": 26,
+      "species": "SPECIES_CREASCYTHE"
+    },
+    "after": {
+      "min_level": 25,
+      "max_level": 26,
+      "species": "SPECIES_FOLDIDGE"
+    }
+  },
+  {
+    "map": "MAP_ROUTE119",
+    "method": "land_mons",
+    "slot": 5,
+    "before": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_VELVENOM"
+    },
+    "after": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_VELVITTLE"
+    }
+  },
+  {
+    "map": "MAP_ROUTE119",
+    "method": "land_mons",
+    "slot": 6,
+    "before": {
+      "min_level": 27,
+      "max_level": 28,
+      "species": "SPECIES_CREASCYTHE"
+    },
+    "after": {
+      "min_level": 27,
+      "max_level": 28,
+      "species": "SPECIES_FOLDIDGE"
+    }
+  },
+  {
+    "map": "MAP_ROUTE119",
+    "method": "land_mons",
+    "slot": 7,
+    "before": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_VELVENOM"
+    },
+    "after": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_VELVITTLE"
+    }
+  },
+  {
+    "map": "MAP_ROUTE119",
+    "method": "land_mons",
+    "slot": 8,
+    "before": {
+      "min_level": 25,
+      "max_level": 26,
+      "species": "SPECIES_CREASCYTHE"
+    },
+    "after": {
+      "min_level": 25,
+      "max_level": 26,
+      "species": "SPECIES_FOLDIDGE"
+    }
+  },
+  {
+    "map": "MAP_ROUTE120",
+    "method": "land_mons",
+    "slot": 0,
+    "before": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_VENOSHREW"
+    },
+    "after": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_NIBNOX"
+    }
+  },
+  {
+    "map": "MAP_ROUTE120",
+    "method": "land_mons",
+    "slot": 2,
+    "before": {
+      "min_level": 28,
+      "max_level": 29,
+      "species": "SPECIES_VENOSHREW"
+    },
+    "after": {
+      "min_level": 28,
+      "max_level": 29,
+      "species": "SPECIES_NIBNOX"
+    }
+  },
+  {
+    "map": "MAP_ROUTE120",
+    "method": "land_mons",
+    "slot": 3,
+    "before": {
+      "min_level": 29,
+      "max_level": 29,
+      "species": "SPECIES_LURKINGER"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 29,
+      "species": "SPECIES_BAITKIT"
+    }
+  },
+  {
+    "map": "MAP_ROUTE120",
+    "method": "land_mons",
+    "slot": 7,
+    "before": {
+      "min_level": 29,
+      "max_level": 29,
+      "species": "SPECIES_TAPESTRIX"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 29,
+      "species": "SPECIES_SPOOLIT"
+    }
+  },
+  {
+    "map": "MAP_ROUTE121",
+    "method": "land_mons",
+    "slot": 2,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_TOXIQUE"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_WHIFFET"
+    }
+  },
+  {
+    "map": "MAP_ROUTE121",
+    "method": "land_mons",
+    "slot": 3,
+    "before": {
+      "min_level": 30,
+      "max_level": 30,
+      "species": "SPECIES_CANOPOTH"
+    },
+    "after": {
+      "min_level": 30,
+      "max_level": 30,
+      "species": "SPECIES_SLOVENLEAF"
+    }
+  },
+  {
+    "map": "MAP_ROUTE121",
+    "method": "land_mons",
+    "slot": 5,
+    "before": {
+      "min_level": 28,
+      "max_level": 29,
+      "species": "SPECIES_TAPESTRIX"
+    },
+    "after": {
+      "min_level": 28,
+      "max_level": 29,
+      "species": "SPECIES_SPOOLIT"
+    }
+  },
+  {
+    "map": "MAP_ROUTE121",
+    "method": "land_mons",
+    "slot": 7,
+    "before": {
+      "min_level": 30,
+      "max_level": 30,
+      "species": "SPECIES_TAPESTRIX"
+    },
+    "after": {
+      "min_level": 30,
+      "max_level": 30,
+      "species": "SPECIES_SPOOLIT"
+    }
+  },
+  {
+    "map": "MAP_ROUTE121",
+    "method": "land_mons",
+    "slot": 11,
+    "before": {
+      "min_level": 30,
+      "max_level": 30,
+      "species": "SPECIES_GRANDRIBBON"
+    },
+    "after": {
+      "min_level": 30,
+      "max_level": 30,
+      "species": "SPECIES_TWIRLACE"
+    }
+  },
+  {
+    "map": "MAP_ROUTE121",
+    "method": "water_mons",
+    "slot": 1,
+    "before": {
+      "min_level": 28,
+      "max_level": 29,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 28,
+      "max_level": 29,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_ROUTE121",
+    "method": "water_mons",
+    "slot": 2,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_ROUTE121",
+    "method": "water_mons",
+    "slot": 3,
+    "before": {
+      "min_level": 30,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 30,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_ROUTE121",
+    "method": "fishing_mons",
+    "slot": 1,
+    "before": {
+      "min_level": 28,
+      "max_level": 29,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 28,
+      "max_level": 29,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_ROUTE121",
+    "method": "fishing_mons",
+    "slot": 2,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_ROUTE121",
+    "method": "fishing_mons",
+    "slot": 3,
+    "before": {
+      "min_level": 30,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 30,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_ROUTE121",
+    "method": "fishing_mons",
+    "slot": 5,
+    "before": {
+      "min_level": 28,
+      "max_level": 29,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 28,
+      "max_level": 29,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_ROUTE121",
+    "method": "fishing_mons",
+    "slot": 6,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_ROUTE121",
+    "method": "fishing_mons",
+    "slot": 7,
+    "before": {
+      "min_level": 30,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 30,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_ROUTE121",
+    "method": "fishing_mons",
+    "slot": 9,
+    "before": {
+      "min_level": 28,
+      "max_level": 29,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 28,
+      "max_level": 29,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_ROUTE123",
+    "method": "land_mons",
+    "slot": 1,
+    "before": {
+      "min_level": 28,
+      "max_level": 29,
+      "species": "SPECIES_AQUAPIR"
+    },
+    "after": {
+      "min_level": 28,
+      "max_level": 29,
+      "species": "SPECIES_DRIPIR"
+    }
+  },
+  {
+    "map": "MAP_ROUTE123",
+    "method": "land_mons",
+    "slot": 2,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_FALLOWARK"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_CLODLET"
+    }
+  },
+  {
+    "map": "MAP_ROUTE123",
+    "method": "land_mons",
+    "slot": 3,
+    "before": {
+      "min_level": 30,
+      "max_level": 30,
+      "species": "SPECIES_AQUAPIR"
+    },
+    "after": {
+      "min_level": 30,
+      "max_level": 30,
+      "species": "SPECIES_DRIPIR"
+    }
+  },
+  {
+    "map": "MAP_ROUTE123",
+    "method": "land_mons",
+    "slot": 7,
+    "before": {
+      "min_level": 30,
+      "max_level": 30,
+      "species": "SPECIES_YOGAMINGO"
+    },
+    "after": {
+      "min_level": 30,
+      "max_level": 30,
+      "species": "SPECIES_POSENK"
+    }
+  },
+  {
+    "map": "MAP_ROUTE123",
+    "method": "land_mons",
+    "slot": 11,
+    "before": {
+      "min_level": 30,
+      "max_level": 30,
+      "species": "SPECIES_BAMBUTSU"
+    },
+    "after": {
+      "min_level": 30,
+      "max_level": 30,
+      "species": "SPECIES_SPRAR"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHWEST",
+    "method": "land_mons",
+    "slot": 1,
+    "before": {
+      "min_level": 30,
+      "max_level": 31,
+      "species": "SPECIES_CANOPOTH"
+    },
+    "after": {
+      "min_level": 30,
+      "max_level": 31,
+      "species": "SPECIES_SLOVENLEAF"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHWEST",
+    "method": "land_mons",
+    "slot": 2,
+    "before": {
+      "min_level": 31,
+      "max_level": 32,
+      "species": "SPECIES_YOGAMINGO"
+    },
+    "after": {
+      "min_level": 31,
+      "max_level": 31,
+      "species": "SPECIES_POSENK"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHWEST",
+    "method": "land_mons",
+    "slot": 5,
+    "before": {
+      "min_level": 30,
+      "max_level": 31,
+      "species": "SPECIES_BAMBUTSU"
+    },
+    "after": {
+      "min_level": 30,
+      "max_level": 31,
+      "species": "SPECIES_SPRAR"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHWEST",
+    "method": "land_mons",
+    "slot": 10,
+    "before": {
+      "min_level": 31,
+      "max_level": 32,
+      "species": "SPECIES_GRANDRIBBON"
+    },
+    "after": {
+      "min_level": 31,
+      "max_level": 31,
+      "species": "SPECIES_TWIRLACE"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHWEST",
+    "method": "water_mons",
+    "slot": 0,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHWEST",
+    "method": "water_mons",
+    "slot": 2,
+    "before": {
+      "min_level": 31,
+      "max_level": 32,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 31,
+      "max_level": 31,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHWEST",
+    "method": "water_mons",
+    "slot": 4,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHWEST",
+    "method": "fishing_mons",
+    "slot": 0,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHWEST",
+    "method": "fishing_mons",
+    "slot": 2,
+    "before": {
+      "min_level": 31,
+      "max_level": 32,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 31,
+      "max_level": 31,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHWEST",
+    "method": "fishing_mons",
+    "slot": 4,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHWEST",
+    "method": "fishing_mons",
+    "slot": 6,
+    "before": {
+      "min_level": 31,
+      "max_level": 32,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 31,
+      "max_level": 31,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHWEST",
+    "method": "fishing_mons",
+    "slot": 8,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHWEST",
+    "method": "land_mons",
+    "slot": 1,
+    "before": {
+      "min_level": 30,
+      "max_level": 31,
+      "species": "SPECIES_CANOPOTH"
+    },
+    "after": {
+      "min_level": 30,
+      "max_level": 31,
+      "species": "SPECIES_SLOVENLEAF"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHWEST",
+    "method": "land_mons",
+    "slot": 2,
+    "before": {
+      "min_level": 31,
+      "max_level": 32,
+      "species": "SPECIES_YOGAMINGO"
+    },
+    "after": {
+      "min_level": 31,
+      "max_level": 31,
+      "species": "SPECIES_POSENK"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHWEST",
+    "method": "land_mons",
+    "slot": 5,
+    "before": {
+      "min_level": 30,
+      "max_level": 31,
+      "species": "SPECIES_BAMBUTSU"
+    },
+    "after": {
+      "min_level": 30,
+      "max_level": 31,
+      "species": "SPECIES_SPRAR"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHWEST",
+    "method": "land_mons",
+    "slot": 10,
+    "before": {
+      "min_level": 31,
+      "max_level": 32,
+      "species": "SPECIES_GRANDRIBBON"
+    },
+    "after": {
+      "min_level": 31,
+      "max_level": 31,
+      "species": "SPECIES_TWIRLACE"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHWEST",
+    "method": "water_mons",
+    "slot": 0,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHWEST",
+    "method": "water_mons",
+    "slot": 2,
+    "before": {
+      "min_level": 31,
+      "max_level": 32,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 31,
+      "max_level": 31,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHWEST",
+    "method": "water_mons",
+    "slot": 4,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHWEST",
+    "method": "fishing_mons",
+    "slot": 0,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHWEST",
+    "method": "fishing_mons",
+    "slot": 2,
+    "before": {
+      "min_level": 31,
+      "max_level": 32,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 31,
+      "max_level": 31,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHWEST",
+    "method": "fishing_mons",
+    "slot": 4,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHWEST",
+    "method": "fishing_mons",
+    "slot": 6,
+    "before": {
+      "min_level": 31,
+      "max_level": 32,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 31,
+      "max_level": 31,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHWEST",
+    "method": "fishing_mons",
+    "slot": 8,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_VICTORY_ROAD_B1F",
+    "method": "land_mons",
+    "slot": 7,
+    "before": {
+      "min_level": 42,
+      "max_level": 43,
+      "species": "SPECIES_REGABANNER"
+    },
+    "after": {
+      "min_level": 42,
+      "max_level": 43,
+      "species": "SPECIES_PENNANT"
+    }
+  },
+  {
+    "map": "MAP_VICTORY_ROAD_B2F",
+    "method": "land_mons",
+    "slot": 7,
+    "before": {
+      "min_level": 42,
+      "max_level": 43,
+      "species": "SPECIES_REGABANNER"
+    },
+    "after": {
+      "min_level": 42,
+      "max_level": 43,
+      "species": "SPECIES_PENNANT"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHEAST",
+    "method": "land_mons",
+    "slot": 1,
+    "before": {
+      "min_level": 30,
+      "max_level": 31,
+      "species": "SPECIES_CANOPOTH"
+    },
+    "after": {
+      "min_level": 30,
+      "max_level": 31,
+      "species": "SPECIES_SLOVENLEAF"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHEAST",
+    "method": "land_mons",
+    "slot": 2,
+    "before": {
+      "min_level": 31,
+      "max_level": 32,
+      "species": "SPECIES_YOGAMINGO"
+    },
+    "after": {
+      "min_level": 31,
+      "max_level": 31,
+      "species": "SPECIES_POSENK"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHEAST",
+    "method": "land_mons",
+    "slot": 5,
+    "before": {
+      "min_level": 30,
+      "max_level": 31,
+      "species": "SPECIES_BAMBUTSU"
+    },
+    "after": {
+      "min_level": 30,
+      "max_level": 31,
+      "species": "SPECIES_SPRAR"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHEAST",
+    "method": "land_mons",
+    "slot": 10,
+    "before": {
+      "min_level": 31,
+      "max_level": 32,
+      "species": "SPECIES_GRANDRIBBON"
+    },
+    "after": {
+      "min_level": 31,
+      "max_level": 31,
+      "species": "SPECIES_TWIRLACE"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHEAST",
+    "method": "water_mons",
+    "slot": 0,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHEAST",
+    "method": "water_mons",
+    "slot": 2,
+    "before": {
+      "min_level": 31,
+      "max_level": 32,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 31,
+      "max_level": 31,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHEAST",
+    "method": "water_mons",
+    "slot": 4,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHEAST",
+    "method": "fishing_mons",
+    "slot": 0,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHEAST",
+    "method": "fishing_mons",
+    "slot": 2,
+    "before": {
+      "min_level": 31,
+      "max_level": 32,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 31,
+      "max_level": 31,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHEAST",
+    "method": "fishing_mons",
+    "slot": 4,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHEAST",
+    "method": "fishing_mons",
+    "slot": 6,
+    "before": {
+      "min_level": 31,
+      "max_level": 32,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 31,
+      "max_level": 31,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHEAST",
+    "method": "fishing_mons",
+    "slot": 8,
+    "before": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_PARASOLUS"
+    },
+    "after": {
+      "min_level": 29,
+      "max_level": 30,
+      "species": "SPECIES_DRIZZLET"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHEAST",
+    "method": "land_mons",
+    "slot": 1,
+    "before": {
+      "min_level": 30,
+      "max_level": 31,
+      "species": "SPECIES_CANOPOTH"
+    },
+    "after": {
+      "min_level": 30,
+      "max_level": 31,
+      "species": "SPECIES_SLOVENLEAF"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHEAST",
+    "method": "land_mons",
+    "slot": 2,
+    "before": {
+      "min_level": 31,
+      "max_level": 32,
+      "species": "SPECIES_YOGAMINGO"
+    },
+    "after": {
+      "min_level": 31,
+      "max_level": 31,
+      "species": "SPECIES_POSENK"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHEAST",
+    "method": "land_mons",
+    "slot": 5,
+    "before": {
+      "min_level": 30,
+      "max_level": 31,
+      "species": "SPECIES_BAMBUTSU"
+    },
+    "after": {
+      "min_level": 30,
+      "max_level": 31,
+      "species": "SPECIES_SPRAR"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHEAST",
+    "method": "land_mons",
+    "slot": 10,
+    "before": {
+      "min_level": 31,
+      "max_level": 32,
+      "species": "SPECIES_GRANDRIBBON"
+    },
+    "after": {
+      "min_level": 31,
+      "max_level": 31,
+      "species": "SPECIES_TWIRLACE"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHEAST",
+    "method": "rock_smash_mons",
+    "slot": 1,
+    "before": {
+      "min_level": 30,
+      "max_level": 31,
+      "species": "SPECIES_CANOPOTH"
+    },
+    "after": {
+      "min_level": 30,
+      "max_level": 31,
+      "species": "SPECIES_SLOVENLEAF"
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHEAST",
+    "method": "rock_smash_mons",
+    "slot": 2,
+    "before": {
+      "min_level": 31,
+      "max_level": 32,
+      "species": "SPECIES_YOGAMINGO"
+    },
+    "after": {
+      "min_level": 31,
+      "max_level": 31,
+      "species": "SPECIES_POSENK"
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "slot": 5,
+    "before": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_HEARTHARE"
+    },
+    "after": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_DUSTBUN"
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "slot": 7,
+    "before": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_HEARTHARE"
+    },
+    "after": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_DUSTBUN"
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "slot": 5,
+    "before": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_HEARTHARE"
+    },
+    "after": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_DUSTBUN"
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "slot": 7,
+    "before": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_HEARTHARE"
+    },
+    "after": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_DUSTBUN"
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "slot": 5,
+    "before": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_HEARTHARE"
+    },
+    "after": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_DUSTBUN"
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "slot": 7,
+    "before": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_HEARTHARE"
+    },
+    "after": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_DUSTBUN"
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "slot": 5,
+    "before": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_HEARTHARE"
+    },
+    "after": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_DUSTBUN"
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "slot": 7,
+    "before": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_HEARTHARE"
+    },
+    "after": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_DUSTBUN"
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "slot": 5,
+    "before": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_HEARTHARE"
+    },
+    "after": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_DUSTBUN"
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "slot": 7,
+    "before": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_HEARTHARE"
+    },
+    "after": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_DUSTBUN"
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "slot": 5,
+    "before": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_HEARTHARE"
+    },
+    "after": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_DUSTBUN"
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "slot": 7,
+    "before": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_HEARTHARE"
+    },
+    "after": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_DUSTBUN"
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "slot": 5,
+    "before": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_HEARTHARE"
+    },
+    "after": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_DUSTBUN"
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "slot": 7,
+    "before": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_HEARTHARE"
+    },
+    "after": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_DUSTBUN"
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "slot": 5,
+    "before": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_HEARTHARE"
+    },
+    "after": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_DUSTBUN"
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "slot": 7,
+    "before": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_HEARTHARE"
+    },
+    "after": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_DUSTBUN"
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "slot": 5,
+    "before": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_HEARTHARE"
+    },
+    "after": {
+      "min_level": 26,
+      "max_level": 27,
+      "species": "SPECIES_DUSTBUN"
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "slot": 7,
+    "before": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_HEARTHARE"
+    },
+    "after": {
+      "min_level": 28,
+      "max_level": 28,
+      "species": "SPECIES_DUSTBUN"
+    }
+  }
+]
