@@ -184,7 +184,7 @@
         .abilities = { ABILITY_LOW_GEAR, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_GRAY,
         .speciesName = _("Ferrocity"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_FERROCITY,
         .categoryName = _("Iron Grip"), .height = 10, .weight = 200,
-        .description = COMPOUND_STRING("It braces itself against boulders and\nslowly pulls them apart. The grooves left by\nits fingers become shelters for smaller\nPokemon."),
+        .description = COMPOUND_STRING("It braces itself against boulders and\npulls them apart. Grooves left by its\nfingers shelter smaller Pokemon."),
         .pokemonScale = 256, .trainerScale = 256,
         .frontPic = gMonFrontPic_AfterlightFerrocity, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),

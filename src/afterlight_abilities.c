@@ -100,7 +100,7 @@ u32 AfterlightModifyPower(struct DamageContext *ctx, u32 power)
 {
     struct AfterlightAbilityState *s = &gBattleStruct->afterlight[ctx->battlerAtk];
     u64 result = power;
-    if (ctx->isSelfInflicted) return power;
+    if (ctx->isSelfInflicted || power == 0) return power;
     if (ctx->abilities[ctx->battlerAtk] == ABILITY_SPICY && ctx->moveType == TYPE_FIRE)
         result = result * 3 / 2;
     if (ctx->abilities[ctx->battlerAtk] == ABILITY_UNSHACKLED
@@ -184,7 +184,7 @@ bool32 AfterlightTryLowGear(enum BattlerId battler, enum Move move)
     if ((ability != ABILITY_LOW_GEAR && ability != ABILITY_MAGNETIC_DOMINION)
      || !IsBattlerAlive(battler) || IsBattleMoveStatus(move)
      || gBattleStruct->unableToUseMove || gProtectStructs[battler].chargingTurn
-     || !IsAnyTargetTurnDamaged(battler, INCLUDING_SUBSTITUTES))
+     || !IsAnyTargetAffected() || !IsAnyTargetTurnDamaged(battler, INCLUDING_SUBSTITUTES))
         return FALSE;
 
     bool32 raiseAttack = CompareStat(battler, STAT_ATK, MAX_STAT_STAGE, CMP_LESS_THAN, ABILITY_NONE);
@@ -393,20 +393,31 @@ s32 AfterlightAbilityEffect(enum AbilityEffect event, enum BattlerId battler, en
         if (ability == ABILITY_HEALER)
         {
             struct Pokemon *party = GetBattlerParty(battler);
-            for (u32 i = 0; i < PARTY_SIZE; i++)
+            // Resume after each visible cure without rolling any slot twice.
+            while (s->healerNextSlot < PARTY_SIZE)
             {
+                u32 slot = s->healerNextSlot++;
+                enum BattlerId active = gBattlersCount;
+                for (enum BattlerId b = 0; b < gBattlersCount; b++)
+                    if (GetBattlerTrainer(b) == GetBattlerTrainer(battler)
+                     && gBattlerPartyIndexes[b] == slot && IsBattlerPresent(b))
+                        active = b;
+                u32 status = active < gBattlersCount ? gBattleMons[active].status1 : GetMonData(&party[slot], MON_DATA_STATUS);
+                u32 hp = active < gBattlersCount ? gBattleMons[active].hp : GetMonData(&party[slot], MON_DATA_HP);
+                if (!hp || !status || !RandomPercentage(RNG_HEALER, 30))
+                    continue;
+                if (active < gBattlersCount)
+                {
+                    gBattlerAbility = battler;
+                    gBattleScripting.battler = active;
+                    BattleScriptCall(BattleScript_HealerActivates);
+                    return 1;
+                }
                 u32 zero = 0;
-                if (!GetMonData(&party[i], MON_DATA_HP) || !GetMonData(&party[i], MON_DATA_STATUS) || !RandomPercentage(RNG_HEALER, 30)) continue;
-                SetMonData(&party[i], MON_DATA_STATUS, &zero);
-                for (u32 b = 0; b < gBattlersCount; b++)
-                    if (IsBattlerAlly(b, battler) && gBattlerPartyIndexes[b] == i)
-                    {
-                        TryDeactivateSleepClause(b, i);
-                        gBattleMons[b].status1 = 0;
-                        gBattleMons[b].volatiles.nightmare = FALSE;
-                        SyncStatus(b);
-                    }
+                SetMonData(&party[slot], MON_DATA_STATUS, &zero);
+                TryDeactivateSleepClause(battler, slot);
             }
+            s->healerNextSlot = 0;
             return 0;
         }
         if (ability == ABILITY_PICKUP)

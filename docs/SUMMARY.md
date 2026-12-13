@@ -156,3 +156,8 @@
     - [Ability changes](afterlight_abilities.md)
     - [Ability test audit](afterlight_ability_test_audit.md)
     - [Quality-of-life options](afterlight_qol_ii.md)
+
+- [Afterlight integration v0.2](afterlight_integration_v0.2.md)
+- [Afterlight balance and trainers v0.2](afterlight_balance_and_trainers_v0.2.md)
+- [Afterlight encounters and teams v0.2.4](afterlight_encounters_and_teams_v0.2.4.md)
+- [Afterlight trainer training v0.1](afterlight_trainer_training_v0.1.md)

@@ -198,7 +198,7 @@ SINGLE_BATTLE_TEST("Normalize doesn't affect Weather Ball's type", s16 damage)
         ASSUME(GetMoveType(MOVE_WEATHER_BALL) == TYPE_NORMAL);
         ASSUME(GetSpeciesType(SPECIES_MEGANIUM, 0) == TYPE_GRASS);
         PLAYER(SPECIES_SKITTY) { Ability(ability); }
-        OPPONENT(SPECIES_MEGANIUM);
+        OPPONENT(SPECIES_MEGANIUM) { Ability(ABILITY_HONEY_GATHER); }
     } WHEN {
         TURN { MOVE(player, move); }
         TURN { MOVE(player, MOVE_WEATHER_BALL); }
