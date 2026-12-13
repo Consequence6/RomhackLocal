@@ -1,0 +1,403 @@
+Trainer,Class,Ace,Before,After,Added
+TRAINER_GRUNT_AQUA_HIDEOUT_1,Team Aqua,35,2,4,Marionox; Lurkinger
+TRAINER_GRUNT_AQUA_HIDEOUT_2,Team Aqua,34,2,5,Marionox; Baitkit; Reedly
+TRAINER_GRUNT_AQUA_HIDEOUT_3,Team Aqua,35,2,3,Lurkinger
+TRAINER_GRUNT_AQUA_HIDEOUT_4,Team Aqua,35,2,3,Lurkinger
+TRAINER_GRUNT_SEAFLOOR_CAVERN_1,Team Aqua,40,2,4,Marionox; Lurkinger
+TRAINER_GRUNT_SEAFLOOR_CAVERN_2,Team Aqua,40,2,4,Glacilance; Lurkinger
+TRAINER_GRUNT_SEAFLOOR_CAVERN_3,Team Aqua,40,2,4,Marionox; Glacilance
+TRAINER_GRUNT_PETALBURG_WOODS,Team Aqua,10,1,2,Mimask
+TRAINER_MARCEL,Cooltrainer,32,3,4,Glintlet
+TRAINER_ALBERTO,Bird Keeper,33,2,3,Breezray
+TRAINER_ED,Collector,33,2,4,Spoolit; Ferrule
+TRAINER_GRUNT_SEAFLOOR_CAVERN_4,Team Aqua,40,2,4,Marionox; Lurkinger
+TRAINER_GRUNT_RUSTURF_TUNNEL,Team Aqua,13,1,4,Mimask; Sneasel; Baitkit
+TRAINER_GRUNT_WEATHER_INST_1,Team Aqua,30,2,5,Baitkit; Sneasel; Nibblenny
+TRAINER_GRUNT_WEATHER_INST_2,Team Aqua,30,2,5,Rouxie; Piflet; Dripir
+TRAINER_GRUNT_MUSEUM_1,Team Aqua,17,2,3,Mimask
+TRAINER_GRUNT_SPACE_CENTER_1,Team Magma,35,2,4,Pyroscale; Onsenian
+TRAINER_GRUNT_MT_PYRE_1,Team Aqua,35,2,3,Reedly
+TRAINER_GRUNT_MT_PYRE_2,Team Aqua,35,2,4,Shogundo; Reedly
+TRAINER_GRUNT_MT_PYRE_3,Team Aqua,33,2,3,Dripir
+TRAINER_GRUNT_WEATHER_INST_4,Team Aqua,31,2,5,Drizzlet; Nibblenny; Baitkit
+TRAINER_GRUNT_AQUA_HIDEOUT_5,Team Aqua,35,2,3,Marionox
+TRAINER_GRUNT_AQUA_HIDEOUT_6,Team Aqua,35,2,3,Lurkinger
+TRAINER_FREDRICK,Expert,33,3,5,Dustbun; Velvittle
+TRAINER_MATT,Aqua Admin,38,3,5,Shogundo; Marionox
+TRAINER_ZANDER,Black Belt,34,2,3,Ratapult
+TRAINER_SHELLY_WEATHER_INSTITUTE,Aqua Admin,31,3,5,Rouxie; Nibblenny
+TRAINER_SHELLY_SEAFLOOR_CAVERN,Aqua Admin,41,3,6,Aquapir; Pyukumbra; Étouffaerie
+TRAINER_ARCHIE,Aqua Leader,48,4,6,Puppetrick; Nautalisk
+TRAINER_LEAH,Hex Maniac,34,2,3,Slumberwight
+TRAINER_DAISY,Aroma Lady,16,2,4,Kindlit; Ashoot
+TRAINER_FELIX,Cooltrainer,48,3,5,Tapestrix; Creascythe
+TRAINER_VIOLET,Aroma Lady,29,2,4,Slovenleaf; Whimsiwish
+TRAINER_DUSTY_1,Ruin Maniac,26,2,3,Snorunt
+TRAINER_FOSTER,Ruin Maniac,28,2,3,Napparition
+TRAINER_GABBY_AND_TY_1,Interviewer,19,2,4,Nibnox; Slushling
+TRAINER_GABBY_AND_TY_2,Interviewer,30,2,3,Flurrb
+TRAINER_GABBY_AND_TY_3,Interviewer,33,2,3,Clipjaw
+TRAINER_GABBY_AND_TY_4,Interviewer,37,2,4,Bulliont; Citadice
+TRAINER_GABBY_AND_TY_5,Interviewer,40,2,5,Lacearach; Temperion; Hatchydra
+TRAINER_AUSTINA,Tuber F,29,2,4,Siphlet; Minnowisp
+TRAINER_CHARLIE,Tuber M,29,2,4,Dripir; Minnowisp
+TRAINER_RANDALL,Cooltrainer,29,2,4,Rimelet; Fumidge
+TRAINER_PARKER,Cooltrainer,29,2,4,Snowbrick; Slushling
+TRAINER_BERKE,Cooltrainer,29,2,3,Dustbun
+TRAINER_LEROY,Cooltrainer,51,3,4,Rimeflect
+TRAINER_EDGAR,Cooltrainer,48,3,4,Hoardoptera
+TRAINER_ALBERT,Cooltrainer,48,3,4,Foldrake
+TRAINER_SAMUEL,Cooltrainer,47,4,6,Pyroscale; Bathysbell
+TRAINER_OWEN,Cooltrainer,47,4,5,Mosaigon
+TRAINER_WARREN,Cooltrainer,37,3,4,Loxocall
+TRAINER_MARY,Cooltrainer,29,2,3,Poislug
+TRAINER_ALEXIA,Cooltrainer,29,2,3,Nibnox
+TRAINER_JODY,Cooltrainer,29,2,4,Snorunt; Divingel
+TRAINER_WENDY,Cooltrainer,32,3,4,Cairnlet
+TRAINER_KEIRA,Cooltrainer,50,3,4,Fablewyrm
+TRAINER_JENNIFER,Cooltrainer,33,2,5,Tumblever; Sprar; Glintlet
+TRAINER_HOPE,Cooltrainer,50,2,6,Fablewyrm; Thermacaque; Ventisect; Hoardoptera
+TRAINER_SHANNON,Cooltrainer,50,2,6,Wreckquiem; Frillignite; Hatchydra; Rimeflect
+TRAINER_MICHELLE,Cooltrainer,47,4,5,Floralei
+TRAINER_CAROLINE,Cooltrainer,48,3,4,Creascythe
+TRAINER_JULIE,Cooltrainer,47,4,5,Hearthare
+TRAINER_PATRICIA,Hex Maniac,45,2,5,Puppetrick; Barrowraith; Thrallethyst
+TRAINER_KINDRA,Hex Maniac,33,2,4,Napparition; Baitkit
+TRAINER_TAMMY,Hex Maniac,32,2,3,Hissper
+TRAINER_VALERIE_1,Hex Maniac,35,2,4,Slumberwight; Crysoner
+TRAINER_TASHA,Hex Maniac,35,2,4,Slumberwight; Crysoner
+TRAINER_CINDY_1,Lady,8,1,2,Nippent
+TRAINER_DAPHNE,Lady,43,2,4,Temperion; Cindacotta
+TRAINER_GRUNT_SPACE_CENTER_2,Team Magma,33,3,5,Wickrime; Clodlet
+TRAINER_CINDY_2,Lady,13,1,2,Aurmite
+TRAINER_BRIANNA,Lady,44,2,5,Bastibeetle; Brambunny; Bellowtorch
+TRAINER_NAOMI,Lady,50,2,5,Lacearach; Mosaigon; Citadice
+TRAINER_MELISSA,Beauty,23,2,3,Tinkatink
+TRAINER_SHEILA,Beauty,23,2,3,Mawile
+TRAINER_SHIRLEY,Beauty,23,2,3,Kindlit
+TRAINER_JESSICA_1,Beauty,32,2,3,Twirlace
+TRAINER_CONNIE,Beauty,44,2,4,Serenhart; Chloraflora
+TRAINER_BRIDGET,Beauty,44,2,4,Pyroette; Mawlicious
+TRAINER_OLIVIA,Beauty,43,3,5,Brambunny; Floralei
+TRAINER_TIFFANY,Beauty,43,2,4,Cindacotta; Hearthare
+TRAINER_WINSTON_1,Rich Boy,8,1,2,Broodlet
+TRAINER_GARRET,Rich Boy,50,2,4,Tapestrix; Hoardoptera
+TRAINER_STEVE_1,Pokemaniac,21,2,3,Remephant
+TRAINER_THALIA_1,Beauty,28,2,4,Capsakid; Tumblever
+TRAINER_GRUNT_MT_CHIMNEY_1,Team Magma,22,2,4,Simmerian; Clay Grub
+TRAINER_LUIS,Swimmer M,29,2,4,Minnowisp; Siphlet
+TRAINER_DOMINIK,Swimmer M,29,2,3,Drizzlet
+TRAINER_DARRIN,Swimmer M,27,3,4,Rouxie
+TRAINER_TONY_1,Swimmer M,29,2,3,Siphlet
+TRAINER_JEROME,Swimmer M,29,2,5,Dripir; Nibblenny; Minnowisp
+TRAINER_MATTHEW,Swimmer M,29,2,3,Dripir
+TRAINER_DAVID,Swimmer M,28,2,3,Drizzlet
+TRAINER_SPENCER,Swimmer M,37,2,4,Reedly; Shogundo
+TRAINER_ROLAND,Swimmer M,38,2,3,Parroreef
+TRAINER_NOLEN,Swimmer M,38,2,5,Glacilance; Nautalisk; Étouffaerie
+TRAINER_STAN,Swimmer M,38,2,3,Glacilance
+TRAINER_BARRY,Swimmer M,38,2,4,Aquapir; Reedly
+TRAINER_RODNEY,Swimmer M,38,2,3,Marshesty
+TRAINER_RICHARD,Swimmer M,38,2,4,Pyukumbra; Nautalisk
+TRAINER_HERMAN,Swimmer M,37,2,4,Lantide; Skimurai
+TRAINER_SANTIAGO,Swimmer M,37,2,3,Parroreef
+TRAINER_GILBERT,Swimmer M,38,2,4,Lantide; Glacilance
+TRAINER_FRANKLIN,Swimmer M,38,2,5,Shogundo; Étouffaerie; Skimurai
+TRAINER_KEVIN,Swimmer M,38,2,5,Marshesty; Pyukumbra; Aquapir
+TRAINER_JACK,Swimmer M,38,2,3,Parroreef
+TRAINER_DUDLEY,Swimmer M,37,3,4,Parasolus
+TRAINER_TAKAO,Black Belt,15,1,2,Timburr
+TRAINER_HITOSHI,Black Belt,35,2,4,Grandribbon; Bambutsu
+TRAINER_KIYO,Black Belt,38,2,3,Wombrawl
+TRAINER_KOICHI,Black Belt,31,2,4,Sprar; Twirlace
+TRAINER_NOB_1,Black Belt,21,2,3,Tusslet
+TRAINER_YUJI,Black Belt,29,2,3,Posenk
+TRAINER_DAISUKE,Black Belt,21,2,4,Timburr; Tusslet
+TRAINER_ATSUSHI,Black Belt,35,2,4,Burrumble; Ratapult
+TRAINER_GRUNT_AQUA_HIDEOUT_7,Team Aqua,34,2,4,Weavile; Siphlet
+TRAINER_GRUNT_AQUA_HIDEOUT_8,Team Aqua,35,2,4,Lurkinger; Reedly
+TRAINER_SHAWN,Guitarist,19,2,3,Coilkind
+TRAINER_FERNANDO_1,Guitarist,33,2,4,Hissper; Gecklick
+TRAINER_DALTON_1,Guitarist,17,2,3,Quillvolt
+TRAINER_JEFF,Kindler,24,2,3,Fumidge
+TRAINER_AXLE,Kindler,26,2,3,Sootuft
+TRAINER_JACE,Kindler,26,2,4,Cindillo; Matchlit
+TRAINER_KEEGAN,Kindler,26,2,3,Fumidge
+TRAINER_BERNIE_1,Kindler,20,2,3,Simmerian
+TRAINER_DREW,Camper,26,2,4,Whiffet; Slovenleaf
+TRAINER_SHANE,Camper,20,2,4,Pouchip; Sootuft
+TRAINER_JUSTIN,Camper,27,2,3,Bagrit
+TRAINER_ETHAN_1,Camper,22,2,5,Piprairie; Clay Grub; Whiffet
+TRAINER_AUTUMN,Picnicker,23,2,3,Posshell
+TRAINER_TRAVIS,Camper,20,2,4,Grainamel; Piprairie
+TRAINER_BRENT,Bug Maniac,29,2,4,Spoolit; Velvittle
+TRAINER_DEREK,Bug Maniac,18,2,4,Foldidge; Silketch
+TRAINER_EDWARD,Psychic,17,2,4,Flurrb; Solrock
+TRAINER_PRESTON,Psychic,40,2,5,Globicle; Lunaclysm; Coronova
+TRAINER_VIRGIL,Psychic,40,2,3,Loxocall
+TRAINER_BLAKE,Psychic,40,2,5,Globicle; Asteraye; Coronova
+TRAINER_WILLIAM,Psychic,29,3,4,Loxocall
+TRAINER_JOSHUA,Psychic,45,2,5,Mnemonarch; Asteraye; Coronova
+TRAINER_CAMERON_1,Psychic,34,2,5,Loxocall; Globicle; Lunaclysm
+TRAINER_JACLYN,Psychic,18,2,3,Starglim
+TRAINER_HANNAH,Psychic,40,2,5,Loxocall; Asteraye; Globicle
+TRAINER_SAMANTHA,Psychic,40,2,4,Lunaclysm; Globicle
+TRAINER_MAURA,Psychic,40,2,4,Asteraye; Coronova
+TRAINER_KAYLA,Psychic,29,3,4,Solrock
+TRAINER_ALEXIS,Psychic,45,2,4,Mnemonarch; Lunaclysm
+TRAINER_JACKI_1,Psychic,33,2,4,Starglim; Coronova
+TRAINER_WALTER_1,Gentleman,32,2,4,Cobblub; Clipjaw
+TRAINER_MICAH,Gentleman,49,2,5,Frostern; Bathysbell; Canopoth
+TRAINER_THOMAS,Gentleman,50,2,4,Fablewyrm; Rivetile
+TRAINER_WINONA_1,Leader,41,5,6,Minior
+TRAINER_TATE_AND_LIZA_1,Leader,46,5,6,Borealisk
+TRAINER_TED,School Kid,19,2,3,Remephant
+TRAINER_KATE_AND_JOY,Sr And Jr,35,2,5,Rimadder; Onsenian; Divingel
+TRAINER_VICTOR,Winstrate,18,2,3,Wishawn
+TRAINER_MIGUEL_1,Pokefan,17,2,4,Kindlit; Tinkatink
+TRAINER_VANESSA,Pokefan,33,2,3,Whimsiwish
+TRAINER_ISABEL_1,Pokefan,16,2,3,Markling
+TRAINER_TIMOTHY_1,Expert,30,2,4,Snowbrick; Clinkstone
+TRAINER_SHELBY_1,Expert,23,2,5,Pebbool; Broodlet; Ferrule
+TRAINER_CALVIN_1,Youngster,6,1,2,Pouchip
+TRAINER_BILLY,Youngster,8,2,3,Pyram
+TRAINER_JOSH,Youngster,12,1,2,Quillvolt
+TRAINER_QUINCY,Cooltrainer,48,3,6,Serenhart; Citadice; Temperion
+TRAINER_KATELYNN,Cooltrainer,48,3,6,Pyroscale; Creascythe; Foldrake
+TRAINER_JAYLEN,Youngster,21,2,4,Whiffet; Pyram
+TRAINER_DILLON,Youngster,21,2,3,Sootuft
+TRAINER_CLAUDE,Fisherman,20,3,4,Drizzlet
+TRAINER_NED,Fisherman,13,1,2,Sleetip
+TRAINER_NOLAN,Fisherman,21,2,3,Sleetip
+TRAINER_BARNY,Fisherman,28,2,3,Nibblenny
+TRAINER_WADE,Fisherman,18,2,3,Sleetip
+TRAINER_CARTER,Fisherman,28,2,3,Minnowisp
+TRAINER_ANTHONY,Triathlete,16,2,3,Pouchip
+TRAINER_BENJAMIN_1,Triathlete,18,2,3,Coilkind
+TRAINER_MARIA_1,Triathlete,19,2,3,Gecklick
+TRAINER_CAMDEN,Triathlete,37,2,3,Posshell
+TRAINER_DEMETRIUS,Youngster,28,2,3,Whiffet
+TRAINER_ISAIAH_1,Triathlete,39,2,3,Bristorm
+TRAINER_PABLO_1,Triathlete,37,2,3,Bristorm
+TRAINER_CHASE,Triathlete,38,2,3,Posshell
+TRAINER_ISOBEL,Triathlete,38,2,3,Bristorm
+TRAINER_DONNY,Triathlete,38,2,4,Dynomodo; Holleroy
+TRAINER_TALIA,Triathlete,38,2,3,Posshell
+TRAINER_KATELYN_1,Triathlete,39,2,3,Pyrampere
+TRAINER_ALLISON,Triathlete,37,2,3,Voltforge
+TRAINER_NICOLAS_1,Dragon Tamer,41,3,4,Dracovish
+TRAINER_AARON,Dragon Tamer,38,2,3,Mosaigon
+TRAINER_PERRY,Bird Keeper,29,2,4,Piflet; Pufferig
+TRAINER_HUGH,Bird Keeper,28,2,3,Piflet
+TRAINER_PHIL,Bird Keeper,29,2,3,Piflet
+TRAINER_HUMBERTO,Bird Keeper,33,2,4,Breezray; Drizzlet
+TRAINER_PRESLEY,Bird Keeper,37,2,5,Magpillage; Aerogate; Skimurai
+TRAINER_EDWARDO,Bird Keeper,32,2,3,Drizzlet
+TRAINER_COLIN,Bird Keeper,31,2,3,Breezray
+TRAINER_ROBERT_1,Bird Keeper,32,2,5,Pufferig; Breezray; Magpillage
+TRAINER_BENNY,Bird Keeper,40,3,4,Mantakite
+TRAINER_CHESTER,Bird Keeper,28,2,3,Piflet
+TRAINER_ALEX,Bird Keeper,37,2,5,Mantakite; Aerogate; Skimurai
+TRAINER_BECK,Bird Keeper,38,2,4,Parasolus; Aerogate
+TRAINER_YASU,Ninja Boy,29,2,3,Poislug
+TRAINER_TAKASHI,Ninja Boy,28,2,3,Slushling
+TRAINER_JANI,Tuber F,29,2,4,Rouxie; Siphlet
+TRAINER_JOCELYN,Battle Girl,15,1,3,Hopgrip; Timburr
+TRAINER_LAURA,Battle Girl,15,1,3,Twirlace; Posenk
+TRAINER_CYNDY_1,Battle Girl,20,2,5,Hopgrip; Tusslet; Bagrit
+TRAINER_CORA,Battle Girl,30,2,3,Sprar
+TRAINER_PAULA,Battle Girl,30,2,4,Hopgrip; Posenk
+TRAINER_MADELINE_1,Parasol Lady,21,2,4,Sleetip; Pufferig
+TRAINER_CLARISSA,Parasol Lady,31,2,3,Pufferig
+TRAINER_ANGELICA,Parasol Lady,33,2,4,Breezray; Pufferig
+TRAINER_BEVERLY,Swimmer F,28,2,3,Minnowisp
+TRAINER_IMANI,Swimmer F,29,2,4,Dripir; Pyukumuku
+TRAINER_KYLA,Swimmer F,29,2,3,Nibblenny
+TRAINER_DENISE,Swimmer F,28,2,4,Nibblenny; Dripir
+TRAINER_BETH,Swimmer F,29,2,3,Rouxie
+TRAINER_TARA,Swimmer F,28,2,3,Pyukumuku
+TRAINER_JENNY_1,Swimmer F,38,2,3,Marshesty
+TRAINER_GRACE,Swimmer F,38,2,5,Pyukumbra; Étouffaerie; Glacilance
+TRAINER_TANYA,Swimmer F,38,2,4,Nautalisk; Lantide
+TRAINER_SHARON,Swimmer F,38,2,5,Parroreef; Aquapir; Glacilance
+TRAINER_NIKKI,Swimmer F,37,2,5,Reedly; Parroreef; Pyukumbra
+TRAINER_BRENDA,Swimmer F,38,2,3,Shogundo
+TRAINER_SUSIE,Swimmer F,38,2,5,Aquapir; Shogundo; Marshesty
+TRAINER_KARA,Swimmer F,38,2,4,Lantide; Reedly
+TRAINER_DANA,Swimmer F,38,2,4,Nautalisk; Parasolus
+TRAINER_SIENNA,Swimmer F,37,2,4,Parasolus; Étouffaerie
+TRAINER_DEBRA,Swimmer F,38,2,3,Shogundo
+TRAINER_KAYLEE,Swimmer F,38,2,4,Skimurai; Aquapir
+TRAINER_LAUREL,Swimmer F,37,2,3,Étouffaerie
+TRAINER_CARLEE,Swimmer F,39,2,3,Parroreef
+TRAINER_HEIDI,Picnicker,24,2,3,Pyrophite
+TRAINER_BECKY,Picnicker,24,2,3,Pyrophite
+TRAINER_CAROL,Picnicker,19,2,3,Lilip
+TRAINER_CEDRIC,Psychic,35,2,4,Asteraye; Lunaclysm
+TRAINER_IRENE,Picnicker,19,2,3,Ashoot
+TRAINER_MIU_AND_YUKI,Twins,29,2,4,Ferrule; Rimelet
+TRAINER_GINA_AND_MIA_2,Twins,12,2,3,Nippent
+TRAINER_EDMOND,Sailor,15,1,3,Bagrit; Tusslet
+TRAINER_ERNEST_1,Sailor,37,2,4,Burrumble; Grandribbon
+TRAINER_PHILLIP,Sailor,49,2,5,Yogamingo; Bambutsu; Wombrawl
+TRAINER_DUNCAN,Sailor,28,2,5,Sprar; Burrumble; Twirlace
+TRAINER_ELI,Hiker,26,2,3,Cairnlet
+TRAINER_ANNIKA,Pokefan,43,2,4,Mawlicious; Cindacotta
+TRAINER_JAZMYN,Cooltrainer 2,30,2,4,Glintlet; Nibnox
+TRAINER_JONAS,Ninja Boy,34,2,3,Ventisect
+TRAINER_KAYLEY,Parasol Lady,34,2,4,Magpillage; Siphlet
+TRAINER_AURON,Expert,37,3,4,Rimadder
+TRAINER_KELVIN,Sailor,37,2,3,Dojoyama
+TRAINER_MARLEY,Cooltrainer,38,2,5,Bulliont; Sandglassel; Orthauger
+TRAINER_REYNA,Battle Girl,37,2,3,Burrumble
+TRAINER_HUDSON,Sailor,38,2,4,Legionyx; Yogamingo
+TRAINER_EDWIN_1,Collector,16,2,4,Wishawn; Broodlet
+TRAINER_HECTOR,Collector,20,2,4,Remephant; Pebbool
+TRAINER_WALLY_VR_1,Rival,50,5,6,Fablewyrm
+TRAINER_BRENDAN_ROUTE_119_MUDKIP,Rival,34,3,5,Rivetile; Poislug
+TRAINER_BRENDAN_ROUTE_119_TREECKO,Rival,34,3,5,Hatchydra; Clipjaw
+TRAINER_BRENDAN_ROUTE_119_TORCHIC,Rival,34,3,5,Divingel; Wickrime
+TRAINER_MAY_ROUTE_119_MUDKIP,Rival,34,3,5,Silketch; Rimelet
+TRAINER_MAY_ROUTE_119_TREECKO,Rival,34,3,5,Frostern; Velvittle
+TRAINER_MAY_ROUTE_119_TORCHIC,Rival,34,3,5,Onsenian; Snowbrick
+TRAINER_DAVIS,Bug Catcher,30,2,4,Foldidge; Bulliont
+TRAINER_HALLE,Cooltrainer,48,3,5,Frillignite; Lacearach
+TRAINER_GARRISON,Ruin Maniac,29,2,3,Snorunt
+TRAINER_JACKSON_1,Pkmn Ranger,30,2,3,Clinkstone
+TRAINER_LORENZO,Pkmn Ranger,31,3,4,Poislug
+TRAINER_SEBASTIAN,Pkmn Ranger,43,2,5,Tapestrix; Velvenom; Puppetrick
+TRAINER_CATHERINE_1,Pkmn Ranger,29,2,4,Slushling; Napparition
+TRAINER_SOPHIA,Pkmn Ranger,42,2,4,Rimeflect; Whimsiwish
+TRAINER_JULIO,Triathlete,23,2,3,Pyram
+TRAINER_GRUNT_SEAFLOOR_CAVERN_5,Team Aqua,39,2,4,Weavile; Glacilance
+TRAINER_GRUNT_UNUSED,Team Magma,34,2,5,Kilnscarab; Pumimp; Pyrophite
+TRAINER_GRUNT_MT_PYRE_4,Team Aqua,33,2,3,Baitkit
+TRAINER_GRUNT_JAGGED_PASS,Team Magma,24,2,5,Cindillo; Fumidge; Clodlet
+TRAINER_BRENDEN,Sailor,15,1,2,Lilip
+TRAINER_LILITH,Battle Girl,15,1,2,Timburr
+TRAINER_CRISTIAN,Black Belt,15,1,2,Posenk
+TRAINER_SYLVIA,Hex Maniac,40,2,4,Slumberwight; Barrowraith
+TRAINER_LEONARDO,Swimmer M,38,2,3,Nautalisk
+TRAINER_ATHENA,Cooltrainer,35,3,4,Divingel
+TRAINER_HARRISON,Swimmer M,39,2,4,Lantide; Glacilance
+TRAINER_GRUNT_MT_CHIMNEY_2,Team Magma,22,2,3,Matchlit
+TRAINER_CLARENCE,Swimmer M,38,2,4,Parroreef; Parasolus
+TRAINER_TERRY,Psychic,41,2,3,Loxocall
+TRAINER_NATE,Gentleman,40,2,3,Bathysbell
+TRAINER_KATHLEEN,Hex Maniac,40,2,4,Nightwight; Crysoner
+TRAINER_CLIFFORD,Gentleman,40,2,3,Cryobra
+TRAINER_NICHOLAS,Psychic,40,2,5,Loxocall; Lunaclysm; Asteraye
+TRAINER_GRUNT_SPACE_CENTER_3,Team Magma,34,2,5,Fallowark; Grainamel; Frostern
+TRAINER_GRUNT_SPACE_CENTER_4,Team Magma,35,2,3,Ventisect
+TRAINER_GRUNT_SPACE_CENTER_5,Team Magma,35,2,3,Onsenian
+TRAINER_GRUNT_SPACE_CENTER_6,Team Magma,35,2,5,Orthauger; Frillignite; Kilnscarab
+TRAINER_GRUNT_SPACE_CENTER_7,Team Magma,35,2,4,Sandglassel; Pyroscale
+TRAINER_MACEY,Psychic,40,2,4,Coronova; Globicle
+TRAINER_PAXTON,Expert,37,3,5,Rimadder; Chromatox
+TRAINER_ISABELLA,Triathlete,38,2,4,Posshell; Nightwight
+TRAINER_GRUNT_WEATHER_INST_5,Team Aqua,30,2,4,Dripir; Sneasel
+TRAINER_JONATHAN,Cooltrainer,37,3,4,Whimsiwish
+TRAINER_MAXIE_MAGMA_HIDEOUT,Magma Leader,43,3,6,Bastibeetle; Thermacaque; Bellowtorch
+TRAINER_JANICE,Lass,10,1,3,Markling; Dustbun
+TRAINER_SALLY,Lass,18,2,3,Wishawn
+TRAINER_ANDREA,Lass,44,2,4,Wreckquiem; Brambunny
+TRAINER_CRISSY,Lass,43,2,4,Chloraflora; Foldrake
+TRAINER_DOUG,Bug Catcher,31,2,3,Rimelet
+TRAINER_GREG,Bug Catcher,28,2,4,Spoolit; Fumidge
+TRAINER_BRICE,Hiker,19,2,3,Clay Grub
+TRAINER_TRENT_1,Hiker,19,3,4,Cobblub
+TRAINER_LENNY,Hiker,20,2,4,Clay Grub; Cairnlet
+TRAINER_ALAN,Hiker,24,3,4,Clinkstone
+TRAINER_CLARK,Hiker,9,1,2,Pebbool
+TRAINER_ERIC,Hiker,22,2,3,Orthworm
+TRAINER_LUCAS_2,Hiker,10,1,3,Pebbool; Cobblub
+TRAINER_DEZ_AND_LUKE,Young Couple,34,2,4,Silketch; Wickrime
+TRAINER_LEA_AND_JED,Young Couple,50,2,3,Lacearach
+TRAINER_JOHANNA,Beauty,15,1,3,Slovenleaf; Wishawn
+TRAINER_GERALD,Cooltrainer,26,2,4,Clipjaw; Flurrb
+TRAINER_VIVIAN,Battle Girl,19,2,3,Twirlace
+TRAINER_DANIELLE,Battle Girl,26,2,3,Sprar
+TRAINER_HIDEO,Ninja Boy,28,2,3,Nibnox
+TRAINER_KEIGO,Ninja Boy,31,2,3,Velvittle
+TRAINER_RILEY,Ninja Boy,31,2,4,Spoolit; Velvittle
+TRAINER_FLINT,Camper,32,2,3,Grainamel
+TRAINER_WALLY_VR_2,Rival,54,5,6,Mosaigon
+TRAINER_BRENDAN_LILYCOVE_MUDKIP,Rival,38,4,5,Citadice
+TRAINER_BRENDAN_LILYCOVE_TREECKO,Rival,38,4,5,Hearthare
+TRAINER_BRENDAN_LILYCOVE_TORCHIC,Rival,38,4,5,Rimeflect
+TRAINER_MAY_LILYCOVE_MUDKIP,Rival,38,4,5,Hatchydra
+TRAINER_MAY_LILYCOVE_TREECKO,Rival,38,4,5,Venoshrew
+TRAINER_MAY_LILYCOVE_TORCHIC,Rival,38,4,5,Tapestrix
+TRAINER_HENRY,Fisherman,38,2,5,Marshesty; Lantide; Aquapir
+TRAINER_RUBEN,Cooltrainer,38,3,4,Smogre
+TRAINER_KOJI_1,Black Belt,38,2,4,Grandribbon; Ratapult
+TRAINER_WAYNE,Fisherman,40,3,4,Dondozo
+TRAINER_AIDAN,Bird Keeper,35,2,3,Magpillage
+TRAINER_REED,Swimmer M,37,2,3,Pyukumbra
+TRAINER_TISHA,Swimmer F,38,2,4,Nautalisk; Reedly
+TRAINER_TORI_AND_TIA,Twins,21,2,3,Nippent
+TRAINER_KIM_AND_IRIS,Sr And Jr,39,2,3,Floralei
+TRAINER_MEL_AND_PAUL,Young Couple,30,2,3,Foldidge
+TRAINER_JOHN_AND_JAY_1,Old Couple,43,2,3,Bastibeetle
+TRAINER_RELI_AND_IAN,Sis And Bro,39,2,4,Basaltrum; Mawlicious
+TRAINER_LILA_AND_ROY_1,Sis And Bro,38,2,4,Creascythe; Velvenom
+TRAINER_LISA_AND_RAY,Sis And Bro,30,2,3,Napparition
+TRAINER_DARIAN,Fisherman,10,1,3,Lilip; Minnowisp
+TRAINER_HAILEY,Tuber F,15,1,2,Sleetip
+TRAINER_CHANDLER,Tuber M,14,2,4,Lilip; Sleetip
+TRAINER_JOSEPH,Guitarist,16,2,3,Coilkind
+TRAINER_MARCOS,Guitarist,17,2,3,Hissper
+TRAINER_TYRON,Camper,21,2,3,Tumblever
+TRAINER_CELINA,Aroma Lady,20,2,3,Markling
+TRAINER_BIANCA,Picnicker,20,2,4,Capsakid; Ashoot
+TRAINER_HAYDEN,Kindler,20,2,3,Simmerian
+TRAINER_SOPHIE,Picnicker,21,2,3,Piprairie
+TRAINER_COBY,Bird Keeper,21,2,3,Surskit
+TRAINER_LAWRENCE,Camper,20,2,3,Clodlet
+TRAINER_WYATT,Pokemaniac,20,2,5,Aurmite; Mimask; Remephant
+TRAINER_CHARLOTTE,Picnicker,21,2,4,Pouchip; Capsakid
+TRAINER_GRUNT_MAGMA_HIDEOUT_2,Team Magma,32,2,3,Pumimp
+TRAINER_GRUNT_MAGMA_HIDEOUT_3,Team Magma,32,2,5,Cindillo; Wickrime; Kilnscarab
+TRAINER_GRUNT_MAGMA_HIDEOUT_4,Team Magma,31,2,3,Matchlit
+TRAINER_GRUNT_MAGMA_HIDEOUT_5,Team Magma,31,2,4,Matchlit; Pyrophite
+TRAINER_GRUNT_MAGMA_HIDEOUT_6,Team Magma,32,2,4,Coilkind; Bagrit
+TRAINER_GRUNT_MAGMA_HIDEOUT_7,Team Magma,32,2,5,Grainamel; Onsenian; Orthauger
+TRAINER_GRUNT_MAGMA_HIDEOUT_8,Team Magma,32,2,4,Coilkind; Wickrime
+TRAINER_GRUNT_MAGMA_HIDEOUT_9,Team Magma,32,2,4,Pumimp; Ventisect
+TRAINER_GRUNT_MAGMA_HIDEOUT_10,Team Magma,32,2,3,Cindillo
+TRAINER_GRUNT_MAGMA_HIDEOUT_11,Team Magma,32,2,4,Clodlet; Cindacotta
+TRAINER_GRUNT_MAGMA_HIDEOUT_12,Team Magma,32,2,3,Orthauger
+TRAINER_GRUNT_MAGMA_HIDEOUT_13,Team Magma,32,2,3,Clodlet
+TRAINER_GRUNT_MAGMA_HIDEOUT_14,Team Magma,32,2,4,Pyrophite; Ventisect
+TRAINER_GRUNT_MAGMA_HIDEOUT_15,Team Magma,32,2,4,Onsenian; Bagrit
+TRAINER_GRUNT_MAGMA_HIDEOUT_16,Team Magma,32,2,4,Wickrime; Matchlit
+TRAINER_TABITHA_MAGMA_HIDEOUT,Magma Admin,37,4,5,Frostern
+TRAINER_DARCY,Cooltrainer,37,3,4,Canopoth
+TRAINER_PETE,Swimmer M,17,2,3,Surskit
+TRAINER_ISABELLE,Swimmer F,17,2,3,Lilip
+TRAINER_JOSUE,Bird Keeper,28,2,4,Piflet; Pufferig
+TRAINER_ELIJAH,Bird Keeper,28,2,3,Piflet
+TRAINER_CELIA,Picnicker,24,2,3,Tumblever
+TRAINER_BRYAN,Ruin Maniac,24,2,5,Snorunt; Pebbool; Hissper
+TRAINER_BRANDEN,Camper,24,2,3,Porygon
+TRAINER_BRYANT,Kindler,20,2,3,Kindlit
+TRAINER_SHAYLA,Aroma Lady,20,2,4,Dustbun; Mawile
+TRAINER_KYRA,Triathlete,29,2,3,Pyram
+TRAINER_JAIDEN,Ninja Boy,29,2,4,Slushling; Rimadder
+TRAINER_HELENE,Battle Girl,29,2,3,Sprar
+TRAINER_MARLENE,Psychic,20,2,3,Flurrb
+TRAINER_JOHNSON,Youngster,9,2,3,Quillvolt
+TRAINER_MELINA,Triathlete,19,2,3,Quillvolt
+TRAINER_BRANDI,Psychic,19,2,3,Flurrb
+TRAINER_MAKAYLA,Expert,37,3,4,Bulliont
+TRAINER_FABIAN,Guitarist,29,2,3,Hissper
+TRAINER_DAYTON,Kindler,28,2,4,Capsakid; Sootuft
+TRAINER_RACHEL,Parasol Lady,29,2,3,Breezray
+TRAINER_LEONEL,Cooltrainer,33,2,3,Starglim
+TRAINER_CALLIE,Battle Girl,31,2,4,Gurdurr; Burrumble
+TRAINER_CALE,Bug Maniac,32,2,4,Spoolit; Velvittle
+TRAINER_ANGELO,Bug Maniac,19,2,4,Silketch; Clay Grub
+TRAINER_DARIUS,Bird Keeper,33,2,4,Drizzlet; Breezray
+TRAINER_MARIELA,Psychic,45,2,4,Mnemonarch; Globicle
+TRAINER_ALVARO,Psychic,45,2,4,Lunaclysm; Coronova
+TRAINER_EVERETT,Gentleman,45,2,4,Hoardoptera; Pyroette

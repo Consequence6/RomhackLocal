@@ -1,0 +1,820 @@
+[
+  {
+    "map": "MAP_VICTORY_ROAD_1F",
+    "method": "land_mons",
+    "before": {
+      "RATAPULT": 20,
+      "TEMPERION": 30,
+      "GURDURR": 10,
+      "DOJOYAMA": 10,
+      "PENNANT": 15,
+      "HATCHYDRA": 9,
+      "GRANDRIBBON": 5,
+      "LEGIONYX": 1
+    },
+    "after": {
+      "LEGIONYX": 5,
+      "GRANDRIBBON": 5,
+      "HATCHYDRA": 5,
+      "GURDURR": 10,
+      "DOJOYAMA": 10,
+      "PENNANT": 15,
+      "RATAPULT": 20,
+      "TEMPERION": 30
+    }
+  },
+  {
+    "map": "MAP_FIERY_PATH",
+    "method": "land_mons",
+    "before": {
+      "PUMIMP": 30,
+      "MATCHLIT": 30,
+      "FUMIDGE": 19,
+      "SIMMERIAN": 15,
+      "COILKIND": 5,
+      "HEATMOR": 1
+    },
+    "after": {
+      "HEATMOR": 5,
+      "COILKIND": 5,
+      "SIMMERIAN": 15,
+      "FUMIDGE": 15,
+      "PUMIMP": 30,
+      "MATCHLIT": 30
+    }
+  },
+  {
+    "map": "MAP_JAGGED_PASS",
+    "method": "land_mons",
+    "before": {
+      "PUMIMP": 30,
+      "MATCHLIT": 30,
+      "CINDILLO": 19,
+      "ONSENIAN": 15,
+      "COILKIND": 5,
+      "KINDLIT": 1
+    },
+    "after": {
+      "KINDLIT": 5,
+      "COILKIND": 5,
+      "ONSENIAN": 15,
+      "CINDILLO": 15,
+      "PUMIMP": 30,
+      "MATCHLIT": 30
+    }
+  },
+  {
+    "map": "MAP_NEW_MAUVILLE_INSIDE",
+    "method": "land_mons",
+    "before": {
+      "GECKLICK": 30,
+      "FERRULE": 30,
+      "BULLIONT": 14,
+      "PYRAM": 15,
+      "TINKATUFF": 5,
+      "COILKIND": 4,
+      "HISSPER": 1,
+      "PORYGON": 1
+    },
+    "after": {
+      "HISSPER": 5,
+      "PORYGON": 5,
+      "COILKIND": 5,
+      "TINKATUFF": 5,
+      "BULLIONT": 10,
+      "PYRAM": 10,
+      "GECKLICK": 30,
+      "FERRULE": 30
+    }
+  },
+  {
+    "map": "MAP_ROUTE120",
+    "method": "land_mons",
+    "before": {
+      "NIBNOX": 30,
+      "BAITKIT": 44,
+      "SPOOLIT": 15,
+      "SNEASEL": 5,
+      "STARGLIM": 5,
+      "WHIMSIWISH": 1
+    },
+    "after": {
+      "NIBNOX": 30,
+      "BAITKIT": 40,
+      "SPOOLIT": 15,
+      "SNEASEL": 5,
+      "STARGLIM": 5,
+      "WHIMSIWISH": 5
+    }
+  },
+  {
+    "map": "MAP_ROUTE121",
+    "method": "land_mons",
+    "before": {
+      "WHIFFET": 30,
+      "SLOVENLEAF": 30,
+      "MARIONOX": 19,
+      "SPOOLIT": 15,
+      "TWIRLACE": 5,
+      "COMFEY": 1
+    },
+    "after": {
+      "COMFEY": 5,
+      "TWIRLACE": 5,
+      "SPOOLIT": 15,
+      "MARIONOX": 15,
+      "WHIFFET": 30,
+      "SLOVENLEAF": 30
+    }
+  },
+  {
+    "map": "MAP_ROUTE123",
+    "method": "land_mons",
+    "before": {
+      "CLODLET": 30,
+      "DRIPIR": 30,
+      "ROUXIE": 19,
+      "POSENK": 15,
+      "SPRAR": 5,
+      "WHIMSIWISH": 1
+    },
+    "after": {
+      "WHIMSIWISH": 5,
+      "SPRAR": 5,
+      "POSENK": 15,
+      "ROUXIE": 15,
+      "CLODLET": 30,
+      "DRIPIR": 30
+    }
+  },
+  {
+    "map": "MAP_ROUTE125",
+    "method": "water_mons",
+    "before": {
+      "SIPHLET": 61,
+      "DIVINGEL": 30,
+      "NAUTALISK": 5,
+      "BATHYSBELL": 4
+    },
+    "after": {
+      "SIPHLET": 60,
+      "DIVINGEL": 30,
+      "NAUTALISK": 5,
+      "BATHYSBELL": 5
+    }
+  },
+  {
+    "map": "MAP_ROUTE125",
+    "method": "fishing_mons",
+    "before": {
+      "DIVINGEL": 41,
+      "NAUTALISK": 40,
+      "BATHYSBELL": 15,
+      "SIPHLET": 4
+    },
+    "after": {
+      "DIVINGEL": 40,
+      "NAUTALISK": 40,
+      "BATHYSBELL": 15,
+      "SIPHLET": 5
+    }
+  },
+  {
+    "map": "MAP_ROUTE127",
+    "method": "fishing_mons",
+    "before": {
+      "NAUTALISK": 96,
+      "SIPHLET": 4
+    },
+    "after": {
+      "NAUTALISK": 95,
+      "SIPHLET": 5
+    }
+  },
+  {
+    "map": "MAP_SEAFLOOR_CAVERN_ROOM6",
+    "method": "fishing_mons",
+    "before": {
+      "BATHYSBELL": 96,
+      "DIVINGEL": 4
+    },
+    "after": {
+      "BATHYSBELL": 95,
+      "DIVINGEL": 5
+    }
+  },
+  {
+    "map": "MAP_SEAFLOOR_CAVERN_ROOM7",
+    "method": "fishing_mons",
+    "before": {
+      "BATHYSBELL": 96,
+      "DIVINGEL": 4
+    },
+    "after": {
+      "BATHYSBELL": 95,
+      "DIVINGEL": 5
+    }
+  },
+  {
+    "map": "MAP_SEAFLOOR_CAVERN_ENTRANCE",
+    "method": "fishing_mons",
+    "before": {
+      "BATHYSBELL": 96,
+      "DIVINGEL": 4
+    },
+    "after": {
+      "BATHYSBELL": 95,
+      "DIVINGEL": 5
+    }
+  },
+  {
+    "map": "MAP_NEW_MAUVILLE_ENTRANCE",
+    "method": "land_mons",
+    "before": {
+      "GECKLICK": 30,
+      "FERRULE": 30,
+      "BULLIONT": 14,
+      "PYRAM": 15,
+      "TINKATUFF": 5,
+      "COILKIND": 4,
+      "HISSPER": 1,
+      "PORYGON": 1
+    },
+    "after": {
+      "HISSPER": 5,
+      "PORYGON": 5,
+      "COILKIND": 5,
+      "TINKATUFF": 5,
+      "BULLIONT": 10,
+      "PYRAM": 10,
+      "GECKLICK": 30,
+      "FERRULE": 30
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHWEST",
+    "method": "land_mons",
+    "before": {
+      "POSENK": 30,
+      "SLOVENLEAF": 20,
+      "CANOPOTH": 10,
+      "LOXOCALL": 19,
+      "SPRAR": 10,
+      "BAMBUTSU": 5,
+      "FLORALEI": 5,
+      "TWIRLACE": 1
+    },
+    "after": {
+      "TWIRLACE": 5,
+      "BAMBUTSU": 5,
+      "FLORALEI": 5,
+      "CANOPOTH": 10,
+      "SPRAR": 10,
+      "LOXOCALL": 15,
+      "SLOVENLEAF": 20,
+      "POSENK": 30
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHWEST",
+    "method": "land_mons",
+    "before": {
+      "POSENK": 30,
+      "SLOVENLEAF": 20,
+      "CANOPOTH": 10,
+      "LOXOCALL": 19,
+      "SPRAR": 10,
+      "BAMBUTSU": 5,
+      "FLORALEI": 5,
+      "TWIRLACE": 1
+    },
+    "after": {
+      "TWIRLACE": 5,
+      "BAMBUTSU": 5,
+      "FLORALEI": 5,
+      "CANOPOTH": 10,
+      "SPRAR": 10,
+      "LOXOCALL": 15,
+      "SLOVENLEAF": 20,
+      "POSENK": 30
+    }
+  },
+  {
+    "map": "MAP_VICTORY_ROAD_B1F",
+    "method": "land_mons",
+    "before": {
+      "RATAPULT": 20,
+      "TEMPERION": 30,
+      "GURDURR": 10,
+      "DOJOYAMA": 10,
+      "PENNANT": 15,
+      "HATCHYDRA": 9,
+      "GRANDRIBBON": 5,
+      "LEGIONYX": 1
+    },
+    "after": {
+      "LEGIONYX": 5,
+      "GRANDRIBBON": 5,
+      "HATCHYDRA": 5,
+      "GURDURR": 10,
+      "DOJOYAMA": 10,
+      "PENNANT": 15,
+      "RATAPULT": 20,
+      "TEMPERION": 30
+    }
+  },
+  {
+    "map": "MAP_VICTORY_ROAD_B2F",
+    "method": "land_mons",
+    "before": {
+      "RATAPULT": 20,
+      "TEMPERION": 30,
+      "GURDURR": 10,
+      "DOJOYAMA": 10,
+      "PENNANT": 15,
+      "HATCHYDRA": 9,
+      "GRANDRIBBON": 5,
+      "LEGIONYX": 1
+    },
+    "after": {
+      "LEGIONYX": 5,
+      "GRANDRIBBON": 5,
+      "HATCHYDRA": 5,
+      "GURDURR": 10,
+      "DOJOYAMA": 10,
+      "PENNANT": 15,
+      "RATAPULT": 20,
+      "TEMPERION": 30
+    }
+  },
+  {
+    "map": "MAP_SHOAL_CAVE_LOW_TIDE_STAIRS_ROOM",
+    "method": "land_mons",
+    "before": {
+      "SMOGRE": 30,
+      "SNORUNT": 20,
+      "CITADICE": 10,
+      "GLINTLET": 10,
+      "DIVINGEL": 14,
+      "GLOBICLE": 5,
+      "RIMEFLECT": 5,
+      "SNEASEL": 4,
+      "LACEARACH": 1,
+      "FROSTERN": 1
+    },
+    "after": {
+      "LACEARACH": 5,
+      "FROSTERN": 5,
+      "SNEASEL": 5,
+      "GLOBICLE": 5,
+      "RIMEFLECT": 10,
+      "CITADICE": 10,
+      "GLINTLET": 10,
+      "DIVINGEL": 10,
+      "SNORUNT": 20,
+      "SMOGRE": 20
+    }
+  },
+  {
+    "map": "MAP_SHOAL_CAVE_LOW_TIDE_LOWER_ROOM",
+    "method": "land_mons",
+    "before": {
+      "SMOGRE": 30,
+      "SNORUNT": 20,
+      "CITADICE": 10,
+      "GLINTLET": 10,
+      "DIVINGEL": 14,
+      "GLOBICLE": 5,
+      "RIMEFLECT": 5,
+      "SNEASEL": 4,
+      "LACEARACH": 1,
+      "FROSTERN": 1
+    },
+    "after": {
+      "LACEARACH": 5,
+      "FROSTERN": 5,
+      "SNEASEL": 5,
+      "GLOBICLE": 5,
+      "RIMEFLECT": 10,
+      "CITADICE": 10,
+      "GLINTLET": 10,
+      "DIVINGEL": 10,
+      "SNORUNT": 20,
+      "SMOGRE": 20
+    }
+  },
+  {
+    "map": "MAP_SHOAL_CAVE_LOW_TIDE_INNER_ROOM",
+    "method": "land_mons",
+    "before": {
+      "SMOGRE": 30,
+      "SNORUNT": 20,
+      "CITADICE": 10,
+      "GLINTLET": 10,
+      "DIVINGEL": 14,
+      "GLOBICLE": 5,
+      "RIMEFLECT": 5,
+      "SNEASEL": 4,
+      "LACEARACH": 1,
+      "FROSTERN": 1
+    },
+    "after": {
+      "LACEARACH": 5,
+      "FROSTERN": 5,
+      "SNEASEL": 5,
+      "GLOBICLE": 5,
+      "RIMEFLECT": 10,
+      "CITADICE": 10,
+      "GLINTLET": 10,
+      "DIVINGEL": 10,
+      "SNORUNT": 20,
+      "SMOGRE": 20
+    }
+  },
+  {
+    "map": "MAP_SHOAL_CAVE_LOW_TIDE_INNER_ROOM",
+    "method": "water_mons",
+    "before": {
+      "GLACILANCE": 66,
+      "DIVINGEL": 30,
+      "BATHYSBELL": 4
+    },
+    "after": {
+      "GLACILANCE": 65,
+      "DIVINGEL": 30,
+      "BATHYSBELL": 5
+    }
+  },
+  {
+    "map": "MAP_SHOAL_CAVE_LOW_TIDE_ENTRANCE_ROOM",
+    "method": "land_mons",
+    "before": {
+      "SMOGRE": 30,
+      "SNORUNT": 20,
+      "CITADICE": 10,
+      "GLINTLET": 10,
+      "DIVINGEL": 14,
+      "GLOBICLE": 5,
+      "RIMEFLECT": 5,
+      "SNEASEL": 4,
+      "LACEARACH": 1,
+      "FROSTERN": 1
+    },
+    "after": {
+      "LACEARACH": 5,
+      "FROSTERN": 5,
+      "SNEASEL": 5,
+      "GLOBICLE": 5,
+      "RIMEFLECT": 10,
+      "CITADICE": 10,
+      "GLINTLET": 10,
+      "DIVINGEL": 10,
+      "SNORUNT": 20,
+      "SMOGRE": 20
+    }
+  },
+  {
+    "map": "MAP_SHOAL_CAVE_LOW_TIDE_ENTRANCE_ROOM",
+    "method": "water_mons",
+    "before": {
+      "GLACILANCE": 66,
+      "DIVINGEL": 30,
+      "BATHYSBELL": 4
+    },
+    "after": {
+      "GLACILANCE": 65,
+      "DIVINGEL": 30,
+      "BATHYSBELL": 5
+    }
+  },
+  {
+    "map": "MAP_SHOAL_CAVE_LOW_TIDE_ICE_ROOM",
+    "method": "land_mons",
+    "before": {
+      "SMOGRE": 30,
+      "SNORUNT": 20,
+      "CITADICE": 10,
+      "GLINTLET": 10,
+      "DIVINGEL": 14,
+      "GLOBICLE": 5,
+      "RIMEFLECT": 5,
+      "SNEASEL": 4,
+      "LACEARACH": 1,
+      "FROSTERN": 1
+    },
+    "after": {
+      "LACEARACH": 5,
+      "FROSTERN": 5,
+      "SNEASEL": 5,
+      "GLOBICLE": 5,
+      "RIMEFLECT": 10,
+      "CITADICE": 10,
+      "GLINTLET": 10,
+      "DIVINGEL": 10,
+      "SNORUNT": 20,
+      "SMOGRE": 20
+    }
+  },
+  {
+    "map": "MAP_SKY_PILLAR_1F",
+    "method": "land_mons",
+    "before": {
+      "AEROGATE": 30,
+      "HATCHYDRA": 30,
+      "MINIOR_METEOR_RED": 19,
+      "GLOBICLE": 15,
+      "PENNANT": 5,
+      "SNORUNT": 1
+    },
+    "after": {
+      "SNORUNT": 5,
+      "PENNANT": 5,
+      "GLOBICLE": 15,
+      "MINIOR_METEOR_RED": 15,
+      "AEROGATE": 30,
+      "HATCHYDRA": 30
+    }
+  },
+  {
+    "map": "MAP_SKY_PILLAR_3F",
+    "method": "land_mons",
+    "before": {
+      "AEROGATE": 30,
+      "HATCHYDRA": 30,
+      "MINIOR_METEOR_RED": 19,
+      "GLOBICLE": 15,
+      "PENNANT": 5,
+      "SNORUNT": 1
+    },
+    "after": {
+      "SNORUNT": 5,
+      "PENNANT": 5,
+      "GLOBICLE": 15,
+      "MINIOR_METEOR_RED": 15,
+      "AEROGATE": 30,
+      "HATCHYDRA": 30
+    }
+  },
+  {
+    "map": "MAP_SKY_PILLAR_5F",
+    "method": "land_mons",
+    "before": {
+      "AEROGATE": 30,
+      "HATCHYDRA": 30,
+      "MINIOR_METEOR_RED": 19,
+      "GLOBICLE": 15,
+      "PENNANT": 5,
+      "SNORUNT": 1
+    },
+    "after": {
+      "SNORUNT": 5,
+      "PENNANT": 5,
+      "GLOBICLE": 15,
+      "MINIOR_METEOR_RED": 15,
+      "AEROGATE": 30,
+      "HATCHYDRA": 30
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_SOUTHEAST",
+    "method": "land_mons",
+    "before": {
+      "POSENK": 30,
+      "SLOVENLEAF": 20,
+      "CANOPOTH": 10,
+      "LOXOCALL": 19,
+      "SPRAR": 10,
+      "BAMBUTSU": 5,
+      "FLORALEI": 5,
+      "TWIRLACE": 1
+    },
+    "after": {
+      "TWIRLACE": 5,
+      "BAMBUTSU": 5,
+      "FLORALEI": 5,
+      "CANOPOTH": 10,
+      "SPRAR": 10,
+      "LOXOCALL": 15,
+      "SLOVENLEAF": 20,
+      "POSENK": 30
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHEAST",
+    "method": "land_mons",
+    "before": {
+      "POSENK": 30,
+      "SLOVENLEAF": 20,
+      "CANOPOTH": 10,
+      "LOXOCALL": 19,
+      "SPRAR": 10,
+      "BAMBUTSU": 5,
+      "FLORALEI": 5,
+      "TWIRLACE": 1
+    },
+    "after": {
+      "TWIRLACE": 5,
+      "BAMBUTSU": 5,
+      "FLORALEI": 5,
+      "CANOPOTH": 10,
+      "SPRAR": 10,
+      "LOXOCALL": 15,
+      "SLOVENLEAF": 20,
+      "POSENK": 30
+    }
+  },
+  {
+    "map": "MAP_SAFARI_ZONE_NORTHEAST",
+    "method": "rock_smash_mons",
+    "before": {
+      "POSENK": 66,
+      "SLOVENLEAF": 30,
+      "CANOPOTH": 4
+    },
+    "after": {
+      "POSENK": 65,
+      "SLOVENLEAF": 30,
+      "CANOPOTH": 5
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "before": {
+      "BAITKIT": 30,
+      "MARIONOX": 30,
+      "FOLDRAKE": 19,
+      "DUSTBUN": 15,
+      "HISSPER": 5,
+      "SHUPPET": 1
+    },
+    "after": {
+      "SHUPPET": 5,
+      "HISSPER": 5,
+      "DUSTBUN": 15,
+      "FOLDRAKE": 15,
+      "BAITKIT": 30,
+      "MARIONOX": 30
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "before": {
+      "BAITKIT": 30,
+      "MARIONOX": 30,
+      "FOLDRAKE": 19,
+      "DUSTBUN": 15,
+      "HISSPER": 5,
+      "SHUPPET": 1
+    },
+    "after": {
+      "SHUPPET": 5,
+      "HISSPER": 5,
+      "DUSTBUN": 15,
+      "FOLDRAKE": 15,
+      "BAITKIT": 30,
+      "MARIONOX": 30
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "before": {
+      "BAITKIT": 30,
+      "MARIONOX": 30,
+      "FOLDRAKE": 19,
+      "DUSTBUN": 15,
+      "HISSPER": 5,
+      "SHUPPET": 1
+    },
+    "after": {
+      "SHUPPET": 5,
+      "HISSPER": 5,
+      "DUSTBUN": 15,
+      "FOLDRAKE": 15,
+      "BAITKIT": 30,
+      "MARIONOX": 30
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "before": {
+      "BAITKIT": 30,
+      "MARIONOX": 30,
+      "FOLDRAKE": 19,
+      "DUSTBUN": 15,
+      "HISSPER": 5,
+      "SHUPPET": 1
+    },
+    "after": {
+      "SHUPPET": 5,
+      "HISSPER": 5,
+      "DUSTBUN": 15,
+      "FOLDRAKE": 15,
+      "BAITKIT": 30,
+      "MARIONOX": 30
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "before": {
+      "BAITKIT": 30,
+      "MARIONOX": 30,
+      "FOLDRAKE": 19,
+      "DUSTBUN": 15,
+      "HISSPER": 5,
+      "SHUPPET": 1
+    },
+    "after": {
+      "SHUPPET": 5,
+      "HISSPER": 5,
+      "DUSTBUN": 15,
+      "FOLDRAKE": 15,
+      "BAITKIT": 30,
+      "MARIONOX": 30
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "before": {
+      "BAITKIT": 30,
+      "MARIONOX": 30,
+      "FOLDRAKE": 19,
+      "DUSTBUN": 15,
+      "HISSPER": 5,
+      "SHUPPET": 1
+    },
+    "after": {
+      "SHUPPET": 5,
+      "HISSPER": 5,
+      "DUSTBUN": 15,
+      "FOLDRAKE": 15,
+      "BAITKIT": 30,
+      "MARIONOX": 30
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "before": {
+      "BAITKIT": 30,
+      "MARIONOX": 30,
+      "FOLDRAKE": 19,
+      "DUSTBUN": 15,
+      "HISSPER": 5,
+      "SHUPPET": 1
+    },
+    "after": {
+      "SHUPPET": 5,
+      "HISSPER": 5,
+      "DUSTBUN": 15,
+      "FOLDRAKE": 15,
+      "BAITKIT": 30,
+      "MARIONOX": 30
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "before": {
+      "BAITKIT": 30,
+      "MARIONOX": 30,
+      "FOLDRAKE": 19,
+      "DUSTBUN": 15,
+      "HISSPER": 5,
+      "SHUPPET": 1
+    },
+    "after": {
+      "SHUPPET": 5,
+      "HISSPER": 5,
+      "DUSTBUN": 15,
+      "FOLDRAKE": 15,
+      "BAITKIT": 30,
+      "MARIONOX": 30
+    }
+  },
+  {
+    "map": "MAP_ALTERING_CAVE",
+    "method": "land_mons",
+    "before": {
+      "BAITKIT": 30,
+      "MARIONOX": 30,
+      "FOLDRAKE": 19,
+      "DUSTBUN": 15,
+      "HISSPER": 5,
+      "SHUPPET": 1
+    },
+    "after": {
+      "SHUPPET": 5,
+      "HISSPER": 5,
+      "DUSTBUN": 15,
+      "FOLDRAKE": 15,
+      "BAITKIT": 30,
+      "MARIONOX": 30
+    }
+  }
+]

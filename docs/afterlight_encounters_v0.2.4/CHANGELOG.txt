@@ -1,0 +1,46 @@
+AFTERLIGHT ENCOUNTER REVISION v0.2.4
+
+215 species / 95 families unchanged. No species, stats, abilities, evolutions,
+trainer teams or artwork changed. Uses current main names and evolution levels.
+
+Main adjustments:
+- Nippent: Route110 15%; added Route117 10%. Cryobra Route118 1% exception.
+- Reedly: land on Routes114 (5%) and119 (10%).
+- Markling: Routes112 (5%, Lv15–16) and117 (10%, Lv16).
+- Minior: Meteor Falls20%.
+- Pebbool: Route11610%, Rusturf20%, Granite10%, all Lv8–10.
+- Divingel: coastal Route115 land15%, Lv18–20.
+- Kindlit: Route11320%; other rare Kindlit pools now >=5%.
+- Ashoot: Route11410%. Comfey and all other sub5% pools raised to >=5%.
+- Posshell: Route11110%, Lv20–21.
+- Matchlit: Route10410%, Lv5–6. Gecklick Route11010%, Lv12–13.
+- Tumblever: added Routes104 and116; family now five sites.
+- Glintlet and Starglim: both Routes112/113, approximately Lv14–17.
+- Hopgrip: Route116 and Rusturf early; retains coastal and late evolutions.
+- Poislug: Route116; Nibnox remains in Petalburg Woods at10%.
+- Pufferig: Route10410%, Lv5–7; coastal Route11520%, Lv18–20.
+- Remephant: Routes114/115 at Lv18–19. Loxocall appears from20.
+- Foldidge: added Route1105%, Lv12–13.
+- Spoolit: Woods10% and Route1165%, Lv5–9.
+- Baitkit: Routes114/1155%, Lv18–20.
+- Mimask: Routes114/1155%, Lv18–19; its level20 evolution is respected.
+- Ferrule: Route1115%, Lv23.
+- Sleetip: early sea Routes105/107/109; retains Mossdeep and Shoal.
+  Later sea pools swapped to other retained marine families to keep site caps.
+- Kilnscarab: Route111, Meteor Falls, Magma Hideout, approximately Lv20–28.
+- Velvittle and Rimelet: Petalburg Woods5% each.
+- Wickrime: Route11814%, Lv27.
+- Twirlace: Rusturf5%, Lv9–10 and Route1105%, Lv13–14.
+- Bagrit: Granite Cave15%; Dojoyama Victory Road10%, alongside existing
+  Route111/Desert Underpass. These cover Makuhita's standard Hoenn habitats.
+- Drizzlet: land on Routes117/118/119, removed from fishing and Surf tables.
+  Former freshwater pools become Dripir or Posenk; family site limits retained.
+
+Routes101–103 remain unchanged. Route115's whole encounter tier moves from
+24–26 to18–20, including water, so it has no adjacent low/high-level clash.
+Its grass is still on the existing north section. This patch does not change
+traversal or move grass tiles; early availability depends on access to that area.
+
+Percentages are species totals within a method and rod, never single-slot rates.
+Standard Emerald slot weights are unchanged: a paired4%+1% produces5%.
+Different evolved stages of one family count toward the same five-site cap.
