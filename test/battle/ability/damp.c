@@ -34,6 +34,6 @@ SINGLE_BATTLE_TEST("Damp no longer blocks Aftermath")
     GIVEN {
         PLAYER(SPECIES_POLIWAG) { Ability(ABILITY_DAMP); HP(200); MaxHP(200); }
         OPPONENT(SPECIES_DRIFLOON) { Ability(ABILITY_AFTERMATH); HP(1); }
-    } WHEN { TURN { MOVE(player, MOVE_SCRATCH); } }
+    } WHEN { TURN { MOVE(player, MOVE_AERIAL_ACE); } }
     SCENE { ABILITY_POPUP(opponent, ABILITY_AFTERMATH); HP_BAR(player, damage: 50); }
 }

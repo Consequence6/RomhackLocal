@@ -33,7 +33,7 @@ SINGLE_BATTLE_TEST("Pickpocket does not steal on status moves or misses")
 {
     enum Move move;
     PARAMETRIZE { move = MOVE_GROWL; }
-    PARAMETRIZE { move = MOVE_SCRATCH; }
+    PARAMETRIZE { move = MOVE_TAKE_DOWN; }
     GIVEN {
         PLAYER(SPECIES_SNEASEL) { Ability(ABILITY_PICKPOCKET); }
         OPPONENT(SPECIES_WOBBUFFET) { Item(ITEM_MAGOST_BERRY); }

@@ -141,6 +141,7 @@ SINGLE_BATTLE_TEST("Afterlight Ice Spinner clears entry hazards on both sides on
         OPPONENT(SPECIES_WOBBUFFET) { HP(1000); MaxHP(1000); }
     } WHEN {
         TURN { MOVE(player, MOVE_SPIKES); MOVE(opponent, MOVE_STEALTH_ROCK); }
+        TURN { MOVE(opponent, MOVE_SAND_ATTACK); }
         TURN { MOVE(player, MOVE_ICE_SPINNER, hit: hit); }
     } THEN {
         EXPECT_EQ(AreAnyHazardsOnSide(B_SIDE_PLAYER), !hit);

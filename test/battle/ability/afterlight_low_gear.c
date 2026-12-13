@@ -79,7 +79,7 @@ SINGLE_BATTLE_TEST("Afterlight Low Gear: misses and immunities do not trigger th
     enum Move move;
     enum Species target;
     bool32 hit;
-    PARAMETRIZE { move = MOVE_TACKLE; target = SPECIES_WOBBUFFET; hit = FALSE; }
+    PARAMETRIZE { move = MOVE_TAKE_DOWN; target = SPECIES_WOBBUFFET; hit = FALSE; }
     PARAMETRIZE { move = MOVE_TACKLE; target = SPECIES_GASTLY; hit = TRUE; }
     GIVEN {
         PLAYER(SPECIES_BELDENT) { Ability(ABILITY_LOW_GEAR); }

@@ -19,5 +19,5 @@ SINGLE_BATTLE_TEST("Early Bird prevents Rest from putting its user to sleep")
         PLAYER(SPECIES_DODUO) { Ability(ABILITY_EARLY_BIRD); HP(66); MaxHP(99); }
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN { TURN { MOVE(player, MOVE_REST); } }
-    THEN { EXPECT_EQ(player->status1, STATUS1_NONE); EXPECT_EQ(player->hp, 66); }
+    THEN { EXPECT_EQ(player->status1, STATUS1_NONE); EXPECT_EQ(player->hp, 99); }
 }

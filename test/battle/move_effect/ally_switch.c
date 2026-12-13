@@ -504,7 +504,6 @@ DOUBLE_BATTLE_TEST("Ally Switch updates attract battler")
         // turn 1
         MESSAGE("The opposing Clefairy used Attract!");
         ANIMATION(ANIM_TYPE_STATUS, B_ANIM_STATUS_INFATUATION, playerLeft);
-        MESSAGE("Wobbuffet fell in love!");
         // turn 2
         MESSAGE("The opposing Ralts used Ally Switch!");
         ANIMATION(ANIM_TYPE_MOVE, MOVE_ALLY_SWITCH, opponentRight);

@@ -11,8 +11,8 @@ ASSUMPTIONS
 SINGLE_BATTLE_TEST("Smooth Rock extends sandstorm created by Sandstorm to 8 turns")
 {
     GIVEN {
-        PLAYER(SPECIES_SANDSLASH) { Item(ITEM_SMOOTH_ROCK); }
-        OPPONENT(SPECIES_SANDSLASH);
+        PLAYER(SPECIES_SANDSLASH) { Ability(ABILITY_HONEY_GATHER); Item(ITEM_SMOOTH_ROCK); }
+        OPPONENT(SPECIES_SANDSLASH) { Ability(ABILITY_HONEY_GATHER); }
     } WHEN {
         TURN { MOVE(player, MOVE_SANDSTORM); }
         TURN {}

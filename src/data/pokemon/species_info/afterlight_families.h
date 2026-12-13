@@ -227,7 +227,7 @@
         .abilities = { ABILITY_SHED_SKIN, ABILITY_STRONG_JAW, ABILITY_MERCILESS }, .bodyColor = BODY_COLOR_GRAY,
         .speciesName = _("Nippent"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_NIPPENT,
         .categoryName = _("Cold Fang"), .height = 10, .weight = 200,
-        .description = COMPOUND_STRING("It warms its fangs beneath its coils before\nhunting. Its bite leaves a numb patch that\nremains cold even after the wound has\nhealed."),
+        .description = COMPOUND_STRING("It warms its fangs beneath its coils\nbefore hunting. Its bite leaves a numb\npatch that stays cold after the wound\nhas healed."),
         .pokemonScale = 256, .trainerScale = 256,
         .frontPic = gMonFrontPic_AfterlightNippent, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
