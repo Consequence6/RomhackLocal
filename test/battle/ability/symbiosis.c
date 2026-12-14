@@ -259,13 +259,13 @@ DOUBLE_BATTLE_TEST("Symbiosis does not transfer its item after an ally's Eject P
     }
 }
 
-DOUBLE_BATTLE_TEST("Symbiosis triggers after an ally's Cheek Pouch activates")
+DOUBLE_BATTLE_TEST("Symbiosis triggers after an ally's Gluttony berry healing activates")
 {
     GIVEN {
         ASSUME(GetMoveEffect(MOVE_SUPER_FANG) == EFFECT_FIXED_PERCENT_DAMAGE);
         ASSUME(gItemsInfo[ITEM_ORAN_BERRY].holdEffect == HOLD_EFFECT_RESTORE_HP);
         ASSUME(gItemsInfo[ITEM_ORAN_BERRY].holdEffectParam == 10);
-        PLAYER(SPECIES_DEDENNE) { Ability(ABILITY_CHEEK_POUCH); MaxHP(60); HP(31); Item(ITEM_ORAN_BERRY); }
+        PLAYER(SPECIES_DEDENNE) { Ability(ABILITY_GLUTTONY); MaxHP(60); HP(31); Item(ITEM_ORAN_BERRY); }
         PLAYER(SPECIES_ORANGURU) { Ability(ABILITY_SYMBIOSIS); Item(ITEM_POTION); }
         OPPONENT(SPECIES_WOBBUFFET);
         OPPONENT(SPECIES_WOBBUFFET);
@@ -276,7 +276,7 @@ DOUBLE_BATTLE_TEST("Symbiosis triggers after an ally's Cheek Pouch activates")
         HP_BAR(playerLeft);
         ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_HELD_ITEM_BERRY, playerLeft);
         HP_BAR(playerLeft);
-        ABILITY_POPUP(playerLeft, ABILITY_CHEEK_POUCH);
+        ABILITY_POPUP(playerLeft, ABILITY_GLUTTONY);
         HP_BAR(playerLeft);
         ABILITY_POPUP(playerRight, ABILITY_SYMBIOSIS);
     } THEN {

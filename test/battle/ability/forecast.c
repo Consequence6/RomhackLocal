@@ -257,7 +257,7 @@ SINGLE_BATTLE_TEST("Forecast transforms Castform back to normal when weather exp
     }
 }
 
-SINGLE_BATTLE_TEST("Forecast transforms Castform back to normal when Sandstorm is active")
+SINGLE_BATTLE_TEST("Forecast transforms Castform to its sandy form when Sandstorm is active")
 {
     GIVEN {
         PLAYER(SPECIES_CASTFORM_NORMAL) { Ability(ABILITY_FORECAST); }
@@ -275,7 +275,7 @@ SINGLE_BATTLE_TEST("Forecast transforms Castform back to normal when Sandstorm i
         ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_FORM_CHANGE, player);
         MESSAGE("Castform transformed!");
     } THEN {
-        EXPECT_EQ(player->species, SPECIES_CASTFORM_NORMAL);
+        EXPECT_EQ(player->species, SPECIES_CASTFORM_SANDY);
     }
 }
 

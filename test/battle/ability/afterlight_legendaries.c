@@ -21,10 +21,16 @@ SINGLE_BATTLE_TEST("Afterlight Death Knell: successfully targeting Knellhart als
 
 SINGLE_BATTLE_TEST("Afterlight Death Knell: failed recovery costs no HP")
 {
+    enum Move move;
+    PARAMETRIZE { move = MOVE_RECOVER; }
+    PARAMETRIZE { move = MOVE_SYNTHESIS; }
+    PARAMETRIZE { move = MOVE_MOONLIGHT; }
+    PARAMETRIZE { move = MOVE_MORNING_SUN; }
+    PARAMETRIZE { move = MOVE_SHORE_UP; }
     GIVEN {
         PLAYER(SPECIES_KNELLHART) { Ability(ABILITY_DEATH_KNELL); }
         OPPONENT(SPECIES_WOBBUFFET) { HP(160); MaxHP(160); }
-    } WHEN { TURN { MOVE(player, MOVE_SPLASH); MOVE(opponent, MOVE_RECOVER); } }
+    } WHEN { TURN { MOVE(player, MOVE_SPLASH); MOVE(opponent, move); } }
     THEN { EXPECT_EQ(opponent->hp, 160); }
 }
 

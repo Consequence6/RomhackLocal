@@ -549,7 +549,7 @@ AI_SINGLE_BATTLE_TEST("AI calculates guaranteed criticals and detects critical i
 {
     enum Ability ability;
     PARAMETRIZE { ability = ABILITY_SWIFT_SWIM; }
-    PARAMETRIZE { ability = ABILITY_SHELL_ARMOR; }
+    PARAMETRIZE { ability = ABILITY_MAGMA_ARMOR; }
 
     GIVEN {
         ASSUME(MoveAlwaysCrits(MOVE_STORM_THROW));
@@ -561,7 +561,7 @@ AI_SINGLE_BATTLE_TEST("AI calculates guaranteed criticals and detects critical i
         PLAYER(SPECIES_OMASTAR) { Ability(ability); }
         OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_STORM_THROW, MOVE_BRICK_BREAK); }
     } WHEN {
-        if (ability == ABILITY_SHELL_ARMOR)
+        if (ability == ABILITY_MAGMA_ARMOR)
             TURN { EXPECT_MOVE(opponent, MOVE_BRICK_BREAK); }
         else
             TURN { EXPECT_MOVE(opponent, MOVE_STORM_THROW); }
@@ -707,7 +707,7 @@ AI_SINGLE_BATTLE_TEST("AI_FLAG_SMART_SWITCHING: AI considers Focus Sash when det
         ASSUME(gItemsInfo[ITEM_FOCUS_SASH].holdEffect == HOLD_EFFECT_FOCUS_SASH);
         AI_FLAGS(AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_SMART_SWITCHING | AI_FLAG_OMNISCIENT);
         PLAYER(SPECIES_BEAUTIFLY) { Speed(10); Moves(MOVE_AIR_SLASH); }
-        OPPONENT(SPECIES_CACNEA) { Speed(1); Moves(MOVE_SCRATCH); }
+        OPPONENT(SPECIES_CACNEA) { Ability(ABILITY_HONEY_GATHER);  Speed(1); Moves(MOVE_SCRATCH); }
         OPPONENT(SPECIES_COMBUSKEN) { Speed(1); Moves(MOVE_FLAMETHROWER); Item(ITEM_FOCUS_SASH); }
         OPPONENT(SPECIES_CROBAT) { Speed(11); Moves(MOVE_SLUDGE); }
     } WHEN {
@@ -864,8 +864,8 @@ AI_SINGLE_BATTLE_TEST("Move scoring comparison properly awards bonus point to be
         ASSUME(GetMoveAdditionalEffectCount(MOVE_ORIGIN_PULSE) == 0);
         ASSUME(GetMoveAccuracy(MOVE_WATER_SPOUT) > GetMoveAccuracy(MOVE_THUNDER));
         AI_FLAGS(AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY);
-        PLAYER(SPECIES_WAILORD) { Level(50); }
-        OPPONENT(SPECIES_WAILORD) { Moves(MOVE_THUNDER, MOVE_WATER_SPOUT, MOVE_WATER_GUN, MOVE_SURF); }
+        PLAYER(SPECIES_WAILORD) { Ability(ABILITY_HONEY_GATHER);  Level(50); }
+        OPPONENT(SPECIES_WAILORD) { Ability(ABILITY_HONEY_GATHER);  Moves(MOVE_THUNDER, MOVE_WATER_SPOUT, MOVE_WATER_GUN, MOVE_SURF); }
     } WHEN {
         TURN { EXPECT_MOVE(opponent, MOVE_WATER_SPOUT); }
     }
@@ -893,8 +893,8 @@ AI_SINGLE_BATTLE_TEST("Move scoring comparison properly awards bonus point to be
         ASSUME(GetMoveAdditionalEffectCount(MOVE_ORIGIN_PULSE) == 0);
         ASSUME(GetMoveAccuracy(MOVE_WATER_SPOUT) > GetMoveAccuracy(MOVE_THUNDER));
         AI_FLAGS(AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY);
-        PLAYER(SPECIES_WAILORD) { Level(50); }
-        OPPONENT(SPECIES_WAILORD) { Moves(MOVE_THUNDER, MOVE_WATER_SPOUT, MOVE_WATER_GUN, MOVE_SURF); }
+        PLAYER(SPECIES_WAILORD) { Ability(ABILITY_HONEY_GATHER);  Level(50); }
+        OPPONENT(SPECIES_WAILORD) { Ability(ABILITY_HONEY_GATHER);  Moves(MOVE_THUNDER, MOVE_WATER_SPOUT, MOVE_WATER_GUN, MOVE_SURF); }
     } WHEN {
         TURN { EXPECT_MOVE(opponent, MOVE_WATER_SPOUT); }
     }

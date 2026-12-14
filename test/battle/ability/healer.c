@@ -81,3 +81,32 @@ DOUBLE_BATTLE_TEST("Healer cures status condition before burn or poison damage i
 
 // Triple battles
 TO_DO_BATTLE_TEST("Healer has a 30% chance of curing each of its ally's status conditions independently");
+
+SINGLE_BATTLE_TEST("Healer independently cures its own status")
+{
+    PASSES_RANDOMLY(30, 100, RNG_HEALER);
+    GIVEN {
+        PLAYER(SPECIES_CHANSEY) { Ability(ABILITY_HEALER); Status1(STATUS1_PARALYSIS); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN { TURN {} }
+    THEN { EXPECT_EQ(player->status1, STATUS1_NONE); }
+}
+SINGLE_BATTLE_TEST("Healer cures a living benched party member")
+{
+    PASSES_RANDOMLY(30, 100, RNG_HEALER);
+    GIVEN {
+        PLAYER(SPECIES_CHANSEY) { Ability(ABILITY_HEALER); }
+        PLAYER(SPECIES_WOBBUFFET) { Status1(STATUS1_POISON); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN { TURN {} }
+    THEN { EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][1], MON_DATA_STATUS), STATUS1_NONE); }
+}
+SINGLE_BATTLE_TEST("Healer does not cure fainted party members")
+{
+    GIVEN {
+        PLAYER(SPECIES_CHANSEY) { Ability(ABILITY_HEALER); }
+        PLAYER(SPECIES_WOBBUFFET) { HP(0); Status1(STATUS1_POISON); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN { TURN {} }
+    THEN { EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][1], MON_DATA_STATUS), STATUS1_POISON); }
+}

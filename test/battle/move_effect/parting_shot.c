@@ -111,7 +111,6 @@ SINGLE_BATTLE_TEST("Parting Shot: Mirror Armor switches the user even if reflect
     enum Item item;
 
     PARAMETRIZE { species = SPECIES_METAGROSS; ability = ABILITY_CLEAR_BODY;      item = ITEM_NONE; }
-    PARAMETRIZE { species = SPECIES_TORKOAL;   ability = ABILITY_WHITE_SMOKE;     item = ITEM_NONE; }
     PARAMETRIZE { species = SPECIES_SOLGALEO;  ability = ABILITY_FULL_METAL_BODY; item = ITEM_NONE; }
     PARAMETRIZE { species = SPECIES_LUCARIO;   ability = ABILITY_INNER_FOCUS;     item = ITEM_CLEAR_AMULET; }
 
@@ -217,7 +216,6 @@ SINGLE_BATTLE_TEST("Parting Shot: Stat drop prevention by abilities/items does n
     enum Item item;
 
     PARAMETRIZE { species = SPECIES_METAGROSS; ability = ABILITY_CLEAR_BODY;      item = ITEM_NONE; }
-    PARAMETRIZE { species = SPECIES_TORKOAL;   ability = ABILITY_WHITE_SMOKE;     item = ITEM_NONE; }
     PARAMETRIZE { species = SPECIES_SOLGALEO;  ability = ABILITY_FULL_METAL_BODY; item = ITEM_NONE; }
     PARAMETRIZE { species = SPECIES_LUCARIO;   ability = ABILITY_INNER_FOCUS;     item = ITEM_CLEAR_AMULET; }
 
@@ -258,7 +256,7 @@ SINGLE_BATTLE_TEST("Parting Shot: Mist prevents stat drops and does not switch (
     }
 }
 
-DOUBLE_BATTLE_TEST("Parting Shot: Flower Veil prevents stat drops and does not switch (Gen7+)")
+DOUBLE_BATTLE_TEST("Parting Shot: Flower Veil permits stat drops and switching (Gen7+)")
 {
     GIVEN {
         ASSUME(GetSpeciesType(SPECIES_BULBASAUR, 0) == TYPE_GRASS);
@@ -269,13 +267,13 @@ DOUBLE_BATTLE_TEST("Parting Shot: Flower Veil prevents stat drops and does not s
         OPPONENT(SPECIES_BULBASAUR);
         OPPONENT(SPECIES_COMFEY) { Ability(ABILITY_FLOWER_VEIL); }
     } WHEN {
-        TURN { MOVE(playerLeft, MOVE_PARTING_SHOT, target: opponentLeft); MOVE(playerRight, MOVE_CELEBRATE); }
+        TURN { MOVE(playerLeft, MOVE_PARTING_SHOT, target: opponentLeft); MOVE(playerRight, MOVE_CELEBRATE); SEND_OUT(playerLeft, 2); }
     } SCENE {
-        NOT ANIMATION(ANIM_TYPE_MOVE, MOVE_PARTING_SHOT, playerLeft);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_PARTING_SHOT, playerLeft);
     } THEN {
-        EXPECT_EQ(opponentLeft->statStages[STAT_ATK], DEFAULT_STAT_STAGE);
-        EXPECT_EQ(opponentLeft->statStages[STAT_SPATK], DEFAULT_STAT_STAGE);
-        EXPECT_EQ(playerLeft->species, SPECIES_WOBBUFFET);
+        EXPECT_EQ(opponentLeft->statStages[STAT_ATK], DEFAULT_STAT_STAGE - 1);
+        EXPECT_EQ(opponentLeft->statStages[STAT_SPATK], DEFAULT_STAT_STAGE - 1);
+        EXPECT_EQ(playerLeft->species, SPECIES_WYNAUT);
     }
 }
 
@@ -334,7 +332,6 @@ SINGLE_BATTLE_TEST("Parting Shot: Stat drop prevention by abilities/items switch
     enum Item item;
 
     PARAMETRIZE { species = SPECIES_METAGROSS; ability = ABILITY_CLEAR_BODY;      item = ITEM_NONE; }
-    PARAMETRIZE { species = SPECIES_TORKOAL;   ability = ABILITY_WHITE_SMOKE;     item = ITEM_NONE; }
     PARAMETRIZE { species = SPECIES_SOLGALEO;  ability = ABILITY_FULL_METAL_BODY; item = ITEM_NONE; }
     PARAMETRIZE { species = SPECIES_LUCARIO;   ability = ABILITY_INNER_FOCUS;     item = ITEM_CLEAR_AMULET; }
 
@@ -376,7 +373,7 @@ SINGLE_BATTLE_TEST("Parting Shot: Mist prevents stat drops and switches (Gen6)")
     }
 }
 
-DOUBLE_BATTLE_TEST("Parting Shot: Flower Veil prevents stat drops and switches (Gen6)")
+DOUBLE_BATTLE_TEST("Parting Shot: Flower Veil permits stat drops and switching (Gen6)")
 {
     GIVEN {
         WITH_CONFIG(B_PARTING_SHOT_SWITCH, GEN_6);
@@ -392,8 +389,8 @@ DOUBLE_BATTLE_TEST("Parting Shot: Flower Veil prevents stat drops and switches (
         ANIMATION(ANIM_TYPE_MOVE, MOVE_PARTING_SHOT, playerLeft);
         SEND_IN_MESSAGE("Pikachu");
     } THEN {
-        EXPECT_EQ(opponentLeft->statStages[STAT_ATK], DEFAULT_STAT_STAGE);
-        EXPECT_EQ(opponentLeft->statStages[STAT_SPATK], DEFAULT_STAT_STAGE);
+        EXPECT_EQ(opponentLeft->statStages[STAT_ATK], DEFAULT_STAT_STAGE - 1);
+        EXPECT_EQ(opponentLeft->statStages[STAT_SPATK], DEFAULT_STAT_STAGE - 1);
         EXPECT_EQ(playerLeft->species, SPECIES_PIKACHU);
     }
 }

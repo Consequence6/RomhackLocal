@@ -3,10 +3,10 @@
 #include "test/test.h"
 
 // Pin the Afterlight save layout, including the expanded Fakemon Pokédex flags.
-// Upstream uses 129 bytes per seen/caught array; Afterlight uses 138 bytes.
-// Their growth and struct alignment increase SaveBlock1 from 15568 to 15584.
+// The 1206-entry Afterlight dex uses 151 bytes per flag array.
+// The two SaveBlock1 seen arrays and alignment bring its size to 15612.
 // This checks the Afterlight baseline; it does not migrate upstream saves.
-#define T_SAVEBLOCK1_SIZE 15584
+#define T_SAVEBLOCK1_SIZE 15612
 #define T_SAVEBLOCK2_SIZE 3884
 #define T_SAVEBLOCK3_SIZE 4
 #define T_POKEMONSTORAGE_SIZE 34144

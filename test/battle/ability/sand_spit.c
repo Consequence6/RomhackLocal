@@ -1,100 +1,27 @@
 #include "global.h"
 #include "test/battle.h"
 
-SINGLE_BATTLE_TEST("Sand Spit sets up sandstorm for 5 turns when hit")
+SINGLE_BATTLE_TEST("Sand Spit slots migrate to Sand Stream on entry")
 {
     GIVEN {
-        PLAYER(SPECIES_SANDACONDA) { Ability(ABILITY_SAND_SPIT); }
-        OPPONENT(SPECIES_LANDORUS);
-    } WHEN {
-        TURN { MOVE(opponent, MOVE_SCRATCH); }
-        TURN {}
-        TURN {}
-        TURN {}
-        TURN {}
-    } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_SCRATCH, opponent);
-        HP_BAR(player);
-        ABILITY_POPUP(player, ABILITY_SAND_SPIT);
-        MESSAGE("A sandstorm kicked up!");
-        MESSAGE("The sandstorm is raging.");
-        MESSAGE("The sandstorm is raging.");
-        MESSAGE("The sandstorm is raging.");
-        MESSAGE("The sandstorm is raging.");
-        MESSAGE("The sandstorm subsided.");
-    }
+        PLAYER(SPECIES_SANDACONDA);
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN { TURN {} }
+    SCENE { ABILITY_POPUP(player, ABILITY_SAND_STREAM); MESSAGE("A sandstorm kicked up!"); }
+    THEN { EXPECT_EQ(player->ability, ABILITY_SAND_STREAM); }
 }
-
-SINGLE_BATTLE_TEST("Sand Spit sets up sandstorm for 8 turns when hit with Smooth Rock")
+SINGLE_BATTLE_TEST("Migrated Sand Stream lasts five turns or eight with Smooth Rock")
 {
+    enum Item item;
+    PARAMETRIZE { item = ITEM_NONE; }
+    PARAMETRIZE { item = ITEM_SMOOTH_ROCK; }
     GIVEN {
-        ASSUME(gItemsInfo[ITEM_SMOOTH_ROCK].holdEffect == HOLD_EFFECT_SMOOTH_ROCK);
-        PLAYER(SPECIES_SANDACONDA) { Ability(ABILITY_SAND_SPIT); Item(ITEM_SMOOTH_ROCK); }
-        OPPONENT(SPECIES_LANDORUS);
+        PLAYER(SPECIES_SANDACONDA) { Item(item); }
+        OPPONENT(SPECIES_WOBBUFFET) { Ability(ABILITY_MAGIC_GUARD); }
     } WHEN {
-        TURN { MOVE(opponent, MOVE_SCRATCH); }
-        TURN {}
-        TURN {}
-        TURN {}
-        TURN {}
-        TURN {}
-        TURN {}
-        TURN {}
-    } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_SCRATCH, opponent);
-        HP_BAR(player);
-        ABILITY_POPUP(player, ABILITY_SAND_SPIT);
-        MESSAGE("A sandstorm kicked up!");
-        MESSAGE("The sandstorm is raging.");
-        MESSAGE("The sandstorm is raging.");
-        MESSAGE("The sandstorm is raging.");
-        MESSAGE("The sandstorm is raging.");
-        MESSAGE("The sandstorm is raging.");
-        MESSAGE("The sandstorm is raging.");
-        MESSAGE("The sandstorm is raging.");
-        MESSAGE("The sandstorm subsided.");
-    }
-}
-
-SINGLE_BATTLE_TEST("Sand Spit triggers even if the user is knocked out by the hit")
-{
-    GIVEN {
-        PLAYER(SPECIES_SANDACONDA) { Ability(ABILITY_SAND_SPIT); HP(1); }
-        PLAYER(SPECIES_LANDORUS);
-        OPPONENT(SPECIES_LANDORUS);
-    } WHEN {
-        TURN { MOVE(opponent, MOVE_SCRATCH); SEND_OUT(player, 1); }
-        TURN {}
-    } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_SCRATCH, opponent);
-        HP_BAR(player);
-        ABILITY_POPUP(player, ABILITY_SAND_SPIT);
-        MESSAGE("A sandstorm kicked up!");
-        MESSAGE("The sandstorm is raging.");
-        MESSAGE("The sandstorm is raging.");
-    }
-}
-
-SINGLE_BATTLE_TEST("Sand Spit fails if overworld weather is present (Gen9)")
-{
-    SetStartingStatus(STARTING_STATUS_WEATHER_SUN);
-
-    GIVEN {
-        WITH_CONFIG(B_OVERWORLD_WEATHER_OVERRIDE, GEN_9);
-        PLAYER(SPECIES_SANDACONDA) { Ability(ABILITY_SAND_SPIT); }
-        OPPONENT(SPECIES_LANDORUS);
-    } WHEN {
-        TURN { MOVE(opponent, MOVE_SCRATCH); }
-        TURN {}
-    } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_SCRATCH, opponent);
-        HP_BAR(player);
-        ABILITY_POPUP(player, ABILITY_SAND_SPIT);
-        NONE_OF {
-            MESSAGE("A sandstorm kicked up!");
-            MESSAGE("The sandstorm is raging.");
-        }
-    } THEN {
-        ResetStartingStatuses();
-    }
+        u32 turn;
+        for (turn = 0; turn < (item == ITEM_NONE ? 5 : 8); turn++)
+            TURN {}
+    } SCENE { MESSAGE("The sandstorm subsided."); }
+    THEN { EXPECT_EQ(GetWeather() & B_WEATHER_SANDSTORM, 0); }
 }

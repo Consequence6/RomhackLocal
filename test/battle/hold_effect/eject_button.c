@@ -111,23 +111,18 @@ SINGLE_BATTLE_TEST("Eject Button is not triggered after the mon loses Eject Butt
     }
 }
 
-SINGLE_BATTLE_TEST("Eject Button is not triggered after given to player by Picketpocket")
+SINGLE_BATTLE_TEST("Pickpocket steals Eject Button on its own attack without triggering it")
 {
     GIVEN {
-        PLAYER(SPECIES_REGIELEKI) { Item(ITEM_EJECT_BUTTON); }
+        PLAYER(SPECIES_SNEASEL) { Ability(ABILITY_PICKPOCKET); }
         PLAYER(SPECIES_WOBBUFFET);
-        OPPONENT(SPECIES_SNEASEL) { Ability(ABILITY_PICKPOCKET); }
+        OPPONENT(SPECIES_REGIELEKI) { Item(ITEM_EJECT_BUTTON); }
         OPPONENT(SPECIES_WOBBUFFET);
-    } WHEN {
-        TURN {
-            MOVE(player, MOVE_SCRATCH);
-            MOVE(opponent, MOVE_SCRATCH);
-        }
-    } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_SCRATCH, player);
-        ABILITY_POPUP(opponent, ABILITY_PICKPOCKET);
-        MESSAGE("The opposing Sneasel stole Regieleki's Eject Button!");
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_SCRATCH, opponent);
+    } WHEN { TURN { MOVE(player, MOVE_SCRATCH); } }
+    THEN {
+        EXPECT_EQ(player->species, SPECIES_SNEASEL);
+        EXPECT_EQ(player->item, ITEM_EJECT_BUTTON);
+        EXPECT_EQ(opponent->species, SPECIES_REGIELEKI);
     }
 }
 

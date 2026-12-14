@@ -136,8 +136,8 @@ SINGLE_BATTLE_TEST("Leaf Guard prevents Rest during sun (Gen 5+)")
             NONE_OF {
                 ANIMATION(ANIM_TYPE_MOVE, MOVE_REST, player);
                 STATUS_ICON(player, sleep: TRUE);
-                HP_BAR(player);
             }
+            HP_BAR(player, damage: -25);
         }
         else {
             STATUS_ICON(player, sleep: TRUE);

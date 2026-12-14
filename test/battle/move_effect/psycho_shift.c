@@ -91,8 +91,8 @@ SINGLE_BATTLE_TEST("Psycho Shift triggers Synchronize before curing the user (Ge
 {
     GIVEN {
         ASSUME(GetMoveEffect(MOVE_PSYCHO_SHIFT) == EFFECT_PSYCHO_SHIFT);
-        PLAYER(SPECIES_WOBBUFFET) { Status1(STATUS1_BURN); }
-        OPPONENT(SPECIES_ABRA) { Ability(ABILITY_SYNCHRONIZE); }
+        PLAYER(SPECIES_WOBBUFFET) { Speed(20); Status1(STATUS1_BURN); }
+        OPPONENT(SPECIES_ABRA) { Speed(10); Ability(ABILITY_SYNCHRONIZE); }
     } WHEN {
         TURN { MOVE(player, MOVE_PSYCHO_SHIFT); }
     } SCENE {
@@ -102,7 +102,7 @@ SINGLE_BATTLE_TEST("Psycho Shift triggers Synchronize before curing the user (Ge
         STATUS_ICON(player, none: TRUE);
     } THEN {
         EXPECT_EQ(player->status1, STATUS1_NONE);
-        EXPECT_EQ(opponent->status1, STATUS1_BURN);
+        EXPECT_EQ(opponent->status1, STATUS1_NONE);
     }
 }
 

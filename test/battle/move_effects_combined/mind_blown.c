@@ -145,21 +145,11 @@ DOUBLE_BATTLE_TEST("Mind Blown's recoil only happens once, regardless of number 
     }
 }
 
-SINGLE_BATTLE_TEST("Mind Blown is blocked by Damp")
+SINGLE_BATTLE_TEST("Mind Blown is not blocked by reworked Damp")
 {
-    GIVEN {
-        PLAYER(SPECIES_WOBBUFFET) { HP(400); MaxHP(400); }
-        OPPONENT(SPECIES_GOLDUCK) { Ability(ABILITY_DAMP); }
-    } WHEN {
-        TURN { MOVE(player, MOVE_MIND_BLOWN); }
-    } SCENE {
-        NONE_OF {
-            ANIMATION(ANIM_TYPE_MOVE, MOVE_MIND_BLOWN, player);
-            HP_BAR(player, damage: 200);
-        }
-        ABILITY_POPUP(opponent, ABILITY_DAMP);
-        MESSAGE("Wobbuffet cannot use Mind Blown!");
-    }
+    GIVEN { PLAYER(SPECIES_WOBBUFFET) { HP(400); MaxHP(400); } OPPONENT(SPECIES_GOLDUCK) { Ability(ABILITY_DAMP); HP(1000); MaxHP(1000); } }
+    WHEN { TURN { MOVE(player, MOVE_MIND_BLOWN); } }
+    SCENE { ANIMATION(ANIM_TYPE_MOVE, MOVE_MIND_BLOWN, player); HP_BAR(opponent); HP_BAR(player, damage: 200); }
 }
 
 SINGLE_BATTLE_TEST("Mind Blown makes the user lose HP even if the opposing mon protected")

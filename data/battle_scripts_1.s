@@ -2377,6 +2377,7 @@ BattleScript_HealTargetContinue::
 	goto BattleScript_MoveEnd
 
 BattleScript_AlreadyAtFullHp::
+	setmoveresultflags MOVE_RESULT_FAILED
 	pause B_WAIT_TIME_SHORT
 	printstring STRINGID_PKMNHPFULL
 	waitmessage B_WAIT_TIME_LONG

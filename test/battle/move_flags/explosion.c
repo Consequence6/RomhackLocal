@@ -91,21 +91,12 @@ DOUBLE_BATTLE_TEST("Explosion causes everyone to faint in a double battle")
     }
 }
 
-SINGLE_BATTLE_TEST("Explosion is blocked by Ability Damp")
+SINGLE_BATTLE_TEST("Explosion is not blocked by reworked Damp")
 {
-    GIVEN {
-        PLAYER(SPECIES_WOBBUFFET);
-        OPPONENT(SPECIES_GOLDUCK) { Ability(ABILITY_DAMP); }
-    } WHEN {
-        TURN { MOVE(player, MOVE_EXPLOSION); }
-    } SCENE {
-        NONE_OF {
-            ANIMATION(ANIM_TYPE_MOVE, MOVE_EXPLOSION, player);
-            HP_BAR(player, hp: 0);
-        }
-        ABILITY_POPUP(opponent, ABILITY_DAMP);
-        MESSAGE("Wobbuffet cannot use Explosion!");
-    }
+    GIVEN { PLAYER(SPECIES_WOBBUFFET); OPPONENT(SPECIES_GOLDUCK) { Ability(ABILITY_DAMP); HP(1000); MaxHP(1000); } }
+    WHEN { TURN { MOVE(player, MOVE_EXPLOSION); } }
+    SCENE { ANIMATION(ANIM_TYPE_MOVE, MOVE_EXPLOSION, player); HP_BAR(opponent); }
+    THEN { EXPECT_EQ(player->hp, 0); }
 }
 
 SINGLE_BATTLE_TEST("Explosion does not trigger Destiny Bond")

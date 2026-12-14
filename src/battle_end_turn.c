@@ -423,7 +423,12 @@ static bool32 HandleEndTurnFirstEventBlock(enum BattlerId battler)
         case ABILITY_HYDRATION:
         case ABILITY_SHED_SKIN:
             if (AbilityBattleEffects(ABILITYEFFECT_ENDTURN, battler, ability, MOVE_NONE, TRUE))
+            {
+                // Healer resumes at the next party slot after its cure script.
+                if (ability == ABILITY_HEALER)
+                    return TRUE;
                 effect = TRUE;
+            }
             break;
         default:
             break;

@@ -388,8 +388,8 @@ DOUBLE_BATTLE_TEST("Instructed move will be redirected by Rage Powder after inst
         ASSUME(GetMoveEffect(MOVE_RAGE_POWDER) == EFFECT_FOLLOW_ME);
         ASSUME(IsPowderMove(MOVE_RAGE_POWDER) == TRUE);
         ASSUME(GetMoveEffect(MOVE_SOAK) == EFFECT_SOAK);
-        PLAYER(SPECIES_TREECKO);
-        PLAYER(SPECIES_SCEPTILE);
+        PLAYER(SPECIES_TREECKO) { Ability(ABILITY_HONEY_GATHER); }
+        PLAYER(SPECIES_SCEPTILE) { Ability(ABILITY_HONEY_GATHER); }
         OPPONENT(SPECIES_WOBBUFFET);
         OPPONENT(SPECIES_WYNAUT);
     } WHEN {
@@ -414,8 +414,8 @@ DOUBLE_BATTLE_TEST("Instructed move will be redirected by Rage Powder after inst
 DOUBLE_BATTLE_TEST("Instruct message references the correct battlers")
 {
     GIVEN {
-        PLAYER(SPECIES_TREECKO);
-        PLAYER(SPECIES_SCEPTILE);
+        PLAYER(SPECIES_TREECKO) { Ability(ABILITY_HONEY_GATHER); }
+        PLAYER(SPECIES_SCEPTILE) { Ability(ABILITY_HONEY_GATHER); }
         OPPONENT(SPECIES_WOBBUFFET);
         OPPONENT(SPECIES_WYNAUT);
     } WHEN {

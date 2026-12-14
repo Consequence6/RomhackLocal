@@ -48,22 +48,14 @@ SINGLE_BATTLE_TEST("Corrosion can poison or badly poison a Steel type with a sta
     }
 }
 
-SINGLE_BATTLE_TEST("Corrosion does not effect poison type damaging moves if the target is immune to it")
+SINGLE_BATTLE_TEST("Corrosion lets Poison attacks damage and poison Steel types")
 {
     GIVEN {
-        ASSUME(MoveHasAdditionalEffect(MOVE_SLUDGE_BOMB, MOVE_EFFECT_POISON) == TRUE);
         PLAYER(SPECIES_SALANDIT) { Ability(ABILITY_CORROSION); }
-        OPPONENT(SPECIES_BELDUM);
-    } WHEN {
-        TURN { MOVE(player, MOVE_SLUDGE_BOMB); }
-    } SCENE {
-        NONE_OF {
-            ANIMATION(ANIM_TYPE_MOVE, MOVE_SLUDGE_BOMB, player);
-            HP_BAR(opponent);
-            ANIMATION(ANIM_TYPE_STATUS, B_ANIM_STATUS_PSN, opponent);
-            STATUS_ICON(opponent, poison: TRUE);
-        }
-    }
+        OPPONENT(SPECIES_BELDUM) { HP(1000); MaxHP(1000); }
+    } WHEN { TURN { MOVE(player, MOVE_SLUDGE_BOMB); } }
+    SCENE { ANIMATION(ANIM_TYPE_MOVE, MOVE_SLUDGE_BOMB, player); HP_BAR(opponent); STATUS_ICON(opponent, poison: TRUE); }
+    THEN { EXPECT_EQ(opponent->status1, STATUS1_POISON); }
 }
 
 SINGLE_BATTLE_TEST("Corrosion badly poisons its Poison/Steel-type user who holds a Toxic Orb")

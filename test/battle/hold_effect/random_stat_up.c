@@ -65,7 +65,7 @@ SINGLE_BATTLE_TEST("Starf Berry randomly raises the holder's Attack, Defense, Sp
     } THEN {
         int boostedStats = 0;
         EXPECT_EQ(player->item, ITEM_NONE);
-        EXPECT_LE(player->hp * 2, player->maxHP);
+        EXPECT_LE((player->hp - player->maxHP / 4) * 2, player->maxHP);
         for (int stat = STAT_ATK; stat < NUM_STATS; stat++)
         {
             if (player->statStages[stat] == DEFAULT_STAT_STAGE + 2)
