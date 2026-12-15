@@ -5656,8 +5656,8 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
             TRACKS_FOOT,
             sAnimTable_Following_Asym
         )
-        .levelUpLearnset = sSneaselLevelUpLearnset,
-        .teachableLearnset = sSneaselTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSNEASELLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditSNEASELTeachableLearnset,
         .eggMoveLearnset = sSneaselEggMoveLearnset,
         .formSpeciesIdTable = sSneaselFormSpeciesIdTable,
     #if P_GEN_4_CROSS_EVOS
@@ -5744,8 +5744,8 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
             TRACKS_FOOT,
             sAnimTable_Following
         )
-        .levelUpLearnset = sWeavileLevelUpLearnset,
-        .teachableLearnset = sWeavileTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditWEAVILELevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditWEAVILETeachableLearnset,
     },
 #endif //P_GEN_4_CROSS_EVOS
 

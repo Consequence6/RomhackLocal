@@ -3325,8 +3325,8 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
             gOverworldPalette_Capsakid,
             gShinyOverworldPalette_Capsakid
         )
-        .levelUpLearnset = sCapsakidLevelUpLearnset,
-        .teachableLearnset = sCapsakidTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCAPSAKIDLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditCAPSAKIDTeachableLearnset,
         .eggMoveLearnset = sCapsakidEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_FIRE_STONE, SPECIES_SCOVILLAIN}),
     },
@@ -3390,8 +3390,8 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
             gOverworldPalette_Scovillain,
             gShinyOverworldPalette_Scovillain
         )
-        .levelUpLearnset = sScovillainLevelUpLearnset,
-        .teachableLearnset = sScovillainTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSCOVILLAINLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditSCOVILLAINTeachableLearnset,
         .formSpeciesIdTable = sScovillainFormSpeciesIdTable,
         .formChangeTable = sScovillainFormChangeTable,
     },
@@ -3447,8 +3447,8 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         FOOTPRINT(Scovillain)
         SHADOW(1, 12, SHADOW_SIZE_M)
         .isMegaEvolution = TRUE,
-        .levelUpLearnset = sScovillainLevelUpLearnset,
-        .teachableLearnset = sScovillainTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSCOVILLAINLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditSCOVILLAINTeachableLearnset,
         .formSpeciesIdTable = sScovillainFormSpeciesIdTable,
         .formChangeTable = sScovillainFormChangeTable,
     },
@@ -3775,8 +3775,8 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
             gOverworldPalette_Tinkatink,
             gShinyOverworldPalette_Tinkatink
         )
-        .levelUpLearnset = sTinkatinkLevelUpLearnset,
-        .teachableLearnset = sTinkatinkTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditTINKATINKLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditTINKATINKTeachableLearnset,
         .eggMoveLearnset = sTinkatinkEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_TINKATUFF}),
     },
@@ -3840,8 +3840,8 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
             gOverworldPalette_Tinkatuff,
             gShinyOverworldPalette_Tinkatuff
         )
-        .levelUpLearnset = sTinkatuffLevelUpLearnset,
-        .teachableLearnset = sTinkatuffTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditTINKATUFFLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditTINKATUFFTeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_TINKATON}),
     },
 
@@ -3904,8 +3904,8 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
             gOverworldPalette_Tinkaton,
             gShinyOverworldPalette_Tinkaton
         )
-        .levelUpLearnset = sTinkatonLevelUpLearnset,
-        .teachableLearnset = sTinkatonTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditTINKATONLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditTINKATONTeachableLearnset,
     },
 #endif //P_FAMILY_TINKATINK
 
@@ -4555,8 +4555,8 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
             gOverworldPalette_Orthworm,
             gShinyOverworldPalette_Orthworm
         )
-        .levelUpLearnset = sOrthwormLevelUpLearnset,
-        .teachableLearnset = sOrthwormTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditORTHWORMLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditORTHWORMTeachableLearnset,
         .eggMoveLearnset = sOrthwormEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_METAL_COAT, SPECIES_ORTHAUGER}),
     },
@@ -5210,8 +5210,8 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
             gOverworldPalette_Dondozo,
             gShinyOverworldPalette_Dondozo
         )
-        .levelUpLearnset = sDondozoLevelUpLearnset,
-        .teachableLearnset = sDondozoTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditDONDOZOLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditDONDOZOTeachableLearnset,
         .eggMoveLearnset = sDondozoEggMoveLearnset,
     },
 #endif //P_FAMILY_DONDOZO

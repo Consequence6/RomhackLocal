@@ -907,7 +907,12 @@ enum __attribute__((packed)) Move
 
     // Add any custom moves here, not further down!
 
-    MOVES_COUNT = MOVES_COUNT_GEN9,
+    MOVE_COLD_SNAP = MOVES_COUNT_GEN9,
+    MOVE_ARC_CRASH,
+    MOVE_HAUNTING_BLOW,
+    MOVE_RIBBON_STRIKE,
+    MOVE_VERDANT_FRONT,
+    MOVES_COUNT,
 
     // Z Moves
     FIRST_Z_MOVE = MOVES_COUNT,

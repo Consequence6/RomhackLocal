@@ -5082,8 +5082,8 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
             gOverworldPalette_Carbink,
             gShinyOverworldPalette_Carbink
         )
-        .levelUpLearnset = sCarbinkLevelUpLearnset,
-        .teachableLearnset = sCarbinkTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCARBINKLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditCARBINKTeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_CARBRILLIANT}),
     },
 #endif //P_FAMILY_CARBINK

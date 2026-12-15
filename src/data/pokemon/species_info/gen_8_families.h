@@ -5320,8 +5320,8 @@ const struct SpeciesInfo gSpeciesInfoGen8[] =
             gOverworldPalette_Falinks,
             gShinyOverworldPalette_Falinks
         )
-        .levelUpLearnset = sFalinksLevelUpLearnset,
-        .teachableLearnset = sFalinksTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditFALINKSLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditFALINKSTeachableLearnset,
         .formSpeciesIdTable = sFalinksFormSpeciesIdTable,
         .formChangeTable = sFalinksFormChangeTable,
         .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_LEGIONYX}),
@@ -5380,8 +5380,8 @@ const struct SpeciesInfo gSpeciesInfoGen8[] =
         FOOTPRINT(Falinks)
         SHADOW(0, 12, SHADOW_SIZE_L)
         .isMegaEvolution = TRUE,
-        .levelUpLearnset = sFalinksLevelUpLearnset,
-        .teachableLearnset = sFalinksTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditFALINKSLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditFALINKSTeachableLearnset,
         .formSpeciesIdTable = sFalinksFormSpeciesIdTable,
         .formChangeTable = sFalinksFormChangeTable,
     },
@@ -6448,8 +6448,8 @@ const struct SpeciesInfo gSpeciesInfoGen8[] =
             gOverworldPalette_Dracovish,
             gShinyOverworldPalette_Dracovish
         )
-        .levelUpLearnset = sDracovishLevelUpLearnset,
-        .teachableLearnset = sDracovishTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditDRACOVISHLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditDRACOVISHTeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 48, SPECIES_DRACOVORE}),
     },
 #endif //P_FAMILY_DRACOVISH

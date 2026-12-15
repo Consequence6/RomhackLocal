@@ -18,7 +18,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewPOUCHIP, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewPOUCHIP, gOverworldPalette_AfterlightNewPOUCHIP)
-        .levelUpLearnset = sAfterlightNewPOUCHIPLevelUpLearnset, .teachableLearnset = sAfterlightNewPOUCHIPTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPOUCHIPLevelUpLearnset, .teachableLearnset = sAfterlightAuditPOUCHIPTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_POSSHELL}),
     },
@@ -41,7 +41,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewPOSSHELL, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewPOSSHELL, gOverworldPalette_AfterlightNewPOSSHELL)
-        .levelUpLearnset = sAfterlightNewPOSSHELLLevelUpLearnset, .teachableLearnset = sAfterlightNewPOSSHELLTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPOSSHELLLevelUpLearnset, .teachableLearnset = sAfterlightAuditPOSSHELLTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_MATRIOSSUM}),
     },
@@ -64,7 +64,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewMATRIOSSUM, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewMATRIOSSUM, gOverworldPalette_AfterlightNewMATRIOSSUM)
-        .levelUpLearnset = sAfterlightNewMATRIOSSUMLevelUpLearnset, .teachableLearnset = sAfterlightNewMATRIOSSUMTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditMATRIOSSUMLevelUpLearnset, .teachableLearnset = sAfterlightAuditMATRIOSSUMTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_PIPRAIRIE] = {
@@ -86,7 +86,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewPIPRAIRIE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewPIPRAIRIE, gOverworldPalette_AfterlightNewPIPRAIRIE)
-        .levelUpLearnset = sAfterlightNewPIPRAIRIELevelUpLearnset, .teachableLearnset = sAfterlightNewPIPRAIRIETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPIPRAIRIELevelUpLearnset, .teachableLearnset = sAfterlightAuditPIPRAIRIETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_HOLLEROY}),
     },
@@ -109,7 +109,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewHOLLEROY, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewHOLLEROY, gOverworldPalette_AfterlightNewHOLLEROY)
-        .levelUpLearnset = sAfterlightNewHOLLEROYLevelUpLearnset, .teachableLearnset = sAfterlightNewHOLLEROYTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditHOLLEROYLevelUpLearnset, .teachableLearnset = sAfterlightAuditHOLLEROYTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_MATCHLIT] = {
@@ -131,7 +131,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewMATCHLIT, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewMATCHLIT, gOverworldPalette_AfterlightNewMATCHLIT)
-        .levelUpLearnset = sAfterlightNewMATCHLITLevelUpLearnset, .teachableLearnset = sAfterlightNewMATCHLITTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditMATCHLITLevelUpLearnset, .teachableLearnset = sAfterlightAuditMATCHLITTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_FRILLIGNITE}),
     },
@@ -154,7 +154,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewFRILLIGNITE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewFRILLIGNITE, gOverworldPalette_AfterlightNewFRILLIGNITE)
-        .levelUpLearnset = sAfterlightNewFRILLIGNITELevelUpLearnset, .teachableLearnset = sAfterlightNewFRILLIGNITETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditFRILLIGNITELevelUpLearnset, .teachableLearnset = sAfterlightAuditFRILLIGNITETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_CINDILLO] = {
@@ -176,7 +176,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewCINDILLO, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCINDILLO, gOverworldPalette_AfterlightNewCINDILLO)
-        .levelUpLearnset = sAfterlightNewCINDILLOLevelUpLearnset, .teachableLearnset = sAfterlightNewCINDILLOTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCINDILLOLevelUpLearnset, .teachableLearnset = sAfterlightAuditCINDILLOTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_PYROSCALE}),
     },
@@ -199,7 +199,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewPYROSCALE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewPYROSCALE, gOverworldPalette_AfterlightNewPYROSCALE)
-        .levelUpLearnset = sAfterlightNewPYROSCALELevelUpLearnset, .teachableLearnset = sAfterlightNewPYROSCALETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPYROSCALELevelUpLearnset, .teachableLearnset = sAfterlightAuditPYROSCALETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_DRIPIR] = {
@@ -221,7 +221,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewDRIPIR, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewDRIPIR, gOverworldPalette_AfterlightNewDRIPIR)
-        .levelUpLearnset = sAfterlightNewDRIPIRLevelUpLearnset, .teachableLearnset = sAfterlightNewDRIPIRTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditDRIPIRLevelUpLearnset, .teachableLearnset = sAfterlightAuditDRIPIRTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_AQUAPIR}),
     },
@@ -244,7 +244,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewAQUAPIR, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewAQUAPIR, gOverworldPalette_AfterlightNewAQUAPIR)
-        .levelUpLearnset = sAfterlightNewAQUAPIRLevelUpLearnset, .teachableLearnset = sAfterlightNewAQUAPIRTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditAQUAPIRLevelUpLearnset, .teachableLearnset = sAfterlightAuditAQUAPIRTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_SIPHLET] = {
@@ -266,7 +266,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewSIPHLET, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewSIPHLET, gOverworldPalette_AfterlightNewSIPHLET)
-        .levelUpLearnset = sAfterlightNewSIPHLETLevelUpLearnset, .teachableLearnset = sAfterlightNewSIPHLETTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSIPHLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditSIPHLETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_NAUTALISK}),
     },
@@ -289,7 +289,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewNAUTALISK, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewNAUTALISK, gOverworldPalette_AfterlightNewNAUTALISK)
-        .levelUpLearnset = sAfterlightNewNAUTALISKLevelUpLearnset, .teachableLearnset = sAfterlightNewNAUTALISKTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditNAUTALISKLevelUpLearnset, .teachableLearnset = sAfterlightAuditNAUTALISKTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_QUILLVOLT] = {
@@ -311,7 +311,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewQUILLVOLT, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewQUILLVOLT, gOverworldPalette_AfterlightNewQUILLVOLT)
-        .levelUpLearnset = sAfterlightNewQUILLVOLTLevelUpLearnset, .teachableLearnset = sAfterlightNewQUILLVOLTTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditQUILLVOLTLevelUpLearnset, .teachableLearnset = sAfterlightAuditQUILLVOLTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_BRISTORM}),
     },
@@ -334,7 +334,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewBRISTORM, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewBRISTORM, gOverworldPalette_AfterlightNewBRISTORM)
-        .levelUpLearnset = sAfterlightNewBRISTORMLevelUpLearnset, .teachableLearnset = sAfterlightNewBRISTORMTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditBRISTORMLevelUpLearnset, .teachableLearnset = sAfterlightAuditBRISTORMTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_QUILLOSSUS}),
     },
@@ -357,7 +357,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewQUILLOSSUS, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewQUILLOSSUS, gOverworldPalette_AfterlightNewQUILLOSSUS)
-        .levelUpLearnset = sAfterlightNewQUILLOSSUSLevelUpLearnset, .teachableLearnset = sAfterlightNewQUILLOSSUSTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditQUILLOSSUSLevelUpLearnset, .teachableLearnset = sAfterlightAuditQUILLOSSUSTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_GECKLICK] = {
@@ -379,7 +379,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewGECKLICK, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewGECKLICK, gOverworldPalette_AfterlightNewGECKLICK)
-        .levelUpLearnset = sAfterlightNewGECKLICKLevelUpLearnset, .teachableLearnset = sAfterlightNewGECKLICKTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditGECKLICKLevelUpLearnset, .teachableLearnset = sAfterlightAuditGECKLICKTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_DYNOMODO}),
     },
@@ -402,7 +402,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewDYNOMODO, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewDYNOMODO, gOverworldPalette_AfterlightNewDYNOMODO)
-        .levelUpLearnset = sAfterlightNewDYNOMODOLevelUpLearnset, .teachableLearnset = sAfterlightNewDYNOMODOTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditDYNOMODOLevelUpLearnset, .teachableLearnset = sAfterlightAuditDYNOMODOTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_TUMBLEVER] = {
@@ -424,7 +424,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewTUMBLEVER, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewTUMBLEVER, gOverworldPalette_AfterlightNewTUMBLEVER)
-        .levelUpLearnset = sAfterlightNewTUMBLEVERLevelUpLearnset, .teachableLearnset = sAfterlightNewTUMBLEVERTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditTUMBLEVERLevelUpLearnset, .teachableLearnset = sAfterlightAuditTUMBLEVERTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_BRAMBUNNY}),
     },
@@ -447,7 +447,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewBRAMBUNNY, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewBRAMBUNNY, gOverworldPalette_AfterlightNewBRAMBUNNY)
-        .levelUpLearnset = sAfterlightNewBRAMBUNNYLevelUpLearnset, .teachableLearnset = sAfterlightNewBRAMBUNNYTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditBRAMBUNNYLevelUpLearnset, .teachableLearnset = sAfterlightAuditBRAMBUNNYTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_SLOVENLEAF] = {
@@ -469,7 +469,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewSLOVENLEAF, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewSLOVENLEAF, gOverworldPalette_AfterlightNewSLOVENLEAF)
-        .levelUpLearnset = sAfterlightNewSLOVENLEAFLevelUpLearnset, .teachableLearnset = sAfterlightNewSLOVENLEAFTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSLOVENLEAFLevelUpLearnset, .teachableLearnset = sAfterlightAuditSLOVENLEAFTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_CANOPOTH}),
     },
@@ -492,7 +492,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewCANOPOTH, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCANOPOTH, gOverworldPalette_AfterlightNewCANOPOTH)
-        .levelUpLearnset = sAfterlightNewCANOPOTHLevelUpLearnset, .teachableLearnset = sAfterlightNewCANOPOTHTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCANOPOTHLevelUpLearnset, .teachableLearnset = sAfterlightAuditCANOPOTHTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_GLINTLET] = {
@@ -514,7 +514,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewGLINTLET, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewGLINTLET, gOverworldPalette_AfterlightNewGLINTLET)
-        .levelUpLearnset = sAfterlightNewGLINTLETLevelUpLearnset, .teachableLearnset = sAfterlightNewGLINTLETTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditGLINTLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditGLINTLETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_RIMEFLECT}),
     },
@@ -537,7 +537,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewRIMEFLECT, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewRIMEFLECT, gOverworldPalette_AfterlightNewRIMEFLECT)
-        .levelUpLearnset = sAfterlightNewRIMEFLECTLevelUpLearnset, .teachableLearnset = sAfterlightNewRIMEFLECTTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditRIMEFLECTLevelUpLearnset, .teachableLearnset = sAfterlightAuditRIMEFLECTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_SNOWBRICK] = {
@@ -559,7 +559,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewSNOWBRICK, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewSNOWBRICK, gOverworldPalette_AfterlightNewSNOWBRICK)
-        .levelUpLearnset = sAfterlightNewSNOWBRICKLevelUpLearnset, .teachableLearnset = sAfterlightNewSNOWBRICKTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSNOWBRICKLevelUpLearnset, .teachableLearnset = sAfterlightAuditSNOWBRICKTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_CITADICE}),
     },
@@ -582,7 +582,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewCITADICE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCITADICE, gOverworldPalette_AfterlightNewCITADICE)
-        .levelUpLearnset = sAfterlightNewCITADICELevelUpLearnset, .teachableLearnset = sAfterlightNewCITADICETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCITADICELevelUpLearnset, .teachableLearnset = sAfterlightAuditCITADICETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_HOPGRIP] = {
@@ -604,7 +604,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewHOPGRIP, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewHOPGRIP, gOverworldPalette_AfterlightNewHOPGRIP)
-        .levelUpLearnset = sAfterlightNewHOPGRIPLevelUpLearnset, .teachableLearnset = sAfterlightNewHOPGRIPTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditHOPGRIPLevelUpLearnset, .teachableLearnset = sAfterlightAuditHOPGRIPTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_RATAPULT}),
     },
@@ -627,7 +627,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewRATAPULT, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewRATAPULT, gOverworldPalette_AfterlightNewRATAPULT)
-        .levelUpLearnset = sAfterlightNewRATAPULTLevelUpLearnset, .teachableLearnset = sAfterlightNewRATAPULTTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditRATAPULTLevelUpLearnset, .teachableLearnset = sAfterlightAuditRATAPULTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_POSENK] = {
@@ -649,7 +649,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewPOSENK, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewPOSENK, gOverworldPalette_AfterlightNewPOSENK)
-        .levelUpLearnset = sAfterlightNewPOSENKLevelUpLearnset, .teachableLearnset = sAfterlightNewPOSENKTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPOSENKLevelUpLearnset, .teachableLearnset = sAfterlightAuditPOSENKTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_YOGAMINGO}),
     },
@@ -672,7 +672,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewYOGAMINGO, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewYOGAMINGO, gOverworldPalette_AfterlightNewYOGAMINGO)
-        .levelUpLearnset = sAfterlightNewYOGAMINGOLevelUpLearnset, .teachableLearnset = sAfterlightNewYOGAMINGOTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditYOGAMINGOLevelUpLearnset, .teachableLearnset = sAfterlightAuditYOGAMINGOTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_POISLUG] = {
@@ -694,7 +694,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewPOISLUG, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewPOISLUG, gOverworldPalette_AfterlightNewPOISLUG)
-        .levelUpLearnset = sAfterlightNewPOISLUGLevelUpLearnset, .teachableLearnset = sAfterlightNewPOISLUGTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPOISLUGLevelUpLearnset, .teachableLearnset = sAfterlightAuditPOISLUGTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_CHROMATOX}),
     },
@@ -717,7 +717,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewCHROMATOX, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCHROMATOX, gOverworldPalette_AfterlightNewCHROMATOX)
-        .levelUpLearnset = sAfterlightNewCHROMATOXLevelUpLearnset, .teachableLearnset = sAfterlightNewCHROMATOXTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCHROMATOXLevelUpLearnset, .teachableLearnset = sAfterlightAuditCHROMATOXTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_NIBNOX] = {
@@ -739,7 +739,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewNIBNOX, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewNIBNOX, gOverworldPalette_AfterlightNewNIBNOX)
-        .levelUpLearnset = sAfterlightNewNIBNOXLevelUpLearnset, .teachableLearnset = sAfterlightNewNIBNOXTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditNIBNOXLevelUpLearnset, .teachableLearnset = sAfterlightAuditNIBNOXTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_VENOSHREW}),
     },
@@ -762,7 +762,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewVENOSHREW, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewVENOSHREW, gOverworldPalette_AfterlightNewVENOSHREW)
-        .levelUpLearnset = sAfterlightNewVENOSHREWLevelUpLearnset, .teachableLearnset = sAfterlightNewVENOSHREWTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditVENOSHREWLevelUpLearnset, .teachableLearnset = sAfterlightAuditVENOSHREWTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_GRAINAMEL] = {
@@ -784,7 +784,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewGRAINAMEL, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewGRAINAMEL, gOverworldPalette_AfterlightNewGRAINAMEL)
-        .levelUpLearnset = sAfterlightNewGRAINAMELLevelUpLearnset, .teachableLearnset = sAfterlightNewGRAINAMELTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditGRAINAMELLevelUpLearnset, .teachableLearnset = sAfterlightAuditGRAINAMELTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_SANDGLASSEL}),
     },
@@ -807,7 +807,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewSANDGLASSEL, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewSANDGLASSEL, gOverworldPalette_AfterlightNewSANDGLASSEL)
-        .levelUpLearnset = sAfterlightNewSANDGLASSELLevelUpLearnset, .teachableLearnset = sAfterlightNewSANDGLASSELTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSANDGLASSELLevelUpLearnset, .teachableLearnset = sAfterlightAuditSANDGLASSELTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_CLODLET] = {
@@ -829,7 +829,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewCLODLET, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCLODLET, gOverworldPalette_AfterlightNewCLODLET)
-        .levelUpLearnset = sAfterlightNewCLODLETLevelUpLearnset, .teachableLearnset = sAfterlightNewCLODLETTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCLODLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditCLODLETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_FALLOWARK}),
     },
@@ -852,7 +852,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewFALLOWARK, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewFALLOWARK, gOverworldPalette_AfterlightNewFALLOWARK)
-        .levelUpLearnset = sAfterlightNewFALLOWARKLevelUpLearnset, .teachableLearnset = sAfterlightNewFALLOWARKTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditFALLOWARKLevelUpLearnset, .teachableLearnset = sAfterlightAuditFALLOWARKTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_BREEZRAY] = {
@@ -874,7 +874,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewBREEZRAY, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewBREEZRAY, gOverworldPalette_AfterlightNewBREEZRAY)
-        .levelUpLearnset = sAfterlightNewBREEZRAYLevelUpLearnset, .teachableLearnset = sAfterlightNewBREEZRAYTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditBREEZRAYLevelUpLearnset, .teachableLearnset = sAfterlightAuditBREEZRAYTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_MANTAKITE}),
     },
@@ -897,7 +897,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewMANTAKITE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewMANTAKITE, gOverworldPalette_AfterlightNewMANTAKITE)
-        .levelUpLearnset = sAfterlightNewMANTAKITELevelUpLearnset, .teachableLearnset = sAfterlightNewMANTAKITETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditMANTAKITELevelUpLearnset, .teachableLearnset = sAfterlightAuditMANTAKITETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_PUFFERIG] = {
@@ -919,7 +919,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewPUFFERIG, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewPUFFERIG, gOverworldPalette_AfterlightNewPUFFERIG)
-        .levelUpLearnset = sAfterlightNewPUFFERIGLevelUpLearnset, .teachableLearnset = sAfterlightNewPUFFERIGTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPUFFERIGLevelUpLearnset, .teachableLearnset = sAfterlightAuditPUFFERIGTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_AEROGATE}),
     },
@@ -942,7 +942,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewAEROGATE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewAEROGATE, gOverworldPalette_AfterlightNewAEROGATE)
-        .levelUpLearnset = sAfterlightNewAEROGATELevelUpLearnset, .teachableLearnset = sAfterlightNewAEROGATETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditAEROGATELevelUpLearnset, .teachableLearnset = sAfterlightAuditAEROGATETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_STARGLIM] = {
@@ -964,7 +964,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewSTARGLIM, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewSTARGLIM, gOverworldPalette_AfterlightNewSTARGLIM)
-        .levelUpLearnset = sAfterlightNewSTARGLIMLevelUpLearnset, .teachableLearnset = sAfterlightNewSTARGLIMTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSTARGLIMLevelUpLearnset, .teachableLearnset = sAfterlightAuditSTARGLIMTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_ASTERAYE}),
     },
@@ -987,7 +987,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewASTERAYE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewASTERAYE, gOverworldPalette_AfterlightNewASTERAYE)
-        .levelUpLearnset = sAfterlightNewASTERAYELevelUpLearnset, .teachableLearnset = sAfterlightNewASTERAYETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditASTERAYELevelUpLearnset, .teachableLearnset = sAfterlightAuditASTERAYETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_REMEPHANT] = {
@@ -1009,7 +1009,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewREMEPHANT, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewREMEPHANT, gOverworldPalette_AfterlightNewREMEPHANT)
-        .levelUpLearnset = sAfterlightNewREMEPHANTLevelUpLearnset, .teachableLearnset = sAfterlightNewREMEPHANTTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditREMEPHANTLevelUpLearnset, .teachableLearnset = sAfterlightAuditREMEPHANTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_LOXOCALL}),
     },
@@ -1032,7 +1032,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewLOXOCALL, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewLOXOCALL, gOverworldPalette_AfterlightNewLOXOCALL)
-        .levelUpLearnset = sAfterlightNewLOXOCALLLevelUpLearnset, .teachableLearnset = sAfterlightNewLOXOCALLTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditLOXOCALLLevelUpLearnset, .teachableLearnset = sAfterlightAuditLOXOCALLTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_MNEMONARCH}),
     },
@@ -1055,7 +1055,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewMNEMONARCH, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewMNEMONARCH, gOverworldPalette_AfterlightNewMNEMONARCH)
-        .levelUpLearnset = sAfterlightNewMNEMONARCHLevelUpLearnset, .teachableLearnset = sAfterlightNewMNEMONARCHTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditMNEMONARCHLevelUpLearnset, .teachableLearnset = sAfterlightAuditMNEMONARCHTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_FOLDIDGE] = {
@@ -1077,7 +1077,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewFOLDIDGE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewFOLDIDGE, gOverworldPalette_AfterlightNewFOLDIDGE)
-        .levelUpLearnset = sAfterlightNewFOLDIDGELevelUpLearnset, .teachableLearnset = sAfterlightNewFOLDIDGETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditFOLDIDGELevelUpLearnset, .teachableLearnset = sAfterlightAuditFOLDIDGETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_CREASCYTHE}),
     },
@@ -1100,7 +1100,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewCREASCYTHE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCREASCYTHE, gOverworldPalette_AfterlightNewCREASCYTHE)
-        .levelUpLearnset = sAfterlightNewCREASCYTHELevelUpLearnset, .teachableLearnset = sAfterlightNewCREASCYTHETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCREASCYTHELevelUpLearnset, .teachableLearnset = sAfterlightAuditCREASCYTHETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_SPOOLIT] = {
@@ -1122,7 +1122,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewSPOOLIT, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewSPOOLIT, gOverworldPalette_AfterlightNewSPOOLIT)
-        .levelUpLearnset = sAfterlightNewSPOOLITLevelUpLearnset, .teachableLearnset = sAfterlightNewSPOOLITTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSPOOLITLevelUpLearnset, .teachableLearnset = sAfterlightAuditSPOOLITTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_TAPESTRIX}),
     },
@@ -1145,7 +1145,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewTAPESTRIX, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewTAPESTRIX, gOverworldPalette_AfterlightNewTAPESTRIX)
-        .levelUpLearnset = sAfterlightNewTAPESTRIXLevelUpLearnset, .teachableLearnset = sAfterlightNewTAPESTRIXTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditTAPESTRIXLevelUpLearnset, .teachableLearnset = sAfterlightAuditTAPESTRIXTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_COBBLUB] = {
@@ -1167,7 +1167,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewCOBBLUB, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCOBBLUB, gOverworldPalette_AfterlightNewCOBBLUB)
-        .levelUpLearnset = sAfterlightNewCOBBLUBLevelUpLearnset, .teachableLearnset = sAfterlightNewCOBBLUBTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCOBBLUBLevelUpLearnset, .teachableLearnset = sAfterlightAuditCOBBLUBTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_BASALTRUM}),
     },
@@ -1190,7 +1190,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewBASALTRUM, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewBASALTRUM, gOverworldPalette_AfterlightNewBASALTRUM)
-        .levelUpLearnset = sAfterlightNewBASALTRUMLevelUpLearnset, .teachableLearnset = sAfterlightNewBASALTRUMTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditBASALTRUMLevelUpLearnset, .teachableLearnset = sAfterlightAuditBASALTRUMTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_CLINKSTONE] = {
@@ -1212,7 +1212,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewCLINKSTONE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCLINKSTONE, gOverworldPalette_AfterlightNewCLINKSTONE)
-        .levelUpLearnset = sAfterlightNewCLINKSTONELevelUpLearnset, .teachableLearnset = sAfterlightNewCLINKSTONETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCLINKSTONELevelUpLearnset, .teachableLearnset = sAfterlightAuditCLINKSTONETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_MONOLYTH}),
     },
@@ -1235,7 +1235,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewMONOLYTH, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewMONOLYTH, gOverworldPalette_AfterlightNewMONOLYTH)
-        .levelUpLearnset = sAfterlightNewMONOLYTHLevelUpLearnset, .teachableLearnset = sAfterlightNewMONOLYTHTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditMONOLYTHLevelUpLearnset, .teachableLearnset = sAfterlightAuditMONOLYTHTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_NAPPARITION] = {
@@ -1257,7 +1257,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewNAPPARITION, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewNAPPARITION, gOverworldPalette_AfterlightNewNAPPARITION)
-        .levelUpLearnset = sAfterlightNewNAPPARITIONLevelUpLearnset, .teachableLearnset = sAfterlightNewNAPPARITIONTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditNAPPARITIONLevelUpLearnset, .teachableLearnset = sAfterlightAuditNAPPARITIONTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_SLUMBERWIGHT}),
     },
@@ -1280,7 +1280,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewSLUMBERWIGHT, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewSLUMBERWIGHT, gOverworldPalette_AfterlightNewSLUMBERWIGHT)
-        .levelUpLearnset = sAfterlightNewSLUMBERWIGHTLevelUpLearnset, .teachableLearnset = sAfterlightNewSLUMBERWIGHTTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSLUMBERWIGHTLevelUpLearnset, .teachableLearnset = sAfterlightAuditSLUMBERWIGHTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_CHIMEFAWN] = {
@@ -1302,7 +1302,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewCHIMEFAWN, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCHIMEFAWN, gOverworldPalette_AfterlightNewCHIMEFAWN)
-        .levelUpLearnset = sAfterlightNewCHIMEFAWNLevelUpLearnset, .teachableLearnset = sAfterlightNewCHIMEFAWNTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCHIMEFAWNLevelUpLearnset, .teachableLearnset = sAfterlightAuditCHIMEFAWNTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 48, SPECIES_KNELLHART}),
     },
@@ -1325,7 +1325,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewKNELLHART, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewKNELLHART, gOverworldPalette_AfterlightNewKNELLHART)
-        .levelUpLearnset = sAfterlightNewKNELLHARTLevelUpLearnset, .teachableLearnset = sAfterlightNewKNELLHARTTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditKNELLHARTLevelUpLearnset, .teachableLearnset = sAfterlightAuditKNELLHARTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_BROODLET] = {
@@ -1347,7 +1347,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewBROODLET, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewBROODLET, gOverworldPalette_AfterlightNewBROODLET)
-        .levelUpLearnset = sAfterlightNewBROODLETLevelUpLearnset, .teachableLearnset = sAfterlightNewBROODLETTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditBROODLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditBROODLETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_HATCHYDRA}),
     },
@@ -1370,7 +1370,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewHATCHYDRA, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewHATCHYDRA, gOverworldPalette_AfterlightNewHATCHYDRA)
-        .levelUpLearnset = sAfterlightNewHATCHYDRALevelUpLearnset, .teachableLearnset = sAfterlightNewHATCHYDRATeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditHATCHYDRALevelUpLearnset, .teachableLearnset = sAfterlightAuditHATCHYDRATeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 50, SPECIES_HYDRANTICS}),
     },
@@ -1393,7 +1393,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewHYDRANTICS, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewHYDRANTICS, gOverworldPalette_AfterlightNewHYDRANTICS)
-        .levelUpLearnset = sAfterlightNewHYDRANTICSLevelUpLearnset, .teachableLearnset = sAfterlightNewHYDRANTICSTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditHYDRANTICSLevelUpLearnset, .teachableLearnset = sAfterlightAuditHYDRANTICSTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_PENNANT] = {
@@ -1415,7 +1415,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewPENNANT, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewPENNANT, gOverworldPalette_AfterlightNewPENNANT)
-        .levelUpLearnset = sAfterlightNewPENNANTLevelUpLearnset, .teachableLearnset = sAfterlightNewPENNANTTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPENNANTLevelUpLearnset, .teachableLearnset = sAfterlightAuditPENNANTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 48, SPECIES_REGABANNER}),
     },
@@ -1438,7 +1438,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewREGABANNER, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewREGABANNER, gOverworldPalette_AfterlightNewREGABANNER)
-        .levelUpLearnset = sAfterlightNewREGABANNERLevelUpLearnset, .teachableLearnset = sAfterlightNewREGABANNERTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditREGABANNERLevelUpLearnset, .teachableLearnset = sAfterlightAuditREGABANNERTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_BAITKIT] = {
@@ -1460,7 +1460,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewBAITKIT, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewBAITKIT, gOverworldPalette_AfterlightNewBAITKIT)
-        .levelUpLearnset = sAfterlightNewBAITKITLevelUpLearnset, .teachableLearnset = sAfterlightNewBAITKITTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditBAITKITLevelUpLearnset, .teachableLearnset = sAfterlightAuditBAITKITTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_LURKINGER}),
     },
@@ -1483,7 +1483,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewLURKINGER, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewLURKINGER, gOverworldPalette_AfterlightNewLURKINGER)
-        .levelUpLearnset = sAfterlightNewLURKINGERLevelUpLearnset, .teachableLearnset = sAfterlightNewLURKINGERTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditLURKINGERLevelUpLearnset, .teachableLearnset = sAfterlightAuditLURKINGERTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_MIMASK] = {
@@ -1505,7 +1505,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewMIMASK, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewMIMASK, gOverworldPalette_AfterlightNewMIMASK)
-        .levelUpLearnset = sAfterlightNewMIMASKLevelUpLearnset, .teachableLearnset = sAfterlightNewMIMASKTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditMIMASKLevelUpLearnset, .teachableLearnset = sAfterlightAuditMIMASKTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_MARIONOX}),
     },
@@ -1528,7 +1528,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewMARIONOX, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewMARIONOX, gOverworldPalette_AfterlightNewMARIONOX)
-        .levelUpLearnset = sAfterlightNewMARIONOXLevelUpLearnset, .teachableLearnset = sAfterlightNewMARIONOXTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditMARIONOXLevelUpLearnset, .teachableLearnset = sAfterlightAuditMARIONOXTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_PUPPETRICK}),
     },
@@ -1551,7 +1551,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewPUPPETRICK, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewPUPPETRICK, gOverworldPalette_AfterlightNewPUPPETRICK)
-        .levelUpLearnset = sAfterlightNewPUPPETRICKLevelUpLearnset, .teachableLearnset = sAfterlightNewPUPPETRICKTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPUPPETRICKLevelUpLearnset, .teachableLearnset = sAfterlightAuditPUPPETRICKTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_FERRULE] = {
@@ -1573,7 +1573,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewFERRULE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewFERRULE, gOverworldPalette_AfterlightNewFERRULE)
-        .levelUpLearnset = sAfterlightNewFERRULELevelUpLearnset, .teachableLearnset = sAfterlightNewFERRULETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditFERRULELevelUpLearnset, .teachableLearnset = sAfterlightAuditFERRULETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_TEMPERION}),
     },
@@ -1596,7 +1596,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewTEMPERION, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewTEMPERION, gOverworldPalette_AfterlightNewTEMPERION)
-        .levelUpLearnset = sAfterlightNewTEMPERIONLevelUpLearnset, .teachableLearnset = sAfterlightNewTEMPERIONTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditTEMPERIONLevelUpLearnset, .teachableLearnset = sAfterlightAuditTEMPERIONTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_CLIPJAW] = {
@@ -1618,7 +1618,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewCLIPJAW, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCLIPJAW, gOverworldPalette_AfterlightNewCLIPJAW)
-        .levelUpLearnset = sAfterlightNewCLIPJAWLevelUpLearnset, .teachableLearnset = sAfterlightNewCLIPJAWTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCLIPJAWLevelUpLearnset, .teachableLearnset = sAfterlightAuditCLIPJAWTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_RIVETILE}),
     },
@@ -1641,7 +1641,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewRIVETILE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewRIVETILE, gOverworldPalette_AfterlightNewRIVETILE)
-        .levelUpLearnset = sAfterlightNewRIVETILELevelUpLearnset, .teachableLearnset = sAfterlightNewRIVETILETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditRIVETILELevelUpLearnset, .teachableLearnset = sAfterlightAuditRIVETILETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_WISHAWN] = {
@@ -1663,7 +1663,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewWISHAWN, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewWISHAWN, gOverworldPalette_AfterlightNewWISHAWN)
-        .levelUpLearnset = sAfterlightNewWISHAWNLevelUpLearnset, .teachableLearnset = sAfterlightNewWISHAWNTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditWISHAWNLevelUpLearnset, .teachableLearnset = sAfterlightAuditWISHAWNTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_WHIMSIWISH}),
     },
@@ -1686,7 +1686,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewWHIMSIWISH, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewWHIMSIWISH, gOverworldPalette_AfterlightNewWHIMSIWISH)
-        .levelUpLearnset = sAfterlightNewWHIMSIWISHLevelUpLearnset, .teachableLearnset = sAfterlightNewWHIMSIWISHTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditWHIMSIWISHLevelUpLearnset, .teachableLearnset = sAfterlightAuditWHIMSIWISHTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_SERENHART}),
     },
@@ -1709,7 +1709,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewSERENHART, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewSERENHART, gOverworldPalette_AfterlightNewSERENHART)
-        .levelUpLearnset = sAfterlightNewSERENHARTLevelUpLearnset, .teachableLearnset = sAfterlightNewSERENHARTTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSERENHARTLevelUpLearnset, .teachableLearnset = sAfterlightAuditSERENHARTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_DUSTBUN] = {
@@ -1731,7 +1731,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewDUSTBUN, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewDUSTBUN, gOverworldPalette_AfterlightNewDUSTBUN)
-        .levelUpLearnset = sAfterlightNewDUSTBUNLevelUpLearnset, .teachableLearnset = sAfterlightNewDUSTBUNTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditDUSTBUNLevelUpLearnset, .teachableLearnset = sAfterlightAuditDUSTBUNTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_HEARTHARE}),
     },
@@ -1754,7 +1754,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewHEARTHARE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewHEARTHARE, gOverworldPalette_AfterlightNewHEARTHARE)
-        .levelUpLearnset = sAfterlightNewHEARTHARELevelUpLearnset, .teachableLearnset = sAfterlightNewHEARTHARETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditHEARTHARELevelUpLearnset, .teachableLearnset = sAfterlightAuditHEARTHARETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_SLEETIP] = {
@@ -1776,7 +1776,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewSLEETIP, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewSLEETIP, gOverworldPalette_AfterlightNewSLEETIP)
-        .levelUpLearnset = sAfterlightNewSLEETIPLevelUpLearnset, .teachableLearnset = sAfterlightNewSLEETIPTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSLEETIPLevelUpLearnset, .teachableLearnset = sAfterlightAuditSLEETIPTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_GLACILANCE}),
     },
@@ -1799,7 +1799,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewGLACILANCE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewGLACILANCE, gOverworldPalette_AfterlightNewGLACILANCE)
-        .levelUpLearnset = sAfterlightNewGLACILANCELevelUpLearnset, .teachableLearnset = sAfterlightNewGLACILANCETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditGLACILANCELevelUpLearnset, .teachableLearnset = sAfterlightAuditGLACILANCETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_BOREALISK}),
     },
@@ -1822,7 +1822,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewBOREALISK, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewBOREALISK, gOverworldPalette_AfterlightNewBOREALISK)
-        .levelUpLearnset = sAfterlightNewBOREALISKLevelUpLearnset, .teachableLearnset = sAfterlightNewBOREALISKTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditBOREALISKLevelUpLearnset, .teachableLearnset = sAfterlightAuditBOREALISKTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_CLAY_GRUB] = {
@@ -1844,7 +1844,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewCLAY_GRUB, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCLAY_GRUB, gOverworldPalette_AfterlightNewCLAY_GRUB)
-        .levelUpLearnset = sAfterlightNewCLAY_GRUBLevelUpLearnset, .teachableLearnset = sAfterlightNewCLAY_GRUBTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCLAY_GRUBLevelUpLearnset, .teachableLearnset = sAfterlightAuditCLAY_GRUBTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_KILNSCARAB}),
     },
@@ -1867,7 +1867,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewKILNSCARAB, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewKILNSCARAB, gOverworldPalette_AfterlightNewKILNSCARAB)
-        .levelUpLearnset = sAfterlightNewKILNSCARABLevelUpLearnset, .teachableLearnset = sAfterlightNewKILNSCARABTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditKILNSCARABLevelUpLearnset, .teachableLearnset = sAfterlightAuditKILNSCARABTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_BASTIBEETLE}),
     },
@@ -1890,7 +1890,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewBASTIBEETLE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewBASTIBEETLE, gOverworldPalette_AfterlightNewBASTIBEETLE)
-        .levelUpLearnset = sAfterlightNewBASTIBEETLELevelUpLearnset, .teachableLearnset = sAfterlightNewBASTIBEETLETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditBASTIBEETLELevelUpLearnset, .teachableLearnset = sAfterlightAuditBASTIBEETLETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_VELVITTLE] = {
@@ -1912,7 +1912,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewVELVITTLE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewVELVITTLE, gOverworldPalette_AfterlightNewVELVITTLE)
-        .levelUpLearnset = sAfterlightNewVELVITTLELevelUpLearnset, .teachableLearnset = sAfterlightNewVELVITTLETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditVELVITTLELevelUpLearnset, .teachableLearnset = sAfterlightAuditVELVITTLETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_VELVENOM}),
     },
@@ -1935,7 +1935,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewVELVENOM, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewVELVENOM, gOverworldPalette_AfterlightNewVELVENOM)
-        .levelUpLearnset = sAfterlightNewVELVENOMLevelUpLearnset, .teachableLearnset = sAfterlightNewVELVENOMTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditVELVENOMLevelUpLearnset, .teachableLearnset = sAfterlightAuditVELVENOMTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_WHIFFET] = {
@@ -1957,7 +1957,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewWHIFFET, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewWHIFFET, gOverworldPalette_AfterlightNewWHIFFET)
-        .levelUpLearnset = sAfterlightNewWHIFFETLevelUpLearnset, .teachableLearnset = sAfterlightNewWHIFFETTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditWHIFFETLevelUpLearnset, .teachableLearnset = sAfterlightAuditWHIFFETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_TOXIQUE}),
     },
@@ -1980,7 +1980,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewTOXIQUE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewTOXIQUE, gOverworldPalette_AfterlightNewTOXIQUE)
-        .levelUpLearnset = sAfterlightNewTOXIQUELevelUpLearnset, .teachableLearnset = sAfterlightNewTOXIQUETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditTOXIQUELevelUpLearnset, .teachableLearnset = sAfterlightAuditTOXIQUETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_RIMELET] = {
@@ -2002,7 +2002,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewRIMELET, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewRIMELET, gOverworldPalette_AfterlightNewRIMELET)
-        .levelUpLearnset = sAfterlightNewRIMELETLevelUpLearnset, .teachableLearnset = sAfterlightNewRIMELETTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditRIMELETLevelUpLearnset, .teachableLearnset = sAfterlightAuditRIMELETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_LACEARACH}),
     },
@@ -2025,7 +2025,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewLACEARACH, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewLACEARACH, gOverworldPalette_AfterlightNewLACEARACH)
-        .levelUpLearnset = sAfterlightNewLACEARACHLevelUpLearnset, .teachableLearnset = sAfterlightNewLACEARACHTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditLACEARACHLevelUpLearnset, .teachableLearnset = sAfterlightAuditLACEARACHTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_COILKIND] = {
@@ -2047,7 +2047,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewCOILKIND, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCOILKIND, gOverworldPalette_AfterlightNewCOILKIND)
-        .levelUpLearnset = sAfterlightNewCOILKINDLevelUpLearnset, .teachableLearnset = sAfterlightNewCOILKINDTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCOILKINDLevelUpLearnset, .teachableLearnset = sAfterlightAuditCOILKINDTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_VOLTFORGE}),
     },
@@ -2070,7 +2070,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewVOLTFORGE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewVOLTFORGE, gOverworldPalette_AfterlightNewVOLTFORGE)
-        .levelUpLearnset = sAfterlightNewVOLTFORGELevelUpLearnset, .teachableLearnset = sAfterlightNewVOLTFORGETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditVOLTFORGELevelUpLearnset, .teachableLearnset = sAfterlightAuditVOLTFORGETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_HISSPER] = {
@@ -2092,7 +2092,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewHISSPER, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewHISSPER, gOverworldPalette_AfterlightNewHISSPER)
-        .levelUpLearnset = sAfterlightNewHISSPERLevelUpLearnset, .teachableLearnset = sAfterlightNewHISSPERTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditHISSPERLevelUpLearnset, .teachableLearnset = sAfterlightAuditHISSPERTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_NIGHTWIGHT}),
     },
@@ -2115,7 +2115,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewNIGHTWIGHT, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewNIGHTWIGHT, gOverworldPalette_AfterlightNewNIGHTWIGHT)
-        .levelUpLearnset = sAfterlightNewNIGHTWIGHTLevelUpLearnset, .teachableLearnset = sAfterlightNewNIGHTWIGHTTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditNIGHTWIGHTLevelUpLearnset, .teachableLearnset = sAfterlightAuditNIGHTWIGHTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_SPRAR] = {
@@ -2137,7 +2137,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewSPRAR, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewSPRAR, gOverworldPalette_AfterlightNewSPRAR)
-        .levelUpLearnset = sAfterlightNewSPRARLevelUpLearnset, .teachableLearnset = sAfterlightNewSPRARTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSPRARLevelUpLearnset, .teachableLearnset = sAfterlightAuditSPRARTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_BAMBUTSU}),
     },
@@ -2160,7 +2160,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewBAMBUTSU, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewBAMBUTSU, gOverworldPalette_AfterlightNewBAMBUTSU)
-        .levelUpLearnset = sAfterlightNewBAMBUTSULevelUpLearnset, .teachableLearnset = sAfterlightNewBAMBUTSUTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditBAMBUTSULevelUpLearnset, .teachableLearnset = sAfterlightAuditBAMBUTSUTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_WICKRIME] = {
@@ -2182,7 +2182,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewWICKRIME, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewWICKRIME, gOverworldPalette_AfterlightNewWICKRIME)
-        .levelUpLearnset = sAfterlightNewWICKRIMELevelUpLearnset, .teachableLearnset = sAfterlightNewWICKRIMETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditWICKRIMELevelUpLearnset, .teachableLearnset = sAfterlightAuditWICKRIMETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_FROSTERN}),
     },
@@ -2205,7 +2205,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewFROSTERN, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewFROSTERN, gOverworldPalette_AfterlightNewFROSTERN)
-        .levelUpLearnset = sAfterlightNewFROSTERNLevelUpLearnset, .teachableLearnset = sAfterlightNewFROSTERNTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditFROSTERNLevelUpLearnset, .teachableLearnset = sAfterlightAuditFROSTERNTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_TWIRLACE] = {
@@ -2227,7 +2227,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewTWIRLACE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewTWIRLACE, gOverworldPalette_AfterlightNewTWIRLACE)
-        .levelUpLearnset = sAfterlightNewTWIRLACELevelUpLearnset, .teachableLearnset = sAfterlightNewTWIRLACETeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditTWIRLACELevelUpLearnset, .teachableLearnset = sAfterlightAuditTWIRLACETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_GRANDRIBBON}),
     },
@@ -2250,7 +2250,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewGRANDRIBBON, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewGRANDRIBBON, gOverworldPalette_AfterlightNewGRANDRIBBON)
-        .levelUpLearnset = sAfterlightNewGRANDRIBBONLevelUpLearnset, .teachableLearnset = sAfterlightNewGRANDRIBBONTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditGRANDRIBBONLevelUpLearnset, .teachableLearnset = sAfterlightAuditGRANDRIBBONTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_BAGRIT] = {
@@ -2272,7 +2272,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewBAGRIT, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewBAGRIT, gOverworldPalette_AfterlightNewBAGRIT)
-        .levelUpLearnset = sAfterlightNewBAGRITLevelUpLearnset, .teachableLearnset = sAfterlightNewBAGRITTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditBAGRITLevelUpLearnset, .teachableLearnset = sAfterlightAuditBAGRITTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_DOJOYAMA}),
     },
@@ -2295,7 +2295,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewDOJOYAMA, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewDOJOYAMA, gOverworldPalette_AfterlightNewDOJOYAMA)
-        .levelUpLearnset = sAfterlightNewDOJOYAMALevelUpLearnset, .teachableLearnset = sAfterlightNewDOJOYAMATeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditDOJOYAMALevelUpLearnset, .teachableLearnset = sAfterlightAuditDOJOYAMATeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_DRIZZLET] = {
@@ -2317,7 +2317,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewDRIZZLET, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewDRIZZLET, gOverworldPalette_AfterlightNewDRIZZLET)
-        .levelUpLearnset = sAfterlightNewDRIZZLETLevelUpLearnset, .teachableLearnset = sAfterlightNewDRIZZLETTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditDRIZZLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditDRIZZLETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_PARASOLUS}),
     },
@@ -2340,6 +2340,6 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewPARASOLUS, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewPARASOLUS, gOverworldPalette_AfterlightNewPARASOLUS)
-        .levelUpLearnset = sAfterlightNewPARASOLUSLevelUpLearnset, .teachableLearnset = sAfterlightNewPARASOLUSTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPARASOLUSLevelUpLearnset, .teachableLearnset = sAfterlightAuditPARASOLUSTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },

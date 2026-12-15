@@ -3193,8 +3193,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
             gOverworldPalette_Surskit,
             gShinyOverworldPalette_Surskit
         )
-        .levelUpLearnset = sSurskitLevelUpLearnset,
-        .teachableLearnset = sSurskitTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSURSKITLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditSURSKITTeachableLearnset,
         .eggMoveLearnset = sSurskitEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_METAL_COAT, SPECIES_SKIMURAI}, {EVO_LEVEL, 22, SPECIES_MASQUERAIN}),
     },
@@ -3277,8 +3277,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
             gOverworldPalette_Masquerain,
             gShinyOverworldPalette_Masquerain
         )
-        .levelUpLearnset = sMasquerainLevelUpLearnset,
-        .teachableLearnset = sMasquerainTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditMASQUERAINLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditMASQUERAINTeachableLearnset,
     },
 #endif //P_FAMILY_SURSKIT
 
@@ -4804,8 +4804,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
             gOverworldPalette_Mawile,
             gShinyOverworldPalette_Mawile
         )
-        .levelUpLearnset = sMawileLevelUpLearnset,
-        .teachableLearnset = sMawileTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditMAWILELevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditMAWILETeachableLearnset,
         .eggMoveLearnset = sMawileEggMoveLearnset,
         .formSpeciesIdTable = sMawileFormSpeciesIdTable,
         .formChangeTable = sMawileFormChangeTable,
@@ -4880,8 +4880,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         )
     #endif //OW_BATTLE_ONLY_FORMS
         .isMegaEvolution = TRUE,
-        .levelUpLearnset = sMawileLevelUpLearnset,
-        .teachableLearnset = sMawileTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditMAWILELevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditMAWILETeachableLearnset,
         .eggMoveLearnset = sMawileEggMoveLearnset,
         .formSpeciesIdTable = sMawileFormSpeciesIdTable,
         .formChangeTable = sMawileFormChangeTable,
@@ -8166,8 +8166,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
             gOverworldPalette_Lunatone,
             gShinyOverworldPalette_Lunatone
         )
-        .levelUpLearnset = sLunatoneLevelUpLearnset,
-        .teachableLearnset = sLunatoneTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditLUNATONELevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditLUNATONETeachableLearnset,
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_MOON_STONE, SPECIES_LUNACLYSM}),
     },
 #endif //P_FAMILY_LUNATONE
@@ -8247,8 +8247,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
             gOverworldPalette_Solrock,
             gShinyOverworldPalette_Solrock
         )
-        .levelUpLearnset = sSolrockLevelUpLearnset,
-        .teachableLearnset = sSolrockTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSOLROCKLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditSOLROCKTeachableLearnset,
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_SUN_STONE, SPECIES_CORONOVA}),
     },
 #endif //P_FAMILY_SOLROCK
@@ -9271,8 +9271,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
             gOverworldPalette_CastformNormal,
             gShinyOverworldPalette_CastformNormal
         )
-        .levelUpLearnset = sCastformLevelUpLearnset,
-        .teachableLearnset = sCastformTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCASTFORMLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditCASTFORMTeachableLearnset,
         .eggMoveLearnset = sCastformEggMoveLearnset,
         .formSpeciesIdTable = sCastformFormSpeciesIdTable,
         .formChangeTable = sCastformFormChangeTable,
@@ -9353,8 +9353,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
             gOverworldPalette_CastformSunny,
             gShinyOverworldPalette_CastformSunny
         )
-        .levelUpLearnset = sCastformLevelUpLearnset,
-        .teachableLearnset = sCastformTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCASTFORMLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditCASTFORMTeachableLearnset,
         .eggMoveLearnset = sCastformEggMoveLearnset,
         .formSpeciesIdTable = sCastformFormSpeciesIdTable,
         .formChangeTable = sCastformFormChangeTable,
@@ -9433,8 +9433,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
             gOverworldPalette_CastformRainy,
             gShinyOverworldPalette_CastformRainy
         )
-        .levelUpLearnset = sCastformLevelUpLearnset,
-        .teachableLearnset = sCastformTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCASTFORMLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditCASTFORMTeachableLearnset,
         .eggMoveLearnset = sCastformEggMoveLearnset,
         .formSpeciesIdTable = sCastformFormSpeciesIdTable,
         .formChangeTable = sCastformFormChangeTable,
@@ -9514,8 +9514,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
             gOverworldPalette_CastformSnowy,
             gShinyOverworldPalette_CastformSnowy
         )
-        .levelUpLearnset = sCastformLevelUpLearnset,
-        .teachableLearnset = sCastformTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCASTFORMLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditCASTFORMTeachableLearnset,
         .eggMoveLearnset = sCastformEggMoveLearnset,
         .formSpeciesIdTable = sCastformFormSpeciesIdTable,
         .formChangeTable = sCastformFormChangeTable,
@@ -9593,8 +9593,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
             gOverworldPalette_CastformNormal,
             gShinyOverworldPalette_CastformNormal
         )
-        .levelUpLearnset = sCastformLevelUpLearnset,
-        .teachableLearnset = sCastformTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCASTFORMLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditCASTFORMTeachableLearnset,
         .eggMoveLearnset = sCastformEggMoveLearnset,
         .formSpeciesIdTable = sCastformFormSpeciesIdTable,
         .formChangeTable = sCastformFormChangeTable,
@@ -9673,8 +9673,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
             gOverworldPalette_CastformNormal,
             gShinyOverworldPalette_CastformNormal
         )
-        .levelUpLearnset = sCastformLevelUpLearnset,
-        .teachableLearnset = sCastformTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCASTFORMLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditCASTFORMTeachableLearnset,
         .eggMoveLearnset = sCastformEggMoveLearnset,
         .formSpeciesIdTable = sCastformFormSpeciesIdTable,
         .formChangeTable = sCastformFormChangeTable,
@@ -9834,8 +9834,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
             gOverworldPalette_Shuppet,
             gShinyOverworldPalette_Shuppet
         )
-        .levelUpLearnset = sShuppetLevelUpLearnset,
-        .teachableLearnset = sShuppetTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSHUPPETLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditSHUPPETTeachableLearnset,
         .eggMoveLearnset = sShuppetEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 37, SPECIES_BANETTE}),
     },
@@ -9914,8 +9914,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
             gOverworldPalette_Banette,
             gShinyOverworldPalette_Banette
         )
-        .levelUpLearnset = sBanetteLevelUpLearnset,
-        .teachableLearnset = sBanetteTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditBANETTELevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditBANETTETeachableLearnset,
         .formSpeciesIdTable = sBanetteFormSpeciesIdTable,
         .formChangeTable = sBanetteFormChangeTable,
     },
@@ -9989,8 +9989,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         )
     #endif //OW_BATTLE_ONLY_FORMS
         .isMegaEvolution = TRUE,
-        .levelUpLearnset = sBanetteLevelUpLearnset,
-        .teachableLearnset = sBanetteTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditBANETTELevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditBANETTETeachableLearnset,
         .formSpeciesIdTable = sBanetteFormSpeciesIdTable,
         .formChangeTable = sBanetteFormChangeTable,
     },
@@ -10844,8 +10844,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
             gOverworldPalette_Snorunt,
             gShinyOverworldPalette_Snorunt
         )
-        .levelUpLearnset = sSnoruntLevelUpLearnset,
-        .teachableLearnset = sSnoruntTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSNORUNTLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditSNORUNTTeachableLearnset,
         .eggMoveLearnset = sSnoruntEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 42, SPECIES_GLALIE}
                             #if P_GEN_4_CROSS_EVOS
@@ -10924,8 +10924,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
             gOverworldPalette_Glalie,
             gShinyOverworldPalette_Glalie
         )
-        .levelUpLearnset = sGlalieLevelUpLearnset,
-        .teachableLearnset = sGlalieTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditGLALIELevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditGLALIETeachableLearnset,
         .formSpeciesIdTable = sGlalieFormSpeciesIdTable,
         .formChangeTable = sGlalieFormChangeTable,
     },
@@ -10997,8 +10997,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         )
     #endif //OW_BATTLE_ONLY_FORMS
         .isMegaEvolution = TRUE,
-        .levelUpLearnset = sGlalieLevelUpLearnset,
-        .teachableLearnset = sGlalieTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditGLALIELevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditGLALIETeachableLearnset,
         .formSpeciesIdTable = sGlalieFormSpeciesIdTable,
         .formChangeTable = sGlalieFormChangeTable,
     },
@@ -11069,8 +11069,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
             gOverworldPalette_Froslass,
             gShinyOverworldPalette_Froslass
         )
-        .levelUpLearnset = sFroslassLevelUpLearnset,
-        .teachableLearnset = sFroslassTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditFROSLASSLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditFROSLASSTeachableLearnset,
         .formSpeciesIdTable = sFroslassFormSpeciesIdTable,
         .formChangeTable = sFroslassFormChangeTable,
     },
@@ -11128,8 +11128,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         FOOTPRINT(Froslass)
         SHADOW(0, 14, SHADOW_SIZE_L)
         .isMegaEvolution = TRUE,
-        .levelUpLearnset = sFroslassLevelUpLearnset,
-        .teachableLearnset = sFroslassTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditFROSLASSLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditFROSLASSTeachableLearnset,
         .formSpeciesIdTable = sFroslassFormSpeciesIdTable,
         .formChangeTable = sFroslassFormChangeTable,
     },

@@ -3112,8 +3112,8 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
             gOverworldPalette_Timburr,
             gShinyOverworldPalette_Timburr
         )
-        .levelUpLearnset = sTimburrLevelUpLearnset,
-        .teachableLearnset = sTimburrTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditTIMBURRLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditTIMBURRTeachableLearnset,
         .eggMoveLearnset = sTimburrEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 25, SPECIES_GURDURR}),
     },
@@ -3185,8 +3185,8 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
             gOverworldPalette_Gurdurr,
             gShinyOverworldPalette_Gurdurr
         )
-        .levelUpLearnset = sGurdurrLevelUpLearnset,
-        .teachableLearnset = sGurdurrTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditGURDURRLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditGURDURRTeachableLearnset,
         .evolutions = EVOLUTION({EVO_TRADE, 0, SPECIES_CONKELDURR},
                                 {EVO_ITEM, ITEM_LINKING_CORD, SPECIES_CONKELDURR}),
     },
@@ -3253,8 +3253,8 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
             gOverworldPalette_Conkeldurr,
             gShinyOverworldPalette_Conkeldurr
         )
-        .levelUpLearnset = sConkeldurrLevelUpLearnset,
-        .teachableLearnset = sConkeldurrTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCONKELDURRLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditCONKELDURRTeachableLearnset,
     },
 #endif //P_FAMILY_TIMBURR
 
@@ -12135,8 +12135,8 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
             gOverworldPalette_Heatmor,
             gShinyOverworldPalette_Heatmor
         )
-        .levelUpLearnset = sHeatmorLevelUpLearnset,
-        .teachableLearnset = sHeatmorTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditHEATMORLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditHEATMORTeachableLearnset,
         .eggMoveLearnset = sHeatmorEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_BELLOWTORCH}),
     },

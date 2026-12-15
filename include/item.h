@@ -14,14 +14,17 @@
  * gTMHMItemMoveIds. The index for an item can be retrieved with GetItemTMHMIndex below.
  */
 #define UNPACK_TM_HM_ENUM(_tmHm) CAT(ENUM_TM_HM_, _tmHm),
+#define UNPACK_HM_ENUM(_hm) CAT(ENUM_TM_HM_HM_, _hm),
 enum TMHMIndex
 {
-    FOREACH_TMHM(UNPACK_TM_HM_ENUM)
+    FOREACH_TM(UNPACK_TM_HM_ENUM)
+    FOREACH_HM(UNPACK_HM_ENUM)
     NUM_ALL_MACHINES,
     NUM_TECHNICAL_MACHINES = (0 FOREACH_TM(PLUS_ONE)),
     NUM_HIDDEN_MACHINES = (0 FOREACH_HM(PLUS_ONE)),
 };
 #undef UNPACK_TM_HM_ENUM
+#undef UNPACK_HM_ENUM
 
 enum PACKED ItemSortType
 {
@@ -108,7 +111,7 @@ extern struct BagPocket gBagPockets[];
 extern const struct TmHmIndexKey gTMHMItemMoveIds[];
 
 #define UNPACK_ITEM_TO_TM_INDEX(_tm) case CAT(ITEM_TM_, _tm): return CAT(ENUM_TM_HM_, _tm) + 1;
-#define UNPACK_ITEM_TO_HM_INDEX(_hm) case CAT(ITEM_HM_, _hm): return CAT(ENUM_TM_HM_, _hm) + 1;
+#define UNPACK_ITEM_TO_HM_INDEX(_hm) case CAT(ITEM_HM_, _hm): return CAT(ENUM_TM_HM_HM_, _hm) + 1;
 #define UNPACK_ITEM_TO_TM_MOVE_ID(_tm) case CAT(ITEM_TM_, _tm): return CAT(MOVE_, _tm);
 #define UNPACK_ITEM_TO_HM_MOVE_ID(_hm) case CAT(ITEM_HM_, _hm): return CAT(MOVE_, _hm);
 #define UNPACK_TM_MOVE_TO_ITEM_ID(_move) case CAT(MOVE_, _move): return CAT(ITEM_TM_, _move);
@@ -159,6 +162,12 @@ static inline enum Item GetTMHMItemIdFromMoveId(enum Move move)
         *      return ITEM_TM_DRAGON_CLAW;
         * etc */
     FOREACH_TM(UNPACK_TM_MOVE_TO_ITEM_ID)
+    default:
+        break;
+    }
+    // A move can have both a TM and an HM item; prefer its numbered TM.
+    switch (move)
+    {
     FOREACH_HM(UNPACK_HM_MOVE_TO_ITEM_ID)
     default:
         return ITEM_NONE;

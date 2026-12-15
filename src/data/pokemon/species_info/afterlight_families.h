@@ -16,7 +16,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNiplup, .shinyPalette = gMonShinyPalette_AfterlightNiplup,
         .iconSprite = gMonIcon_AfterlightNiplup, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightNiplupLevelUpLearnset, .teachableLearnset = sAfterlightNiplupTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditNIPLUPLevelUpLearnset, .teachableLearnset = sAfterlightAuditNIPLUPTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_SHIVERGEIST}),
     },
@@ -38,7 +38,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightShivergeist, .shinyPalette = gMonShinyPalette_AfterlightShivergeist,
         .iconSprite = gMonIcon_AfterlightShivergeist, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightShivergeistLevelUpLearnset, .teachableLearnset = sAfterlightShivergeistTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSHIVERGEISTLevelUpLearnset, .teachableLearnset = sAfterlightAuditSHIVERGEISTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_EMPERISH}),
     },
@@ -60,7 +60,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightEmperish, .shinyPalette = gMonShinyPalette_AfterlightEmperish,
         .iconSprite = gMonIcon_AfterlightEmperish, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightEmperishLevelUpLearnset, .teachableLearnset = sAfterlightEmperishTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditEMPERISHLevelUpLearnset, .teachableLearnset = sAfterlightAuditEMPERISHTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_DUNOSIS] = {
@@ -81,7 +81,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightDunosis, .shinyPalette = gMonShinyPalette_AfterlightDunosis,
         .iconSprite = gMonIcon_AfterlightDunosis, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightDunosisLevelUpLearnset, .teachableLearnset = sAfterlightDunosisTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditDUNOSISLevelUpLearnset, .teachableLearnset = sAfterlightAuditDUNOSISTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_SILTSEER}),
     },
@@ -103,7 +103,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSiltseer, .shinyPalette = gMonShinyPalette_AfterlightSiltseer,
         .iconSprite = gMonIcon_AfterlightSiltseer, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightSiltseerLevelUpLearnset, .teachableLearnset = sAfterlightSiltseerTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSILTSEERLevelUpLearnset, .teachableLearnset = sAfterlightAuditSILTSEERTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_DJINOLITH}),
     },
@@ -125,7 +125,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightDjinolith, .shinyPalette = gMonShinyPalette_AfterlightDjinolith,
         .iconSprite = gMonIcon_AfterlightDjinolith, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightDjinolithLevelUpLearnset, .teachableLearnset = sAfterlightDjinolithTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditDJINOLITHLevelUpLearnset, .teachableLearnset = sAfterlightAuditDJINOLITHTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .formSpeciesIdTable = sAfterlightDjinolithFormSpeciesIdTable,
         .formChangeTable = sAfterlightDjinolithFormChangeTable,
@@ -148,7 +148,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightDjinolithManifest, .shinyPalette = gMonShinyPalette_AfterlightDjinolithManifest,
         .iconSprite = gMonIcon_AfterlightDjinolithManifest, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightDjinolithLevelUpLearnset, .teachableLearnset = sAfterlightDjinolithTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditDJINOLITHLevelUpLearnset, .teachableLearnset = sAfterlightAuditDJINOLITHTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .formSpeciesIdTable = sAfterlightDjinolithFormSpeciesIdTable,
         .formChangeTable = sAfterlightDjinolithFormChangeTable,
@@ -171,7 +171,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBeldent, .shinyPalette = gMonShinyPalette_AfterlightBeldent,
         .iconSprite = gMonIcon_AfterlightBeldent, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightBeldentLevelUpLearnset, .teachableLearnset = sAfterlightBeldentTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditBELDENTLevelUpLearnset, .teachableLearnset = sAfterlightAuditBELDENTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_FERROCITY}),
     },
@@ -193,7 +193,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightFerrocity, .shinyPalette = gMonShinyPalette_AfterlightFerrocity,
         .iconSprite = gMonIcon_AfterlightFerrocity, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightFerrocityLevelUpLearnset, .teachableLearnset = sAfterlightFerrocityTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditFERROCITYLevelUpLearnset, .teachableLearnset = sAfterlightAuditFERROCITYTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_VICTORQUE}),
     },
@@ -215,7 +215,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightVictorque, .shinyPalette = gMonShinyPalette_AfterlightVictorque,
         .iconSprite = gMonIcon_AfterlightVictorque, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightVictorqueLevelUpLearnset, .teachableLearnset = sAfterlightVictorqueTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditVICTORQUELevelUpLearnset, .teachableLearnset = sAfterlightAuditVICTORQUETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_NIPPENT] = {
@@ -236,7 +236,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNippent, .shinyPalette = gMonShinyPalette_AfterlightNippent,
         .iconSprite = gMonIcon_AfterlightNippent, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightNippentLevelUpLearnset, .teachableLearnset = sAfterlightNippentTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditNIPPENTLevelUpLearnset, .teachableLearnset = sAfterlightAuditNIPPENTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_RIMADDER}),
     },
@@ -258,7 +258,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightRimadder, .shinyPalette = gMonShinyPalette_AfterlightRimadder,
         .iconSprite = gMonIcon_AfterlightRimadder, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightRimadderLevelUpLearnset, .teachableLearnset = sAfterlightRimadderTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditRIMADDERLevelUpLearnset, .teachableLearnset = sAfterlightAuditRIMADDERTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_CRYOBRA, CONDITIONS({IF_MIN_OVERWORLD_STEPS, 2000})}),
     },
@@ -280,7 +280,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightCryobra, .shinyPalette = gMonShinyPalette_AfterlightCryobra,
         .iconSprite = gMonIcon_AfterlightCryobra, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightCryobraLevelUpLearnset, .teachableLearnset = sAfterlightCryobraTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCRYOBRALevelUpLearnset, .teachableLearnset = sAfterlightAuditCRYOBRATeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_SLUSHLING] = {
@@ -301,7 +301,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSlushling, .shinyPalette = gMonShinyPalette_AfterlightSlushling,
         .iconSprite = gMonIcon_AfterlightSlushling, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightSlushlingLevelUpLearnset, .teachableLearnset = sAfterlightSlushlingTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSLUSHLINGLevelUpLearnset, .teachableLearnset = sAfterlightAuditSLUSHLINGTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_SMOGRE}),
     },
@@ -323,7 +323,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSmogre, .shinyPalette = gMonShinyPalette_AfterlightSmogre,
         .iconSprite = gMonIcon_AfterlightSmogre, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightSmogreLevelUpLearnset, .teachableLearnset = sAfterlightSmogreTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSMOGRELevelUpLearnset, .teachableLearnset = sAfterlightAuditSMOGRETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_CAIRNLET] = {
@@ -344,7 +344,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightCairnlet, .shinyPalette = gMonShinyPalette_AfterlightCairnlet,
         .iconSprite = gMonIcon_AfterlightCairnlet, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightCairnletLevelUpLearnset, .teachableLearnset = sAfterlightCairnletTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCAIRNLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditCAIRNLETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_BARROWRAITH}),
     },
@@ -366,7 +366,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBarrowraith, .shinyPalette = gMonShinyPalette_AfterlightBarrowraith,
         .iconSprite = gMonIcon_AfterlightBarrowraith, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightBarrowraithLevelUpLearnset, .teachableLearnset = sAfterlightBarrowraithTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditBARROWRAITHLevelUpLearnset, .teachableLearnset = sAfterlightAuditBARROWRAITHTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_PEBBOOL] = {
@@ -387,7 +387,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPebbool, .shinyPalette = gMonShinyPalette_AfterlightPebbool,
         .iconSprite = gMonIcon_AfterlightPebbool, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightPebboolLevelUpLearnset, .teachableLearnset = sAfterlightPebboolTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPEBBOOLLevelUpLearnset, .teachableLearnset = sAfterlightAuditPEBBOOLTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_CRYSONER}),
     },
@@ -409,7 +409,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightCrysoner, .shinyPalette = gMonShinyPalette_AfterlightCrysoner,
         .iconSprite = gMonIcon_AfterlightCrysoner, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightCrysonerLevelUpLearnset, .teachableLearnset = sAfterlightCrysonerTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCRYSONERLevelUpLearnset, .teachableLearnset = sAfterlightAuditCRYSONERTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_THRALLETHYST}),
     },
@@ -431,7 +431,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightThrallethyst, .shinyPalette = gMonShinyPalette_AfterlightThrallethyst,
         .iconSprite = gMonIcon_AfterlightThrallethyst, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightThrallethystLevelUpLearnset, .teachableLearnset = sAfterlightThrallethystTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditTHRALLETHYSTLevelUpLearnset, .teachableLearnset = sAfterlightAuditTHRALLETHYSTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .formSpeciesIdTable = sAfterlightThrallethystFormSpeciesIdTable,
         .formChangeTable = sAfterlightThrallethystFormChangeTable,
@@ -454,7 +454,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightThrallethystUnbound, .shinyPalette = gMonShinyPalette_AfterlightThrallethystUnbound,
         .iconSprite = gMonIcon_AfterlightThrallethystUnbound, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightThrallethystLevelUpLearnset, .teachableLearnset = sAfterlightThrallethystTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditTHRALLETHYSTLevelUpLearnset, .teachableLearnset = sAfterlightAuditTHRALLETHYSTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .formSpeciesIdTable = sAfterlightThrallethystFormSpeciesIdTable,
         .formChangeTable = sAfterlightThrallethystFormChangeTable,
@@ -477,7 +477,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSilketch, .shinyPalette = gMonShinyPalette_AfterlightSilketch,
         .iconSprite = gMonIcon_AfterlightSilketch, .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightSilketchLevelUpLearnset, .teachableLearnset = sAfterlightSilketchTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSILKETCHLevelUpLearnset, .teachableLearnset = sAfterlightAuditSILKETCHTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_MOSAIGON}),
     },
@@ -499,7 +499,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMosaigon, .shinyPalette = gMonShinyPalette_AfterlightMosaigon,
         .iconSprite = gMonIcon_AfterlightMosaigon, .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightMosaigonLevelUpLearnset, .teachableLearnset = sAfterlightMosaigonTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditMOSAIGONLevelUpLearnset, .teachableLearnset = sAfterlightAuditMOSAIGONTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_AURMITE] = {
@@ -520,7 +520,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightAurmite, .shinyPalette = gMonShinyPalette_AfterlightAurmite,
         .iconSprite = gMonIcon_AfterlightAurmite, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightAurmiteLevelUpLearnset, .teachableLearnset = sAfterlightAurmiteTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditAURMITELevelUpLearnset, .teachableLearnset = sAfterlightAuditAURMITETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_BULLIONT}),
     },
@@ -542,7 +542,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBulliont, .shinyPalette = gMonShinyPalette_AfterlightBulliont,
         .iconSprite = gMonIcon_AfterlightBulliont, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightBulliontLevelUpLearnset, .teachableLearnset = sAfterlightBulliontTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditBULLIONTLevelUpLearnset, .teachableLearnset = sAfterlightAuditBULLIONTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_HOARDOPTERA, CONDITIONS({IF_USED_MOVE_X_TIMES, MOVE_PAY_DAY, 20})}),
     },
@@ -564,7 +564,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightHoardoptera, .shinyPalette = gMonShinyPalette_AfterlightHoardoptera,
         .iconSprite = gMonIcon_AfterlightHoardoptera, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightHoardopteraLevelUpLearnset, .teachableLearnset = sAfterlightHoardopteraTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditHOARDOPTERALevelUpLearnset, .teachableLearnset = sAfterlightAuditHOARDOPTERATeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_KINDLIT] = {
@@ -585,7 +585,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightKindlit, .shinyPalette = gMonShinyPalette_AfterlightKindlit,
         .iconSprite = gMonIcon_AfterlightKindlit, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightKindlitLevelUpLearnset, .teachableLearnset = sAfterlightKindlitTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditKINDLITLevelUpLearnset, .teachableLearnset = sAfterlightAuditKINDLITTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_CINDACOTTA, CONDITIONS({IF_MIN_FRIENDSHIP, FRIENDSHIP_EVO_THRESHOLD})}),
     },
@@ -607,7 +607,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightCindacotta, .shinyPalette = gMonShinyPalette_AfterlightCindacotta,
         .iconSprite = gMonIcon_AfterlightCindacotta, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightCindacottaLevelUpLearnset, .teachableLearnset = sAfterlightCindacottaTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCINDACOTTALevelUpLearnset, .teachableLearnset = sAfterlightAuditCINDACOTTATeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_ROUXIE] = {
@@ -628,7 +628,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightRouxie, .shinyPalette = gMonShinyPalette_AfterlightRouxie,
         .iconSprite = gMonIcon_AfterlightRouxie, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightRouxieLevelUpLearnset, .teachableLearnset = sAfterlightRouxieTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditROUXIELevelUpLearnset, .teachableLearnset = sAfterlightAuditROUXIETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_ETOUFFAERIE}),
     },
@@ -650,7 +650,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightEtouffaerie, .shinyPalette = gMonShinyPalette_AfterlightEtouffaerie,
         .iconSprite = gMonIcon_AfterlightEtouffaerie, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightEtouffaerieLevelUpLearnset, .teachableLearnset = sAfterlightEtouffaerieTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditETOUFFAERIELevelUpLearnset, .teachableLearnset = sAfterlightAuditETOUFFAERIETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_LILIP] = {
@@ -671,7 +671,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightLilip, .shinyPalette = gMonShinyPalette_AfterlightLilip,
         .iconSprite = gMonIcon_AfterlightLilip, .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightLilipLevelUpLearnset, .teachableLearnset = sAfterlightLilipTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditLILIPLevelUpLearnset, .teachableLearnset = sAfterlightAuditLILIPTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_REEDLY}),
     },
@@ -693,7 +693,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightReedly, .shinyPalette = gMonShinyPalette_AfterlightReedly,
         .iconSprite = gMonIcon_AfterlightReedly, .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightReedlyLevelUpLearnset, .teachableLearnset = sAfterlightReedlyTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditREEDLYLevelUpLearnset, .teachableLearnset = sAfterlightAuditREEDLYTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_MARSHESTY}),
     },
@@ -715,7 +715,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMarshesty, .shinyPalette = gMonShinyPalette_AfterlightMarshesty,
         .iconSprite = gMonIcon_AfterlightMarshesty, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightMarshestyLevelUpLearnset, .teachableLearnset = sAfterlightMarshestyTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditMARSHESTYLevelUpLearnset, .teachableLearnset = sAfterlightAuditMARSHESTYTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_FLURRB] = {
@@ -736,7 +736,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightFlurrb, .shinyPalette = gMonShinyPalette_AfterlightFlurrb,
         .iconSprite = gMonIcon_AfterlightFlurrb, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightFlurrbLevelUpLearnset, .teachableLearnset = sAfterlightFlurrbTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditFLURRBLevelUpLearnset, .teachableLearnset = sAfterlightAuditFLURRBTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_GLOBICLE}),
     },
@@ -758,7 +758,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightGlobicle, .shinyPalette = gMonShinyPalette_AfterlightGlobicle,
         .iconSprite = gMonIcon_AfterlightGlobicle, .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightGlobicleLevelUpLearnset, .teachableLearnset = sAfterlightGlobicleTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditGLOBICLELevelUpLearnset, .teachableLearnset = sAfterlightAuditGLOBICLETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_DIVINGEL] = {
@@ -779,7 +779,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightDivingel, .shinyPalette = gMonShinyPalette_AfterlightDivingel,
         .iconSprite = gMonIcon_AfterlightDivingel, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightDivingelLevelUpLearnset, .teachableLearnset = sAfterlightDivingelTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditDIVINGELLevelUpLearnset, .teachableLearnset = sAfterlightAuditDIVINGELTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_BATHYSBELL}),
     },
@@ -801,7 +801,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBathysbell, .shinyPalette = gMonShinyPalette_AfterlightBathysbell,
         .iconSprite = gMonIcon_AfterlightBathysbell, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightBathysbellLevelUpLearnset, .teachableLearnset = sAfterlightBathysbellTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditBATHYSBELLLevelUpLearnset, .teachableLearnset = sAfterlightAuditBATHYSBELLTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_SIMMERIAN] = {
@@ -822,7 +822,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSimmerian, .shinyPalette = gMonShinyPalette_AfterlightSimmerian,
         .iconSprite = gMonIcon_AfterlightSimmerian, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightSimmerianLevelUpLearnset, .teachableLearnset = sAfterlightSimmerianTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSIMMERIANLevelUpLearnset, .teachableLearnset = sAfterlightAuditSIMMERIANTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_ONSENIAN}),
     },
@@ -844,7 +844,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightOnsenian, .shinyPalette = gMonShinyPalette_AfterlightOnsenian,
         .iconSprite = gMonIcon_AfterlightOnsenian, .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightOnsenianLevelUpLearnset, .teachableLearnset = sAfterlightOnsenianTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditONSENIANLevelUpLearnset, .teachableLearnset = sAfterlightAuditONSENIANTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_THERMACAQUE}),
     },
@@ -866,7 +866,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightThermacaque, .shinyPalette = gMonShinyPalette_AfterlightThermacaque,
         .iconSprite = gMonIcon_AfterlightThermacaque, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightThermacaqueLevelUpLearnset, .teachableLearnset = sAfterlightThermacaqueTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditTHERMACAQUELevelUpLearnset, .teachableLearnset = sAfterlightAuditTHERMACAQUETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_TUSSLET] = {
@@ -887,7 +887,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTusslet, .shinyPalette = gMonShinyPalette_AfterlightTusslet,
         .iconSprite = gMonIcon_AfterlightTusslet, .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightTussletLevelUpLearnset, .teachableLearnset = sAfterlightTussletTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditTUSSLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditTUSSLETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_BURRUMBLE}),
     },
@@ -909,7 +909,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBurrumble, .shinyPalette = gMonShinyPalette_AfterlightBurrumble,
         .iconSprite = gMonIcon_AfterlightBurrumble, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightBurrumbleLevelUpLearnset, .teachableLearnset = sAfterlightBurrumbleTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditBURRUMBLELevelUpLearnset, .teachableLearnset = sAfterlightAuditBURRUMBLETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_WOMBRAWL}),
     },
@@ -931,7 +931,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightWombrawl, .shinyPalette = gMonShinyPalette_AfterlightWombrawl,
         .iconSprite = gMonIcon_AfterlightWombrawl, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightWombrawlLevelUpLearnset, .teachableLearnset = sAfterlightWombrawlTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditWOMBRAWLLevelUpLearnset, .teachableLearnset = sAfterlightAuditWOMBRAWLTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_PYRAM] = {
@@ -952,7 +952,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPyram, .shinyPalette = gMonShinyPalette_AfterlightPyram,
         .iconSprite = gMonIcon_AfterlightPyram, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightPyramLevelUpLearnset, .teachableLearnset = sAfterlightPyramTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPYRAMLevelUpLearnset, .teachableLearnset = sAfterlightAuditPYRAMTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_PYRAMPERE}),
     },
@@ -974,7 +974,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPyrampere, .shinyPalette = gMonShinyPalette_AfterlightPyrampere,
         .iconSprite = gMonIcon_AfterlightPyrampere, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightPyrampereLevelUpLearnset, .teachableLearnset = sAfterlightPyrampereTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPYRAMPERELevelUpLearnset, .teachableLearnset = sAfterlightAuditPYRAMPERETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_MARKLING] = {
@@ -995,7 +995,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMarkling, .shinyPalette = gMonShinyPalette_AfterlightMarkling,
         .iconSprite = gMonIcon_AfterlightMarkling, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightMarklingLevelUpLearnset, .teachableLearnset = sAfterlightMarklingTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditMARKLINGLevelUpLearnset, .teachableLearnset = sAfterlightAuditMARKLINGTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_FOLDRAKE}),
     },
@@ -1017,7 +1017,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightFoldrake, .shinyPalette = gMonShinyPalette_AfterlightFoldrake,
         .iconSprite = gMonIcon_AfterlightFoldrake, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightFoldrakeLevelUpLearnset, .teachableLearnset = sAfterlightFoldrakeTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditFOLDRAKELevelUpLearnset, .teachableLearnset = sAfterlightAuditFOLDRAKETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 48, SPECIES_FABLEWYRM}),
     },
@@ -1039,7 +1039,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightFablewyrm, .shinyPalette = gMonShinyPalette_AfterlightFablewyrm,
         .iconSprite = gMonIcon_AfterlightFablewyrm, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightFablewyrmLevelUpLearnset, .teachableLearnset = sAfterlightFablewyrmTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditFABLEWYRMLevelUpLearnset, .teachableLearnset = sAfterlightAuditFABLEWYRMTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_PIFLET] = {
@@ -1060,7 +1060,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPiflet, .shinyPalette = gMonShinyPalette_AfterlightPiflet,
         .iconSprite = gMonIcon_AfterlightPiflet, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightPifletLevelUpLearnset, .teachableLearnset = sAfterlightPifletTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPIFLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditPIFLETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_MAGPILLAGE, CONDITIONS({IF_USED_MOVE_X_TIMES, MOVE_PAY_DAY, 20})}),
     },
@@ -1082,7 +1082,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMagpillage, .shinyPalette = gMonShinyPalette_AfterlightMagpillage,
         .iconSprite = gMonIcon_AfterlightMagpillage, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightMagpillageLevelUpLearnset, .teachableLearnset = sAfterlightMagpillageTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditMAGPILLAGELevelUpLearnset, .teachableLearnset = sAfterlightAuditMAGPILLAGETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_MINNOWISP] = {
@@ -1103,7 +1103,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMinnowisp, .shinyPalette = gMonShinyPalette_AfterlightMinnowisp,
         .iconSprite = gMonIcon_AfterlightMinnowisp, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightMinnowispLevelUpLearnset, .teachableLearnset = sAfterlightMinnowispTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditMINNOWISPLevelUpLearnset, .teachableLearnset = sAfterlightAuditMINNOWISPTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_LANTIDE}),
     },
@@ -1125,7 +1125,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightLantide, .shinyPalette = gMonShinyPalette_AfterlightLantide,
         .iconSprite = gMonIcon_AfterlightLantide, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightLantideLevelUpLearnset, .teachableLearnset = sAfterlightLantideTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditLANTIDELevelUpLearnset, .teachableLearnset = sAfterlightAuditLANTIDETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_NIBBLENNY] = {
@@ -1146,7 +1146,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNibblenny, .shinyPalette = gMonShinyPalette_AfterlightNibblenny,
         .iconSprite = gMonIcon_AfterlightNibblenny, .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightNibblennyLevelUpLearnset, .teachableLearnset = sAfterlightNibblennyTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditNIBBLENNYLevelUpLearnset, .teachableLearnset = sAfterlightAuditNIBBLENNYTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_PARROREEF}),
     },
@@ -1168,7 +1168,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightParroreef, .shinyPalette = gMonShinyPalette_AfterlightParroreef,
         .iconSprite = gMonIcon_AfterlightParroreef, .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightParroreefLevelUpLearnset, .teachableLearnset = sAfterlightParroreefTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPARROREEFLevelUpLearnset, .teachableLearnset = sAfterlightAuditPARROREEFTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_PUMIMP] = {
@@ -1189,7 +1189,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPumimp, .shinyPalette = gMonShinyPalette_AfterlightPumimp,
         .iconSprite = gMonIcon_AfterlightPumimp, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightPumimpLevelUpLearnset, .teachableLearnset = sAfterlightPumimpTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPUMIMPLevelUpLearnset, .teachableLearnset = sAfterlightAuditPUMIMPTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_CALDOGRE}),
     },
@@ -1211,7 +1211,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightCaldogre, .shinyPalette = gMonShinyPalette_AfterlightCaldogre,
         .iconSprite = gMonIcon_AfterlightCaldogre, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightCaldogreLevelUpLearnset, .teachableLearnset = sAfterlightCaldogreTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCALDOGRELevelUpLearnset, .teachableLearnset = sAfterlightAuditCALDOGRETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_FUMIDGE] = {
@@ -1232,7 +1232,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightFumidge, .shinyPalette = gMonShinyPalette_AfterlightFumidge,
         .iconSprite = gMonIcon_AfterlightFumidge, .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightFumidgeLevelUpLearnset, .teachableLearnset = sAfterlightFumidgeTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditFUMIDGELevelUpLearnset, .teachableLearnset = sAfterlightAuditFUMIDGETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_VENTISECT}),
     },
@@ -1254,7 +1254,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightVentisect, .shinyPalette = gMonShinyPalette_AfterlightVentisect,
         .iconSprite = gMonIcon_AfterlightVentisect, .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightVentisectLevelUpLearnset, .teachableLearnset = sAfterlightVentisectTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditVENTISECTLevelUpLearnset, .teachableLearnset = sAfterlightAuditVENTISECTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_SOOTUFT] = {
@@ -1275,7 +1275,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSootuft, .shinyPalette = gMonShinyPalette_AfterlightSootuft,
         .iconSprite = gMonIcon_AfterlightSootuft, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightSootuftLevelUpLearnset, .teachableLearnset = sAfterlightSootuftTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSOOTUFTLevelUpLearnset, .teachableLearnset = sAfterlightAuditSOOTUFTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_SMOULDUST}),
     },
@@ -1297,7 +1297,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSmouldust, .shinyPalette = gMonShinyPalette_AfterlightSmouldust,
         .iconSprite = gMonIcon_AfterlightSmouldust, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightSmouldustLevelUpLearnset, .teachableLearnset = sAfterlightSmouldustTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSMOULDUSTLevelUpLearnset, .teachableLearnset = sAfterlightAuditSMOULDUSTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_ASHOOT] = {
@@ -1318,7 +1318,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightAshoot, .shinyPalette = gMonShinyPalette_AfterlightAshoot,
         .iconSprite = gMonIcon_AfterlightAshoot, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightAshootLevelUpLearnset, .teachableLearnset = sAfterlightAshootTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditASHOOTLevelUpLearnset, .teachableLearnset = sAfterlightAuditASHOOTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_PYROPHITE}),
     },
@@ -1340,7 +1340,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPyrophite, .shinyPalette = gMonShinyPalette_AfterlightPyrophite,
         .iconSprite = gMonIcon_AfterlightPyrophite, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightPyrophiteLevelUpLearnset, .teachableLearnset = sAfterlightPyrophiteTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPYROPHITELevelUpLearnset, .teachableLearnset = sAfterlightAuditPYROPHITETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_LEAF_STONE, SPECIES_CHLORAFLORA}, {EVO_ITEM, ITEM_FIRE_STONE, SPECIES_PYROETTE}),
     },
@@ -1362,7 +1362,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightChloraflora, .shinyPalette = gMonShinyPalette_AfterlightChloraflora,
         .iconSprite = gMonIcon_AfterlightChloraflora, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightChlorafloraLevelUpLearnset, .teachableLearnset = sAfterlightChlorafloraTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCHLORAFLORALevelUpLearnset, .teachableLearnset = sAfterlightAuditCHLORAFLORATeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_PYROETTE] = {
@@ -1383,7 +1383,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPyroette, .shinyPalette = gMonShinyPalette_AfterlightPyroette,
         .iconSprite = gMonIcon_AfterlightPyroette, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightPyroetteLevelUpLearnset, .teachableLearnset = sAfterlightPyroetteTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPYROETTELevelUpLearnset, .teachableLearnset = sAfterlightAuditPYROETTETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_CARBRILLIANT] = {
@@ -1404,7 +1404,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightCarbrilliant, .shinyPalette = gMonShinyPalette_AfterlightCarbrilliant,
         .iconSprite = gMonIcon_AfterlightCarbrilliant, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightCarbrilliantLevelUpLearnset, .teachableLearnset = sAfterlightCarbrilliantTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCARBRILLIANTLevelUpLearnset, .teachableLearnset = sAfterlightAuditCARBRILLIANTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_TEMPRAFORM] = {
@@ -1425,7 +1425,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTempraform, .shinyPalette = gMonShinyPalette_AfterlightTempraform,
         .iconSprite = gMonIcon_AfterlightTempraform, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightTempraformLevelUpLearnset, .teachableLearnset = sAfterlightTempraformTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditTEMPRAFORMLevelUpLearnset, .teachableLearnset = sAfterlightAuditTEMPRAFORMTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .formSpeciesIdTable = sAfterlightTempraformFormSpeciesIdTable,
         .formChangeTable = sAfterlightTempraformFormChangeTable,
@@ -1448,7 +1448,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTempraformSunny, .shinyPalette = gMonShinyPalette_AfterlightTempraformSunny,
         .iconSprite = gMonIcon_AfterlightTempraformSunny, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightTempraformLevelUpLearnset, .teachableLearnset = sAfterlightTempraformTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditTEMPRAFORMLevelUpLearnset, .teachableLearnset = sAfterlightAuditTEMPRAFORMTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .formSpeciesIdTable = sAfterlightTempraformFormSpeciesIdTable,
         .formChangeTable = sAfterlightTempraformFormChangeTable,
@@ -1471,7 +1471,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTempraformRainy, .shinyPalette = gMonShinyPalette_AfterlightTempraformRainy,
         .iconSprite = gMonIcon_AfterlightTempraformRainy, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightTempraformLevelUpLearnset, .teachableLearnset = sAfterlightTempraformTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditTEMPRAFORMLevelUpLearnset, .teachableLearnset = sAfterlightAuditTEMPRAFORMTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .formSpeciesIdTable = sAfterlightTempraformFormSpeciesIdTable,
         .formChangeTable = sAfterlightTempraformFormChangeTable,
@@ -1494,7 +1494,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTempraformSnowy, .shinyPalette = gMonShinyPalette_AfterlightTempraformSnowy,
         .iconSprite = gMonIcon_AfterlightTempraformSnowy, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightTempraformLevelUpLearnset, .teachableLearnset = sAfterlightTempraformTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditTEMPRAFORMLevelUpLearnset, .teachableLearnset = sAfterlightAuditTEMPRAFORMTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .formSpeciesIdTable = sAfterlightTempraformFormSpeciesIdTable,
         .formChangeTable = sAfterlightTempraformFormChangeTable,
@@ -1517,7 +1517,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTempraformSandy, .shinyPalette = gMonShinyPalette_AfterlightTempraformSandy,
         .iconSprite = gMonIcon_AfterlightTempraformSandy, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightTempraformLevelUpLearnset, .teachableLearnset = sAfterlightTempraformTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditTEMPRAFORMLevelUpLearnset, .teachableLearnset = sAfterlightAuditTEMPRAFORMTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .formSpeciesIdTable = sAfterlightTempraformFormSpeciesIdTable,
         .formChangeTable = sAfterlightTempraformFormChangeTable,
@@ -1540,7 +1540,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTempraformOvergrown, .shinyPalette = gMonShinyPalette_AfterlightTempraformOvergrown,
         .iconSprite = gMonIcon_AfterlightTempraformOvergrown, .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightTempraformLevelUpLearnset, .teachableLearnset = sAfterlightTempraformTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditTEMPRAFORMLevelUpLearnset, .teachableLearnset = sAfterlightAuditTEMPRAFORMTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .formSpeciesIdTable = sAfterlightTempraformFormSpeciesIdTable,
         .formChangeTable = sAfterlightTempraformFormChangeTable,
@@ -1563,7 +1563,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightWreckquiem, .shinyPalette = gMonShinyPalette_AfterlightWreckquiem,
         .iconSprite = gMonIcon_AfterlightWreckquiem, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightWreckquiemLevelUpLearnset, .teachableLearnset = sAfterlightWreckquiemTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditWRECKQUIEMLevelUpLearnset, .teachableLearnset = sAfterlightAuditWRECKQUIEMTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_PYUKUMBRA] = {
@@ -1584,7 +1584,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPyukumbra, .shinyPalette = gMonShinyPalette_AfterlightPyukumbra,
         .iconSprite = gMonIcon_AfterlightPyukumbra, .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightPyukumbraLevelUpLearnset, .teachableLearnset = sAfterlightPyukumbraTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPYUKUMBRALevelUpLearnset, .teachableLearnset = sAfterlightAuditPYUKUMBRATeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_LEGIONYX] = {
@@ -1605,7 +1605,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightLegionyx, .shinyPalette = gMonShinyPalette_AfterlightLegionyx,
         .iconSprite = gMonIcon_AfterlightLegionyx, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightLegionyxLevelUpLearnset, .teachableLearnset = sAfterlightLegionyxTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditLEGIONYXLevelUpLearnset, .teachableLearnset = sAfterlightAuditLEGIONYXTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_DRACOVORE] = {
@@ -1626,7 +1626,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightDracovore, .shinyPalette = gMonShinyPalette_AfterlightDracovore,
         .iconSprite = gMonIcon_AfterlightDracovore, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightDracovoreLevelUpLearnset, .teachableLearnset = sAfterlightDracovoreTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditDRACOVORELevelUpLearnset, .teachableLearnset = sAfterlightAuditDRACOVORETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_MAJETEOR] = {
@@ -1647,7 +1647,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMajeteor, .shinyPalette = gMonShinyPalette_AfterlightMajeteor,
         .iconSprite = gMonIcon_AfterlightMajeteor, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightMajeteorLevelUpLearnset, .teachableLearnset = sAfterlightMajeteorTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditMAJETEORLevelUpLearnset, .teachableLearnset = sAfterlightAuditMAJETEORTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .formSpeciesIdTable = sAfterlightMajeteorFormSpeciesIdTable,
         .formChangeTable = sAfterlightMajeteorFormChangeTable,
@@ -1670,7 +1670,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMajeteorCore, .shinyPalette = gMonShinyPalette_AfterlightMajeteorCore,
         .iconSprite = gMonIcon_AfterlightMajeteorCore, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightMajeteorLevelUpLearnset, .teachableLearnset = sAfterlightMajeteorTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditMAJETEORLevelUpLearnset, .teachableLearnset = sAfterlightAuditMAJETEORTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .formSpeciesIdTable = sAfterlightMajeteorFormSpeciesIdTable,
         .formChangeTable = sAfterlightMajeteorFormChangeTable,
@@ -1693,7 +1693,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMawlicious, .shinyPalette = gMonShinyPalette_AfterlightMawlicious,
         .iconSprite = gMonIcon_AfterlightMawlicious, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightMawliciousLevelUpLearnset, .teachableLearnset = sAfterlightMawliciousTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditMAWLICIOUSLevelUpLearnset, .teachableLearnset = sAfterlightAuditMAWLICIOUSTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_ORTHAUGER] = {
@@ -1714,7 +1714,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightOrthauger, .shinyPalette = gMonShinyPalette_AfterlightOrthauger,
         .iconSprite = gMonIcon_AfterlightOrthauger, .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightOrthaugerLevelUpLearnset, .teachableLearnset = sAfterlightOrthaugerTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditORTHAUGERLevelUpLearnset, .teachableLearnset = sAfterlightAuditORTHAUGERTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_FLORALEI] = {
@@ -1735,7 +1735,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightFloralei, .shinyPalette = gMonShinyPalette_AfterlightFloralei,
         .iconSprite = gMonIcon_AfterlightFloralei, .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightFloraleiLevelUpLearnset, .teachableLearnset = sAfterlightFloraleiTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditFLORALEILevelUpLearnset, .teachableLearnset = sAfterlightAuditFLORALEITeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_BELLOWTORCH] = {
@@ -1756,7 +1756,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBellowtorch, .shinyPalette = gMonShinyPalette_AfterlightBellowtorch,
         .iconSprite = gMonIcon_AfterlightBellowtorch, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightBellowtorchLevelUpLearnset, .teachableLearnset = sAfterlightBellowtorchTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditBELLOWTORCHLevelUpLearnset, .teachableLearnset = sAfterlightAuditBELLOWTORCHTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_SKIMURAI] = {
@@ -1777,7 +1777,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSkimurai, .shinyPalette = gMonShinyPalette_AfterlightSkimurai,
         .iconSprite = gMonIcon_AfterlightSkimurai, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightSkimuraiLevelUpLearnset, .teachableLearnset = sAfterlightSkimuraiTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSKIMURAILevelUpLearnset, .teachableLearnset = sAfterlightAuditSKIMURAITeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_LUNACLYSM] = {
@@ -1798,7 +1798,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightLunaclysm, .shinyPalette = gMonShinyPalette_AfterlightLunaclysm,
         .iconSprite = gMonIcon_AfterlightLunaclysm, .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightLunaclysmLevelUpLearnset, .teachableLearnset = sAfterlightLunaclysmTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditLUNACLYSMLevelUpLearnset, .teachableLearnset = sAfterlightAuditLUNACLYSMTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_CORONOVA] = {
@@ -1819,7 +1819,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightCoronova, .shinyPalette = gMonShinyPalette_AfterlightCoronova,
         .iconSprite = gMonIcon_AfterlightCoronova, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightCoronovaLevelUpLearnset, .teachableLearnset = sAfterlightCoronovaTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCORONOVALevelUpLearnset, .teachableLearnset = sAfterlightAuditCORONOVATeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_SHOGUNDO] = {
@@ -1840,7 +1840,7 @@
         .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightShogundo, .shinyPalette = gMonShinyPalette_AfterlightShogundo,
         .iconSprite = gMonIcon_AfterlightShogundo, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
-        .levelUpLearnset = sAfterlightShogundoLevelUpLearnset, .teachableLearnset = sAfterlightShogundoTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditSHOGUNDOLevelUpLearnset, .teachableLearnset = sAfterlightAuditSHOGUNDOTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_DONDOZO}),
     },

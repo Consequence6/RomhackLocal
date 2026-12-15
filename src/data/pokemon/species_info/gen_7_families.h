@@ -3991,8 +3991,8 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
             gOverworldPalette_Comfey,
             gShinyOverworldPalette_Comfey
         )
-        .levelUpLearnset = sComfeyLevelUpLearnset,
-        .teachableLearnset = sComfeyTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditCOMFEYLevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditCOMFEYTeachableLearnset,
         .eggMoveLearnset = sComfeyEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_FLORALEI}),
     },
@@ -4540,8 +4540,8 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
             gShinyOverworldPalette_Pyukumuku
         )
         .teachingType = TM_ILLITERATE,
-        .levelUpLearnset = sPyukumukuLevelUpLearnset,
-        .teachableLearnset = sPyukumukuTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditPYUKUMUKULevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditPYUKUMUKUTeachableLearnset,
         .eggMoveLearnset = sPyukumukuEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_PYUKUMBRA}),
     },
@@ -4730,8 +4730,8 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
         .trainerScale = 256,                                                \
         .trainerOffset = 0,                                                 \
         FOOTPRINT(Minior)                                                   \
-        .levelUpLearnset = sMiniorLevelUpLearnset,                          \
-        .teachableLearnset = sMiniorTeachableLearnset,                      \
+        .levelUpLearnset = sAfterlightAuditMINIORLevelUpLearnset,                          \
+        .teachableLearnset = sAfterlightAuditMINIORTeachableLearnset,                      \
         .formSpeciesIdTable = sMiniorFormSpeciesIdTable
 
 #define MINIOR_METEOR_SPECIES_INFO(Form, heldItem)          \
@@ -5646,8 +5646,8 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
             gOverworldPalette_Dhelmise,
             gShinyOverworldPalette_Dhelmise
         )
-        .levelUpLearnset = sDhelmiseLevelUpLearnset,
-        .teachableLearnset = sDhelmiseTeachableLearnset,
+        .levelUpLearnset = sAfterlightAuditDHELMISELevelUpLearnset,
+        .teachableLearnset = sAfterlightAuditDHELMISETeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 42, SPECIES_WRECKQUIEM}),
     },
 #endif //P_FAMILY_DHELMISE

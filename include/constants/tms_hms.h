@@ -2,56 +2,106 @@
 #define GUARD_CONSTANTS_TMS_HMS_H
 
 #define FOREACH_TM(F) \
-    F(FOCUS_PUNCH) \
+    F(BODY_SLAM) \
     F(DRAGON_CLAW) \
     F(WATER_PULSE) \
     F(CALM_MIND) \
-    F(ROAR) \
+    F(DRAGON_PULSE) \
     F(TOXIC) \
-    F(HAIL) \
+    F(HYPER_VOICE) \
     F(BULK_UP) \
-    F(BULLET_SEED) \
-    F(HIDDEN_POWER) \
+    F(PSYCHO_CUT) \
+    F(SUBSTITUTE) \
     F(SUNNY_DAY) \
     F(TAUNT) \
     F(ICE_BEAM) \
     F(BLIZZARD) \
-    F(HYPER_BEAM) \
+    F(SLEEP_TALK) \
     F(LIGHT_SCREEN) \
     F(PROTECT) \
     F(RAIN_DANCE) \
     F(GIGA_DRAIN) \
-    F(SAFEGUARD) \
-    F(FRUSTRATION) \
+    F(SHADOW_CLAW) \
+    F(FLAME_CHARGE) \
     F(SOLAR_BEAM) \
-    F(IRON_TAIL) \
+    F(WILL_O_WISP) \
     F(THUNDERBOLT) \
     F(THUNDER) \
     F(EARTHQUAKE) \
-    F(RETURN) \
+    F(SURF) \
     F(DIG) \
     F(PSYCHIC) \
     F(SHADOW_BALL) \
     F(BRICK_BREAK) \
-    F(DOUBLE_TEAM) \
+    F(LIQUIDATION) \
     F(REFLECT) \
     F(SHOCK_WAVE) \
     F(FLAMETHROWER) \
     F(SLUDGE_BOMB) \
     F(SANDSTORM) \
     F(FIRE_BLAST) \
-    F(ROCK_TOMB) \
+    F(CHILLING_WATER) \
     F(AERIAL_ACE) \
-    F(TORMENT) \
+    F(SCALD) \
     F(FACADE) \
-    F(SECRET_POWER) \
+    F(WILD_CHARGE) \
     F(REST) \
-    F(ATTRACT) \
-    F(THIEF) \
-    F(STEEL_WING) \
-    F(SKILL_SWAP) \
-    F(SNATCH) \
-    F(OVERHEAT)
+    F(VOLT_SWITCH) \
+    F(THUNDER_WAVE) \
+    F(ENERGY_BALL) \
+    F(SEED_BOMB) \
+    F(GRASS_KNOT) \
+    F(OVERHEAT) \
+    F(ICE_SPINNER) \
+    F(ICE_PUNCH) \
+    F(ICY_WIND) \
+    F(SNOWSCAPE) \
+    F(DRAIN_PUNCH) \
+    F(AURA_SPHERE) \
+    F(FOCUS_BLAST) \
+    F(BODY_PRESS) \
+    F(LOW_KICK) \
+    F(POISON_JAB) \
+    F(VENOSHOCK) \
+    F(TOXIC_SPIKES) \
+    F(EARTH_POWER) \
+    F(BULLDOZE) \
+    F(HIGH_HORSEPOWER) \
+    F(AIR_SLASH) \
+    F(ACROBATICS) \
+    F(U_TURN) \
+    F(TAILWIND) \
+    F(ROOST) \
+    F(PSYSHOCK) \
+    F(TRICK_ROOM) \
+    F(X_SCISSOR) \
+    F(BUG_BUZZ) \
+    F(LEECH_LIFE) \
+    F(STICKY_WEB) \
+    F(ROCK_SLIDE) \
+    F(STONE_EDGE) \
+    F(POWER_GEM) \
+    F(STEALTH_ROCK) \
+    F(HEX) \
+    F(DRACO_METEOR) \
+    F(DARK_PULSE) \
+    F(KNOCK_OFF) \
+    F(SNARL) \
+    F(IRON_HEAD) \
+    F(FLASH_CANNON) \
+    F(IRON_DEFENSE) \
+    F(DAZZLING_GLEAM) \
+    F(PLAY_ROUGH) \
+    F(SWORDS_DANCE) \
+    F(NASTY_PLOT) \
+    F(HAZE) \
+    F(DEFOG) \
+    F(SIGNAL_BEAM) \
+    F(MYSTICAL_FIRE) \
+    F(ARC_CRASH) \
+    F(HAUNTING_BLOW) \
+    F(RIBBON_STRIKE) \
+    F(VERDANT_FRONT)
 
 #define FOREACH_HM(F) \
     F(CUT) \
