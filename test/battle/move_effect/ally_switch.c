@@ -507,7 +507,7 @@ DOUBLE_BATTLE_TEST("Ally Switch updates attract battler")
     } THEN {
         EXPECT_EQ(opponentLeft->species, SPECIES_RALTS);
         EXPECT_EQ(opponentRight->species, SPECIES_CLEFAIRY);
-        EXPECT_EQ(playerLeft->volatiles.infatuation, INFATUATED_WITH(B_POSITION_OPPONENT_RIGHT));
+        EXPECT_EQ((u32)playerLeft->volatiles.infatuation, INFATUATED_WITH(B_POSITION_OPPONENT_RIGHT));
     }
 }
 
