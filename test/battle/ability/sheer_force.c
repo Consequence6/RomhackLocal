@@ -423,6 +423,7 @@ static inline bool32 IsMoveSheerForceBoosted(enum Move move)
     switch (move) {
         case MOVE_CUT:
         case MOVE_HAUNTING_BLOW:
+        case MOVE_STRENGTH:
         case MOVE_DAZZLING_GLEAM:
         case MOVE_X_SCISSOR:
         case MOVE_AIR_SLASH:
