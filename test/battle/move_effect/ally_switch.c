@@ -492,10 +492,10 @@ DOUBLE_BATTLE_TEST("Ally Switch does not update Healing Wish/Lunar Dance recover
 DOUBLE_BATTLE_TEST("Ally Switch updates attract battler")
 {
     GIVEN {
-        PLAYER(SPECIES_WOBBUFFET) { Speed(100); Gender(MON_MALE); }
-        PLAYER(SPECIES_SOLOSIS)   { Speed(50); }
-        OPPONENT(SPECIES_CLEFAIRY) { Speed(20); Gender(MON_FEMALE); Ability(ABILITY_CUTE_CHARM); }
-        OPPONENT(SPECIES_RALTS)    { Speed(30); }
+        PLAYER(SPECIES_WOBBUFFET) { Speed(100); Ability(ABILITY_NONE); Gender(MON_MALE); }
+        PLAYER(SPECIES_SOLOSIS)   { Speed(50); Ability(ABILITY_NONE); }
+        OPPONENT(SPECIES_CLEFAIRY) { Speed(20); Gender(MON_FEMALE); Ability(ABILITY_NONE); }
+        OPPONENT(SPECIES_RALTS)    { Speed(30); Ability(ABILITY_NONE); }
     } WHEN {
         TURN { MOVE(playerLeft, MOVE_SPLASH); MOVE(playerRight, MOVE_SPLASH); MOVE(opponentLeft, MOVE_ATTRACT, target: playerLeft); MOVE(opponentRight, MOVE_SPLASH); }
         TURN { MOVE(playerLeft, MOVE_SPLASH); MOVE(playerRight, MOVE_SPLASH); MOVE(opponentLeft, MOVE_SPLASH); MOVE(opponentRight, MOVE_ALLY_SWITCH); }

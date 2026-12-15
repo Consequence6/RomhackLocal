@@ -110,32 +110,32 @@ SINGLE_BATTLE_TEST("Struggle is Normal-type in Gen 1 and typeless in Gen 2+")
 
 SINGLE_BATTLE_TEST("Struggle does not receive STAB from Normal-type users")
 {
-    // Compare with Cut, which does receive normal-type STAB
+    // Compare with Rapid Spin, which does receive normal-type STAB
     ASSUME(GetSpeciesType(SPECIES_ZANGOOSE, 0) == TYPE_NORMAL);
-    ASSUME(GetMovePower(MOVE_CUT) == GetMovePower(MOVE_STRUGGLE));
-    ASSUME(GetMoveCategory(MOVE_CUT) == GetMoveCategory(MOVE_STRUGGLE));
-    ASSUME(GetMoveType(MOVE_CUT) == TYPE_NORMAL);
+    ASSUME(GetMovePower(MOVE_RAPID_SPIN) == GetMovePower(MOVE_STRUGGLE));
+    ASSUME(GetMoveCategory(MOVE_RAPID_SPIN) == GetMoveCategory(MOVE_STRUGGLE));
+    ASSUME(GetMoveType(MOVE_RAPID_SPIN) == TYPE_NORMAL);
     if (GetConfig(B_UPDATED_MOVE_FLAGS) >= GEN_2)
         ASSUME(GetMoveType(MOVE_STRUGGLE) == TYPE_MYSTERY);
     else
         ASSUME(GetMoveType(MOVE_STRUGGLE) == TYPE_NORMAL);
 
-    s16 cutDamage;
+    s16 spinDamage;
     s16 struggleDamage;
 
     GIVEN {
         PLAYER(SPECIES_ZANGOOSE);
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
-        TURN { MOVE(player, MOVE_CUT); }
+        TURN { MOVE(player, MOVE_RAPID_SPIN); }
         TURN { MOVE(player, MOVE_STRUGGLE); }
     } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_CUT, player);
-        HP_BAR(opponent, captureDamage: &cutDamage);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_RAPID_SPIN, player);
+        HP_BAR(opponent, captureDamage: &spinDamage);
         ANIMATION(ANIM_TYPE_MOVE, MOVE_STRUGGLE, player);
         HP_BAR(opponent, captureDamage: &struggleDamage);
     } THEN {
-        EXPECT_MUL_EQ(struggleDamage, Q_4_12(1.5), cutDamage);
+        EXPECT_MUL_EQ(struggleDamage, Q_4_12(1.5), spinDamage);
     }
 }
 

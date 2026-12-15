@@ -133,9 +133,12 @@ jobs:
           TEST: 1
         run: |
           chmod +x tools/mgba/mgba-rom-test
-          # Check the fast performance regression cases before the full suite.
+          # TESTS is embedded at link time; relink between prefix checks.
+          make -j$(nproc) check TESTS='Ally Switch'
+          rm -f pokeemerald-test.elf
+          make -j$(nproc) check TESTS='Struggle'
+          rm -f pokeemerald-test.elf
           make -j$(nproc) check TESTS='AI thinking time'
-          # TESTS is embedded at link time; relink to clear the prefix filter.
           rm -f pokeemerald-test.elf
           make -j$(nproc) check
 
