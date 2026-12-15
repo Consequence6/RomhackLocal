@@ -601,13 +601,6 @@ struct AfterlightAbilityState
 
 struct BattleStruct
 {
-    struct AfterlightAbilityState afterlight[MAX_BATTLERS_COUNT];
-    // Party-slot state survives switching, fainting and revival within a battle.
-    bool8 afterlightBannerUsed[MAX_BATTLE_TRAINERS][PARTY_SIZE];
-    u32 afterlightKnellTurn[MAX_BATTLE_TRAINERS][PARTY_SIZE]; // last trigger turn + 1
-    bool8 afterlightPickupUsed[MAX_BATTLE_TRAINERS][PARTY_SIZE];
-    u16 afterlightPickupItem[MAX_BATTLE_TRAINERS][PARTY_SIZE];
-    u16 afterlightPickupTurn[MAX_BATTLE_TRAINERS][PARTY_SIZE];
     struct BattlerState battlerState[MAX_BATTLERS_COUNT];
     struct PartyState partyState[MAX_BATTLE_TRAINERS][PARTY_SIZE];
     struct EventStates eventState;
@@ -768,6 +761,15 @@ struct BattleStruct
     u8 intimidateActivated:1;
     u8 allowPartingShot:1;
     u8 adrenalineOrbActivated:1; // prevents looping after an adrenaline stat changed
+    // Keep the engine's frequently-read fields at their original offsets.
+    // All Afterlight state is transient and remains zeroed per battle.
+    struct AfterlightAbilityState afterlight[MAX_BATTLERS_COUNT];
+    // Party-slot state survives switching, fainting and revival within a battle.
+    bool8 afterlightBannerUsed[MAX_BATTLE_TRAINERS][PARTY_SIZE];
+    u32 afterlightKnellTurn[MAX_BATTLE_TRAINERS][PARTY_SIZE]; // last trigger turn + 1
+    bool8 afterlightPickupUsed[MAX_BATTLE_TRAINERS][PARTY_SIZE];
+    u16 afterlightPickupItem[MAX_BATTLE_TRAINERS][PARTY_SIZE];
+    u16 afterlightPickupTurn[MAX_BATTLE_TRAINERS][PARTY_SIZE];
 };
 
 struct AiBattleData
