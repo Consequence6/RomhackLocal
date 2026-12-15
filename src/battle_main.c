@@ -4502,7 +4502,10 @@ s32 GetBattleMovePriority(enum BattlerId battler, enum Ability ability, enum Mov
         priority += 3;
     }
 
-    return AfterlightModifyPriority(battler, ability, move, priority);
+    if ((priority > 0 && gBattleMons[GetOppositeBattler(battler)].ability == ABILITY_OWN_TEMPO)
+     || (IsBattleMoveStatus(move) && gBattleStruct->afterlight[battler].stickyUntil != 0))
+        return AfterlightModifyPriority(battler, ability, move, priority);
+    return priority;
 }
 
 s32 GetWhichBattlerFasterArgs(struct BattleCalcValues *calcValues, bool32 ignoreChosenMoves, u32 speedBattler1, u32 speedBattler2, s32 priority1, s32 priority2)

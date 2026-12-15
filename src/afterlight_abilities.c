@@ -16,7 +16,10 @@
 bool32 AfterlightOpposingAbility(enum BattlerId battler, enum Ability ability)
 {
     for (u32 i = 0; i < gBattlersCount; i++)
-        if (!IsBattlerAlly(i, battler) && IsBattlerAlive(i) && GetBattlerAbility(i) == ability)
+        // Effective abilities can only be the stored ability or ABILITY_NONE.
+        // Resolve suppression only for candidates; item/AI checks call this often.
+        if (gBattleMons[i].ability == ability && !IsBattlerAlly(i, battler)
+         && IsBattlerAlive(i) && GetBattlerAbility(i) == ability)
             return TRUE;
     return FALSE;
 }
