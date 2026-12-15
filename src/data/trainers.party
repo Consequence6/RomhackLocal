@@ -15206,89 +15206,6 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
-
-Dunosis
-Level: 6
-EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-Nature: Hardy
-
-=== TRAINER_BRENDAN_ROUTE_110_MUDKIP ===
-Name: BRENDAN
-Class: Rival
-Pic: Brendan
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Basic Trainer
-
-Glintlet
-Level: 20
-EVs: 0 HP / 0 Atk / 0 Def / 20 SpA / 0 SpD / 12 Spe
-IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
-Nature: Hardy
-
-Tinkatink
-Level: 20
-EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
-IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
-Nature: Hardy
-
-Siltseer
-Level: 22
-EVs: 16 HP / 0 Atk / 8 Def / 0 SpA / 8 SpD / 0 Spe
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-Nature: Hardy
-
-=== TRAINER_BRENDAN_ROUTE_119_MUDKIP ===
-Name: BRENDAN
-Class: Rival
-Pic: Brendan
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Basic Trainer
-
-Divingel
-Level: 32
-EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Impish
-
-Froslass
-Level: 32
-EVs: 0 HP / 48 Atk / 0 Def / 48 SpA / 0 SpD / 96 Spe
-IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Naive
-
-Rivetile
-Level: 32
-Ability: Light Metal
-EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
-IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Modest
-
-Poislug
-Level: 31
-Ability: Liquid Ooze
-EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-Nature: Modest
-
-Siltseer
-Level: 34
-EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-Nature: Careful
-
-=== TRAINER_BRENDAN_ROUTE_103_TREECKO ===
-Name: BRENDAN
-Class: Rival
-Pic: Brendan
-Gender: Male
-Music: Male
-Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
 SPECIES_BELDENT
@@ -15297,7 +15214,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
-=== TRAINER_BRENDAN_ROUTE_110_TREECKO ===
+=== TRAINER_BRENDAN_ROUTE_110_MUDKIP ===
 Name: BRENDAN
 Class: Rival
 Pic: Brendan
@@ -15324,7 +15241,7 @@ EVs: 20 HP / 12 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Hardy
 
-=== TRAINER_BRENDAN_ROUTE_119_TREECKO ===
+=== TRAINER_BRENDAN_ROUTE_119_MUDKIP ===
 Name: BRENDAN
 Class: Rival
 Pic: Brendan
@@ -15365,7 +15282,7 @@ EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Adamant
 
-=== TRAINER_BRENDAN_ROUTE_103_TORCHIC ===
+=== TRAINER_BRENDAN_ROUTE_103_TREECKO ===
 Name: BRENDAN
 Class: Rival
 Pic: Brendan
@@ -15380,7 +15297,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
-=== TRAINER_BRENDAN_ROUTE_110_TORCHIC ===
+=== TRAINER_BRENDAN_ROUTE_110_TREECKO ===
 Name: BRENDAN
 Class: Rival
 Pic: Brendan
@@ -15407,7 +15324,7 @@ EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Hardy
 
-=== TRAINER_BRENDAN_ROUTE_119_TORCHIC ===
+=== TRAINER_BRENDAN_ROUTE_119_TREECKO ===
 Name: BRENDAN
 Class: Rival
 Pic: Brendan
@@ -15448,12 +15365,12 @@ EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Jolly
 
-=== TRAINER_MAY_ROUTE_103_MUDKIP ===
-Name: MAY
+=== TRAINER_BRENDAN_ROUTE_103_TORCHIC ===
+Name: BRENDAN
 Class: Rival
-Pic: May
-Gender: Female
-Music: Female
+Pic: Brendan
+Gender: Male
+Music: Male
 Double Battle: No
 AI: Basic Trainer
 
@@ -15463,24 +15380,24 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
-=== TRAINER_MAY_ROUTE_110_MUDKIP ===
-Name: MAY
+=== TRAINER_BRENDAN_ROUTE_110_TORCHIC ===
+Name: BRENDAN
 Class: Rival
-Pic: May
-Gender: Female
-Music: Female
+Pic: Brendan
+Gender: Male
+Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Clinkstone
+Glintlet
 Level: 20
-EVs: 20 HP / 0 Atk / 0 Def / 0 SpA / 12 SpD / 0 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 20 SpA / 0 SpD / 12 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Hardy
 
-Wickrime
+Tinkatink
 Level: 20
-EVs: 0 HP / 0 Atk / 0 Def / 20 SpA / 0 SpD / 12 Spe
+EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Hardy
 
@@ -15490,40 +15407,40 @@ EVs: 16 HP / 0 Atk / 8 Def / 0 SpA / 8 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Hardy
 
-=== TRAINER_MAY_ROUTE_119_MUDKIP ===
-Name: MAY
+=== TRAINER_BRENDAN_ROUTE_119_TORCHIC ===
+Name: BRENDAN
 Class: Rival
-Pic: May
-Gender: Female
-Music: Female
+Pic: Brendan
+Gender: Male
+Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Heatmor
+Divingel
 Level: 32
+EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
+Nature: Impish
+
+Froslass
+Level: 32
+EVs: 0 HP / 48 Atk / 0 Def / 48 SpA / 0 SpD / 96 Spe
+IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
+Nature: Naive
+
+Rivetile
+Level: 32
+Ability: Light Metal
 EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Modest
 
-Brambunny
-Level: 32
-EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
-IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Jolly
-
-Silketch
-Level: 32
-Ability: Compound Eyes
-EVs: 0 HP / 0 Atk / 0 Def / 100 SpA / 0 SpD / 92 Spe
-IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Timid
-
-Rimelet
+Poislug
 Level: 31
-Ability: Swarm
-EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
+Ability: Liquid Ooze
+EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-Nature: Jolly
+Nature: Modest
 
 Siltseer
 Level: 34
@@ -15531,7 +15448,7 @@ EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Careful
 
-=== TRAINER_MAY_ROUTE_103_TREECKO ===
+=== TRAINER_MAY_ROUTE_103_MUDKIP ===
 Name: MAY
 Class: Rival
 Pic: May
@@ -15546,7 +15463,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
-=== TRAINER_MAY_ROUTE_110_TREECKO ===
+=== TRAINER_MAY_ROUTE_110_MUDKIP ===
 Name: MAY
 Class: Rival
 Pic: May
@@ -15573,7 +15490,7 @@ EVs: 20 HP / 12 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Hardy
 
-=== TRAINER_MAY_ROUTE_119_TREECKO ===
+=== TRAINER_MAY_ROUTE_119_MUDKIP ===
 Name: MAY
 Class: Rival
 Pic: May
@@ -15614,7 +15531,7 @@ EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Adamant
 
-=== TRAINER_MAY_ROUTE_103_TORCHIC ===
+=== TRAINER_MAY_ROUTE_103_TREECKO ===
 Name: MAY
 Class: Rival
 Pic: May
@@ -15629,7 +15546,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
-=== TRAINER_MAY_ROUTE_110_TORCHIC ===
+=== TRAINER_MAY_ROUTE_110_TREECKO ===
 Name: MAY
 Class: Rival
 Pic: May
@@ -15656,7 +15573,7 @@ EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Hardy
 
-=== TRAINER_MAY_ROUTE_119_TORCHIC ===
+=== TRAINER_MAY_ROUTE_119_TREECKO ===
 Name: MAY
 Class: Rival
 Pic: May
@@ -15696,6 +15613,89 @@ Level: 34
 EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Jolly
+
+=== TRAINER_MAY_ROUTE_103_TORCHIC ===
+Name: MAY
+Class: Rival
+Pic: May
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Dunosis
+Level: 6
+EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Nature: Hardy
+
+=== TRAINER_MAY_ROUTE_110_TORCHIC ===
+Name: MAY
+Class: Rival
+Pic: May
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Clinkstone
+Level: 20
+EVs: 20 HP / 0 Atk / 0 Def / 0 SpA / 12 SpD / 0 Spe
+IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+Nature: Hardy
+
+Wickrime
+Level: 20
+EVs: 0 HP / 0 Atk / 0 Def / 20 SpA / 0 SpD / 12 Spe
+IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+Nature: Hardy
+
+Siltseer
+Level: 22
+EVs: 16 HP / 0 Atk / 8 Def / 0 SpA / 8 SpD / 0 Spe
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Nature: Hardy
+
+=== TRAINER_MAY_ROUTE_119_TORCHIC ===
+Name: MAY
+Class: Rival
+Pic: May
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Heatmor
+Level: 32
+EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
+IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
+Nature: Modest
+
+Brambunny
+Level: 32
+EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
+IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
+Nature: Jolly
+
+Silketch
+Level: 32
+Ability: Compound Eyes
+EVs: 0 HP / 0 Atk / 0 Def / 100 SpA / 0 SpD / 92 Spe
+IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
+Nature: Timid
+
+Rimelet
+Level: 31
+Ability: Swarm
+EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Nature: Jolly
+
+Siltseer
+Level: 34
+EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Nature: Careful
 
 === TRAINER_ISAAC_1 ===
 Name: ISAAC
@@ -17500,15 +17500,15 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Aurmite
+Pebbool
 Level: 15
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
 
-Ferrocity
+Shivergeist
 Level: 17
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -17523,13 +17523,13 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Mawile
+Aurmite
 Level: 15
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
 
-Siltseer
+Ferrocity
 Level: 17
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -17721,15 +17721,15 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move
 
-Pebbool
+Mawile
 Level: 15
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
 
-Shivergeist
+Siltseer
 Level: 17
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -17742,15 +17742,15 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Basic Trainer
 
-Tinkatink
+Nippent
 Level: 15
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
 
-Siltseer
+Ferrocity
 Level: 17
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -19476,47 +19476,6 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Venoshrew
-Level: 34
-EVs: 0 HP / 132 Atk / 0 Def / 0 SpA / 0 SpD / 124 Spe
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-Nature: Jolly
-
-Pyroscale
-Level: 35
-EVs: 132 HP / 0 Atk / 124 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-Nature: Impish
-
-Frostern
-Level: 35
-EVs: 0 HP / 0 Atk / 0 Def / 132 SpA / 0 SpD / 124 Spe
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-Nature: Timid
-
-Citadice
-Level: 36
-Ability: Ice Body
-EVs: 132 HP / 0 Atk / 124 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
-Nature: Impish
-
-Djinolith @ Sitrus Berry
-Level: 38
-Ability: Shifting Sands
-EVs: 128 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
-Nature: Careful
-
-=== TRAINER_BRENDAN_LILYCOVE_TREECKO ===
-Name: BRENDAN
-Class: Rival
-Pic: Brendan
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Basic Trainer
-
 Temperion
 Level: 34
 EVs: 132 HP / 0 Atk / 124 Def / 0 SpA / 0 SpD / 0 Spe
@@ -19549,7 +19508,7 @@ EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 0 Spe
 Nature: Brave
 
-=== TRAINER_BRENDAN_LILYCOVE_TORCHIC ===
+=== TRAINER_BRENDAN_LILYCOVE_TREECKO ===
 Name: BRENDAN
 Class: Rival
 Pic: Brendan
@@ -19590,39 +19549,39 @@ EVs: 0 HP / 132 Atk / 0 Def / 0 SpA / 0 SpD / 124 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Nature: Jolly
 
-=== TRAINER_MAY_LILYCOVE_MUDKIP ===
-Name: MAY
+=== TRAINER_BRENDAN_LILYCOVE_TORCHIC ===
+Name: BRENDAN
 Class: Rival
-Pic: May
-Gender: Female
-Music: Female
+Pic: Brendan
+Gender: Male
+Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Tinkatuff
+Venoshrew
 Level: 34
-EVs: 132 HP / 0 Atk / 0 Def / 124 SpA / 0 SpD / 0 Spe
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-Nature: Modest
-
-Lacearach
-Level: 35
 EVs: 0 HP / 132 Atk / 0 Def / 0 SpA / 0 SpD / 124 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Jolly
 
-Onsenian
+Pyroscale
 Level: 35
-EVs: 128 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+EVs: 132 HP / 0 Atk / 124 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-Nature: Careful
+Nature: Impish
 
-Hatchydra
+Frostern
+Level: 35
+EVs: 0 HP / 0 Atk / 0 Def / 132 SpA / 0 SpD / 124 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Nature: Timid
+
+Citadice
 Level: 36
-Ability: Strong Jaw
-EVs: 0 HP / 132 Atk / 0 Def / 0 SpA / 0 SpD / 124 Spe
+Ability: Ice Body
+EVs: 132 HP / 0 Atk / 124 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
-Nature: Jolly
+Nature: Impish
 
 Djinolith @ Sitrus Berry
 Level: 38
@@ -19631,7 +19590,7 @@ EVs: 128 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Nature: Careful
 
-=== TRAINER_MAY_LILYCOVE_TREECKO ===
+=== TRAINER_MAY_LILYCOVE_MUDKIP ===
 Name: MAY
 Class: Rival
 Pic: May
@@ -19672,7 +19631,7 @@ EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 0 Spe
 Nature: Brave
 
-=== TRAINER_MAY_LILYCOVE_TORCHIC ===
+=== TRAINER_MAY_LILYCOVE_TREECKO ===
 Name: MAY
 Class: Rival
 Pic: May
@@ -19712,6 +19671,47 @@ Ability: Speed Boost
 EVs: 0 HP / 132 Atk / 0 Def / 0 SpA / 0 SpD / 124 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Nature: Jolly
+
+=== TRAINER_MAY_LILYCOVE_TORCHIC ===
+Name: MAY
+Class: Rival
+Pic: May
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Tinkatuff
+Level: 34
+EVs: 132 HP / 0 Atk / 0 Def / 124 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Nature: Modest
+
+Lacearach
+Level: 35
+EVs: 0 HP / 132 Atk / 0 Def / 0 SpA / 0 SpD / 124 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Nature: Jolly
+
+Onsenian
+Level: 35
+EVs: 128 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Nature: Careful
+
+Hatchydra
+Level: 36
+Ability: Strong Jaw
+EVs: 0 HP / 132 Atk / 0 Def / 0 SpA / 0 SpD / 124 Spe
+IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+Nature: Jolly
+
+Djinolith @ Sitrus Berry
+Level: 38
+Ability: Shifting Sands
+EVs: 128 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+Nature: Careful
 
 === TRAINER_JONAH ===
 Name: JONAH
@@ -22693,13 +22693,13 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Nippent
+Sneasel
 Level: 15
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
 
-Ferrocity
+Shivergeist
 Level: 17
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -22712,15 +22712,15 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
-Sneasel
+Tinkatink
 Level: 15
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
 
-Shivergeist
+Siltseer
 Level: 17
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe

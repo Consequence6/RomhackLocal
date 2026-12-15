@@ -166,6 +166,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Check rival starter matchups
+        run: python3 tools/check_rival_starters.py
+
       - name: Check that SUMMARY.md includes markdown doc files
         run: python3 .github/docs_validate/inclusive_summary.py
 
