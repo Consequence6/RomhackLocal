@@ -90,6 +90,11 @@ def prepare_output(all_learnables: dict[str, set[str]], tms: list[str], tutors: 
             new += (species_data)
             continue
         species = species_data["name"]
+        # These arrays are explicitly authored in afterlight_audited_learnsets.h.
+        # Do not query the upstream database or emit duplicate definitions,
+        # including when teaching-type metadata is cached.
+        if species.startswith("AfterlightAudit"):
+            continue
         teaching_type = species_data["teaching_type"]
         new += f"static const u16 s{species}TeachableLearnset[] = "
         new += "{\n"

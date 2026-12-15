@@ -59,6 +59,9 @@ def extract_repo_species_data() -> list:
 
             match = re.match(LEARNSET_PAT, line)
             if match:
+                if match.group("name").startswith("AfterlightAudit"):
+                    teaching_type = "DEFAULT_LEARNING"
+                    continue
                 if match.group("name") == "None":
                     continue
                 if match.group("name") not in pokemon_list:
