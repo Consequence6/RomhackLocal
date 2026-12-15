@@ -238,7 +238,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditNIPPENTLevelUpLearnset, .teachableLearnset = sAfterlightAuditNIPPENTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_RIMADDER}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 19, SPECIES_RIMADDER}),
     },
     [SPECIES_RIMADDER] = {
         .baseHP = 55, .baseAttack = 80, .baseDefense = 55, .baseSpAttack = 55, .baseSpDefense = 60, .baseSpeed = 95,
@@ -346,7 +346,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditCAIRNLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditCAIRNLETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_BARROWRAITH}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_BARROWRAITH}),
     },
     [SPECIES_BARROWRAITH] = {
         .baseHP = 90, .baseAttack = 45, .baseDefense = 110, .baseSpAttack = 110, .baseSpDefense = 115, .baseSpeed = 30,
@@ -389,7 +389,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditPEBBOOLLevelUpLearnset, .teachableLearnset = sAfterlightAuditPEBBOOLTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_CRYSONER}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_CRYSONER}),
     },
     [SPECIES_CRYSONER] = {
         .baseHP = 70, .baseAttack = 40, .baseDefense = 95, .baseSpAttack = 90, .baseSpDefense = 90, .baseSpeed = 35,
@@ -411,7 +411,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditCRYSONERLevelUpLearnset, .teachableLearnset = sAfterlightAuditCRYSONERTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_THRALLETHYST}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 33, SPECIES_THRALLETHYST}),
     },
     [SPECIES_THRALLETHYST] = {
         .baseHP = 95, .baseAttack = 40, .baseDefense = 80, .baseSpAttack = 120, .baseSpDefense = 80, .baseSpeed = 65,
@@ -522,7 +522,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditAURMITELevelUpLearnset, .teachableLearnset = sAfterlightAuditAURMITETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_BULLIONT}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 19, SPECIES_BULLIONT}),
     },
     [SPECIES_BULLIONT] = {
         .baseHP = 65, .baseAttack = 100, .baseDefense = 90, .baseSpAttack = 40, .baseSpDefense = 60, .baseSpeed = 55,
@@ -673,7 +673,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditLILIPLevelUpLearnset, .teachableLearnset = sAfterlightAuditLILIPTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_REEDLY}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 17, SPECIES_REEDLY}),
     },
     [SPECIES_REEDLY] = {
         .baseHP = 75, .baseAttack = 57, .baseDefense = 65, .baseSpAttack = 80, .baseSpDefense = 93, .baseSpeed = 30,
@@ -695,7 +695,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditREEDLYLevelUpLearnset, .teachableLearnset = sAfterlightAuditREEDLYTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_MARSHESTY}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 33, SPECIES_MARSHESTY}),
     },
     [SPECIES_MARSHESTY] = {
         .baseHP = 110, .baseAttack = 75, .baseDefense = 90, .baseSpAttack = 100, .baseSpDefense = 105, .baseSpeed = 35,
@@ -781,7 +781,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditDIVINGELLevelUpLearnset, .teachableLearnset = sAfterlightAuditDIVINGELTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_BATHYSBELL}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_BATHYSBELL}),
     },
     [SPECIES_BATHYSBELL] = {
         .baseHP = 85, .baseAttack = 95, .baseDefense = 145, .baseSpAttack = 50, .baseSpDefense = 100, .baseSpeed = 35,
@@ -824,7 +824,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditSIMMERIANLevelUpLearnset, .teachableLearnset = sAfterlightAuditSIMMERIANTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_ONSENIAN}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_ONSENIAN}),
     },
     [SPECIES_ONSENIAN] = {
         .baseHP = 75, .baseAttack = 75, .baseDefense = 65, .baseSpAttack = 85, .baseSpDefense = 70, .baseSpeed = 40,
@@ -846,7 +846,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditONSENIANLevelUpLearnset, .teachableLearnset = sAfterlightAuditONSENIANTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_THERMACAQUE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 35, SPECIES_THERMACAQUE}),
     },
     [SPECIES_THERMACAQUE] = {
         .baseHP = 110, .baseAttack = 100, .baseDefense = 90, .baseSpAttack = 105, .baseSpDefense = 80, .baseSpeed = 35,
@@ -889,7 +889,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditTUSSLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditTUSSLETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_BURRUMBLE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 19, SPECIES_BURRUMBLE}),
     },
     [SPECIES_BURRUMBLE] = {
         .baseHP = 75, .baseAttack = 96, .baseDefense = 78, .baseSpAttack = 47, .baseSpDefense = 55, .baseSpeed = 59,
@@ -911,7 +911,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditBURRUMBLELevelUpLearnset, .teachableLearnset = sAfterlightAuditBURRUMBLETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_WOMBRAWL}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_WOMBRAWL}),
     },
     [SPECIES_WOMBRAWL] = {
         .baseHP = 105, .baseAttack = 120, .baseDefense = 100, .baseSpAttack = 65, .baseSpDefense = 80, .baseSpeed = 45,
@@ -954,7 +954,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditPYRAMLevelUpLearnset, .teachableLearnset = sAfterlightAuditPYRAMTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_PYRAMPERE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 27, SPECIES_PYRAMPERE}),
     },
     [SPECIES_PYRAMPERE] = {
         .baseHP = 75, .baseAttack = 100, .baseDefense = 90, .baseSpAttack = 75, .baseSpDefense = 65, .baseSpeed = 85,
@@ -997,7 +997,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditMARKLINGLevelUpLearnset, .teachableLearnset = sAfterlightAuditMARKLINGTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_FOLDRAKE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_FOLDRAKE}),
     },
     [SPECIES_FOLDRAKE] = {
         .baseHP = 60, .baseAttack = 60, .baseDefense = 62, .baseSpAttack = 90, .baseSpDefense = 75, .baseSpeed = 63,
@@ -1019,7 +1019,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditFOLDRAKELevelUpLearnset, .teachableLearnset = sAfterlightAuditFOLDRAKETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 48, SPECIES_FABLEWYRM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_FABLEWYRM}),
     },
     [SPECIES_FABLEWYRM] = {
         .baseHP = 85, .baseAttack = 80, .baseDefense = 80, .baseSpAttack = 120, .baseSpDefense = 105, .baseSpeed = 80,
@@ -1148,7 +1148,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditNIBBLENNYLevelUpLearnset, .teachableLearnset = sAfterlightAuditNIBBLENNYTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_PARROREEF}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 29, SPECIES_PARROREEF}),
     },
     [SPECIES_PARROREEF] = {
         .baseHP = 95, .baseAttack = 115, .baseDefense = 100, .baseSpAttack = 65, .baseSpDefense = 75, .baseSpeed = 50,
@@ -1191,7 +1191,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditPUMIMPLevelUpLearnset, .teachableLearnset = sAfterlightAuditPUMIMPTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_CALDOGRE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_CALDOGRE}),
     },
     [SPECIES_CALDOGRE] = {
         .baseHP = 110, .baseAttack = 60, .baseDefense = 105, .baseSpAttack = 125, .baseSpDefense = 75, .baseSpeed = 25,
@@ -1234,7 +1234,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditFUMIDGELevelUpLearnset, .teachableLearnset = sAfterlightAuditFUMIDGETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_VENTISECT}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 23, SPECIES_VENTISECT}),
     },
     [SPECIES_VENTISECT] = {
         .baseHP = 75, .baseAttack = 75, .baseDefense = 65, .baseSpAttack = 100, .baseSpDefense = 85, .baseSpeed = 80,
@@ -1277,7 +1277,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditSOOTUFTLevelUpLearnset, .teachableLearnset = sAfterlightAuditSOOTUFTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_SMOULDUST}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_SMOULDUST}),
     },
     [SPECIES_SMOULDUST] = {
         .baseHP = 75, .baseAttack = 65, .baseDefense = 60, .baseSpAttack = 105, .baseSpDefense = 85, .baseSpeed = 90,
@@ -1320,7 +1320,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditASHOOTLevelUpLearnset, .teachableLearnset = sAfterlightAuditASHOOTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_PYROPHITE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 19, SPECIES_PYROPHITE}),
     },
     [SPECIES_PYROPHITE] = {
         .baseHP = 70, .baseAttack = 55, .baseDefense = 70, .baseSpAttack = 90, .baseSpDefense = 80, .baseSpeed = 45,
@@ -1842,5 +1842,5 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditSHOGUNDOLevelUpLearnset, .teachableLearnset = sAfterlightAuditSHOGUNDOTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_DONDOZO}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_DONDOZO}),
     },

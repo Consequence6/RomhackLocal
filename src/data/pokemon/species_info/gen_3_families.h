@@ -3196,7 +3196,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .levelUpLearnset = sAfterlightAuditSURSKITLevelUpLearnset,
         .teachableLearnset = sAfterlightAuditSURSKITTeachableLearnset,
         .eggMoveLearnset = sSurskitEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_ITEM, ITEM_METAL_COAT, SPECIES_SKIMURAI}, {EVO_LEVEL, 22, SPECIES_MASQUERAIN}),
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_METAL_COAT, SPECIES_SKIMURAI}, {EVO_LEVEL, 18, SPECIES_MASQUERAIN}),
     },
 
     [SPECIES_MASQUERAIN] =
@@ -9276,7 +9276,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .eggMoveLearnset = sCastformEggMoveLearnset,
         .formSpeciesIdTable = sCastformFormSpeciesIdTable,
         .formChangeTable = sCastformFormChangeTable,
-        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_TEMPRAFORM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_TEMPRAFORM}),
     },
 
     [SPECIES_CASTFORM_SUNNY] =
@@ -9358,7 +9358,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .eggMoveLearnset = sCastformEggMoveLearnset,
         .formSpeciesIdTable = sCastformFormSpeciesIdTable,
         .formChangeTable = sCastformFormChangeTable,
-        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_TEMPRAFORM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_TEMPRAFORM}),
     },
 
     [SPECIES_CASTFORM_RAINY] =
@@ -9438,7 +9438,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .eggMoveLearnset = sCastformEggMoveLearnset,
         .formSpeciesIdTable = sCastformFormSpeciesIdTable,
         .formChangeTable = sCastformFormChangeTable,
-        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_TEMPRAFORM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_TEMPRAFORM}),
     },
 
     [SPECIES_CASTFORM_SNOWY] =
@@ -9519,7 +9519,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .eggMoveLearnset = sCastformEggMoveLearnset,
         .formSpeciesIdTable = sCastformFormSpeciesIdTable,
         .formChangeTable = sCastformFormChangeTable,
-        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_TEMPRAFORM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_TEMPRAFORM}),
     },
     [SPECIES_CASTFORM_SANDY] =
     {
@@ -9598,7 +9598,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .eggMoveLearnset = sCastformEggMoveLearnset,
         .formSpeciesIdTable = sCastformFormSpeciesIdTable,
         .formChangeTable = sCastformFormChangeTable,
-        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_TEMPRAFORM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_TEMPRAFORM}),
     },
 
     [SPECIES_CASTFORM_OVERGROWN] =
@@ -9678,7 +9678,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .eggMoveLearnset = sCastformEggMoveLearnset,
         .formSpeciesIdTable = sCastformFormSpeciesIdTable,
         .formChangeTable = sCastformFormChangeTable,
-        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_TEMPRAFORM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_TEMPRAFORM}),
     },
 
 #endif //P_FAMILY_CASTFORM
@@ -9837,7 +9837,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .levelUpLearnset = sAfterlightAuditSHUPPETLevelUpLearnset,
         .teachableLearnset = sAfterlightAuditSHUPPETTeachableLearnset,
         .eggMoveLearnset = sShuppetEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 37, SPECIES_BANETTE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_BANETTE}),
     },
 
     [SPECIES_BANETTE] =
@@ -10847,7 +10847,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .levelUpLearnset = sAfterlightAuditSNORUNTLevelUpLearnset,
         .teachableLearnset = sAfterlightAuditSNORUNTTeachableLearnset,
         .eggMoveLearnset = sSnoruntEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 42, SPECIES_GLALIE}
+        .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_GLALIE}
                             #if P_GEN_4_CROSS_EVOS
                                 ,{EVO_ITEM, ITEM_DAWN_STONE, SPECIES_FROSLASS, CONDITIONS({IF_GENDER, MON_FEMALE})}
                             #endif

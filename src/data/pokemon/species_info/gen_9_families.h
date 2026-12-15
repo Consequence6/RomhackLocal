@@ -3778,7 +3778,7 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .levelUpLearnset = sAfterlightAuditTINKATINKLevelUpLearnset,
         .teachableLearnset = sAfterlightAuditTINKATINKTeachableLearnset,
         .eggMoveLearnset = sTinkatinkEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_TINKATUFF}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_TINKATUFF}),
     },
 
     [SPECIES_TINKATUFF] =
@@ -3842,7 +3842,7 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         )
         .levelUpLearnset = sAfterlightAuditTINKATUFFLevelUpLearnset,
         .teachableLearnset = sAfterlightAuditTINKATUFFTeachableLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_TINKATON}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_TINKATON}),
     },
 
     [SPECIES_TINKATON] =

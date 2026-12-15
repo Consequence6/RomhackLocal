@@ -4543,7 +4543,7 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
         .levelUpLearnset = sAfterlightAuditPYUKUMUKULevelUpLearnset,
         .teachableLearnset = sAfterlightAuditPYUKUMUKUTeachableLearnset,
         .eggMoveLearnset = sPyukumukuEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_PYUKUMBRA}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_PYUKUMBRA}),
     },
 #endif //P_FAMILY_PYUKUMUKU
 
@@ -4776,7 +4776,7 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
         )                                                   \
         .formChangeTable = sMinior ##Form##FormChangeTable, \
         MINIOR_MISC_INFO(BODY_COLOR_BROWN),                 \
-        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_MAJETEOR}), \
+        .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_MAJETEOR}), \
     }
 
 #define MINIOR_CORE_SPECIES_INFO(Form, color, iconPal, heldItem)\
@@ -4821,7 +4821,7 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
         )                                                       \
         .formChangeTable = sMinior ##Form##FormChangeTable,     \
         MINIOR_MISC_INFO(color),                                \
-        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_MAJETEOR}), \
+        .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_MAJETEOR}), \
     }
 
     [SPECIES_MINIOR_METEOR_RED]    = MINIOR_METEOR_SPECIES_INFO(Red,    ITEM_HARD_STONE),
@@ -5648,7 +5648,7 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
         )
         .levelUpLearnset = sAfterlightAuditDHELMISELevelUpLearnset,
         .teachableLearnset = sAfterlightAuditDHELMISETeachableLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 42, SPECIES_WRECKQUIEM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_WRECKQUIEM}),
     },
 #endif //P_FAMILY_DHELMISE
 

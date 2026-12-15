@@ -3115,7 +3115,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .levelUpLearnset = sAfterlightAuditTIMBURRLevelUpLearnset,
         .teachableLearnset = sAfterlightAuditTIMBURRTeachableLearnset,
         .eggMoveLearnset = sTimburrEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 25, SPECIES_GURDURR}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_GURDURR}),
     },
 
     [SPECIES_GURDURR] =
@@ -12138,7 +12138,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .levelUpLearnset = sAfterlightAuditHEATMORLevelUpLearnset,
         .teachableLearnset = sAfterlightAuditHEATMORTeachableLearnset,
         .eggMoveLearnset = sHeatmorEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_BELLOWTORCH}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 35, SPECIES_BELLOWTORCH}),
     },
 #endif //P_FAMILY_HEATMOR
 

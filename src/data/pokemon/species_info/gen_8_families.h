@@ -6450,7 +6450,7 @@ const struct SpeciesInfo gSpeciesInfoGen8[] =
         )
         .levelUpLearnset = sAfterlightAuditDRACOVISHLevelUpLearnset,
         .teachableLearnset = sAfterlightAuditDRACOVISHTeachableLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 48, SPECIES_DRACOVORE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 42, SPECIES_DRACOVORE}),
     },
 #endif //P_FAMILY_DRACOVISH
 

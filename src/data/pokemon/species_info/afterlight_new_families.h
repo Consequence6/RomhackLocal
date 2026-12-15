@@ -20,7 +20,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewPOUCHIP, gOverworldPalette_AfterlightNewPOUCHIP)
         .levelUpLearnset = sAfterlightAuditPOUCHIPLevelUpLearnset, .teachableLearnset = sAfterlightAuditPOUCHIPTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_POSSHELL}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 17, SPECIES_POSSHELL}),
     },
     [SPECIES_POSSHELL] = {
         .baseHP = 85, .baseAttack = 73, .baseDefense = 82, .baseSpAttack = 39, .baseSpDefense = 73, .baseSpeed = 48,
@@ -43,7 +43,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewPOSSHELL, gOverworldPalette_AfterlightNewPOSSHELL)
         .levelUpLearnset = sAfterlightAuditPOSSHELLLevelUpLearnset, .teachableLearnset = sAfterlightAuditPOSSHELLTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_MATRIOSSUM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_MATRIOSSUM}),
     },
     [SPECIES_MATRIOSSUM] = {
         .baseHP = 110, .baseAttack = 90, .baseDefense = 100, .baseSpAttack = 50, .baseSpDefense = 90, .baseSpeed = 65,
@@ -88,7 +88,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewPIPRAIRIE, gOverworldPalette_AfterlightNewPIPRAIRIE)
         .levelUpLearnset = sAfterlightAuditPIPRAIRIELevelUpLearnset, .teachableLearnset = sAfterlightAuditPIPRAIRIETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_HOLLEROY}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_HOLLEROY}),
     },
     [SPECIES_HOLLEROY] = {
         .baseHP = 70, .baseAttack = 95, .baseDefense = 60, .baseSpAttack = 65, .baseSpDefense = 75, .baseSpeed = 95,
@@ -133,7 +133,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewMATCHLIT, gOverworldPalette_AfterlightNewMATCHLIT)
         .levelUpLearnset = sAfterlightAuditMATCHLITLevelUpLearnset, .teachableLearnset = sAfterlightAuditMATCHLITTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_FRILLIGNITE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 27, SPECIES_FRILLIGNITE}),
     },
     [SPECIES_FRILLIGNITE] = {
         .baseHP = 70, .baseAttack = 105, .baseDefense = 65, .baseSpAttack = 80, .baseSpDefense = 75, .baseSpeed = 95,
@@ -178,7 +178,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCINDILLO, gOverworldPalette_AfterlightNewCINDILLO)
         .levelUpLearnset = sAfterlightAuditCINDILLOLevelUpLearnset, .teachableLearnset = sAfterlightAuditCINDILLOTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_PYROSCALE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_PYROSCALE}),
     },
     [SPECIES_PYROSCALE] = {
         .baseHP = 90, .baseAttack = 105, .baseDefense = 115, .baseSpAttack = 60, .baseSpDefense = 65, .baseSpeed = 65,
@@ -223,7 +223,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewDRIPIR, gOverworldPalette_AfterlightNewDRIPIR)
         .levelUpLearnset = sAfterlightAuditDRIPIRLevelUpLearnset, .teachableLearnset = sAfterlightAuditDRIPIRTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_AQUAPIR}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 29, SPECIES_AQUAPIR}),
     },
     [SPECIES_AQUAPIR] = {
         .baseHP = 110, .baseAttack = 70, .baseDefense = 75, .baseSpAttack = 95, .baseSpDefense = 90, .baseSpeed = 60,
@@ -268,7 +268,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewSIPHLET, gOverworldPalette_AfterlightNewSIPHLET)
         .levelUpLearnset = sAfterlightAuditSIPHLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditSIPHLETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_NAUTALISK}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 25, SPECIES_NAUTALISK}),
     },
     [SPECIES_NAUTALISK] = {
         .baseHP = 70, .baseAttack = 80, .baseDefense = 60, .baseSpAttack = 100, .baseSpDefense = 75, .baseSpeed = 105,
@@ -313,7 +313,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewQUILLVOLT, gOverworldPalette_AfterlightNewQUILLVOLT)
         .levelUpLearnset = sAfterlightAuditQUILLVOLTLevelUpLearnset, .teachableLearnset = sAfterlightAuditQUILLVOLTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_BRISTORM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 17, SPECIES_BRISTORM}),
     },
     [SPECIES_BRISTORM] = {
         .baseHP = 75, .baseAttack = 81, .baseDefense = 91, .baseSpAttack = 44, .baseSpDefense = 78, .baseSpeed = 41,
@@ -336,7 +336,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewBRISTORM, gOverworldPalette_AfterlightNewBRISTORM)
         .levelUpLearnset = sAfterlightAuditBRISTORMLevelUpLearnset, .teachableLearnset = sAfterlightAuditBRISTORMTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_QUILLOSSUS}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_QUILLOSSUS}),
     },
     [SPECIES_QUILLOSSUS] = {
         .baseHP = 100, .baseAttack = 85, .baseDefense = 125, .baseSpAttack = 60, .baseSpDefense = 80, .baseSpeed = 65,
@@ -381,7 +381,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewGECKLICK, gOverworldPalette_AfterlightNewGECKLICK)
         .levelUpLearnset = sAfterlightAuditGECKLICKLevelUpLearnset, .teachableLearnset = sAfterlightAuditGECKLICKTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_DYNOMODO}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 33, SPECIES_DYNOMODO}),
     },
     [SPECIES_DYNOMODO] = {
         .baseHP = 65, .baseAttack = 110, .baseDefense = 65, .baseSpAttack = 85, .baseSpDefense = 70, .baseSpeed = 110,
@@ -426,7 +426,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewTUMBLEVER, gOverworldPalette_AfterlightNewTUMBLEVER)
         .levelUpLearnset = sAfterlightAuditTUMBLEVERLevelUpLearnset, .teachableLearnset = sAfterlightAuditTUMBLEVERTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_BRAMBUNNY}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_BRAMBUNNY}),
     },
     [SPECIES_BRAMBUNNY] = {
         .baseHP = 70, .baseAttack = 95, .baseDefense = 70, .baseSpAttack = 65, .baseSpDefense = 65, .baseSpeed = 110,
@@ -471,7 +471,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewSLOVENLEAF, gOverworldPalette_AfterlightNewSLOVENLEAF)
         .levelUpLearnset = sAfterlightAuditSLOVENLEAFLevelUpLearnset, .teachableLearnset = sAfterlightAuditSLOVENLEAFTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_CANOPOTH}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 27, SPECIES_CANOPOTH}),
     },
     [SPECIES_CANOPOTH] = {
         .baseHP = 110, .baseAttack = 75, .baseDefense = 115, .baseSpAttack = 55, .baseSpDefense = 90, .baseSpeed = 55,
@@ -516,7 +516,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewGLINTLET, gOverworldPalette_AfterlightNewGLINTLET)
         .levelUpLearnset = sAfterlightAuditGLINTLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditGLINTLETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_RIMEFLECT}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 33, SPECIES_RIMEFLECT}),
     },
     [SPECIES_RIMEFLECT] = {
         .baseHP = 70, .baseAttack = 80, .baseDefense = 75, .baseSpAttack = 110, .baseSpDefense = 80, .baseSpeed = 95,
@@ -561,7 +561,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewSNOWBRICK, gOverworldPalette_AfterlightNewSNOWBRICK)
         .levelUpLearnset = sAfterlightAuditSNOWBRICKLevelUpLearnset, .teachableLearnset = sAfterlightAuditSNOWBRICKTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_CITADICE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_CITADICE}),
     },
     [SPECIES_CITADICE] = {
         .baseHP = 105, .baseAttack = 70, .baseDefense = 170, .baseSpAttack = 40, .baseSpDefense = 100, .baseSpeed = 25,
@@ -606,7 +606,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewHOPGRIP, gOverworldPalette_AfterlightNewHOPGRIP)
         .levelUpLearnset = sAfterlightAuditHOPGRIPLevelUpLearnset, .teachableLearnset = sAfterlightAuditHOPGRIPTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_RATAPULT}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_RATAPULT}),
     },
     [SPECIES_RATAPULT] = {
         .baseHP = 65, .baseAttack = 115, .baseDefense = 65, .baseSpAttack = 60, .baseSpDefense = 70, .baseSpeed = 115,
@@ -696,7 +696,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewPOISLUG, gOverworldPalette_AfterlightNewPOISLUG)
         .levelUpLearnset = sAfterlightAuditPOISLUGLevelUpLearnset, .teachableLearnset = sAfterlightAuditPOISLUGTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_CHROMATOX}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_CHROMATOX}),
     },
     [SPECIES_CHROMATOX] = {
         .baseHP = 95, .baseAttack = 65, .baseDefense = 105, .baseSpAttack = 100, .baseSpDefense = 90, .baseSpeed = 35,
@@ -741,7 +741,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewNIBNOX, gOverworldPalette_AfterlightNewNIBNOX)
         .levelUpLearnset = sAfterlightAuditNIBNOXLevelUpLearnset, .teachableLearnset = sAfterlightAuditNIBNOXTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_VENOSHREW}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_VENOSHREW}),
     },
     [SPECIES_VENOSHREW] = {
         .baseHP = 60, .baseAttack = 115, .baseDefense = 60, .baseSpAttack = 65, .baseSpDefense = 75, .baseSpeed = 115,
@@ -786,7 +786,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewGRAINAMEL, gOverworldPalette_AfterlightNewGRAINAMEL)
         .levelUpLearnset = sAfterlightAuditGRAINAMELLevelUpLearnset, .teachableLearnset = sAfterlightAuditGRAINAMELTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_SANDGLASSEL}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 31, SPECIES_SANDGLASSEL}),
     },
     [SPECIES_SANDGLASSEL] = {
         .baseHP = 65, .baseAttack = 75, .baseDefense = 70, .baseSpAttack = 110, .baseSpDefense = 90, .baseSpeed = 95,
@@ -831,7 +831,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCLODLET, gOverworldPalette_AfterlightNewCLODLET)
         .levelUpLearnset = sAfterlightAuditCLODLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditCLODLETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_FALLOWARK}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_FALLOWARK}),
     },
     [SPECIES_FALLOWARK] = {
         .baseHP = 120, .baseAttack = 80, .baseDefense = 150, .baseSpAttack = 30, .baseSpDefense = 85, .baseSpeed = 35,
@@ -876,7 +876,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewBREEZRAY, gOverworldPalette_AfterlightNewBREEZRAY)
         .levelUpLearnset = sAfterlightAuditBREEZRAYLevelUpLearnset, .teachableLearnset = sAfterlightAuditBREEZRAYTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_MANTAKITE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_MANTAKITE}),
     },
     [SPECIES_MANTAKITE] = {
         .baseHP = 65, .baseAttack = 75, .baseDefense = 60, .baseSpAttack = 120, .baseSpDefense = 75, .baseSpeed = 110,
@@ -921,7 +921,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewPUFFERIG, gOverworldPalette_AfterlightNewPUFFERIG)
         .levelUpLearnset = sAfterlightAuditPUFFERIGLevelUpLearnset, .teachableLearnset = sAfterlightAuditPUFFERIGTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_AEROGATE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_AEROGATE}),
     },
     [SPECIES_AEROGATE] = {
         .baseHP = 115, .baseAttack = 70, .baseDefense = 120, .baseSpAttack = 65, .baseSpDefense = 65, .baseSpeed = 65,
@@ -1034,7 +1034,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewLOXOCALL, gOverworldPalette_AfterlightNewLOXOCALL)
         .levelUpLearnset = sAfterlightAuditLOXOCALLLevelUpLearnset, .teachableLearnset = sAfterlightAuditLOXOCALLTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_MNEMONARCH}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_MNEMONARCH}),
     },
     [SPECIES_MNEMONARCH] = {
         .baseHP = 115, .baseAttack = 130, .baseDefense = 110, .baseSpAttack = 55, .baseSpDefense = 85, .baseSpeed = 30,
@@ -1079,7 +1079,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewFOLDIDGE, gOverworldPalette_AfterlightNewFOLDIDGE)
         .levelUpLearnset = sAfterlightAuditFOLDIDGELevelUpLearnset, .teachableLearnset = sAfterlightAuditFOLDIDGETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_CREASCYTHE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 25, SPECIES_CREASCYTHE}),
     },
     [SPECIES_CREASCYTHE] = {
         .baseHP = 60, .baseAttack = 110, .baseDefense = 70, .baseSpAttack = 60, .baseSpDefense = 70, .baseSpeed = 110,
@@ -1124,7 +1124,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewSPOOLIT, gOverworldPalette_AfterlightNewSPOOLIT)
         .levelUpLearnset = sAfterlightAuditSPOOLITLevelUpLearnset, .teachableLearnset = sAfterlightAuditSPOOLITTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_TAPESTRIX}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_TAPESTRIX}),
     },
     [SPECIES_TAPESTRIX] = {
         .baseHP = 95, .baseAttack = 45, .baseDefense = 120, .baseSpAttack = 80, .baseSpDefense = 115, .baseSpeed = 35,
@@ -1169,7 +1169,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCOBBLUB, gOverworldPalette_AfterlightNewCOBBLUB)
         .levelUpLearnset = sAfterlightAuditCOBBLUBLevelUpLearnset, .teachableLearnset = sAfterlightAuditCOBBLUBTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_BASALTRUM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 29, SPECIES_BASALTRUM}),
     },
     [SPECIES_BASALTRUM] = {
         .baseHP = 95, .baseAttack = 90, .baseDefense = 165, .baseSpAttack = 35, .baseSpDefense = 85, .baseSpeed = 30,
@@ -1214,7 +1214,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCLINKSTONE, gOverworldPalette_AfterlightNewCLINKSTONE)
         .levelUpLearnset = sAfterlightAuditCLINKSTONELevelUpLearnset, .teachableLearnset = sAfterlightAuditCLINKSTONETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_MONOLYTH}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 31, SPECIES_MONOLYTH}),
     },
     [SPECIES_MONOLYTH] = {
         .baseHP = 95, .baseAttack = 40, .baseDefense = 95, .baseSpAttack = 90, .baseSpDefense = 150, .baseSpeed = 30,
@@ -1462,7 +1462,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewBAITKIT, gOverworldPalette_AfterlightNewBAITKIT)
         .levelUpLearnset = sAfterlightAuditBAITKITLevelUpLearnset, .teachableLearnset = sAfterlightAuditBAITKITTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_LURKINGER}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_LURKINGER}),
     },
     [SPECIES_LURKINGER] = {
         .baseHP = 70, .baseAttack = 65, .baseDefense = 60, .baseSpAttack = 115, .baseSpDefense = 75, .baseSpeed = 105,
@@ -1507,7 +1507,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewMIMASK, gOverworldPalette_AfterlightNewMIMASK)
         .levelUpLearnset = sAfterlightAuditMIMASKLevelUpLearnset, .teachableLearnset = sAfterlightAuditMIMASKTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_MARIONOX}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 19, SPECIES_MARIONOX}),
     },
     [SPECIES_MARIONOX] = {
         .baseHP = 85, .baseAttack = 55, .baseDefense = 100, .baseSpAttack = 65, .baseSpDefense = 75, .baseSpeed = 45,
@@ -1530,7 +1530,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewMARIONOX, gOverworldPalette_AfterlightNewMARIONOX)
         .levelUpLearnset = sAfterlightAuditMARIONOXLevelUpLearnset, .teachableLearnset = sAfterlightAuditMARIONOXTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_PUPPETRICK}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 35, SPECIES_PUPPETRICK}),
     },
     [SPECIES_PUPPETRICK] = {
         .baseHP = 100, .baseAttack = 60, .baseDefense = 130, .baseSpAttack = 60, .baseSpDefense = 120, .baseSpeed = 45,
@@ -1575,7 +1575,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewFERRULE, gOverworldPalette_AfterlightNewFERRULE)
         .levelUpLearnset = sAfterlightAuditFERRULELevelUpLearnset, .teachableLearnset = sAfterlightAuditFERRULETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_TEMPERION}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_TEMPERION}),
     },
     [SPECIES_TEMPERION] = {
         .baseHP = 90, .baseAttack = 95, .baseDefense = 130, .baseSpAttack = 55, .baseSpDefense = 70, .baseSpeed = 60,
@@ -1620,7 +1620,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCLIPJAW, gOverworldPalette_AfterlightNewCLIPJAW)
         .levelUpLearnset = sAfterlightAuditCLIPJAWLevelUpLearnset, .teachableLearnset = sAfterlightAuditCLIPJAWTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_RIVETILE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 31, SPECIES_RIVETILE}),
     },
     [SPECIES_RIVETILE] = {
         .baseHP = 80, .baseAttack = 70, .baseDefense = 105, .baseSpAttack = 105, .baseSpDefense = 60, .baseSpeed = 85,
@@ -1665,7 +1665,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewWISHAWN, gOverworldPalette_AfterlightNewWISHAWN)
         .levelUpLearnset = sAfterlightAuditWISHAWNLevelUpLearnset, .teachableLearnset = sAfterlightAuditWISHAWNTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_WHIMSIWISH}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 21, SPECIES_WHIMSIWISH}),
     },
     [SPECIES_WHIMSIWISH] = {
         .baseHP = 75, .baseAttack = 40, .baseDefense = 65, .baseSpAttack = 95, .baseSpDefense = 100, .baseSpeed = 45,
@@ -1688,7 +1688,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewWHIMSIWISH, gOverworldPalette_AfterlightNewWHIMSIWISH)
         .levelUpLearnset = sAfterlightAuditWHIMSIWISHLevelUpLearnset, .teachableLearnset = sAfterlightAuditWHIMSIWISHTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_SERENHART}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 37, SPECIES_SERENHART}),
     },
     [SPECIES_SERENHART] = {
         .baseHP = 100, .baseAttack = 45, .baseDefense = 85, .baseSpAttack = 115, .baseSpDefense = 135, .baseSpeed = 45,
@@ -1733,7 +1733,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewDUSTBUN, gOverworldPalette_AfterlightNewDUSTBUN)
         .levelUpLearnset = sAfterlightAuditDUSTBUNLevelUpLearnset, .teachableLearnset = sAfterlightAuditDUSTBUNTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_HEARTHARE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 25, SPECIES_HEARTHARE}),
     },
     [SPECIES_HEARTHARE] = {
         .baseHP = 95, .baseAttack = 70, .baseDefense = 110, .baseSpAttack = 95, .baseSpDefense = 85, .baseSpeed = 35,
@@ -1778,7 +1778,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewSLEETIP, gOverworldPalette_AfterlightNewSLEETIP)
         .levelUpLearnset = sAfterlightAuditSLEETIPLevelUpLearnset, .teachableLearnset = sAfterlightAuditSLEETIPTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_GLACILANCE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_GLACILANCE}),
     },
     [SPECIES_GLACILANCE] = {
         .baseHP = 77, .baseAttack = 55, .baseDefense = 76, .baseSpAttack = 92, .baseSpDefense = 65, .baseSpeed = 55,
@@ -1801,7 +1801,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewGLACILANCE, gOverworldPalette_AfterlightNewGLACILANCE)
         .levelUpLearnset = sAfterlightAuditGLACILANCELevelUpLearnset, .teachableLearnset = sAfterlightAuditGLACILANCETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_BOREALISK}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_BOREALISK}),
     },
     [SPECIES_BOREALISK] = {
         .baseHP = 100, .baseAttack = 75, .baseDefense = 90, .baseSpAttack = 115, .baseSpDefense = 80, .baseSpeed = 65,
@@ -1846,7 +1846,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCLAY_GRUB, gOverworldPalette_AfterlightNewCLAY_GRUB)
         .levelUpLearnset = sAfterlightAuditCLAY_GRUBLevelUpLearnset, .teachableLearnset = sAfterlightAuditCLAY_GRUBTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_KILNSCARAB}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_KILNSCARAB}),
     },
     [SPECIES_KILNSCARAB] = {
         .baseHP = 75, .baseAttack = 85, .baseDefense = 125, .baseSpAttack = 35, .baseSpDefense = 65, .baseSpeed = 35,
@@ -1869,7 +1869,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewKILNSCARAB, gOverworldPalette_AfterlightNewKILNSCARAB)
         .levelUpLearnset = sAfterlightAuditKILNSCARABLevelUpLearnset, .teachableLearnset = sAfterlightAuditKILNSCARABTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_BASTIBEETLE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_BASTIBEETLE}),
     },
     [SPECIES_BASTIBEETLE] = {
         .baseHP = 95, .baseAttack = 105, .baseDefense = 155, .baseSpAttack = 35, .baseSpDefense = 95, .baseSpeed = 30,
@@ -1914,7 +1914,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewVELVITTLE, gOverworldPalette_AfterlightNewVELVITTLE)
         .levelUpLearnset = sAfterlightAuditVELVITTLELevelUpLearnset, .teachableLearnset = sAfterlightAuditVELVITTLETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_VELVENOM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_VELVENOM}),
     },
     [SPECIES_VELVENOM] = {
         .baseHP = 85, .baseAttack = 90, .baseDefense = 75, .baseSpAttack = 70, .baseSpDefense = 105, .baseSpeed = 50,
@@ -1959,7 +1959,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewWHIFFET, gOverworldPalette_AfterlightNewWHIFFET)
         .levelUpLearnset = sAfterlightAuditWHIFFETLevelUpLearnset, .teachableLearnset = sAfterlightAuditWHIFFETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_TOXIQUE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 27, SPECIES_TOXIQUE}),
     },
     [SPECIES_TOXIQUE] = {
         .baseHP = 95, .baseAttack = 65, .baseDefense = 90, .baseSpAttack = 75, .baseSpDefense = 130, .baseSpeed = 35,
@@ -2004,7 +2004,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewRIMELET, gOverworldPalette_AfterlightNewRIMELET)
         .levelUpLearnset = sAfterlightAuditRIMELETLevelUpLearnset, .teachableLearnset = sAfterlightAuditRIMELETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_LACEARACH}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 31, SPECIES_LACEARACH}),
     },
     [SPECIES_LACEARACH] = {
         .baseHP = 65, .baseAttack = 110, .baseDefense = 70, .baseSpAttack = 80, .baseSpDefense = 70, .baseSpeed = 110,
@@ -2049,7 +2049,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCOILKIND, gOverworldPalette_AfterlightNewCOILKIND)
         .levelUpLearnset = sAfterlightAuditCOILKINDLevelUpLearnset, .teachableLearnset = sAfterlightAuditCOILKINDTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_VOLTFORGE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 31, SPECIES_VOLTFORGE}),
     },
     [SPECIES_VOLTFORGE] = {
         .baseHP = 90, .baseAttack = 110, .baseDefense = 105, .baseSpAttack = 115, .baseSpDefense = 55, .baseSpeed = 30,
@@ -2094,7 +2094,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewHISSPER, gOverworldPalette_AfterlightNewHISSPER)
         .levelUpLearnset = sAfterlightAuditHISSPERLevelUpLearnset, .teachableLearnset = sAfterlightAuditHISSPERTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_NIGHTWIGHT}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 33, SPECIES_NIGHTWIGHT}),
     },
     [SPECIES_NIGHTWIGHT] = {
         .baseHP = 65, .baseAttack = 65, .baseDefense = 60, .baseSpAttack = 120, .baseSpDefense = 85, .baseSpeed = 110,
@@ -2139,7 +2139,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewSPRAR, gOverworldPalette_AfterlightNewSPRAR)
         .levelUpLearnset = sAfterlightAuditSPRARLevelUpLearnset, .teachableLearnset = sAfterlightAuditSPRARTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_BAMBUTSU}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_BAMBUTSU}),
     },
     [SPECIES_BAMBUTSU] = {
         .baseHP = 80, .baseAttack = 110, .baseDefense = 100, .baseSpAttack = 70, .baseSpDefense = 80, .baseSpeed = 65,
@@ -2184,7 +2184,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewWICKRIME, gOverworldPalette_AfterlightNewWICKRIME)
         .levelUpLearnset = sAfterlightAuditWICKRIMELevelUpLearnset, .teachableLearnset = sAfterlightAuditWICKRIMETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_FROSTERN}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 31, SPECIES_FROSTERN}),
     },
     [SPECIES_FROSTERN] = {
         .baseHP = 75, .baseAttack = 80, .baseDefense = 60, .baseSpAttack = 115, .baseSpDefense = 75, .baseSpeed = 100,
@@ -2229,7 +2229,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewTWIRLACE, gOverworldPalette_AfterlightNewTWIRLACE)
         .levelUpLearnset = sAfterlightAuditTWIRLACELevelUpLearnset, .teachableLearnset = sAfterlightAuditTWIRLACETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_GRANDRIBBON}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 31, SPECIES_GRANDRIBBON}),
     },
     [SPECIES_GRANDRIBBON] = {
         .baseHP = 75, .baseAttack = 105, .baseDefense = 75, .baseSpAttack = 75, .baseSpDefense = 80, .baseSpeed = 95,
@@ -2274,7 +2274,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewBAGRIT, gOverworldPalette_AfterlightNewBAGRIT)
         .levelUpLearnset = sAfterlightAuditBAGRITLevelUpLearnset, .teachableLearnset = sAfterlightAuditBAGRITTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_DOJOYAMA}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 29, SPECIES_DOJOYAMA}),
     },
     [SPECIES_DOJOYAMA] = {
         .baseHP = 140, .baseAttack = 110, .baseDefense = 75, .baseSpAttack = 35, .baseSpDefense = 105, .baseSpeed = 35,
@@ -2319,7 +2319,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewDRIZZLET, gOverworldPalette_AfterlightNewDRIZZLET)
         .levelUpLearnset = sAfterlightAuditDRIZZLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditDRIZZLETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_PARASOLUS}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_PARASOLUS}),
     },
     [SPECIES_PARASOLUS] = {
         .baseHP = 100, .baseAttack = 65, .baseDefense = 85, .baseSpAttack = 90, .baseSpDefense = 90, .baseSpeed = 75,
