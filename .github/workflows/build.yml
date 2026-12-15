@@ -49,11 +49,16 @@ jobs:
         env:
           GAME_VERSION: EMERALD
         run: make -j$(nproc) -O all
+      - name: Name versioned ROM
+        run: |
+          version="$(cat VERSION)"
+          cp pokeemerald.gba "Afterlight-v${version}.gba"
+          echo "AFTERLIGHT_VERSION=$version" >> "$GITHUB_ENV"
       - name: Upload Afterlight ROM
         uses: actions/upload-artifact@v4
         with:
-          name: Afterlight-ROM
-          path: pokeemerald.gba
+          name: Afterlight-v${{ env.AFTERLIGHT_VERSION }}
+          path: Afterlight-v*.gba
           if-no-files-found: error
 
   release:

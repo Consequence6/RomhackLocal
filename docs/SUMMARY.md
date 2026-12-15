@@ -165,3 +165,6 @@
 - [Afterlight family stat proposal](afterlight_57_family_stat_proposal.md)
 - [Afterlight stat design v0.3](afterlight_stat_design_v0.3.md)
 - [Afterlight balance and early Exp. All v0.4](afterlight_balance_and_early_exp_all_v0.4.md)
+
+- [Afterlight v0.2.1.11](releases/v0.2.1.11.md)
+- [Afterlight evolution shakeup](afterlight_evolution_shakeup_v0.1.md)
