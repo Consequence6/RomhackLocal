@@ -133,6 +133,10 @@ jobs:
           TEST: 1
         run: |
           chmod +x tools/mgba/mgba-rom-test
+          # Check the fast performance regression cases before the full suite.
+          make -j$(nproc) check TESTS='AI thinking time'
+          # TESTS is embedded at link time; relink to clear the prefix filter.
+          rm -f pokeemerald-test.elf
           make -j$(nproc) check
 
   # Gate job: satisfies the "build" branch protection rule.
