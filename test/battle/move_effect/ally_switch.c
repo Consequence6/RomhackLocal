@@ -497,15 +497,16 @@ DOUBLE_BATTLE_TEST("Ally Switch updates attract battler")
         OPPONENT(SPECIES_CLEFAIRY) { Speed(20); Gender(MON_FEMALE); Ability(ABILITY_CUTE_CHARM); }
         OPPONENT(SPECIES_RALTS)    { Speed(30); }
     } WHEN {
-        TURN { MOVE(opponentLeft, MOVE_ATTRACT, target: playerLeft); }
-        TURN { MOVE(opponentRight, MOVE_ALLY_SWITCH); }
-        TURN {}
+        TURN { MOVE(playerLeft, MOVE_SPLASH); MOVE(playerRight, MOVE_SPLASH); MOVE(opponentLeft, MOVE_ATTRACT, target: playerLeft); MOVE(opponentRight, MOVE_SPLASH); }
+        TURN { MOVE(playerLeft, MOVE_SPLASH); MOVE(playerRight, MOVE_SPLASH); MOVE(opponentLeft, MOVE_SPLASH); MOVE(opponentRight, MOVE_ALLY_SWITCH); }
+        TURN { MOVE(playerLeft, MOVE_SPLASH); MOVE(playerRight, MOVE_SPLASH); MOVE(opponentLeft, MOVE_SPLASH); MOVE(opponentRight, MOVE_SPLASH); }
     } SCENE {
         // turn 1
         MESSAGE("The opposing Clefairy used Attract!");
         ANIMATION(ANIM_TYPE_STATUS, B_ANIM_STATUS_INFATUATION, playerLeft);
         // turn 2
         MESSAGE("The opposing Ralts used Ally Switch!");
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_ALLY_SWITCH, opponentRight);
         MESSAGE("The opposing Ralts and the opposing Clefairy switched places!");
         // turn 3
         MESSAGE("Wobbuffet is in love with the opposing Clefairy!"); // tracks attract battler

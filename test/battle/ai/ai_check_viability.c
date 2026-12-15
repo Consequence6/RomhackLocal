@@ -222,24 +222,24 @@ AI_SINGLE_BATTLE_TEST("AI can choose Counter or Mirror Coat if the predicted mov
 {
     enum Move playerMove = MOVE_NONE, opponentMove = MOVE_NONE;
 
-    PARAMETRIZE { playerMove = MOVE_BODY_SLAM; opponentMove = MOVE_COUNTER; }
-    PARAMETRIZE { playerMove = MOVE_POWER_GEM; opponentMove = MOVE_MIRROR_COAT; }
+    PARAMETRIZE { playerMove = MOVE_SEISMIC_TOSS; opponentMove = MOVE_COUNTER; }
+    PARAMETRIZE { playerMove = MOVE_NIGHT_SHADE; opponentMove = MOVE_MIRROR_COAT; }
 
+    // Fixed damage: incoming 30, ordinary attack 50, reflected attack 60.
     GIVEN {
         ASSUME(GetMoveEffect(MOVE_COUNTER) == EFFECT_REFLECT_DAMAGE);
         ASSUME(GetMoveReflectDamage_DamageCategories(MOVE_COUNTER) == (1u << DAMAGE_CATEGORY_PHYSICAL));
         ASSUME(GetMoveEffect(MOVE_MIRROR_COAT) == EFFECT_REFLECT_DAMAGE);
         ASSUME(GetMoveReflectDamage_DamageCategories(MOVE_MIRROR_COAT) == (1u << DAMAGE_CATEGORY_SPECIAL));
-        ASSUME(GetMoveCategory(MOVE_BODY_SLAM) == DAMAGE_CATEGORY_PHYSICAL);
-        ASSUME(GetMoveCategory(MOVE_POWER_GEM) == DAMAGE_CATEGORY_SPECIAL);
-        ASSUME(GetMovePower(MOVE_POWER_GEM) == 80); // Gen 5's 70 power causes the test to fail
+        ASSUME(GetMoveCategory(MOVE_SEISMIC_TOSS) == DAMAGE_CATEGORY_PHYSICAL);
+        ASSUME(GetMoveCategory(MOVE_NIGHT_SHADE) == DAMAGE_CATEGORY_SPECIAL);
         AI_FLAGS(AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT);
-        PLAYER(SPECIES_WOBBUFFET) { Speed(1); }
-        OPPONENT(SPECIES_WOBBUFFET) { HP(102); Speed(100); Moves(opponentMove, MOVE_BODY_SLAM); }
+        PLAYER(SPECIES_WOBBUFFET) { Level(30); HP(1000); MaxHP(1000); Speed(1); }
+        OPPONENT(SPECIES_WOBBUFFET) { Level(50); HP(90); Speed(100); Moves(opponentMove, MOVE_SEISMIC_TOSS); }
     } WHEN {
-        TURN { MOVE(player, playerMove); EXPECT_MOVE(opponent, MOVE_BODY_SLAM); }
+        TURN { MOVE(player, playerMove); EXPECT_MOVE(opponent, MOVE_SEISMIC_TOSS); }
         TURN { MOVE(player, playerMove); EXPECT_MOVE(opponent, opponentMove); }
-        TURN { MOVE(player, playerMove); EXPECT_MOVE(opponent, MOVE_BODY_SLAM); }
+        TURN { MOVE(player, playerMove); EXPECT_MOVE(opponent, MOVE_SEISMIC_TOSS); }
     } SCENE {
         MESSAGE("The opposing Wobbuffet fainted!");
     }

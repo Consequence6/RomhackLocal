@@ -599,19 +599,20 @@ AI_SINGLE_BATTLE_TEST("AI uses a guaranteed KO move instead of the move with the
     PARAMETRIZE { flags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY; }
     PARAMETRIZE { flags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT; }
 
+    // No Guard preserves an accurate, effect-free 80-power Normal comparison.
     GIVEN {
         ASSUME(GetMoveCriticalHitStage(MOVE_SLASH) == 1);
         ASSUME(GetMovePower(MOVE_SLASH) == 70);
-        ASSUME(GetMovePower(MOVE_BODY_SLAM) == 85);
-        ASSUME(GetMoveType(MOVE_SLASH) == GetMoveType(MOVE_BODY_SLAM));
-        ASSUME(GetMoveCategory(MOVE_SLASH) == GetMoveCategory(MOVE_BODY_SLAM));
+        ASSUME(GetMovePower(MOVE_MEGA_PUNCH) == 80);
+        ASSUME(GetMoveType(MOVE_SLASH) == GetMoveType(MOVE_MEGA_PUNCH));
+        ASSUME(GetMoveCategory(MOVE_SLASH) == GetMoveCategory(MOVE_MEGA_PUNCH));
         AI_FLAGS(flags);
-        PLAYER(SPECIES_WOBBUFFET) { HP(225); }
-        OPPONENT(SPECIES_ABSOL) { Ability(ABILITY_SUPER_LUCK); Moves(MOVE_SLASH, MOVE_BODY_SLAM); }
+        PLAYER(SPECIES_WOBBUFFET) { HP(225); Ability(ABILITY_NO_GUARD); }
+        OPPONENT(SPECIES_ABSOL) { Ability(ABILITY_SUPER_LUCK); Moves(MOVE_SLASH, MOVE_MEGA_PUNCH); }
     } WHEN {
         TURN { EXPECT_MOVE(opponent, MOVE_SLASH); }
         if (flags & AI_FLAG_TRY_TO_FAINT)
-            TURN { EXPECT_MOVE(opponent, MOVE_BODY_SLAM); }
+            TURN { EXPECT_MOVE(opponent, MOVE_MEGA_PUNCH); }
         else
             TURN { EXPECT_MOVE(opponent, MOVE_SLASH); }
     } SCENE {
