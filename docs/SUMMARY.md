@@ -161,3 +161,7 @@
 - [Afterlight balance and trainers v0.2](afterlight_balance_and_trainers_v0.2.md)
 - [Afterlight encounters and teams v0.2.4](afterlight_encounters_and_teams_v0.2.4.md)
 - [Afterlight trainer training v0.1](afterlight_trainer_training_v0.1.md)
+
+- [Afterlight family stat proposal](afterlight_57_family_stat_proposal.md)
+- [Afterlight stat design v0.3](afterlight_stat_design_v0.3.md)
+- [Afterlight balance and early Exp. All v0.4](afterlight_balance_and_early_exp_all_v0.4.md)

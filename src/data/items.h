@@ -3556,10 +3556,7 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("Gooey Mulch"),
         .price = 200,
     #if OW_BERRY_MULCH_USAGE == TRUE
-        .description = COMPOUND_STRING(
-            "Ups the times new\n"
-            "plants grow where\n"
-            "mature ones withered."),
+        .description = COMPOUND_STRING("Allows more rounds\nof Berry regrowth."),
     #else
         .description = COMPOUND_STRING(
             "It appears to be\n"
@@ -3582,10 +3579,7 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("Rich Mulch"),
         .price = 200,
     #if OW_BERRY_MULCH_USAGE == TRUE
-        .description = COMPOUND_STRING(
-            "A fertilizer for\n"
-            "growing Berries that\n"
-            "increases the harvest."),
+        .description = COMPOUND_STRING("Fertilizer that\nincreases the\nBerry harvest."),
     #else
         .description = COMPOUND_STRING(
             "It appears to be\n"
@@ -3608,10 +3602,7 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("Surprise Mulch"),
         .price = 200,
     #if OW_BERRY_MULCH_USAGE == TRUE
-        .description = COMPOUND_STRING(
-            "A fertilizer for\n"
-            "growing Berries that\n"
-            "causes mutations."),
+        .description = COMPOUND_STRING("Fertilizer that\ncauses Berry\nmutations."),
     #else
         .description = COMPOUND_STRING(
             "It appears to be\n"
@@ -3634,10 +3625,7 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("Boost Mulch"),
         .price = 200,
     #if OW_BERRY_MULCH_USAGE == TRUE
-        .description = COMPOUND_STRING(
-            "Increases the Berry\n"
-            "harvest that can be\n"
-            "grown by watering."),
+        .description = COMPOUND_STRING("Boosts the Berry\nharvest gained\nfrom watering."),
     #else
         .description = COMPOUND_STRING(
             "It appears to be\n"
@@ -3660,10 +3648,7 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("Amaze Mulch"),
         .price = 200,
     #if OW_BERRY_MULCH_USAGE == TRUE
-        .description = COMPOUND_STRING(
-            "A fertilizer with the\n"
-            "effects of Rich, Boost,\n"
-            "and Surprise Mulch."),
+        .description = COMPOUND_STRING("Combines Rich,\nBoost, and Surprise\nMulch effects."),
     #else
         .description = COMPOUND_STRING(
             "It appears to be\n"
@@ -10624,7 +10609,7 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("Unused"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_NONE,
-        .description = COMPOUND_STRING("An unavailable item."),
+        .description = COMPOUND_STRING("Unavailable item."),
         .pocket = POCKET_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -13491,10 +13476,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("HM05"),
         .price = 0,
-        .description = COMPOUND_STRING(
-            "Electric light\n"
-            "resets all Pokemon's\n"
-            "stat changes."),
+        .description = COMPOUND_STRING("Resets all Pokemon\nstat changes."),
         .importance = 1,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,

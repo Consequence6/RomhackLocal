@@ -13,19 +13,16 @@ SINGLE_BATTLE_TEST("Snow Cloak prevents damage from hail")
     }
 }
 
-SINGLE_BATTLE_TEST("Snow Cloak increases evasion during hail")
+SINGLE_BATTLE_TEST("Snow Cloak does not reduce accuracy in hail")
 {
-    PASSES_RANDOMLY(4, 5, RNG_ACCURACY);
+    PASSES_RANDOMLY(85, 100, RNG_ACCURACY);
     GIVEN {
-        ASSUME(GetMoveAccuracy(MOVE_POUND) == 100);
-        PLAYER(SPECIES_GLACEON) { Ability(ABILITY_SNOW_CLOAK); }
-        OPPONENT(SPECIES_WOBBUFFET);
+        PLAYER(SPECIES_GLACEON) { Ability(ABILITY_SNOW_CLOAK); HP(1000); MaxHP(1000); }
+        OPPONENT(SPECIES_WOBBUFFET) { Ability(ABILITY_MAGIC_GUARD); }
     } WHEN {
         TURN { MOVE(opponent, MOVE_HAIL); }
-        TURN { MOVE(opponent, MOVE_POUND); }
-    } SCENE {
-        HP_BAR(player);
-    }
+        TURN { MOVE(opponent, MOVE_TAKE_DOWN); }
+    } SCENE { HP_BAR(player); }
 }
 
 SINGLE_BATTLE_TEST("Snow Cloak doesn't increase evasion if Cloud Nine/Air Lock is on the field")
@@ -41,17 +38,21 @@ SINGLE_BATTLE_TEST("Snow Cloak doesn't increase evasion if Cloud Nine/Air Lock i
     }
 }
 
-SINGLE_BATTLE_TEST("Snow Cloak increases evasion during snow")
+SINGLE_BATTLE_TEST("Snow Cloak slows noncontact attackers during hail and snow")
 {
-    PASSES_RANDOMLY(4, 5, RNG_ACCURACY);
+    enum Move weather, move;
+    PARAMETRIZE { weather = MOVE_HAIL; move = MOVE_WATER_GUN; }
+    PARAMETRIZE { weather = MOVE_SNOWSCAPE; move = MOVE_WATER_GUN; }
+    PARAMETRIZE { weather = MOVE_HAIL; move = MOVE_SCRATCH; }
+    PARAMETRIZE { weather = MOVE_SNOWSCAPE; move = MOVE_SCRATCH; }
     GIVEN {
-        ASSUME(GetMoveAccuracy(MOVE_POUND) == 100);
-        PLAYER(SPECIES_GLACEON) { Ability(ABILITY_SNOW_CLOAK); }
-        OPPONENT(SPECIES_WOBBUFFET);
+        PLAYER(SPECIES_GLACEON) { Ability(ABILITY_SNOW_CLOAK); HP(1000); MaxHP(1000); }
+        OPPONENT(SPECIES_WOBBUFFET) { Ability(ABILITY_MAGIC_GUARD); }
     } WHEN {
-        TURN { MOVE(opponent, MOVE_SNOWSCAPE); }
-        TURN { MOVE(opponent, MOVE_POUND); }
-    } SCENE {
-        HP_BAR(player);
+        TURN { MOVE(opponent, weather); }
+        TURN { MOVE(opponent, move); }
+    } THEN {
+        EXPECT_EQ(opponent->statStages[STAT_SPEED], DEFAULT_STAT_STAGE - (move == MOVE_WATER_GUN));
     }
 }
+

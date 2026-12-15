@@ -506,10 +506,12 @@ DOUBLE_BATTLE_TEST("Ally Switch updates attract battler")
         ANIMATION(ANIM_TYPE_STATUS, B_ANIM_STATUS_INFATUATION, playerLeft);
         // turn 2
         MESSAGE("The opposing Ralts used Ally Switch!");
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_ALLY_SWITCH, opponentRight);
         MESSAGE("The opposing Ralts and the opposing Clefairy switched places!");
         // turn 3
         MESSAGE("Wobbuffet is in love with the opposing Clefairy!"); // tracks attract battler
+    } THEN {
+        EXPECT_EQ(opponentLeft->species, SPECIES_RALTS);
+        EXPECT_EQ(opponentRight->species, SPECIES_CLEFAIRY);
     }
 }
 

@@ -6816,7 +6816,19 @@ static inline u32 CalcMoveBasePowerAfterModifiers(struct DamageContext *ctx)
         return 60;
     }
 
-    return AfterlightModifyPower(ctx, uq4_12_multiply_by_int_half_down(modifier, basePower));
+    // Most AI damage candidates have no custom power effect. Avoid calling the
+    // custom modifier for every ordinary candidate during switch evaluation.
+    static const bool8 customPower[ABILITIES_COUNT] = {
+        [ABILITY_SPICY] = TRUE,
+        [ABILITY_UNSHACKLED] = TRUE,
+        [ABILITY_TORRENT] = TRUE,
+        [ABILITY_TELEPATHY] = TRUE,
+        [ABILITY_FLOWER_VEIL] = TRUE,
+    };
+    u32 power = uq4_12_multiply_by_int_half_down(modifier, basePower);
+    if (customPower[ctx->abilities[ctx->battlerAtk]] || ctx->abilities[ctx->battlerDef] == ABILITY_PRESSURE)
+        return AfterlightModifyPower(ctx, power);
+    return power;
 }
 
 static bool32 IsRuinStatusActive(u32 fieldEffect)

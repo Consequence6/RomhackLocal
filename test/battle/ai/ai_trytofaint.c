@@ -38,10 +38,10 @@ AI_SINGLE_BATTLE_TEST("AI will choose a priority move if it is slower then the t
         ASSUME(GetMovePriority(MOVE_QUICK_ATTACK) == 1);
         AI_FLAGS(AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT);
         PLAYER(SPECIES_WOBBUFFET) { Speed(100); }
-        OPPONENT(SPECIES_WOBBUFFET) { HP(60); Speed(1); Moves(MOVE_QUICK_ATTACK, MOVE_STRENGTH); }
+        OPPONENT(SPECIES_WOBBUFFET) { HP(60); Speed(1); Moves(MOVE_QUICK_ATTACK, MOVE_BODY_SLAM); }
     } WHEN {
-        TURN { MOVE(player, MOVE_STRENGTH); EXPECT_MOVE(opponent, MOVE_STRENGTH); }
-        TURN { MOVE(player, MOVE_STRENGTH); EXPECT_MOVE(opponent, MOVE_QUICK_ATTACK); }
+        TURN { MOVE(player, MOVE_BODY_SLAM); EXPECT_MOVE(opponent, MOVE_BODY_SLAM); }
+        TURN { MOVE(player, MOVE_BODY_SLAM); EXPECT_MOVE(opponent, MOVE_QUICK_ATTACK); }
     } SCENE {
         MESSAGE("The opposing Wobbuffet fainted!");
     }
