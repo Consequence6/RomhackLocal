@@ -6,7 +6,7 @@ SootopolisCity_LotadAndSeedotHouse_EventScript_SeedotBrother::
 	lock
 	faceplayer
 	msgbox SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigSeedot, MSGBOX_DEFAULT
-	setvar VAR_0x8009, SPECIES_SEEDOT
+	setvar VAR_0x8009, SPECIES_TUMBLEVER
 	chooseboxmon SELECT_PC_MON_TRADE
 	waitstate
 	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, SootopolisCity_LotadAndSeedotHouse_EventScript_CancelShowSeedot
@@ -50,7 +50,7 @@ SootopolisCity_LotadAndSeedotHouse_EventScript_LotadBrother::
 	lock
 	faceplayer
 	msgbox SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigLotad, MSGBOX_DEFAULT
-	setvar VAR_0x8009, SPECIES_LOTAD
+	setvar VAR_0x8009, SPECIES_LILIP
 	chooseboxmon SELECT_PC_MON_TRADE
 	waitstate
 	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, SootopolisCity_LotadAndSeedotHouse_EventScript_CancelShowLotad
@@ -104,21 +104,21 @@ SootopolisCity_LotadAndSeedotHouse_EventScript_LotadSizeRecord::
 	end
 
 SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigSeedot:
-	.string "Do you know the POKéMON SEEDOT?\n"
+	.string "Do you know the POKéMON TUMBLEVER?\n"
 	.string "It's hardly ever seen in SOOTOPOLIS.\p"
-	.string "Anyway, I love big SEEDOT.\n"
+	.string "Anyway, I love big TUMBLEVER.\n"
 	.string "The bigger the better.\p"
 	.string "But my younger brother, he says that\n"
-	.string "LOTAD is bigger.\p"
+	.string "LILIP is bigger.\p"
 	.string "That's silly.\n"
-	.string "SEEDOT has to be bigger than that!\p"
-	.string "Huh? Do you have a SEEDOT with you?\n"
+	.string "TUMBLEVER has to be bigger than that!\p"
+	.string "Huh? Do you have a TUMBLEVER with you?\n"
 	.string "P-p-please, show me!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_GoshMightBeBiggerThanLotad:
 	.string "{STR_VAR_2}!\n"
 	.string "Oh, my gosh, this is a big one!\p"
-	.string "It might even beat the big LOTAD\n"
+	.string "It might even beat the big LILIP\n"
 	.string "my younger brother saw!\p"
 	.string "Thanks for showing me.\n"
 	.string "This is my thanks!$"
@@ -133,41 +133,41 @@ SootopolisCity_LotadAndSeedotHouse_Text_BagCrammedFull1:
 
 SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerSeedot:
 	.string "{STR_VAR_2}, is it?\p"
-	.string "Hmm… I've seen a bigger SEEDOT\n"
+	.string "Hmm… I've seen a bigger TUMBLEVER\n"
 	.string "than this one.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotSeedot:
 	.string "Oh, now this is quite something…\n"
-	.string "But it's not a SEEDOT!$"
+	.string "But it's not a TUMBLEVER!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigSeedot:
-	.string "You don't have a big SEEDOT?\n"
+	.string "You don't have a big TUMBLEVER?\n"
 	.string "That's too bad…\p"
-	.string "If you get a big SEEDOT, please\n"
+	.string "If you get a big TUMBLEVER, please\n"
 	.string "come show me.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BiggestSeedotInHistory:
-	.string "The biggest SEEDOT in history!\n"
+	.string "The biggest TUMBLEVER in history!\n"
 	.string "{STR_VAR_2}'s {STR_VAR_3} giant!\p"
-	.string "A SEEDOT bigger than a LOTAD\n"
+	.string "A TUMBLEVER bigger than a LILIP\n"
 	.string "always wanted!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigLotad:
-	.string "Do you know the POKéMON LOTAD?\n"
+	.string "Do you know the POKéMON LILIP?\n"
 	.string "It's rarely seen in SOOTOPOLIS.\p"
-	.string "I love, I mean love, big LOTAD!\p"
-	.string "My big brother says that SEEDOT is\n"
+	.string "I love, I mean love, big LILIP!\p"
+	.string "My big brother says that TUMBLEVER is\n"
 	.string "bigger.\p"
 	.string "But that's wrong! Everyone knows that\n"
-	.string "LOTAD is a lot bigger.\p"
-	.string "Hunh? Do you have a LOTAD?\n"
+	.string "LILIP is a lot bigger.\p"
+	.string "Hunh? Do you have a LILIP?\n"
 	.string "P-p-please show me!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_WowMightBeBiggerThanSeedot:
 	.string "{STR_VAR_2}!\n"
 	.string "Wow, that is big!\p"
 	.string "It might be even bigger than the huge\n"
-	.string "SEEDOT my big brother saw.\p"
+	.string "TUMBLEVER my big brother saw.\p"
 	.string "Thanks for showing me!\n"
 	.string "This is my thanks!$"
 
@@ -181,22 +181,22 @@ SootopolisCity_LotadAndSeedotHouse_Text_BagCrammedFull2:
 
 SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerLotad:
 	.string "{STR_VAR_2}?\p"
-	.string "Hmm… I've seen a bigger LOTAD\n"
+	.string "Hmm… I've seen a bigger LILIP\n"
 	.string "than this one here.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotLotad:
 	.string "Well, isn't this something!\n"
-	.string "But it's no LOTAD!$"
+	.string "But it's no LILIP!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigLotad:
-	.string "Don't you have a big LOTAD?\n"
+	.string "Don't you have a big LILIP?\n"
 	.string "How disappointing…\p"
-	.string "If you get a big LOTAD, please\n"
+	.string "If you get a big LILIP, please\n"
 	.string "come show me!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BiggestLotadInHistory:
-	.string "The biggest LOTAD in history!\n"
+	.string "The biggest LILIP in history!\n"
 	.string "{STR_VAR_2}'s {STR_VAR_3} colossus!\p"
-	.string "A LOTAD bigger than a SEEDOT\n"
+	.string "A LILIP bigger than a TUMBLEVER\n"
 	.string "always wanted!$"
 

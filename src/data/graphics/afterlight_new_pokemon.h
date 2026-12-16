@@ -1039,3 +1039,373 @@ const u32 gObjectEventPic_AfterlightNewPARASOLUS[] = INCGFX_COMP("graphics/pokem
 const u16 gOverworldPalette_AfterlightNewPARASOLUS[] = INCGFX_U16("graphics/pokemon/afterlight/parasolus/overworld_normal.pal", ".gbapal");
 #endif
 #endif
+
+// Afterlight Batch 2 and updated Thermacaque overworld assets.
+const u32 gMonFrontPic_AfterlightNewSTITCHIT[] = INCGFX_U32("graphics/pokemon/afterlight/stitchit/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewSTITCHIT[] = INCGFX_U32("graphics/pokemon/afterlight/stitchit/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewSTITCHIT[] = INCGFX_U16("graphics/pokemon/afterlight/stitchit/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewSTITCHIT[] = INCGFX_U8("graphics/pokemon/afterlight/stitchit/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewSTITCHIT[] = INCGFX_COMP("graphics/pokemon/afterlight/stitchit/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewSTITCHIT[] = INCGFX_U16("graphics/pokemon/afterlight/stitchit/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewFORSAKNIT[] = INCGFX_U32("graphics/pokemon/afterlight/forsaknit/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewFORSAKNIT[] = INCGFX_U32("graphics/pokemon/afterlight/forsaknit/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewFORSAKNIT[] = INCGFX_U16("graphics/pokemon/afterlight/forsaknit/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewFORSAKNIT[] = INCGFX_U8("graphics/pokemon/afterlight/forsaknit/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewFORSAKNIT[] = INCGFX_COMP("graphics/pokemon/afterlight/forsaknit/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewFORSAKNIT[] = INCGFX_U16("graphics/pokemon/afterlight/forsaknit/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewCENSPRIG[] = INCGFX_U32("graphics/pokemon/afterlight/censprig/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewCENSPRIG[] = INCGFX_U32("graphics/pokemon/afterlight/censprig/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewCENSPRIG[] = INCGFX_U16("graphics/pokemon/afterlight/censprig/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewCENSPRIG[] = INCGFX_U8("graphics/pokemon/afterlight/censprig/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewCENSPRIG[] = INCGFX_COMP("graphics/pokemon/afterlight/censprig/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewCENSPRIG[] = INCGFX_U16("graphics/pokemon/afterlight/censprig/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewINCENSAGE[] = INCGFX_U32("graphics/pokemon/afterlight/incensage/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewINCENSAGE[] = INCGFX_U32("graphics/pokemon/afterlight/incensage/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewINCENSAGE[] = INCGFX_U16("graphics/pokemon/afterlight/incensage/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewINCENSAGE[] = INCGFX_U8("graphics/pokemon/afterlight/incensage/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewINCENSAGE[] = INCGFX_COMP("graphics/pokemon/afterlight/incensage/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewINCENSAGE[] = INCGFX_U16("graphics/pokemon/afterlight/incensage/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewNEURILIT[] = INCGFX_U32("graphics/pokemon/afterlight/neurilit/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewNEURILIT[] = INCGFX_U32("graphics/pokemon/afterlight/neurilit/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewNEURILIT[] = INCGFX_U16("graphics/pokemon/afterlight/neurilit/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewNEURILIT[] = INCGFX_U8("graphics/pokemon/afterlight/neurilit/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewNEURILIT[] = INCGFX_COMP("graphics/pokemon/afterlight/neurilit/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewNEURILIT[] = INCGFX_U16("graphics/pokemon/afterlight/neurilit/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewPSYNAPSE[] = INCGFX_U32("graphics/pokemon/afterlight/psynapse/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewPSYNAPSE[] = INCGFX_U32("graphics/pokemon/afterlight/psynapse/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewPSYNAPSE[] = INCGFX_U16("graphics/pokemon/afterlight/psynapse/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewPSYNAPSE[] = INCGFX_U8("graphics/pokemon/afterlight/psynapse/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewPSYNAPSE[] = INCGFX_COMP("graphics/pokemon/afterlight/psynapse/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewPSYNAPSE[] = INCGFX_U16("graphics/pokemon/afterlight/psynapse/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewGLOAMBIT[] = INCGFX_U32("graphics/pokemon/afterlight/gloambit/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewGLOAMBIT[] = INCGFX_U32("graphics/pokemon/afterlight/gloambit/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewGLOAMBIT[] = INCGFX_U16("graphics/pokemon/afterlight/gloambit/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewGLOAMBIT[] = INCGFX_U8("graphics/pokemon/afterlight/gloambit/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewGLOAMBIT[] = INCGFX_COMP("graphics/pokemon/afterlight/gloambit/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewGLOAMBIT[] = INCGFX_U16("graphics/pokemon/afterlight/gloambit/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewUMBRAVOLT[] = INCGFX_U32("graphics/pokemon/afterlight/umbravolt/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewUMBRAVOLT[] = INCGFX_U32("graphics/pokemon/afterlight/umbravolt/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewUMBRAVOLT[] = INCGFX_U16("graphics/pokemon/afterlight/umbravolt/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewUMBRAVOLT[] = INCGFX_U8("graphics/pokemon/afterlight/umbravolt/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewUMBRAVOLT[] = INCGFX_COMP("graphics/pokemon/afterlight/umbravolt/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewUMBRAVOLT[] = INCGFX_U16("graphics/pokemon/afterlight/umbravolt/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewWHIRLEAF[] = INCGFX_U32("graphics/pokemon/afterlight/whirleaf/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewWHIRLEAF[] = INCGFX_U32("graphics/pokemon/afterlight/whirleaf/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewWHIRLEAF[] = INCGFX_U16("graphics/pokemon/afterlight/whirleaf/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewWHIRLEAF[] = INCGFX_U8("graphics/pokemon/afterlight/whirleaf/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewWHIRLEAF[] = INCGFX_COMP("graphics/pokemon/afterlight/whirleaf/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewWHIRLEAF[] = INCGFX_U16("graphics/pokemon/afterlight/whirleaf/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewGALESYCAM[] = INCGFX_U32("graphics/pokemon/afterlight/galesycam/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewGALESYCAM[] = INCGFX_U32("graphics/pokemon/afterlight/galesycam/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewGALESYCAM[] = INCGFX_U16("graphics/pokemon/afterlight/galesycam/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewGALESYCAM[] = INCGFX_U8("graphics/pokemon/afterlight/galesycam/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewGALESYCAM[] = INCGFX_COMP("graphics/pokemon/afterlight/galesycam/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewGALESYCAM[] = INCGFX_U16("graphics/pokemon/afterlight/galesycam/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewETCHLING[] = INCGFX_U32("graphics/pokemon/afterlight/etchling/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewETCHLING[] = INCGFX_U32("graphics/pokemon/afterlight/etchling/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewETCHLING[] = INCGFX_U16("graphics/pokemon/afterlight/etchling/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewETCHLING[] = INCGFX_U8("graphics/pokemon/afterlight/etchling/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewETCHLING[] = INCGFX_COMP("graphics/pokemon/afterlight/etchling/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewETCHLING[] = INCGFX_U16("graphics/pokemon/afterlight/etchling/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewGEOGRYPH[] = INCGFX_U32("graphics/pokemon/afterlight/geogryph/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewGEOGRYPH[] = INCGFX_U32("graphics/pokemon/afterlight/geogryph/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewGEOGRYPH[] = INCGFX_U16("graphics/pokemon/afterlight/geogryph/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewGEOGRYPH[] = INCGFX_U8("graphics/pokemon/afterlight/geogryph/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewGEOGRYPH[] = INCGFX_COMP("graphics/pokemon/afterlight/geogryph/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewGEOGRYPH[] = INCGFX_U16("graphics/pokemon/afterlight/geogryph/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewVEILID[] = INCGFX_U32("graphics/pokemon/afterlight/veilid/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewVEILID[] = INCGFX_U32("graphics/pokemon/afterlight/veilid/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewVEILID[] = INCGFX_U16("graphics/pokemon/afterlight/veilid/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewVEILID[] = INCGFX_U8("graphics/pokemon/afterlight/veilid/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewVEILID[] = INCGFX_COMP("graphics/pokemon/afterlight/veilid/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewVEILID[] = INCGFX_U16("graphics/pokemon/afterlight/veilid/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewMASQUILE[] = INCGFX_U32("graphics/pokemon/afterlight/masquile/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewMASQUILE[] = INCGFX_U32("graphics/pokemon/afterlight/masquile/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewMASQUILE[] = INCGFX_U16("graphics/pokemon/afterlight/masquile/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewMASQUILE[] = INCGFX_U8("graphics/pokemon/afterlight/masquile/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewMASQUILE[] = INCGFX_COMP("graphics/pokemon/afterlight/masquile/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewMASQUILE[] = INCGFX_U16("graphics/pokemon/afterlight/masquile/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewSPARKOEY[] = INCGFX_U32("graphics/pokemon/afterlight/sparkoey/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewSPARKOEY[] = INCGFX_U32("graphics/pokemon/afterlight/sparkoey/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewSPARKOEY[] = INCGFX_U16("graphics/pokemon/afterlight/sparkoey/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewSPARKOEY[] = INCGFX_U8("graphics/pokemon/afterlight/sparkoey/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewSPARKOEY[] = INCGFX_COMP("graphics/pokemon/afterlight/sparkoey/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewSPARKOEY[] = INCGFX_U16("graphics/pokemon/afterlight/sparkoey/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewAMPEROO[] = INCGFX_U32("graphics/pokemon/afterlight/amperoo/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewAMPEROO[] = INCGFX_U32("graphics/pokemon/afterlight/amperoo/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewAMPEROO[] = INCGFX_U16("graphics/pokemon/afterlight/amperoo/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewAMPEROO[] = INCGFX_U8("graphics/pokemon/afterlight/amperoo/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewAMPEROO[] = INCGFX_COMP("graphics/pokemon/afterlight/amperoo/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewAMPEROO[] = INCGFX_U16("graphics/pokemon/afterlight/amperoo/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewKINETRIC[] = INCGFX_U32("graphics/pokemon/afterlight/kinetric/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewKINETRIC[] = INCGFX_U32("graphics/pokemon/afterlight/kinetric/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewKINETRIC[] = INCGFX_U16("graphics/pokemon/afterlight/kinetric/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewKINETRIC[] = INCGFX_U8("graphics/pokemon/afterlight/kinetric/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewKINETRIC[] = INCGFX_COMP("graphics/pokemon/afterlight/kinetric/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewKINETRIC[] = INCGFX_U16("graphics/pokemon/afterlight/kinetric/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewDUNUZZLE[] = INCGFX_U32("graphics/pokemon/afterlight/dunuzzle/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewDUNUZZLE[] = INCGFX_U32("graphics/pokemon/afterlight/dunuzzle/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewDUNUZZLE[] = INCGFX_U16("graphics/pokemon/afterlight/dunuzzle/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewDUNUZZLE[] = INCGFX_U8("graphics/pokemon/afterlight/dunuzzle/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewDUNUZZLE[] = INCGFX_COMP("graphics/pokemon/afterlight/dunuzzle/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewDUNUZZLE[] = INCGFX_U16("graphics/pokemon/afterlight/dunuzzle/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewSILICELLE[] = INCGFX_U32("graphics/pokemon/afterlight/silicelle/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewSILICELLE[] = INCGFX_U32("graphics/pokemon/afterlight/silicelle/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewSILICELLE[] = INCGFX_U16("graphics/pokemon/afterlight/silicelle/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewSILICELLE[] = INCGFX_U8("graphics/pokemon/afterlight/silicelle/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewSILICELLE[] = INCGFX_COMP("graphics/pokemon/afterlight/silicelle/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewSILICELLE[] = INCGFX_U16("graphics/pokemon/afterlight/silicelle/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewGULDEEP[] = INCGFX_U32("graphics/pokemon/afterlight/guldeep/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewGULDEEP[] = INCGFX_U32("graphics/pokemon/afterlight/guldeep/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewGULDEEP[] = INCGFX_U16("graphics/pokemon/afterlight/guldeep/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewGULDEEP[] = INCGFX_U8("graphics/pokemon/afterlight/guldeep/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewGULDEEP[] = INCGFX_COMP("graphics/pokemon/afterlight/guldeep/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewGULDEEP[] = INCGFX_U16("graphics/pokemon/afterlight/guldeep/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewABYSSMAW[] = INCGFX_U32("graphics/pokemon/afterlight/abyssmaw/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewABYSSMAW[] = INCGFX_U32("graphics/pokemon/afterlight/abyssmaw/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewABYSSMAW[] = INCGFX_U16("graphics/pokemon/afterlight/abyssmaw/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewABYSSMAW[] = INCGFX_U8("graphics/pokemon/afterlight/abyssmaw/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewABYSSMAW[] = INCGFX_COMP("graphics/pokemon/afterlight/abyssmaw/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewABYSSMAW[] = INCGFX_U16("graphics/pokemon/afterlight/abyssmaw/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewDREADGULP[] = INCGFX_U32("graphics/pokemon/afterlight/dreadgulp/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewDREADGULP[] = INCGFX_U32("graphics/pokemon/afterlight/dreadgulp/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewDREADGULP[] = INCGFX_U16("graphics/pokemon/afterlight/dreadgulp/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewDREADGULP[] = INCGFX_U8("graphics/pokemon/afterlight/dreadgulp/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewDREADGULP[] = INCGFX_COMP("graphics/pokemon/afterlight/dreadgulp/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewDREADGULP[] = INCGFX_U16("graphics/pokemon/afterlight/dreadgulp/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewBRIARKIT[] = INCGFX_U32("graphics/pokemon/afterlight/briarkit/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewBRIARKIT[] = INCGFX_U32("graphics/pokemon/afterlight/briarkit/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewBRIARKIT[] = INCGFX_U16("graphics/pokemon/afterlight/briarkit/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewBRIARKIT[] = INCGFX_U8("graphics/pokemon/afterlight/briarkit/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewBRIARKIT[] = INCGFX_COMP("graphics/pokemon/afterlight/briarkit/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewBRIARKIT[] = INCGFX_U16("graphics/pokemon/afterlight/briarkit/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewVULPITHORN[] = INCGFX_U32("graphics/pokemon/afterlight/vulpithorn/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewVULPITHORN[] = INCGFX_U32("graphics/pokemon/afterlight/vulpithorn/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewVULPITHORN[] = INCGFX_U16("graphics/pokemon/afterlight/vulpithorn/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewVULPITHORN[] = INCGFX_U8("graphics/pokemon/afterlight/vulpithorn/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewVULPITHORN[] = INCGFX_COMP("graphics/pokemon/afterlight/vulpithorn/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewVULPITHORN[] = INCGFX_U16("graphics/pokemon/afterlight/vulpithorn/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewSHARDLE[] = INCGFX_U32("graphics/pokemon/afterlight/shardle/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewSHARDLE[] = INCGFX_U32("graphics/pokemon/afterlight/shardle/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewSHARDLE[] = INCGFX_U16("graphics/pokemon/afterlight/shardle/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewSHARDLE[] = INCGFX_U8("graphics/pokemon/afterlight/shardle/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewSHARDLE[] = INCGFX_COMP("graphics/pokemon/afterlight/shardle/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewSHARDLE[] = INCGFX_U16("graphics/pokemon/afterlight/shardle/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewOBSCIDIAN[] = INCGFX_U32("graphics/pokemon/afterlight/obscidian/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewOBSCIDIAN[] = INCGFX_U32("graphics/pokemon/afterlight/obscidian/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewOBSCIDIAN[] = INCGFX_U16("graphics/pokemon/afterlight/obscidian/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewOBSCIDIAN[] = INCGFX_U8("graphics/pokemon/afterlight/obscidian/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewOBSCIDIAN[] = INCGFX_COMP("graphics/pokemon/afterlight/obscidian/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewOBSCIDIAN[] = INCGFX_U16("graphics/pokemon/afterlight/obscidian/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewMIRRORGUE[] = INCGFX_U32("graphics/pokemon/afterlight/mirrorgue/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewMIRRORGUE[] = INCGFX_U32("graphics/pokemon/afterlight/mirrorgue/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewMIRRORGUE[] = INCGFX_U16("graphics/pokemon/afterlight/mirrorgue/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewMIRRORGUE[] = INCGFX_U8("graphics/pokemon/afterlight/mirrorgue/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewMIRRORGUE[] = INCGFX_COMP("graphics/pokemon/afterlight/mirrorgue/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewMIRRORGUE[] = INCGFX_U16("graphics/pokemon/afterlight/mirrorgue/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewSULFIZZ[] = INCGFX_U32("graphics/pokemon/afterlight/sulfizz/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewSULFIZZ[] = INCGFX_U32("graphics/pokemon/afterlight/sulfizz/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewSULFIZZ[] = INCGFX_U16("graphics/pokemon/afterlight/sulfizz/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewSULFIZZ[] = INCGFX_U8("graphics/pokemon/afterlight/sulfizz/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewSULFIZZ[] = INCGFX_COMP("graphics/pokemon/afterlight/sulfizz/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewSULFIZZ[] = INCGFX_U16("graphics/pokemon/afterlight/sulfizz/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewSCORCHUNK[] = INCGFX_U32("graphics/pokemon/afterlight/scorchunk/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewSCORCHUNK[] = INCGFX_U32("graphics/pokemon/afterlight/scorchunk/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewSCORCHUNK[] = INCGFX_U16("graphics/pokemon/afterlight/scorchunk/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewSCORCHUNK[] = INCGFX_U8("graphics/pokemon/afterlight/scorchunk/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewSCORCHUNK[] = INCGFX_COMP("graphics/pokemon/afterlight/scorchunk/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewSCORCHUNK[] = INCGFX_U16("graphics/pokemon/afterlight/scorchunk/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewDROSPARK[] = INCGFX_U32("graphics/pokemon/afterlight/drospark/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewDROSPARK[] = INCGFX_U32("graphics/pokemon/afterlight/drospark/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewDROSPARK[] = INCGFX_U16("graphics/pokemon/afterlight/drospark/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewDROSPARK[] = INCGFX_U8("graphics/pokemon/afterlight/drospark/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewDROSPARK[] = INCGFX_COMP("graphics/pokemon/afterlight/drospark/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewDROSPARK[] = INCGFX_U16("graphics/pokemon/afterlight/drospark/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewDROSURGE[] = INCGFX_U32("graphics/pokemon/afterlight/drosurge/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewDROSURGE[] = INCGFX_U32("graphics/pokemon/afterlight/drosurge/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewDROSURGE[] = INCGFX_U16("graphics/pokemon/afterlight/drosurge/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewDROSURGE[] = INCGFX_U8("graphics/pokemon/afterlight/drosurge/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewDROSURGE[] = INCGFX_COMP("graphics/pokemon/afterlight/drosurge/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewDROSURGE[] = INCGFX_U16("graphics/pokemon/afterlight/drosurge/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewFUNGLOW[] = INCGFX_U32("graphics/pokemon/afterlight/funglow/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewFUNGLOW[] = INCGFX_U32("graphics/pokemon/afterlight/funglow/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewFUNGLOW[] = INCGFX_U16("graphics/pokemon/afterlight/funglow/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewFUNGLOW[] = INCGFX_U8("graphics/pokemon/afterlight/funglow/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewFUNGLOW[] = INCGFX_COMP("graphics/pokemon/afterlight/funglow/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewFUNGLOW[] = INCGFX_U16("graphics/pokemon/afterlight/funglow/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewGALVANOX[] = INCGFX_U32("graphics/pokemon/afterlight/galvanox/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewGALVANOX[] = INCGFX_U32("graphics/pokemon/afterlight/galvanox/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewGALVANOX[] = INCGFX_U16("graphics/pokemon/afterlight/galvanox/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewGALVANOX[] = INCGFX_U8("graphics/pokemon/afterlight/galvanox/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewGALVANOX[] = INCGFX_COMP("graphics/pokemon/afterlight/galvanox/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewGALVANOX[] = INCGFX_U16("graphics/pokemon/afterlight/galvanox/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewMIASLET[] = INCGFX_U32("graphics/pokemon/afterlight/miaslet/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewMIASLET[] = INCGFX_U32("graphics/pokemon/afterlight/miaslet/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewMIASLET[] = INCGFX_U16("graphics/pokemon/afterlight/miaslet/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewMIASLET[] = INCGFX_U8("graphics/pokemon/afterlight/miaslet/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewMIASLET[] = INCGFX_COMP("graphics/pokemon/afterlight/miaslet/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewMIASLET[] = INCGFX_U16("graphics/pokemon/afterlight/miaslet/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+const u32 gMonFrontPic_AfterlightNewDELIRIELLE[] = INCGFX_U32("graphics/pokemon/afterlight/delirielle/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightNewDELIRIELLE[] = INCGFX_U32("graphics/pokemon/afterlight/delirielle/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightNewDELIRIELLE[] = INCGFX_U16("graphics/pokemon/afterlight/delirielle/normal.pal", ".gbapal");
+const u8 gMonIcon_AfterlightNewDELIRIELLE[] = INCGFX_U8("graphics/pokemon/afterlight/delirielle/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewDELIRIELLE[] = INCGFX_COMP("graphics/pokemon/afterlight/delirielle/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewDELIRIELLE[] = INCGFX_U16("graphics/pokemon/afterlight/delirielle/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewSIMMERIAN[] = INCGFX_COMP("graphics/pokemon/afterlight/simmerian/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewSIMMERIAN[] = INCGFX_U16("graphics/pokemon/afterlight/simmerian/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewONSENIAN[] = INCGFX_COMP("graphics/pokemon/afterlight/onsenian/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewONSENIAN[] = INCGFX_U16("graphics/pokemon/afterlight/onsenian/overworld_normal.pal", ".gbapal");
+#endif
+#endif
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightNewTHERMACAQUE[] = INCGFX_COMP("graphics/pokemon/afterlight/thermacaque/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_AfterlightNewTHERMACAQUE[] = INCGFX_U16("graphics/pokemon/afterlight/thermacaque/overworld_normal.pal", ".gbapal");
+#endif
+#endif

@@ -71,6 +71,11 @@ static bool32 IsSpeciesBannedByRandomSpeciesOptions(enum Species species, const 
     enum Species baseSpecies = GET_BASE_SPECIES_ID(species);
     const struct SpeciesInfo *speciesInfo = &gSpeciesInfo[species];
 
+    #if !TESTING
+    if (!IS_FRLG && SpeciesToHoennPokedexNum(baseSpecies) == HOENN_DEX_NONE)
+        return TRUE;
+#endif
+
     for (u32 i = 0; i < options->bannedSpeciesCount; i++)
     {
         if (baseSpecies == GET_BASE_SPECIES_ID(options->bannedSpecies[i]))

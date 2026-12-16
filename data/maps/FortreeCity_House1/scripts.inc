@@ -66,7 +66,7 @@ FortreeCity_House1_Text_YouWontTradeMe:
 FortreeCity_House1_Text_GoingToMakeVolbeatStrong:
 	.string "I'm going to make SILKETCH super\n"
 	.string "strong from this moment on!\p"
-	.string "I hope you do the same with TADBULB!$"
+	.string "I hope you do the same with QUILLVOLT!$"
 
 FortreeCity_House1_Text_TradingMemoriesWithOthers:
 	.string "Trading POKéMON with others…\p"
