@@ -92,11 +92,12 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-Solrock
+SPECIES_CAIRROC
 Level: 28
-EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
+Ability: ABILITY_STURDY
+EVs: 32 HP / 0 Atk / 32 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-Nature: Careful
+Nature: Impish
 
 Pyram
 Level: 31
@@ -456,11 +457,12 @@ Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Magpillage
+SPECIES_CAIRROC
 Level: 33
-EVs: 0 HP / 52 Atk / 0 Def / 0 SpA / 0 SpD / 44 Spe
+Ability: ABILITY_STURDY
+EVs: 48 HP / 0 Atk / 48 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-Nature: Jolly
+Nature: Impish
 
 Breezray
 Level: 31
@@ -770,11 +772,12 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Voltforge
+SPECIES_DUNAMBUSH
 Level: 35
-EVs: 48 HP / 0 Atk / 24 Def / 0 SpA / 24 SpD / 0 Spe
+Ability: ABILITY_INTIMIDATE
+EVs: 48 HP / 48 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-Nature: Careful
+Nature: Adamant
 
 Pyroscale
 Level: 33
@@ -1085,11 +1088,12 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Burrumble
+SPECIES_CAPOWING
 Level: 40
-EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_TECHNICIAN
+EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Adamant
+Nature: Jolly
 
 Ratapult
 Level: 42
@@ -1251,11 +1255,12 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Dinghoul
+SPECIES_COVETWISH
 Level: 40
-EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_PRANKSTER
+EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Adamant
+Nature: Calm
 
 Slumberwight
 Level: 42
@@ -3486,12 +3491,12 @@ EVs: 0 HP / 0 Atk / 0 Def / 20 SpA / 0 SpD / 12 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Timid
 
-Ferrule
+SPECIES_GLIMGRIFT
 Level: 23
-Ability: Battle Armor
-EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_CUTE_CHARM
+EVs: 16 HP / 0 Atk / 8 Def / 0 SpA / 8 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-Nature: Impish
+Nature: Calm
 
 Bulliont
 Level: 24
@@ -3518,15 +3523,12 @@ EVs: 52 HP / 0 Atk / 0 Def / 44 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
 
-Forsaknit
+SPECIES_GLIMGRIFT
 Level: 31
-EVs: 48 HP / 0 Atk / 0 Def / 0 SpA / 48 SpD / 0 Spe
+Ability: ABILITY_CUTE_CHARM
+EVs: 48 HP / 0 Atk / 24 Def / 0 SpA / 24 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Calm
-- Hex
-- Hyper Voice
-- Will O Wisp
-- Recover
 
 Baitkit
 Level: 30
@@ -4672,11 +4674,12 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Fumidge
+SPECIES_DUNAMBUSH
 Level: 28
-EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_INTIMIDATE
+EVs: 32 HP / 32 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-Nature: Modest
+Nature: Adamant
 
 Simmerian
 Level: 29
@@ -5686,12 +5689,12 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_AMPEROO
+SPECIES_FLITFLIT
 Level: 18
-Ability: Guts
+Ability: ABILITY_LIMBER
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-Nature: Hardy
+Nature: Jolly
 
 Posenk
 Level: 21
@@ -5708,11 +5711,12 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_KINETRIC
+SPECIES_CAPOWING
 Level: 35
-EVs: 52 HP / 44 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_TECHNICIAN
+EVs: 0 HP / 48 Atk / 0 Def / 0 SpA / 0 SpD / 48 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-Nature: Adamant
+Nature: Jolly
 
 Grandribbon
 Level: 33
@@ -6045,15 +6049,12 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Funglow
+SPECIES_FULMIGALE
 Level: 24
-EVs: 16 HP / 0 Atk / 0 Def / 0 SpA / 16 SpD / 0 Spe
+Ability: ABILITY_VOLT_ABSORB
+EVs: 16 HP / 0 Atk / 0 Def / 16 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-Nature: Calm
-- Shock Wave
-- Mega Drain
-- Clear Smog
-- Stun Spore
+Nature: Modest
 
 Poislug
 Level: 26
@@ -6147,12 +6148,12 @@ EVs: 20 HP / 12 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Adamant
 
-Nibnox
+SPECIES_FULMIGALE
 Level: 25
-Ability: Poison Touch
-EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
+Ability: ABILITY_VOLT_ABSORB
+EVs: 16 HP / 0 Atk / 0 Def / 16 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-Nature: Jolly
+Nature: Modest
 
 Whiffet
 Level: 26
@@ -6187,12 +6188,12 @@ Nature: Timid
 - Parting Shot
 - Taunt
 
-Gecklick
+SPECIES_FULMIGALE
 Level: 30
-Ability: Compound Eyes
-EVs: 0 HP / 52 Atk / 0 Def / 0 SpA / 0 SpD / 44 Spe
+Ability: ABILITY_VOLT_ABSORB
+EVs: 48 HP / 0 Atk / 0 Def / 48 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
-Nature: Jolly
+Nature: Modest
 
 Voltforge
 Level: 33
@@ -6966,12 +6967,12 @@ EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Careful
 
-Velvittle
+SPECIES_PARASILK
 Level: 37
-Ability: Shield Dust
-EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_COMPOUND_EYES
+EVs: 0 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 64 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-Nature: Adamant
+Nature: Timid
 
 Rimelet
 Level: 38
@@ -6988,11 +6989,12 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Spoolit
+SPECIES_PARASILK
 Level: 34
-EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
+Ability: ABILITY_COMPOUND_EYES
+EVs: 0 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 64 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-Nature: Careful
+Nature: Timid
 
 Foldidge
 Level: 36
@@ -7015,11 +7017,12 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Kilnscarab
+SPECIES_PARASILK
 Level: 34
-EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_COMPOUND_EYES
+EVs: 0 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 64 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-Nature: Impish
+Nature: Timid
 
 Rimelet
 Level: 36
@@ -7245,12 +7248,12 @@ EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
 
-Solrock
+SPECIES_HUSHLET
 Level: 23
-Ability: Levitate
-EVs: 16 HP / 0 Atk / 8 Def / 0 SpA / 8 SpD / 0 Spe
+Ability: ABILITY_FOREWARN
+EVs: 16 HP / 0 Atk / 0 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-Nature: Careful
+Nature: Calm
 
 Starglim
 Level: 24
@@ -7280,10 +7283,10 @@ EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
-Lunaclysm
+SPECIES_AURORACLE
 Level: 44
-Ability: Levitate
-EVs: 84 HP / 0 Atk / 0 Def / 0 SpA / 76 SpD / 0 Spe
+Ability: ABILITY_MAGIC_GUARD
+EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Calm
 
@@ -7309,9 +7312,10 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Lunatone
+SPECIES_AURORACLE
 Level: 43
-EVs: 84 HP / 0 Atk / 0 Def / 0 SpA / 76 SpD / 0 Spe
+Ability: ABILITY_MAGIC_GUARD
+EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Calm
 
@@ -8125,12 +8129,12 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 Mugshot: Purple
 
-Lurkinger @ Black Glasses
+SPECIES_DUNAMBUSH @ Soft Sand
 Level: 52
-Ability: Stakeout
-EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Timid
+Ability: ABILITY_INTIMIDATE
+EVs: 252 HP / 252 Atk / 4 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Adamant
 
 Magpillage @ Sharp Beak
 Level: 52
@@ -8139,12 +8143,12 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 
-Puppetrick @ Leftovers
+SPECIES_COVETWISH @ Leftovers
 Level: 53
-Ability: Prankster
-EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Careful
+Ability: ABILITY_PRANKSTER
+EVs: 252 HP / 0 Atk / 129 Def / 0 SpA / 127 SpD / 0 Spe
+IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Calm
 
 SPECIES_MASQUILE @ Leftovers
 Level: 53
@@ -8529,19 +8533,19 @@ Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-SPECIES_GALESYCAM @ Wise Glasses
+SPECIES_PARASILK @ Silver Powder
 Level: 37
-Ability: Cloud Nine
+Ability: ABILITY_COMPOUND_EYES
 EVs: 0 HP / 0 Atk / 0 Def / 192 SpA / 0 SpD / 192 Spe
 IVs: 27 HP / 0 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 Nature: Timid
 
-Mantakite @ Sharp Beak
+SPECIES_CAPOWING @ Sharp Beak
 Level: 38
-Ability: Aerilate
-EVs: 0 HP / 0 Atk / 0 Def / 196 SpA / 0 SpD / 188 Spe
-IVs: 27 HP / 0 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
-Nature: Timid
+Ability: ABILITY_TECHNICIAN
+EVs: 0 HP / 192 Atk / 0 Def / 0 SpA / 0 SpD / 192 Spe
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+Nature: Jolly
 
 Magpillage @ Black Glasses
 Level: 39
@@ -8550,16 +8554,16 @@ EVs: 0 HP / 196 Atk / 0 Def / 0 SpA / 0 SpD / 188 Spe
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 Nature: Jolly
 
-Aerogate @ Leftovers
+SPECIES_CAIRROC @ Hard Stone
 Level: 39
-Ability: Fluffy
-EVs: 196 HP / 0 Atk / 188 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+Ability: ABILITY_STURDY
+EVs: 192 HP / 0 Atk / 192 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 27 HP / 0 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 Nature: Impish
 
-SPECIES_DROSURGE @ Magnet
+SPECIES_STRATOVOLT @ Magnet
 Level: 39
-Ability: Volt Absorb
+Ability: ABILITY_VOLT_ABSORB
 EVs: 192 HP / 0 Atk / 0 Def / 192 SpA / 0 SpD / 0 Spe
 IVs: 27 HP / 0 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 Nature: Modest
@@ -8588,12 +8592,12 @@ EVs: 0 HP / 0 Atk / 0 Def / 228 SpA / 0 SpD / 220 Spe
 IVs: 29 HP / 0 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 Nature: Timid
 
-Globicle
+SPECIES_AURORACLE
 Level: 43
-Ability: Snow Cloak
-EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_MAGIC_GUARD
+EVs: 224 HP / 0 Atk / 0 Def / 0 SpA / 224 SpD / 0 Spe
 IVs: 29 HP / 0 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
-Nature: Modest
+Nature: Calm
 
 Coronova
 Level: 43
@@ -11985,10 +11989,10 @@ EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Timid
 
-Piflet
+SPECIES_CAPOWING
 Level: 35
-Ability: Pickpocket
-EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
+Ability: ABILITY_TECHNICIAN
+EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Jolly
 
@@ -12021,12 +12025,12 @@ EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Careful
 
-Piflet
+SPECIES_STRATOVOLT
 Level: 36
-Ability: Pickpocket
-EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
+Ability: ABILITY_VOLT_ABSORB
+EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-Nature: Jolly
+Nature: Modest
 
 Pufferig
 Level: 38
@@ -12049,12 +12053,12 @@ EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Timid
 
-Piflet
+SPECIES_AURORACLE
 Level: 36
-Ability: Pickpocket
-EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
+Ability: ABILITY_MAGIC_GUARD
+EVs: 64 HP / 0 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-Nature: Jolly
+Nature: Calm
 
 Pufferig
 Level: 38
@@ -12081,11 +12085,12 @@ Nature: Calm
 - Gust
 - Leech Seed
 
-Drizzlet
+SPECIES_PARASILK
 Level: 39
-EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
+Ability: ABILITY_COMPOUND_EYES
+EVs: 0 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 64 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Careful
+Nature: Timid
 
 Breezray
 Level: 40
@@ -12102,11 +12107,12 @@ Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Magpillage
+SPECIES_CAIRROC
 Level: 38
-EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
+Ability: ABILITY_STURDY
+EVs: 64 HP / 0 Atk / 64 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-Nature: Jolly
+Nature: Impish
 
 Breezray
 Level: 39
@@ -12161,12 +12167,12 @@ EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
 
-SPECIES_HOARDOPTERA
+SPECIES_CAPOWING
 Level: 44
-Ability: ABILITY_STRONG_JAW
-EVs: 80 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_TECHNICIAN
+EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Adamant
+Nature: Jolly
 
 Mantakite
 Level: 45
@@ -12183,11 +12189,12 @@ Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Aerogate
+SPECIES_STRATOVOLT
 Level: 38
-EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_VOLT_ABSORB
+EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-Nature: Impish
+Nature: Modest
 
 Drizzlet
 Level: 39
@@ -12217,12 +12224,12 @@ EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
 
-Breezray
+SPECIES_AURORACLE
 Level: 41
-Ability: Wind Power
-EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
+Ability: ABILITY_MAGIC_GUARD
+EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Timid
+Nature: Calm
 
 Galesycam
 Level: 43
@@ -12267,12 +12274,12 @@ EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
 
-Magpillage
+SPECIES_PARASILK
 Level: 42
-Ability: Pickpocket
-EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
+Ability: ABILITY_COMPOUND_EYES
+EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Jolly
+Nature: Timid
 
 Sedgeskit
 Level: 43
@@ -12289,12 +12296,12 @@ Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Cairnlet
+SPECIES_SKIPPLE
 Level: 21
-Ability: Solid Rock
-EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_STURDY
+EVs: 16 HP / 0 Atk / 16 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-Nature: Modest
+Nature: Impish
 
 Whirleaf
 Level: 22
@@ -12334,10 +12341,10 @@ EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Timid
 
-Piflet
+SPECIES_CAPOWING
 Level: 36
-Ability: Pickpocket
-EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
+Ability: ABILITY_TECHNICIAN
+EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Jolly
 
@@ -12450,11 +12457,12 @@ Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Parasolus
+SPECIES_STRATOVOLT
 Level: 37
-EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
+Ability: ABILITY_VOLT_ABSORB
+EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-Nature: Careful
+Nature: Modest
 
 Mantakite
 Level: 35
@@ -12502,12 +12510,12 @@ EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Timid
 
-Parasolus
+SPECIES_AURORACLE
 Level: 36
-Ability: Drizzle
-EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
+Ability: ABILITY_MAGIC_GUARD
+EVs: 64 HP / 0 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-Nature: Careful
+Nature: Calm
 
 Aerogate
 Level: 35
@@ -12531,11 +12539,12 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move / Try To Faint
 
-SPECIES_VULPITHORN
+SPECIES_DUNAMBUSH
 Level: 34
-EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
+Ability: ABILITY_INTIMIDATE
+EVs: 64 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-Nature: Jolly
+Nature: Adamant
 
 Poislug
 Level: 36
@@ -12559,11 +12568,12 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move / Try To Faint
 
-Nibnox
+SPECIES_GLIMGRIFT
 Level: 34
-EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
+Ability: ABILITY_CUTE_CHARM
+EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-Nature: Jolly
+Nature: Calm
 
 Slushling
 Level: 36
@@ -12658,11 +12668,12 @@ EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Careful
 
-SPECIES_VULPITHORN
+SPECIES_DUNAMBUSH
 Level: 28
-EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
+Ability: ABILITY_INTIMIDATE
+EVs: 32 HP / 32 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-Nature: Jolly
+Nature: Adamant
 
 Slushling
 Level: 29
@@ -12678,11 +12689,12 @@ Gender: Male
 Music: Suspicious
 Double Battle: No
 
-SPECIES_BRIARKIT
+SPECIES_GLIMGRIFT
 Level: 26
-EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
+Ability: ABILITY_CUTE_CHARM
+EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-Nature: Jolly
+Nature: Calm
 
 Baitkit
 Level: 29
@@ -15048,15 +15060,12 @@ EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Jolly
 
-Incensage
+SPECIES_DUNAMBUSH
 Level: 30
-EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_INTIMIDATE
+EVs: 32 HP / 32 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
-Nature: Modest
-- Psyshock
-- Lava Plume
-- Smokescreen
-- Psybeam
+Nature: Adamant
 
 Pumimp
 Level: 31
@@ -15152,12 +15161,12 @@ EVs: 52 HP / 44 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Adamant
 
-Ventisect
+SPECIES_DUNAMBUSH
 Level: 32
-Ability: White Smoke
-EVs: 52 HP / 0 Atk / 0 Def / 44 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_INTIMIDATE
+EVs: 48 HP / 48 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
-Nature: Modest
+Nature: Adamant
 
 Silketch
 Level: 33
@@ -16219,12 +16228,12 @@ EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Jolly
 
-Bulliont
+SPECIES_PARASILK
 Level: 27
-Ability: Strong Jaw
-EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_COMPOUND_EYES
+EVs: 0 HP / 0 Atk / 0 Def / 32 SpA / 0 SpD / 32 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-Nature: Adamant
+Nature: Timid
 
 Spoolit
 Level: 29
@@ -17324,12 +17333,12 @@ EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Modest
 
-Clodlet
+SPECIES_DUNAMBUSH
 Level: 30
-Ability: Stamina
-EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_INTIMIDATE
+EVs: 32 HP / 32 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
-Nature: Impish
+Nature: Adamant
 
 Boribble
 Level: 31
@@ -17346,12 +17355,12 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_CLINKSTONE
+SPECIES_SKIPPLE
 Level: 14
-Ability: ABILITY_SOUNDPROOF
+Ability: ABILITY_STURDY
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Modest
+Nature: Impish
 
 Pyram
 Level: 14
@@ -18710,11 +18719,12 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Sedgeskit
+SPECIES_FRILLARVA
 Level: 8
+Ability: ABILITY_SWARM
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-Nature: Hardy
+Nature: Timid
 
 Rimelet
 Level: 9
@@ -18731,11 +18741,12 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Sedgeskit
+SPECIES_FRILLARVA
 Level: 9
+Ability: ABILITY_SWARM
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-Nature: Hardy
+Nature: Timid
 
 Aurmite
 Level: 10
@@ -18996,11 +19007,12 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Cobblub
+SPECIES_SNEAKAT
 Level: 26
-EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_SAND_RUSH
+EVs: 32 HP / 32 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-Nature: Impish
+Nature: Adamant
 
 Obscidian
 Level: 28
@@ -19039,10 +19051,10 @@ EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
 
-Cobblub
+SPECIES_CAIRROC
 Level: 28
-Ability: Sturdy
-EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_STURDY
+EVs: 32 HP / 0 Atk / 32 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
 
@@ -19061,9 +19073,10 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Burrumble
+SPECIES_SNEAKAT
 Level: 27
-EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_SAND_RUSH
+EVs: 32 HP / 32 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
 
@@ -19721,12 +19734,12 @@ EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Timid
 
-Nibnox
+SPECIES_COVETWISH
 Level: 36
-Ability: Poison Touch
-EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
+Ability: ABILITY_PRANKSTER
+EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-Nature: Jolly
+Nature: Calm
 
 SPECIES_VULPITHORN
 Level: 38
@@ -19806,12 +19819,12 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Mantakite
+SPECIES_STRATOVOLT
 Level: 38
-Ability: Wind Power
-EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
+Ability: ABILITY_VOLT_ABSORB
+EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-Nature: Timid
+Nature: Modest
 
 Aerogate
 Level: 39
@@ -19836,10 +19849,10 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Mantakite
+SPECIES_PARASILK
 Level: 38
-Ability: Wind Power
-EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
+Ability: ABILITY_COMPOUND_EYES
+EVs: 0 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 64 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Timid
 
@@ -20562,11 +20575,12 @@ Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Aerogate
+SPECIES_PARASILK
 Level: 45
-EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_COMPOUND_EYES
+EVs: 0 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 96 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-Nature: Impish
+Nature: Timid
 
 Magpillage
 Level: 47
@@ -21526,11 +21540,12 @@ Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Piflet
+SPECIES_SKIPPLE
 Level: 26
-EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
+Ability: ABILITY_STURDY
+EVs: 32 HP / 0 Atk / 32 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-Nature: Jolly
+Nature: Impish
 
 Sedgeskit
 Level: 28
@@ -22456,10 +22471,10 @@ Nature: Calm
 - Gust
 - Leech Seed
 
-Piflet
+SPECIES_FLITFLIT
 Level: 26
-Ability: Pickpocket
-EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
+Ability: ABILITY_LIMBER
+EVs: 0 HP / 32 Atk / 0 Def / 0 SpA / 0 SpD / 32 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Jolly
 
@@ -22571,12 +22586,12 @@ Nature: Hardy
 - Stun Spore
 - Growth
 
-Piflet
+SPECIES_FULMIGALE
 Level: 21
-Ability: Pickpocket
+Ability: ABILITY_VOLT_ABSORB
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-Nature: Hardy
+Nature: Modest
 
 Pyram
 Level: 22
@@ -24986,12 +25001,12 @@ Nature: Calm
 - Gust
 - Leech Seed
 
-Drizzlet
+SPECIES_AURORACLE
 Level: 39
-Ability: Drizzle
-EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
+Ability: ABILITY_MAGIC_GUARD
+EVs: 64 HP / 0 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Careful
+Nature: Calm
 
 Breezray
 Level: 39

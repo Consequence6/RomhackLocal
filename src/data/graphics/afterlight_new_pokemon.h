@@ -1409,3 +1409,5 @@ const u32 gObjectEventPic_AfterlightNewTHERMACAQUE[] = INCGFX_COMP("graphics/pok
 const u16 gOverworldPalette_AfterlightNewTHERMACAQUE[] = INCGFX_U16("graphics/pokemon/afterlight/thermacaque/overworld_normal.pal", ".gbapal");
 #endif
 #endif
+
+#include "afterlight_batch3_pokemon.h"

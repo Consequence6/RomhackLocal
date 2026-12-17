@@ -3169,3 +3169,404 @@
         .levelUpLearnset = sAfterlightNewDELIRIELLELevelUpLearnset, .teachableLearnset = sAfterlightNewDELIRIELLETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
+
+    [SPECIES_FRILLARVA] = {
+        .baseHP = 45, .baseAttack = 35, .baseDefense = 48, .baseSpAttack = 55, .baseSpDefense = 52, .baseSpeed = 45,
+        .types = MON_TYPES(TYPE_BUG, TYPE_FLYING),
+        .catchRate = 120, .expYield = 90, .evYield_SpAttack = 1,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
+        .abilities = { ABILITY_SWARM, ABILITY_SHIELD_DUST, ABILITY_COMPOUND_EYES }, .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Frillarva"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_FRILLARVA,
+        .categoryName = _("Parasol"), .height = 3, .weight = 24,
+        .description = COMPOUND_STRING("It shelters beneath its frilled\n""covering when rain falls. A\n""breeze carries it between\n""plants."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightBatch3FRILLARVA, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightBatch3FRILLARVA, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3FRILLARVA, .shinyPalette = gMonPalette_AfterlightBatch3FRILLARVA,
+        .iconSprite = gMonIcon_AfterlightBatch3FRILLARVA, .iconPalIndex = 3,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightBatch3FRILLARVA, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3FRILLARVA, gOverworldPalette_AfterlightBatch3FRILLARVA)
+        .levelUpLearnset = sAfterlightNewFRILLARVALevelUpLearnset, .teachableLearnset = sAfterlightNewFRILLARVATeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 12, SPECIES_PLEATUPA}),
+    },
+
+    [SPECIES_PLEATUPA] = {
+        .baseHP = 62, .baseAttack = 35, .baseDefense = 83, .baseSpAttack = 55, .baseSpDefense = 77, .baseSpeed = 38,
+        .types = MON_TYPES(TYPE_BUG, TYPE_FLYING),
+        .catchRate = 120, .expYield = 112, .evYield_Defense = 1,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
+        .abilities = { ABILITY_SHED_SKIN, ABILITY_SHIELD_DUST, ABILITY_COMPOUND_EYES }, .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Pleatupa"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_PLEATUPA,
+        .categoryName = _("Parasol"), .height = 6, .weight = 72,
+        .description = COMPOUND_STRING("It folds its covering into\n""pleats and drifts quietly on the\n""wind. It opens its folds when\n""threatened."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightBatch3PLEATUPA, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightBatch3PLEATUPA, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3PLEATUPA, .shinyPalette = gMonPalette_AfterlightBatch3PLEATUPA,
+        .iconSprite = gMonIcon_AfterlightBatch3PLEATUPA, .iconPalIndex = 5,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightBatch3PLEATUPA, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3PLEATUPA, gOverworldPalette_AfterlightBatch3PLEATUPA)
+        .levelUpLearnset = sAfterlightNewPLEATUPALevelUpLearnset, .teachableLearnset = sAfterlightNewPLEATUPATeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 23, SPECIES_PARASILK}),
+    },
+
+    [SPECIES_PARASILK] = {
+        .baseHP = 77, .baseAttack = 55, .baseDefense = 72, .baseSpAttack = 112, .baseSpDefense = 94, .baseSpeed = 105,
+        .types = MON_TYPES(TYPE_BUG, TYPE_FLYING),
+        .catchRate = 45, .expYield = 165, .evYield_SpAttack = 2,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
+        .abilities = { ABILITY_SWARM, ABILITY_SHIELD_DUST, ABILITY_COMPOUND_EYES }, .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Parasilk"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_PARASILK,
+        .categoryName = _("Parasol"), .height = 13, .weight = 215,
+        .description = COMPOUND_STRING("Its silky canopy catches the\n""wind. It can hover almost\n""motionless while watching the\n""ground below."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightBatch3PARASILK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightBatch3PARASILK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3PARASILK, .shinyPalette = gMonPalette_AfterlightBatch3PARASILK,
+        .iconSprite = gMonIcon_AfterlightBatch3PARASILK, .iconPalIndex = 2,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightBatch3PARASILK, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3PARASILK, gOverworldPalette_AfterlightBatch3PARASILK)
+        .levelUpLearnset = sAfterlightNewPARASILKLevelUpLearnset, .teachableLearnset = sAfterlightNewPARASILKTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+
+    [SPECIES_SKIPPLE] = {
+        .baseHP = 50, .baseAttack = 60, .baseDefense = 80, .baseSpAttack = 35, .baseSpDefense = 55, .baseSpeed = 45,
+        .types = MON_TYPES(TYPE_ROCK, TYPE_FLYING),
+        .catchRate = 120, .expYield = 104, .evYield_Defense = 1,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
+        .abilities = { ABILITY_STURDY, ABILITY_BATTLE_ARMOR, ABILITY_SOLID_ROCK }, .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("Skipple"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_SKIPPLE,
+        .categoryName = _("Stone Wing"), .height = 4, .weight = 180,
+        .description = COMPOUND_STRING("It skips across rocky ledges,\n""spreading its stone-colored\n""wings to steady each landing."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightBatch3SKIPPLE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightBatch3SKIPPLE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3SKIPPLE, .shinyPalette = gMonPalette_AfterlightBatch3SKIPPLE,
+        .iconSprite = gMonIcon_AfterlightBatch3SKIPPLE, .iconPalIndex = 0,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightBatch3SKIPPLE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3SKIPPLE, gOverworldPalette_AfterlightBatch3SKIPPLE)
+        .levelUpLearnset = sAfterlightNewSKIPPLELevelUpLearnset, .teachableLearnset = sAfterlightNewSKIPPLETeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_CAIRROC}),
+    },
+
+    [SPECIES_CAIRROC] = {
+        .baseHP = 85, .baseAttack = 93, .baseDefense = 137, .baseSpAttack = 52, .baseSpDefense = 91, .baseSpeed = 57,
+        .types = MON_TYPES(TYPE_ROCK, TYPE_FLYING),
+        .catchRate = 45, .expYield = 165, .evYield_Defense = 2,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
+        .abilities = { ABILITY_STURDY, ABILITY_BATTLE_ARMOR, ABILITY_SOLID_ROCK }, .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("Cairroc"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_CAIRROC,
+        .categoryName = _("Stone Wing"), .height = 16, .weight = 1450,
+        .description = COMPOUND_STRING("It nests on windswept cliffs.\n""Its sturdy wings shield its body\n""from loose stones and strong\n""gusts."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightBatch3CAIRROC, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightBatch3CAIRROC, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3CAIRROC, .shinyPalette = gMonPalette_AfterlightBatch3CAIRROC,
+        .iconSprite = gMonIcon_AfterlightBatch3CAIRROC, .iconPalIndex = 5,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightBatch3CAIRROC, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3CAIRROC, gOverworldPalette_AfterlightBatch3CAIRROC)
+        .levelUpLearnset = sAfterlightNewCAIRROCLevelUpLearnset, .teachableLearnset = sAfterlightNewCAIRROCTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+
+    [SPECIES_FLITFLIT] = {
+        .baseHP = 48, .baseAttack = 65, .baseDefense = 43, .baseSpAttack = 40, .baseSpDefense = 48, .baseSpeed = 81,
+        .types = MON_TYPES(TYPE_FIGHTING, TYPE_FLYING),
+        .catchRate = 120, .expYield = 104, .evYield_Speed = 1,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_LIMBER, ABILITY_TECHNICIAN, ABILITY_DEFIANT }, .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Flitflit"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_FLITFLIT,
+        .categoryName = _("Glider"), .height = 4, .weight = 65,
+        .description = COMPOUND_STRING("It trains its balance by gliding\n""between branches. Quick turns\n""let it dodge attacks in midair."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightBatch3FLITFLIT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightBatch3FLITFLIT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3FLITFLIT, .shinyPalette = gMonPalette_AfterlightBatch3FLITFLIT,
+        .iconSprite = gMonIcon_AfterlightBatch3FLITFLIT, .iconPalIndex = 5,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightBatch3FLITFLIT, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3FLITFLIT, gOverworldPalette_AfterlightBatch3FLITFLIT)
+        .levelUpLearnset = sAfterlightNewFLITFLITLevelUpLearnset, .teachableLearnset = sAfterlightNewFLITFLITTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 27, SPECIES_CAPOWING}),
+    },
+
+    [SPECIES_CAPOWING] = {
+        .baseHP = 72, .baseAttack = 116, .baseDefense = 69, .baseSpAttack = 58, .baseSpDefense = 73, .baseSpeed = 124,
+        .types = MON_TYPES(TYPE_FIGHTING, TYPE_FLYING),
+        .catchRate = 45, .expYield = 164, .evYield_Speed = 2,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_LIMBER, ABILITY_TECHNICIAN, ABILITY_DEFIANT }, .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Capowing"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_CAPOWING,
+        .categoryName = _("Glider"), .height = 12, .weight = 320,
+        .description = COMPOUND_STRING("It wheels around opponents with\n""swift glides, striking from\n""above before they find their\n""footing."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightBatch3CAPOWING, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightBatch3CAPOWING, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3CAPOWING, .shinyPalette = gMonPalette_AfterlightBatch3CAPOWING,
+        .iconSprite = gMonIcon_AfterlightBatch3CAPOWING, .iconPalIndex = 0,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightBatch3CAPOWING, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3CAPOWING, gOverworldPalette_AfterlightBatch3CAPOWING)
+        .levelUpLearnset = sAfterlightNewCAPOWINGLevelUpLearnset, .teachableLearnset = sAfterlightNewCAPOWINGTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+
+    [SPECIES_ZEPPLIT] = {
+        .baseHP = 52, .baseAttack = 35, .baseDefense = 48, .baseSpAttack = 66, .baseSpDefense = 58, .baseSpeed = 61,
+        .types = MON_TYPES(TYPE_ELECTRIC, TYPE_FLYING),
+        .catchRate = 120, .expYield = 102, .evYield_SpAttack = 1,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
+        .abilities = { ABILITY_VOLT_ABSORB, ABILITY_MOTOR_DRIVE, ABILITY_WIND_POWER }, .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Zepplit"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_ZEPPLIT,
+        .categoryName = _("Airship"), .height = 4, .weight = 45,
+        .description = COMPOUND_STRING("It gathers static electricity as\n""it floats. Its small body bobs\n""with every change in the breeze."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightBatch3ZEPPLIT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightBatch3ZEPPLIT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3ZEPPLIT, .shinyPalette = gMonPalette_AfterlightBatch3ZEPPLIT,
+        .iconSprite = gMonIcon_AfterlightBatch3ZEPPLIT, .iconPalIndex = 3,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightBatch3ZEPPLIT, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3ZEPPLIT, gOverworldPalette_AfterlightBatch3ZEPPLIT)
+        .levelUpLearnset = sAfterlightNewZEPPLITLevelUpLearnset, .teachableLearnset = sAfterlightNewZEPPLITTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_FULMIGALE}),
+    },
+
+    [SPECIES_FULMIGALE] = {
+        .baseHP = 72, .baseAttack = 45, .baseDefense = 65, .baseSpAttack = 90, .baseSpDefense = 78, .baseSpeed = 72,
+        .types = MON_TYPES(TYPE_ELECTRIC, TYPE_FLYING),
+        .catchRate = 120, .expYield = 135, .evYield_SpAttack = 1,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
+        .abilities = { ABILITY_VOLT_ABSORB, ABILITY_MOTOR_DRIVE, ABILITY_WIND_POWER }, .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Fulmigale"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_FULMIGALE,
+        .categoryName = _("Airship"), .height = 9, .weight = 165,
+        .description = COMPOUND_STRING("It rides rising air currents and\n""stores the charge of passing\n""storms. Its flight steadies as\n""it grows."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightBatch3FULMIGALE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightBatch3FULMIGALE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3FULMIGALE, .shinyPalette = gMonPalette_AfterlightBatch3FULMIGALE,
+        .iconSprite = gMonIcon_AfterlightBatch3FULMIGALE, .iconPalIndex = 3,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightBatch3FULMIGALE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3FULMIGALE, gOverworldPalette_AfterlightBatch3FULMIGALE)
+        .levelUpLearnset = sAfterlightNewFULMIGALELevelUpLearnset, .teachableLearnset = sAfterlightNewFULMIGALETeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_STRATOVOLT}),
+    },
+
+    [SPECIES_STRATOVOLT] = {
+        .baseHP = 104, .baseAttack = 57, .baseDefense = 89, .baseSpAttack = 120, .baseSpDefense = 106, .baseSpeed = 59,
+        .types = MON_TYPES(TYPE_ELECTRIC, TYPE_FLYING),
+        .catchRate = 45, .expYield = 171, .evYield_SpAttack = 2,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
+        .abilities = { ABILITY_VOLT_ABSORB, ABILITY_MOTOR_DRIVE, ABILITY_WIND_POWER }, .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Stratovolt"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_STRATOVOLT,
+        .categoryName = _("Airship"), .height = 20, .weight = 490,
+        .description = COMPOUND_STRING("It cruises through storm clouds,\n""storing electricity for long\n""flights. Its approach makes\n""nearby fur rise."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightBatch3STRATOVOLT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightBatch3STRATOVOLT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3STRATOVOLT, .shinyPalette = gMonPalette_AfterlightBatch3STRATOVOLT,
+        .iconSprite = gMonIcon_AfterlightBatch3STRATOVOLT, .iconPalIndex = 3,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightBatch3STRATOVOLT, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3STRATOVOLT, gOverworldPalette_AfterlightBatch3STRATOVOLT)
+        .levelUpLearnset = sAfterlightNewSTRATOVOLTLevelUpLearnset, .teachableLearnset = sAfterlightNewSTRATOVOLTTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+
+    [SPECIES_HUSHLET] = {
+        .baseHP = 62, .baseAttack = 36, .baseDefense = 49, .baseSpAttack = 62, .baseSpDefense = 78, .baseSpeed = 43,
+        .types = MON_TYPES(TYPE_PSYCHIC, TYPE_FLYING),
+        .catchRate = 120, .expYield = 106, .evYield_SpDefense = 1,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
+        .abilities = { ABILITY_FOREWARN, ABILITY_INSOMNIA, ABILITY_MAGIC_GUARD }, .bodyColor = BODY_COLOR_PURPLE,
+        .speciesName = _("Hushlet"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_HUSHLET,
+        .categoryName = _("Oracle"), .height = 4, .weight = 55,
+        .description = COMPOUND_STRING("It watches silently from high\n""perches. Its fixed gaze seems to\n""notice movement before it\n""happens."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightBatch3HUSHLET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightBatch3HUSHLET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3HUSHLET, .shinyPalette = gMonPalette_AfterlightBatch3HUSHLET,
+        .iconSprite = gMonIcon_AfterlightBatch3HUSHLET, .iconPalIndex = 2,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightBatch3HUSHLET, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3HUSHLET, gOverworldPalette_AfterlightBatch3HUSHLET)
+        .levelUpLearnset = sAfterlightNewHUSHLETLevelUpLearnset, .teachableLearnset = sAfterlightNewHUSHLETTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_AURORACLE}),
+    },
+
+    [SPECIES_AURORACLE] = {
+        .baseHP = 99, .baseAttack = 47, .baseDefense = 76, .baseSpAttack = 98, .baseSpDefense = 143, .baseSpeed = 57,
+        .types = MON_TYPES(TYPE_PSYCHIC, TYPE_FLYING),
+        .catchRate = 45, .expYield = 166, .evYield_SpDefense = 2,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
+        .abilities = { ABILITY_FOREWARN, ABILITY_INSOMNIA, ABILITY_MAGIC_GUARD }, .bodyColor = BODY_COLOR_PURPLE,
+        .speciesName = _("Auroracle"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_AURORACLE,
+        .categoryName = _("Oracle"), .height = 14, .weight = 360,
+        .description = COMPOUND_STRING("It circles above quiet forests.\n""Its bright gaze follows\n""disturbances hidden beneath the\n""canopy."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightBatch3AURORACLE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightBatch3AURORACLE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3AURORACLE, .shinyPalette = gMonPalette_AfterlightBatch3AURORACLE,
+        .iconSprite = gMonIcon_AfterlightBatch3AURORACLE, .iconPalIndex = 2,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightBatch3AURORACLE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3AURORACLE, gOverworldPalette_AfterlightBatch3AURORACLE)
+        .levelUpLearnset = sAfterlightNewAURORACLELevelUpLearnset, .teachableLearnset = sAfterlightNewAURORACLETeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+
+    [SPECIES_SNEAKAT] = {
+        .baseHP = 55, .baseAttack = 73, .baseDefense = 58, .baseSpAttack = 35, .baseSpDefense = 50, .baseSpeed = 54,
+        .types = MON_TYPES(TYPE_DARK, TYPE_GROUND),
+        .catchRate = 120, .expYield = 104, .evYield_Attack = 1,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_SAND_RUSH, ABILITY_INTIMIDATE, ABILITY_STAKEOUT }, .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Sneakat"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_SNEAKAT,
+        .categoryName = _("Ambush"), .height = 5, .weight = 90,
+        .description = COMPOUND_STRING("It crouches low against the\n""sand, waiting for footsteps. A\n""flick of its tail betrays its\n""hiding place."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightBatch3SNEAKAT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightBatch3SNEAKAT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3SNEAKAT, .shinyPalette = gMonPalette_AfterlightBatch3SNEAKAT,
+        .iconSprite = gMonIcon_AfterlightBatch3SNEAKAT, .iconPalIndex = 5,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightBatch3SNEAKAT, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3SNEAKAT, gOverworldPalette_AfterlightBatch3SNEAKAT)
+        .levelUpLearnset = sAfterlightNewSNEAKATLevelUpLearnset, .teachableLearnset = sAfterlightNewSNEAKATTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_DUNAMBUSH}),
+    },
+
+    [SPECIES_DUNAMBUSH] = {
+        .baseHP = 101, .baseAttack = 119, .baseDefense = 96, .baseSpAttack = 52, .baseSpDefense = 78, .baseSpeed = 69,
+        .types = MON_TYPES(TYPE_DARK, TYPE_GROUND),
+        .catchRate = 45, .expYield = 165, .evYield_Attack = 2,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_SAND_RUSH, ABILITY_INTIMIDATE, ABILITY_STAKEOUT }, .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Dunambush"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_DUNAMBUSH,
+        .categoryName = _("Ambush"), .height = 13, .weight = 440,
+        .description = COMPOUND_STRING("It waits beneath a covering of\n""sand. Powerful limbs launch it\n""forward when prey draws close."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightBatch3DUNAMBUSH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightBatch3DUNAMBUSH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3DUNAMBUSH, .shinyPalette = gMonPalette_AfterlightBatch3DUNAMBUSH,
+        .iconSprite = gMonIcon_AfterlightBatch3DUNAMBUSH, .iconPalIndex = 5,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightBatch3DUNAMBUSH, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3DUNAMBUSH, gOverworldPalette_AfterlightBatch3DUNAMBUSH)
+        .levelUpLearnset = sAfterlightNewDUNAMBUSHLevelUpLearnset, .teachableLearnset = sAfterlightNewDUNAMBUSHTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+
+    [SPECIES_WISPNIP] = {
+        .baseHP = 53, .baseAttack = 42, .baseDefense = 53, .baseSpAttack = 58, .baseSpDefense = 66, .baseSpeed = 48,
+        .types = MON_TYPES(TYPE_DARK, TYPE_FAIRY),
+        .catchRate = 120, .expYield = 102, .evYield_SpDefense = 1,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY),
+        .abilities = { ABILITY_CUTE_CHARM, ABILITY_FRISK, ABILITY_PRANKSTER }, .bodyColor = BODY_COLOR_PURPLE,
+        .speciesName = _("Wispnip"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_WISPNIP,
+        .categoryName = _("Wish"), .height = 4, .weight = 48,
+        .description = COMPOUND_STRING("It follows faint wishes\n""whispered in the dark. Its\n""playful tricks leave small\n""objects misplaced."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightBatch3WISPNIP, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightBatch3WISPNIP, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3WISPNIP, .shinyPalette = gMonPalette_AfterlightBatch3WISPNIP,
+        .iconSprite = gMonIcon_AfterlightBatch3WISPNIP, .iconPalIndex = 0,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightBatch3WISPNIP, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3WISPNIP, gOverworldPalette_AfterlightBatch3WISPNIP)
+        .levelUpLearnset = sAfterlightNewWISPNIPLevelUpLearnset, .teachableLearnset = sAfterlightNewWISPNIPTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 19, SPECIES_GLIMGRIFT}),
+    },
+
+    [SPECIES_GLIMGRIFT] = {
+        .baseHP = 73, .baseAttack = 54, .baseDefense = 75, .baseSpAttack = 80, .baseSpDefense = 91, .baseSpeed = 57,
+        .types = MON_TYPES(TYPE_DARK, TYPE_FAIRY),
+        .catchRate = 120, .expYield = 138, .evYield_SpDefense = 1,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY),
+        .abilities = { ABILITY_CUTE_CHARM, ABILITY_FRISK, ABILITY_PRANKSTER }, .bodyColor = BODY_COLOR_PURPLE,
+        .speciesName = _("Glimgrift"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_GLIMGRIFT,
+        .categoryName = _("Wish"), .height = 8, .weight = 150,
+        .description = COMPOUND_STRING("It gathers shiny things and\n""hides them in secret places. A\n""glimmer often reveals its trail."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightBatch3GLIMGRIFT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightBatch3GLIMGRIFT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3GLIMGRIFT, .shinyPalette = gMonPalette_AfterlightBatch3GLIMGRIFT,
+        .iconSprite = gMonIcon_AfterlightBatch3GLIMGRIFT, .iconPalIndex = 0,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightBatch3GLIMGRIFT, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3GLIMGRIFT, gOverworldPalette_AfterlightBatch3GLIMGRIFT)
+        .levelUpLearnset = sAfterlightNewGLIMGRIFTLevelUpLearnset, .teachableLearnset = sAfterlightNewGLIMGRIFTTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 35, SPECIES_COVETWISH}),
+    },
+
+    [SPECIES_COVETWISH] = {
+        .baseHP = 100, .baseAttack = 65, .baseDefense = 108, .baseSpAttack = 96, .baseSpDefense = 116, .baseSpeed = 55,
+        .types = MON_TYPES(TYPE_DARK, TYPE_FAIRY),
+        .catchRate = 45, .expYield = 173, .evYield_SpDefense = 2,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY),
+        .abilities = { ABILITY_CUTE_CHARM, ABILITY_FRISK, ABILITY_PRANKSTER }, .bodyColor = BODY_COLOR_PURPLE,
+        .speciesName = _("Covetwish"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_COVETWISH,
+        .categoryName = _("Wish"), .height = 15, .weight = 370,
+        .description = COMPOUND_STRING("It guards a collection of little\n""treasures. It uses sly tricks to\n""keep curious visitors at a\n""distance."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightBatch3COVETWISH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightBatch3COVETWISH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3COVETWISH, .shinyPalette = gMonPalette_AfterlightBatch3COVETWISH,
+        .iconSprite = gMonIcon_AfterlightBatch3COVETWISH, .iconPalIndex = 0,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightBatch3COVETWISH, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3COVETWISH, gOverworldPalette_AfterlightBatch3COVETWISH)
+        .levelUpLearnset = sAfterlightNewCOVETWISHLevelUpLearnset, .teachableLearnset = sAfterlightNewCOVETWISHTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+    },

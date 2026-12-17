@@ -174,4 +174,35 @@ static const struct SpriteFrameImage sPicTable_AfterlightNewDELIRIELLE[] = { ove
 static const struct SpriteFrameImage sPicTable_AfterlightNewSIMMERIAN[] = { overworld_ascending_frames(gObjectEventPic_AfterlightNewSIMMERIAN, 4, 4) };
 static const struct SpriteFrameImage sPicTable_AfterlightNewONSENIAN[] = { overworld_ascending_frames(gObjectEventPic_AfterlightNewONSENIAN, 4, 4) };
 static const struct SpriteFrameImage sPicTable_AfterlightNewTHERMACAQUE[] = { overworld_ascending_frames(gObjectEventPic_AfterlightNewTHERMACAQUE, 4, 4) };
+
+// Batch 3 sprites use the same supplied four-direction standing animation.
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3FRILLARVA[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3FRILLARVA, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3PLEATUPA[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3PLEATUPA, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3PARASILK[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3PARASILK, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3SKIPPLE[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3SKIPPLE, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3CAIRROC[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3CAIRROC, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3FLITFLIT[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3FLITFLIT, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3CAPOWING[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3CAPOWING, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3ZEPPLIT[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3ZEPPLIT, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3FULMIGALE[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3FULMIGALE, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3STRATOVOLT[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3STRATOVOLT, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3HUSHLET[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3HUSHLET, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3AURORACLE[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3AURORACLE, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3SNEAKAT[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3SNEAKAT, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3DUNAMBUSH[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3DUNAMBUSH, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3WISPNIP[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3WISPNIP, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3GLIMGRIFT[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3GLIMGRIFT, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3COVETWISH[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3COVETWISH, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3SURSKIT[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3SURSKIT, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3SKIMURAI[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3SKIMURAI, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3ORTHWORM[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3ORTHWORM, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3ORTHAUGER[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3ORTHAUGER, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3DRACOVISH[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3DRACOVISH, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3DRACOVORE[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3DRACOVORE, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3DHELMISE[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3DHELMISE, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3WRECKQUIEM[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3WRECKQUIEM, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3LUNATONE[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3LUNATONE, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3LUNACLYSM[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3LUNACLYSM, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3SOLROCK[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3SOLROCK, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightBatch3CORONOVA[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3CORONOVA, 4, 4) };
 #endif
