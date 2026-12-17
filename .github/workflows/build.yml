@@ -166,6 +166,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Check fixed Pokedex save storage
+        run: python3 tools/check_afterlight_save.py
       - name: Check rival starter matchups
         run: python3 tools/check_rival_starters.py
 

@@ -15,6 +15,7 @@
 #include "overworld.h"
 #include "palette.h"
 #include "pokedex.h"
+#include "pokedex_flags.h"
 #include "pokedex_area_screen.h"
 #include "pokedex_common.h"
 #include "pokedex_cry_screen.h"
@@ -1356,7 +1357,6 @@ const struct WindowTemplate sSearchMenu_WindowTemplate[] =
 
 void ResetPokedex(void)
 {
-    u16 i;
 
     sLastSelectedPokemon = 0;
     sPokeBallRotation = POKEBALL_ROTATION_TOP;
@@ -1368,11 +1368,7 @@ void ResetPokedex(void)
     gSaveBlock2Ptr->pokedex.spindaPersonality = 0;
     gSaveBlock2Ptr->pokedex.unknown3 = 0;
     DisableNationalPokedex();
-    for (i = 0; i < NUM_DEX_FLAG_BYTES; i++)
-    {
-        gSaveBlock1Ptr->dexCaught[i] = 0;
-        gSaveBlock1Ptr->dexSeen[i] = 0;
-    }
+    ResetPokedexFlags();
 }
 
 void ResetPokedexScrollPositions(void)
@@ -4501,33 +4497,17 @@ static u8* ConvertMeasurementToMetricString(u32 num, u32* index)
     return string;
 }
 
+void ResetPokedexFlags(void)
+{
+    AfterlightResetDexFlags(gSaveBlock1Ptr->dexSeen, gSaveBlock1Ptr->dexCaught, &gSaveBlock1Ptr->dexOverflow);
+}
+
 s8 GetSetPokedexFlag(enum NationalDexOrder nationalDexNo, u8 caseID)
 {
-    u32 index, bit, mask;
-    s8 retVal = 0;
-
-    nationalDexNo--;
-    index = nationalDexNo / 8;
-    bit = nationalDexNo % 8;
-    mask = 1 << bit;
-
-    switch (caseID)
-    {
-    case FLAG_GET_SEEN:
-        retVal = ((gSaveBlock1Ptr->dexSeen[index] & mask) != 0);
-        break;
-    case FLAG_GET_CAUGHT:
-         retVal = ((gSaveBlock1Ptr->dexCaught[index] & mask) != 0);
-        break;
-    case FLAG_SET_SEEN:
-        gSaveBlock1Ptr->dexSeen[index] |= mask;
-        break;
-    case FLAG_SET_CAUGHT:
-        gSaveBlock1Ptr->dexCaught[index] |= mask;
-        break;
-    }
-
-    return retVal;
+    if (nationalDexNo == NATIONAL_DEX_NONE || nationalDexNo > NATIONAL_DEX_COUNT)
+        return 0;
+    return AfterlightDexFlag(gSaveBlock1Ptr->dexSeen, gSaveBlock1Ptr->dexCaught,
+                            &gSaveBlock1Ptr->dexOverflow, nationalDexNo, caseID);
 }
 
 u16 GetNationalPokedexCount(u8 caseID)

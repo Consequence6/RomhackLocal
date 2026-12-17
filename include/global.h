@@ -143,7 +143,12 @@
 
 #define ROUND_BITS_TO_BYTES(numBits) DIV_ROUND_UP(numBits, 8)
 
-#define NUM_DEX_FLAG_BYTES ROUND_BITS_TO_BYTES(POKEMON_SLOTS_NUMBER)
+#include "constants/afterlight_save.h"
+
+#define NUM_DEX_FLAG_BYTES AFTERLIGHT_DEX_BASE_BYTES
+#if FREE_EXTRA_SEEN_FLAGS_SAVEBLOCK1
+#error Afterlight dex overflow requires the reserved SaveBlock1 filler.
+#endif
 #define NUM_FLAG_BYTES ROUND_BITS_TO_BYTES(FLAGS_COUNT)
 #define NUM_TRENDY_SAYING_BYTES ROUND_BITS_TO_BYTES(NUM_TRENDY_SAYINGS)
 
@@ -152,6 +157,8 @@
 // This produces an error at compile-time if expr is zero.
 // It looks like file.c:line: size of array `id' is negative
 #define STATIC_ASSERT(expr, id) typedef char id[(expr) ? 1 : -1];
+STATIC_ASSERT(POKEMON_SLOTS_NUMBER <= AFTERLIGHT_DEX_FLAG_CAPACITY, AfterlightSaveDexCapacityExceeded);
+STATIC_ASSERT(sizeof(struct AfterlightDexOverflow) == 0x34, AfterlightDexOverflowMustFitReservedSpace);
 
 #define FEATURE_FLAG_ASSERT(flag, id) STATIC_ASSERT(flag > TEMP_FLAGS_END || flag == 0, id)
 
@@ -1119,7 +1126,12 @@ struct SaveBlock1
     /*0x560*/ struct Bag bag;
     /*0x848*/ struct Pokeblock pokeblocks[POKEBLOCKS_COUNT];
 #if FREE_EXTRA_SEEN_FLAGS_SAVEBLOCK1 == FALSE
-    /*0x988*/ u8 filler1[0x34]; // Previously Dex Flags, feel free to remove.
+    // Reuse reserved bytes; neither this field nor any later field moves.
+    union
+    {
+        u8 filler1[0x34];
+        struct AfterlightDexOverflow dexOverflow;
+    };
 #endif //FREE_EXTRA_SEEN_FLAGS_SAVEBLOCK1
     /*0x9BC*/ u16 berryBlenderRecords[3];
     /*0x9C2*/ u8 unused_9C2[2];
