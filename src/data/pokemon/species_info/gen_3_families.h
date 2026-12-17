@@ -3196,7 +3196,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .levelUpLearnset = sAfterlightAuditSURSKITLevelUpLearnset,
         .teachableLearnset = sAfterlightAuditSURSKITTeachableLearnset,
         .eggMoveLearnset = sSurskitEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_ITEM, ITEM_METAL_COAT, SPECIES_SKIMURAI}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_SKIMURAI}),
     },
 
     [SPECIES_MASQUERAIN] =

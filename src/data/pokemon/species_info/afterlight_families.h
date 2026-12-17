@@ -963,7 +963,7 @@
         .evolutions = EVOLUTION({EVO_LEVEL, 27, SPECIES_PYRAMPERE}),
     },
     [SPECIES_PYRAMPERE] = {
-        .baseHP = 75, .baseAttack = 100, .baseDefense = 90, .baseSpAttack = 75, .baseSpDefense = 65, .baseSpeed = 85,
+        .baseHP = 80, .baseAttack = 105, .baseDefense = 90, .baseSpAttack = 75, .baseSpDefense = 70, .baseSpeed = 85,
         .types = MON_TYPES(TYPE_ROCK, TYPE_ELECTRIC),
         .catchRate = 45, .expYield = 173, .evYield_Attack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -1766,7 +1766,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_SKIMURAI] = {
-        .baseHP = 70, .baseAttack = 110, .baseDefense = 65, .baseSpAttack = 75, .baseSpDefense = 75, .baseSpeed = 105,
+        .baseHP = 70, .baseAttack = 105, .baseDefense = 65, .baseSpAttack = 75, .baseSpDefense = 75, .baseSpeed = 100,
         .types = MON_TYPES(TYPE_STEEL, TYPE_WATER),
         .catchRate = 45, .expYield = 173, .evYield_Attack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,

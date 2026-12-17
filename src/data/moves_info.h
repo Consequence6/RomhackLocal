@@ -18647,7 +18647,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
             "Power is doubled if the\n"
             "user moves before the foe."),
         .effect = EFFECT_BOLT_BEAK,
-        .power = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 80 : 85,
+        .power = 65,
         .type = TYPE_WATER,
         .accuracy = 100,
         .pp = 10,

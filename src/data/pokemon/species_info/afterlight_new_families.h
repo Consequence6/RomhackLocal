@@ -1372,7 +1372,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewHATCHYDRA, gOverworldPalette_AfterlightNewHATCHYDRA)
         .levelUpLearnset = sAfterlightAuditHATCHYDRALevelUpLearnset, .teachableLearnset = sAfterlightAuditHATCHYDRATeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 50, SPECIES_HYDRANTICS}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 45, SPECIES_HYDRANTICS}),
     },
     [SPECIES_HYDRANTICS] = {
         .baseHP = 100, .baseAttack = 145, .baseDefense = 95, .baseSpAttack = 65, .baseSpDefense = 80, .baseSpeed = 115,
@@ -2605,7 +2605,7 @@
         .evolutions = EVOLUTION({EVO_LEVEL, 35, SPECIES_GEOGRYPH}),
     },
     [SPECIES_GEOGRYPH] = {
-        .baseHP = 105, .baseAttack = 105, .baseDefense = 145, .baseSpAttack = 52, .baseSpDefense = 95, .baseSpeed = 48,
+        .baseHP = 100, .baseAttack = 100, .baseDefense = 135, .baseSpAttack = 62, .baseSpDefense = 95, .baseSpeed = 48,
         .types = MON_TYPES(TYPE_GROUND, TYPE_DRAGON),
         .catchRate = 45, .expYield = 170, .evYield_Defense = 2,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -2841,7 +2841,7 @@
         .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_DREADGULP}),
     },
     [SPECIES_DREADGULP] = {
-        .baseHP = 125, .baseAttack = 125, .baseDefense = 87, .baseSpAttack = 56, .baseSpDefense = 104, .baseSpeed = 43,
+        .baseHP = 120, .baseAttack = 118, .baseDefense = 87, .baseSpAttack = 65, .baseSpDefense = 104, .baseSpeed = 46,
         .types = MON_TYPES(TYPE_DARK, TYPE_WATER),
         .catchRate = 45, .expYield = 167, .evYield_HP = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
