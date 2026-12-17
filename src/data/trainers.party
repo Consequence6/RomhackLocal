@@ -149,11 +149,15 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Shogundo
+Dreadgulp
 Level: 40
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Marionox
 Level: 41
@@ -204,7 +208,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
-Dracovish
+Riftjaw
 Level: 44
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -302,11 +306,15 @@ EVs: 0 HP / 0 Atk / 0 Def / 100 SpA / 0 SpD / 92 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Timid
 
-Pyukumbra
+Bathysbell
 Level: 49
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Aqua Tail
+- Recover
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_3 ===
 Name: GRUNT
@@ -317,11 +325,15 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Dondozo
+Dreadgulp
 Level: 45
 EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Marionox
 Level: 46
@@ -537,11 +549,15 @@ EVs: 0 HP / 0 Atk / 0 Def / 100 SpA / 0 SpD / 92 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Timid
 
-Dondozo
+Dreadgulp
 Level: 49
 EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 === TRAINER_DECLAN ===
 Name: DECLAN
@@ -558,7 +574,7 @@ EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
 
-Dracovish
+Riftjaw
 Level: 45
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
@@ -593,11 +609,15 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
-Pyukumuku
+Divingel
 Level: 16
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
+- Ice Fang
+- Smart Strike
+- Tackle
+- Metal Claw
 
 === TRAINER_GRUNT_WEATHER_INST_1 ===
 Name: GRUNT
@@ -752,7 +772,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
 
-Surskit
+Sedgeskit
 Level: 22
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
@@ -787,11 +807,15 @@ EVs: 48 HP / 0 Atk / 24 Def / 0 SpA / 24 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Careful
 
-Heatmor
+Incensage
 Level: 34
 EVs: 52 HP / 0 Atk / 0 Def / 44 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 === TRAINER_GRUNT_MT_PYRE_1 ===
 Name: GRUNT
@@ -836,12 +860,15 @@ EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Careful
 
-Shogundo
+Dreadgulp
 Level: 41
-Ability: Unaware
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Reedly
 Level: 43
@@ -921,11 +948,15 @@ EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Timid
 
-Masquerain
+Skimurai
 Level: 39
 EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- Sacred Sword
+- Swords Dance
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_5 ===
 Name: GRUNT
@@ -977,11 +1008,15 @@ EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
-Shogundo
+Dreadgulp
 Level: 44
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 === TRAINER_FREDRICK ===
 Name: FREDRICK
@@ -1034,25 +1069,35 @@ Items: Super Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-Pyukumbra
+Bathysbell
 Level: 40
 EVs: 160 HP / 0 Atk / 80 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Aqua Tail
+- Recover
 
-Masquerain @ Sitrus Berry
+Skimurai @ Sitrus Berry
 Level: 41
-Ability: Intimidate
 EVs: 0 HP / 164 Atk / 0 Def / 0 SpA / 0 SpD / 156 Spe
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- Sacred Sword
+- Swords Dance
 
-Shogundo
+Dreadgulp
 Level: 42
-Ability: Unaware
 EVs: 164 HP / 0 Atk / 156 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Marionox
 Level: 43
@@ -1130,7 +1175,7 @@ EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Nature: Adamant
 
-Dracovish
+Riftjaw
 Level: 39
 EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
@@ -1164,12 +1209,15 @@ EVs: 196 HP / 0 Atk / 0 Def / 188 SpA / 0 SpD / 0 Spe
 IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Modest
 
-Pyukumbra
+Bathysbell
 Level: 47
-Ability: Innards Out
 EVs: 192 HP / 0 Atk / 96 Def / 0 SpA / 96 SpD / 0 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Aqua Tail
+- Recover
 
 Pyroscale
 Level: 48
@@ -1206,12 +1254,15 @@ EVs: 196 HP / 0 Atk / 0 Def / 188 SpA / 0 SpD / 0 Spe
 IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Modest
 
-Dondozo @ Sitrus Berry
+Dreadgulp @ Sitrus Berry
 Level: 47
-Ability: Unaware
 EVs: 196 HP / 0 Atk / 188 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Puppetrick
 Level: 47
@@ -1242,7 +1293,7 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Dhelmise
+Dinghoul
 Level: 40
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
@@ -1399,11 +1450,15 @@ EVs: 36 HP / 0 Atk / 0 Def / 0 SpA / 28 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Calm
 
-Mawlicious
+Bulliont
 Level: 29
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
+- X Scissor
+- Iron Head
+- Crunch
+- Iron Defense
 
 === TRAINER_ROSE_2 ===
 Name: ROSE
@@ -1447,11 +1502,15 @@ EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Modest
 
-Floralei
+Etouffaerie
 Level: 31
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Modest
+- Scald
+- Dazzling Gleam
+- Flame Burst
+- Bubble Beam
 
 === TRAINER_ROSE_4 ===
 Name: ROSE
@@ -1468,11 +1527,15 @@ EVs: 52 HP / 0 Atk / 0 Def / 44 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
 
-Carbink
+Etchling
 Level: 34
 EVs: 48 HP / 0 Atk / 24 Def / 0 SpA / 24 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Careful
+- Dig
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 Pyrophite
 Level: 34
@@ -1547,11 +1610,15 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Minior
+Pyrampere
 Level: 39
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 SPECIES_GLOBICLE
 Level: 41
@@ -1559,7 +1626,7 @@ EVs: 0 HP / 40 Atk / 0 Def / 40 SpA / 0 SpD / 80 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Naive
 
-Dhelmise
+Dinghoul
 Level: 43
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -1766,11 +1833,15 @@ EVs: 52 HP / 0 Atk / 0 Def / 44 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Modest
 
-Falinks
+Burrumble
 Level: 33
 EVs: 52 HP / 44 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Adamant
+- Bulldoze
+- Brick Break
+- Thunder Punch
+- Bulk Up
 
 === TRAINER_GABBY_AND_TY_4 ===
 Name: GABBY & TY
@@ -1900,11 +1971,15 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Pyukumuku
+Divingel
 Level: 19
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
+- Ice Fang
+- Smart Strike
+- Tackle
+- Metal Claw
 
 Siphlet
 Level: 20
@@ -1935,11 +2010,15 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Pyukumuku
+Divingel
 Level: 19
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
+- Ice Fang
+- Smart Strike
+- Tackle
+- Metal Claw
 
 Drizzlet
 Level: 22
@@ -2004,11 +2083,15 @@ EVs: 52 HP / 44 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Adamant
 
-Shogundo
+Abyssmaw
 Level: 35
 EVs: 52 HP / 0 Atk / 44 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Ice Fang
+- Leer
 
 === TRAINER_LOLA_5 ===
 Name: LOLA
@@ -2025,11 +2108,15 @@ EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Careful
 
-Masquerain
+Skimurai
 Level: 39
 EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- Sacred Sword
+- Swords Dance
 
 === TRAINER_RICKY_1 ===
 Name: RICKY
@@ -2138,11 +2225,15 @@ EVs: 52 HP / 0 Atk / 0 Def / 44 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
 
-Pyukumbra
+Bathysbell
 Level: 32
 EVs: 48 HP / 0 Atk / 24 Def / 0 SpA / 24 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Careful
+- Ice Punch
+- Iron Head
+- Body Press
+- Iron Defense
 
 === TRAINER_RICKY_4 ===
 Name: RICKY
@@ -2153,7 +2244,7 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Dracovish
+Riftjaw
 Level: 37
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -2541,11 +2632,15 @@ Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
-Majeteor
+Pyrampere
 Level: 51
 EVs: 224 HP / 0 Atk / 112 Def / 0 SpA / 112 SpD / 0 Spe
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 SPECIES_TEMPERION
 Level: 52
@@ -2671,17 +2766,25 @@ EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
 
-Carbink
+Etchling
 Level: 29
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Careful
+- Dig
+- Dragon Claw
+- Rock Throw
+- Iron Defense
 
-Heatmor
+Censprig
 Level: 29
 EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
+- Psyshock
+- Lava Plume
+- Smokescreen
+- Psybeam
 
 === TRAINER_WILTON_3 ===
 Name: WILTON
@@ -2721,11 +2824,15 @@ Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-Falinks
+Wombrawl
 Level: 35
 EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Adamant
+- Drill Run
+- Brick Break
+- Thunder Punch
+- Bulk Up
 
 SPECIES_TEMPERION
 Level: 35
@@ -2749,11 +2856,15 @@ Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-Bellowtorch
+Incensage
 Level: 39
 EVs: 132 HP / 0 Atk / 0 Def / 124 SpA / 0 SpD / 0 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 Pyroette
 Level: 39
@@ -2932,11 +3043,15 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Modest
 
-Minior
+Pyrampere
 Level: 32
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Careful
+- Rock Slide
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 === TRAINER_KEIRA ===
 Name: KEIRA
@@ -2955,12 +3070,15 @@ EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Modest
 
-Carbink
+Etchling
 Level: 22
-Ability: Clear Body
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Careful
+- Dig
+- Dragon Breath
+- Rock Throw
+- Bulldoze
 
 Pufferig
 Level: 23
@@ -3177,12 +3295,15 @@ EVs: 224 HP / 0 Atk / 112 Def / 0 SpA / 112 SpD / 0 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Careful
 
-Floralei
+Etouffaerie
 Level: 54
-Ability: Flower Veil
 EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
 IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Modest
+- Scald
+- Moonblast
+- Flame Burst
+- Dazzling Gleam
 
 SPECIES_TEMPERION
 Level: 55
@@ -3206,12 +3327,15 @@ EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Nature: Adamant
 
-Carbrilliant @ Sitrus Berry
+Geogryph @ Sitrus Berry
 Level: 52
-Ability: Clear Body
 EVs: 224 HP / 0 Atk / 112 Def / 0 SpA / 112 SpD / 0 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Careful
+- Earthquake
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 Creascythe
 Level: 54
@@ -3248,12 +3372,15 @@ EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Adamant
 
-Mawlicious @ Sitrus Berry
+Hoardoptera @ Sitrus Berry
 Level: 53
-Ability: Intimidate
 EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Adamant
+- X Scissor
+- Iron Head
+- Crunch
+- Iron Defense
 
 Hearthare
 Level: 54
@@ -3284,11 +3411,15 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
-Comfey
+Rouxie
 Level: 29
 EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
+- Bubble Beam
+- Dazzling Gleam
+- Flame Burst
+- Water Pulse
 
 Breezray
 Level: 29
@@ -3362,11 +3493,15 @@ Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-Bellowtorch
+Incensage
 Level: 38
 EVs: 132 HP / 0 Atk / 0 Def / 124 SpA / 0 SpD / 0 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 Creascythe
 Level: 38
@@ -3374,12 +3509,15 @@ EVs: 0 HP / 132 Atk / 0 Def / 0 SpA / 0 SpD / 124 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Nature: Jolly
 
-Floralei @ Sitrus Berry
+Etouffaerie @ Sitrus Berry
 Level: 38
-Ability: Flower Veil
 EVs: 132 HP / 0 Atk / 0 Def / 124 SpA / 0 SpD / 0 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Nature: Modest
+- Scald
+- Moonblast
+- Flame Burst
+- Dazzling Gleam
 
 === TRAINER_PATRICIA ===
 Name: PATRICIA
@@ -3421,12 +3559,15 @@ EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Impish
 
-Mawile
+Bulliont
 Level: 24
-Ability: Huge Power
 EVs: 20 HP / 12 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Adamant
+- Bug Bite
+- Smart Strike
+- Crunch
+- Iron Defense
 
 === TRAINER_KINDRA ===
 Name: KINDRA
@@ -3883,11 +4024,15 @@ EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Jolly
 
-Carbink
+Etchling
 Level: 29
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Careful
+- Dig
+- Dragon Claw
+- Rock Throw
+- Iron Defense
 
 === TRAINER_CINDY_4 ===
 Name: CINDY
@@ -3997,12 +4142,15 @@ EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Jolly
 
-Mawile
+Bulliont
 Level: 30
-Ability: Huge Power
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Adamant
+- X Scissor
+- Iron Head
+- Crunch
+- Iron Defense
 
 Dustbun
 Level: 31
@@ -4060,7 +4208,7 @@ EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Jolly
 
-Dhelmise
+Dinghoul
 Level: 43
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -4149,12 +4297,15 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Dondozo
+Dreadgulp
 Level: 48
-Ability: Unaware
 EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Parasolus
 Level: 48
@@ -4177,12 +4328,15 @@ EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Modest
 
-Pyukumbra
+Bathysbell
 Level: 50
-Ability: Innards Out
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Aqua Tail
+- Recover
 
 === TRAINER_TIFFANY ===
 Name: TIFFANY
@@ -4193,11 +4347,15 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Dondozo
+Dreadgulp
 Level: 48
 EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Lantide
 Level: 49
@@ -4235,11 +4393,15 @@ EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Jolly
 
-Carbrilliant
+Geogryph
 Level: 39
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Careful
+- Earthquake
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 === TRAINER_JESSICA_3 ===
 Name: JESSICA
@@ -4298,11 +4460,15 @@ EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Modest
 
-Floralei
+Etouffaerie
 Level: 49
 EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Modest
+- Scald
+- Moonblast
+- Flame Burst
+- Dazzling Gleam
 
 === TRAINER_WINSTON_1 ===
 Name: WINSTON
@@ -4321,11 +4487,15 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
-Mawile
+Aurmite
 Level: 14
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
+- Bug Bite
+- Metal Claw
+- Bite
+- Pay Day
 
 === TRAINER_MOLLIE ===
 Name: MOLLIE
@@ -4500,7 +4670,7 @@ EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
 
-Orthworm
+Boribble
 Level: 30
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
@@ -4515,11 +4685,15 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Comfey
+Rouxie
 Level: 28
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
+- Bubble Beam
+- Dazzling Gleam
+- Flame Burst
+- Water Pulse
 
 SPECIES_SULFIZZ
 Level: 26
@@ -4626,17 +4800,25 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Falinks
+Burrumble
 Level: 32
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Adamant
+- Bulldoze
+- Brick Break
+- Thunder Punch
+- Bulk Up
 
-Heatmor
+Incensage
 Level: 32
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 === TRAINER_STEVE_4 ===
 Name: STEVE
@@ -4689,11 +4871,15 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Pyukumuku
+Divingel
 Level: 29
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Careful
+- Ice Punch
+- Iron Head
+- Tackle
+- Iron Defense
 
 Abyssmaw
 Level: 27
@@ -4727,11 +4913,15 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Pyukumuku
+Divingel
 Level: 29
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Careful
+- Ice Punch
+- Iron Head
+- Tackle
+- Iron Defense
 
 Drizzlet
 Level: 27
@@ -4776,17 +4966,21 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Dracovish
+Riftjaw
 Level: 27
 EVs: 20 HP / 12 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
 
-Masquerain
+Skimurai
 Level: 27
 EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Jolly
+- Iron Head
+- Razor Shell
+- X Scissor
+- Bug Bite
 
 Rouxie
 Level: 25
@@ -4880,11 +5074,15 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Shogundo
+Abyssmaw
 Level: 29
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
+- Crunch
+- Aqua Jet
+- Ice Fang
+- Leer
 
 Dripir
 Level: 27
@@ -4893,11 +5091,15 @@ EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
 
-Masquerain
+Skimurai
 Level: 28
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Jolly
+- Iron Head
+- Razor Shell
+- X Scissor
+- Swords Dance
 
 === TRAINER_DAVID ===
 Name: DAVID
@@ -4936,7 +5138,7 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Dracovish
+Riftjaw
 Level: 42
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -4949,12 +5151,15 @@ EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
-Shogundo
+Dreadgulp
 Level: 44
-Ability: Unaware
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Nautalisk
 Level: 45
@@ -4971,11 +5176,15 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Pyukumbra
+Bathysbell
 Level: 42
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Aqua Tail
+- Recover
 
 Parroreef
 Level: 44
@@ -5054,7 +5263,7 @@ EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
-Dracovish
+Riftjaw
 Level: 45
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
@@ -5090,11 +5299,15 @@ EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Modest
 
-Masquerain
+Skimurai
 Level: 47
 EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- Sacred Sword
+- Swords Dance
 
 === TRAINER_DEAN ===
 Name: DEAN
@@ -5105,11 +5318,15 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Pyukumbra
+Bathysbell
 Level: 44
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Aqua Tail
+- Recover
 
 Parasolus
 Level: 46
@@ -5166,12 +5383,15 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Modest
 
-Pyukumbra
+Bathysbell
 Level: 36
-Ability: Innards Out
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Body Press
+- Iron Defense
 
 Nautalisk
 Level: 35
@@ -5180,11 +5400,15 @@ EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Timid
 
-Shogundo
+Dreadgulp
 Level: 37
 EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 === TRAINER_HERMAN ===
 Name: HERMAN
@@ -5258,11 +5482,15 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Dondozo
+Dreadgulp
 Level: 38
 EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Lantide
 Level: 36
@@ -5299,12 +5527,15 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Modest
 
-Shogundo
+Dreadgulp
 Level: 36
-Ability: Unaware
 EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 SPECIES_ETOUFFAERIE
 Level: 35
@@ -5348,12 +5579,15 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Modest
 
-Pyukumbra
+Bathysbell
 Level: 35
-Ability: Innards Out
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Body Press
+- Iron Defense
 
 Aquapir
 Level: 36
@@ -5362,11 +5596,15 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Modest
 
-Shogundo
+Dreadgulp
 Level: 37
 EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 === TRAINER_JACK ===
 Name: JACK
@@ -5377,11 +5615,15 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Pyukumbra
+Bathysbell
 Level: 38
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Aqua Tail
+- Iron Defense
 
 Parroreef
 Level: 36
@@ -5390,11 +5632,15 @@ EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Adamant
 
-Masquerain
+Skimurai
 Level: 37
 EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- Sacred Sword
+- Swords Dance
 
 === TRAINER_DUDLEY ===
 Name: DUDLEY
@@ -5405,17 +5651,21 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Dracovish
+Riftjaw
 Level: 37
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Adamant
 
-Masquerain
+Skimurai
 Level: 37
 EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- Sacred Sword
+- Swords Dance
 
 Parasolus
 Level: 35
@@ -5439,17 +5689,21 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Surskit
+Sedgeskit
 Level: 42
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
 
-Shogundo
+Dreadgulp
 Level: 45
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 === TRAINER_TONY_2 ===
 Name: TONY
@@ -5614,11 +5868,15 @@ EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Adamant
 
-Legionyx
+Grandribbon
 Level: 37
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Adamant
+- Brick Break
+- Play Rough
+- Aerial Ace
+- Bulk Up
 
 === TRAINER_KOICHI ===
 Name: KOICHI
@@ -5677,11 +5935,15 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
 
-Falinks
+Burrumble
 Level: 20
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
+- Bulldoze
+- Rock Smash
+- Rock Throw
+- Leer
 
 === TRAINER_NOB_2 ===
 Name: NOB
@@ -5773,11 +6035,15 @@ EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Adamant
 
-Legionyx
+Wombrawl
 Level: 37
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Adamant
+- Drill Run
+- Brick Break
+- Thunder Punch
+- Bulk Up
 
 Grandribbon
 Level: 37
@@ -5858,11 +6124,15 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Falinks
+Wombrawl
 Level: 40
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Adamant
+- Earthquake
+- Brick Break
+- Thunder Punch
+- Bulk Up
 
 Burrumble
 Level: 41
@@ -6332,11 +6602,15 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Heatmor
+Sulfizz
 Level: 27
-EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
+EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-Nature: Modest
+Nature: Adamant
+- Venoshock
+- Fire Punch
+- Bite
+- Smokescreen
 
 Censprig
 Level: 29
@@ -6390,11 +6664,15 @@ EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Impish
 
-Heatmor
+Incensage
 Level: 32
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 === TRAINER_BERNIE_4 ===
 Name: BERNIE
@@ -6411,11 +6689,15 @@ EVs: 48 HP / 0 Atk / 24 Def / 0 SpA / 24 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Careful
 
-Heatmor
+Incensage
 Level: 35
 EVs: 52 HP / 0 Atk / 0 Def / 44 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 === TRAINER_BERNIE_5 ===
 Name: BERNIE
@@ -6509,7 +6791,7 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Orthworm
+Boribble
 Level: 26
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -6774,7 +7056,7 @@ EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Impish
 
-Dhelmise
+Dinghoul
 Level: 38
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -6890,7 +7172,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
 
-Surskit
+Sedgeskit
 Level: 41
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
@@ -6946,7 +7228,7 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Surskit
+Sedgeskit
 Level: 34
 EVs: 0 HP / 52 Atk / 0 Def / 0 SpA / 0 SpD / 44 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -6973,11 +7255,15 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Masquerain
+Skimurai
 Level: 38
 EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- Sacred Sword
+- Swords Dance
 
 Hoardoptera
 Level: 38
@@ -7051,11 +7337,15 @@ EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
 
-Masquerain
+Skimurai
 Level: 42
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- Sacred Sword
+- Swords Dance
 
 Velvenom
 Level: 42
@@ -7281,12 +7571,15 @@ EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Impish
 
-Comfey
+Rouxie
 Level: 24
-Ability: Flower Veil
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
+- Bubble Beam
+- Draining Kiss
+- Acid Spray
+- Water Pulse
 
 === TRAINER_CAMERON_1 ===
 Name: CAMERON
@@ -7894,11 +8187,15 @@ EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Jolly
 
-Majeteor
+Pyrampere
 Level: 40
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 === TRAINER_WALTER_4 ===
 Name: WALTER
@@ -8362,12 +8659,15 @@ Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-Masquerain
+Skimurai
 Level: 37
-Ability: Intimidate
 EVs: 0 HP / 196 Atk / 0 Def / 0 SpA / 0 SpD / 188 Spe
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- Sacred Sword
+- Swords Dance
 
 Mantakite @ Sharp Beak
 Level: 38
@@ -8390,12 +8690,15 @@ EVs: 196 HP / 0 Atk / 188 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 Nature: Impish
 
-Minior
+Pyrampere
 Level: 39
-Ability: Shields Down
 EVs: 192 HP / 0 Atk / 96 Def / 0 SpA / 96 SpD / 0 Spe
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 Parasolus @ Sitrus Berry
 Level: 41
@@ -8494,12 +8797,15 @@ EVs: 252 HP / 0 Atk / 0 Def / 252 SpA / 4 SpD / 0 Spe
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Modest
 
-Dondozo @ Leftovers
+Dreadgulp @ Leftovers
 Level: 50
-Ability: Unaware
 EVs: 252 HP / 0 Atk / 252 Def / 0 SpA / 4 SpD / 0 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Marshesty @ Sitrus Berry
 Level: 51
@@ -8797,11 +9103,15 @@ Music: Twins
 Double Battle: No
 AI: Check Bad Move
 
-Minior
+Pyrampere
 Level: 39
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 Rimadder
 Level: 40
@@ -8866,11 +9176,15 @@ EVs: 0 HP / 0 Atk / 0 Def / 52 SpA / 0 SpD / 44 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Timid
 
-Minior
+Pyrampere
 Level: 33
 EVs: 48 HP / 0 Atk / 24 Def / 0 SpA / 24 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Careful
+- Rock Slide
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 === TRAINER_ANNA_AND_MEG_3 ===
 Name: ANNA & MEG
@@ -9007,11 +9321,15 @@ Music: Twins
 Double Battle: No
 AI: Check Bad Move
 
-Mawile
+Bulliont
 Level: 24
 EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Adamant
+- Bug Bite
+- Smart Strike
+- Crunch
+- Iron Defense
 
 Pyroette
 Level: 40
@@ -9032,11 +9350,15 @@ EVs: 100 HP / 0 Atk / 0 Def / 0 SpA / 92 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Calm
 
-Floralei
+Etouffaerie
 Level: 33
 EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
+- Scald
+- Dazzling Gleam
+- Flame Burst
+- Bubble Beam
 
 SPECIES_TEMPERION
 Level: 47
@@ -9053,11 +9375,15 @@ Music: Twins
 Double Battle: No
 AI: Check Bad Move
 
-Mawlicious
+Bulliont
 Level: 32
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Adamant
+- X Scissor
+- Iron Head
+- Crunch
+- Iron Defense
 
 Whimsiwish
 Level: 31
@@ -9095,11 +9421,15 @@ Music: Twins
 Double Battle: No
 AI: Check Bad Move
 
-Carbrilliant
+Geogryph
 Level: 39
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Careful
+- Earthquake
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 Hearthare
 Level: 38
@@ -9171,11 +9501,15 @@ EVs: 84 HP / 0 Atk / 0 Def / 0 SpA / 76 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Calm
 
-Carbink
+Geogryph
 Level: 43
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Careful
+- Earthquake
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 === TRAINER_BETHANY ===
 Name: BETHANY
@@ -9265,11 +9599,15 @@ Music: Twins
 Double Battle: No
 AI: Check Bad Move
 
-Mawlicious
+Bulliont
 Level: 32
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Adamant
+- X Scissor
+- Iron Head
+- Crunch
+- Iron Defense
 
 SPECIES_TEMPERION
 Level: 32
@@ -9313,11 +9651,15 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Modest
 
-Floralei
+Etouffaerie
 Level: 39
 EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Modest
+- Scald
+- Moonblast
+- Flame Burst
+- Dazzling Gleam
 
 === TRAINER_TIMOTHY_1 ===
 Name: TIMOTHY
@@ -9369,11 +9711,15 @@ EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 Nature: Adamant
 
-Carbink
+Geogryph
 Level: 36
 EVs: 128 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 Nature: Careful
+- Earthquake
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 === TRAINER_TIMOTHY_3 ===
 Name: TIMOTHY
@@ -9384,7 +9730,7 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-Dhelmise @ Sitrus Berry
+Dinghoul @ Sitrus Berry
 Level: 40
 Ability: Steelworker
 EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -9413,11 +9759,15 @@ EVs: 164 HP / 0 Atk / 156 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
-Majeteor
+Pyrampere
 Level: 42
 EVs: 160 HP / 0 Atk / 80 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 === TRAINER_TIMOTHY_5 ===
 Name: TIMOTHY
@@ -9497,11 +9847,15 @@ EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
 
-Mawile
+Bulliont
 Level: 31
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Adamant
+- X Scissor
+- Iron Head
+- Crunch
+- Iron Defense
 
 === TRAINER_SHELBY_2 ===
 Name: SHELBY
@@ -9545,11 +9899,15 @@ EVs: 132 HP / 0 Atk / 124 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 Nature: Impish
 
-Bellowtorch
+Incensage
 Level: 37
 EVs: 132 HP / 0 Atk / 0 Def / 124 SpA / 0 SpD / 0 Spe
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 Rivetile
 Level: 36
@@ -9841,12 +10199,15 @@ EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Jolly
 
-Bellowtorch
+Incensage
 Level: 54
-Ability: Flash Fire
 EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
 IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 Monolyth
 Level: 55
@@ -9974,11 +10335,15 @@ EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Timid
 
-Minior
+Pyrampere
 Level: 32
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Careful
+- Rock Slide
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 Tempraform
 Level: 37
@@ -10007,11 +10372,15 @@ EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Careful
 
-Majeteor
+Pyrampere
 Level: 40
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 === TRAINER_EDDIE ===
 Name: EDDIE
@@ -10064,7 +10433,7 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Surskit
+Sedgeskit
 Level: 21
 EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
@@ -10137,11 +10506,14 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Pyukumuku
+Divingel
 Level: 6
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
+- Powder Snow
+- Tackle
+- Harden
 
 Lilip
 Level: 12
@@ -10149,7 +10521,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
-Surskit
+Sedgeskit
 Level: 17
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -10320,11 +10692,15 @@ EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
 
-Pyukumuku
+Divingel
 Level: 30
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Careful
+- Ice Punch
+- Iron Head
+- Tackle
+- Iron Defense
 
 === TRAINER_BARNY ===
 Name: BARNY
@@ -10363,7 +10739,7 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Surskit
+Sedgeskit
 Level: 34
 EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -10419,11 +10795,15 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Pyukumuku
+Divingel
 Level: 27
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Careful
+- Ice Punch
+- Smart Strike
+- Tackle
+- Iron Defense
 
 Skimurai
 Level: 30
@@ -10431,7 +10811,7 @@ EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Jolly
 
-Dracovish
+Riftjaw
 Level: 30
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
@@ -10446,11 +10826,15 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Pyukumbra
+Bathysbell
 Level: 32
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Careful
+- Ice Punch
+- Iron Head
+- Body Press
+- Iron Defense
 
 Rouxie
 Level: 29
@@ -10458,7 +10842,7 @@ EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
 
-Dracovish
+Riftjaw
 Level: 29
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
@@ -10491,7 +10875,7 @@ EVs: 0 HP / 52 Atk / 0 Def / 0 SpA / 0 SpD / 44 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Jolly
 
-Dracovish
+Riftjaw
 Level: 33
 EVs: 52 HP / 44 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -10512,29 +10896,41 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move / Try To Faint
 
-Dracovish
+Riftjaw
 Level: 37
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Adamant
 
-Pyukumbra
+Bathysbell
 Level: 37
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Aqua Tail
+- Iron Defense
 
-Masquerain
+Skimurai
 Level: 37
 EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- Sacred Sword
+- Swords Dance
 
-Dondozo
+Dreadgulp
 Level: 39
 EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 === TRAINER_RONALD ===
 Name: RONALD
@@ -10557,11 +10953,15 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
 
-Pyukumuku
+Divingel
 Level: 26
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Careful
+- Ice Punch
+- Smart Strike
+- Tackle
+- Iron Defense
 
 Siphlet
 Level: 29
@@ -10569,17 +10969,21 @@ EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Timid
 
-Dracovish
+Riftjaw
 Level: 33
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Adamant
 
-Dondozo
+Dreadgulp
 Level: 39
 EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 === TRAINER_JACOB ===
 Name: JACOB
@@ -10736,11 +11140,15 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Majeteor
+Geogryph
 Level: 43
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Careful
+- Earthquake
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 Pyrampere
 Level: 42
@@ -10805,11 +11213,15 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Minior
+Pyrampere
 Level: 31
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Careful
+- Rock Slide
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 Gecklick
 Level: 30
@@ -10853,11 +11265,15 @@ EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Careful
 
-Minior
+Pyrampere
 Level: 37
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 === TRAINER_ABIGAIL_5 ===
 Name: ABIGAIL
@@ -10973,11 +11389,15 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Majeteor
+Pyrampere
 Level: 41
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 Quillossus
 Level: 40
@@ -11070,11 +11490,15 @@ EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Timid
 
-Minior
+Pyrampere
 Level: 37
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 === TRAINER_MARIA_5 ===
 Name: MARIA
@@ -11106,11 +11530,15 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Minior
+Pyrampere
 Level: 45
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 Posshell
 Level: 47
@@ -11288,11 +11716,15 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Majeteor
+Pyrampere
 Level: 50
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 Aerogate
 Level: 49
@@ -11406,11 +11838,15 @@ EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Impish
 
-Minior
+Pyrampere
 Level: 37
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 === TRAINER_KATELYN_1 ===
 Name: KATELYN
@@ -11477,11 +11913,15 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Majeteor
+Geogryph
 Level: 43
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Careful
+- Earthquake
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 Pyrampere
 Level: 42
@@ -11504,11 +11944,15 @@ EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Modest
 
-Masquerain
+Skimurai
 Level: 46
 EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- Sacred Sword
+- Swords Dance
 
 === TRAINER_KATELYN_4 ===
 Name: KATELYN
@@ -11575,7 +12019,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
-Dracovish
+Riftjaw
 Level: 29
 Ability: Water Absorb
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -11604,7 +12048,7 @@ EVs: 0 HP / 164 Atk / 0 Def / 0 SpA / 0 SpD / 156 Spe
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 Nature: Jolly
 
-Dracovish @ Sitrus Berry
+Riftjaw @ Sitrus Berry
 Level: 45
 Ability: Water Absorb
 EVs: 164 HP / 156 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -11843,11 +12287,15 @@ Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Minior
+Galesycam
 Level: 38
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-Nature: Careful
+Nature: Calm
+- Mega Drain
+- Air Slash
+- Gust
+- Leech Seed
 
 Drizzlet
 Level: 39
@@ -11905,11 +12353,15 @@ Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Minior
+Galesycam
 Level: 42
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Careful
+Nature: Calm
+- Mega Drain
+- Air Slash
+- Gust
+- Leech Seed
 
 Magpillage
 Level: 43
@@ -11988,11 +12440,15 @@ EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
 
-Minior
+Galesycam
 Level: 43
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Careful
+Nature: Calm
+- Mega Drain
+- Air Slash
+- Gust
+- Leech Seed
 
 === TRAINER_ROBERT_1 ===
 Name: ROBERT
@@ -12003,11 +12459,15 @@ Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Minior
+Galesycam
 Level: 39
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Careful
+Nature: Calm
+- Mega Drain
+- Air Slash
+- Gust
+- Leech Seed
 
 Pufferig
 Level: 40
@@ -12030,7 +12490,7 @@ EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
 
-Surskit
+Sedgeskit
 Level: 43
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -12052,11 +12512,15 @@ EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
 
-Masquerain
+Whirleaf
 Level: 22
-EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 20 SpA / 0 SpD / 12 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-Nature: Jolly
+Nature: Timid
+- Mega Drain
+- Air Cutter
+- Gust
+- Absorb
 
 SPECIES_STITCHIT
 Level: 23
@@ -12150,11 +12614,15 @@ Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Majeteor
+Galesycam
 Level: 42
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Careful
+Nature: Calm
+- Mega Drain
+- Air Slash
+- Gust
+- Leech Seed
 
 Mantakite
 Level: 42
@@ -12171,11 +12639,15 @@ Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Majeteor
+Galesycam
 Level: 45
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-Nature: Careful
+Nature: Calm
+- Mega Drain
+- Air Slash
+- Gust
+- Leech Seed
 
 Magpillage
 Level: 45
@@ -12219,11 +12691,15 @@ EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Jolly
 
-Minior
+Galesycam
 Level: 37
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-Nature: Careful
+Nature: Calm
+- Mega Drain
+- Air Slash
+- Gust
+- Leech Seed
 
 === TRAINER_BECK ===
 Name: BECK
@@ -12352,11 +12828,15 @@ Gender: Female
 Music: Girl
 Double Battle: No
 
-Pyukumuku
+Divingel
 Level: 29
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Careful
+- Ice Punch
+- Iron Head
+- Tackle
+- Iron Defense
 
 Rouxie
 Level: 27
@@ -12444,7 +12924,7 @@ EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
 
-Surskit
+Sedgeskit
 Level: 27
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
@@ -12664,11 +13144,15 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Falinks
+Burrumble
 Level: 21
 EVs: 20 HP / 12 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Adamant
+- Bulldoze
+- Rock Smash
+- Rock Throw
+- Leer
 
 Sprar
 Level: 23
@@ -12775,11 +13259,15 @@ EVs: 52 HP / 44 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Adamant
 
-Falinks
+Wombrawl
 Level: 35
 EVs: 52 HP / 44 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Adamant
+- Drill Run
+- Brick Break
+- Thunder Punch
+- Bulk Up
 
 === TRAINER_CYNDY_5 ===
 Name: CYNDY
@@ -12790,11 +13278,15 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Legionyx
+Wombrawl
 Level: 39
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Adamant
+- Drill Run
+- Brick Break
+- Thunder Punch
+- Bulk Up
 
 Bambutsu
 Level: 39
@@ -12859,11 +13351,15 @@ EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
 
-Shogundo
+Dreadgulp
 Level: 43
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 === TRAINER_ANGELICA ===
 Name: ANGELICA
@@ -12909,13 +13405,13 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Dracovish
+Riftjaw
 Level: 32
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Adamant
 
-Surskit
+Sedgeskit
 Level: 31
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
@@ -12930,13 +13426,17 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Minior
+Pyrampere
 Level: 35
 EVs: 48 HP / 0 Atk / 24 Def / 0 SpA / 24 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
-Dracovish
+Riftjaw
 Level: 34
 EVs: 52 HP / 44 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -12951,11 +13451,15 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Dondozo
+Dreadgulp
 Level: 38
 EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 SPECIES_ETOUFFAERIE
 Level: 38
@@ -12978,11 +13482,15 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Modest
 
-Pyukumbra
+Bathysbell
 Level: 41
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Aqua Tail
+- Recover
 
 === TRAINER_BEVERLY ===
 Name: BEVERLY
@@ -13006,11 +13514,15 @@ EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Timid
 
-Pyukumuku
+Divingel
 Level: 28
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Careful
+- Ice Punch
+- Iron Head
+- Tackle
+- Iron Defense
 
 === TRAINER_IMANI ===
 Name: IMANI
@@ -13034,12 +13546,15 @@ EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
 
-Pyukumuku
+Divingel
 Level: 26
-Ability: Innards Out
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Careful
+- Ice Punch
+- Smart Strike
+- Tackle
+- Iron Defense
 
 Rouxie
 Level: 28
@@ -13069,11 +13584,15 @@ EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
 
-Pyukumuku
+Divingel
 Level: 28
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Careful
+- Ice Punch
+- Iron Head
+- Tackle
+- Iron Defense
 
 === TRAINER_DENISE ===
 Name: DENISE
@@ -13084,11 +13603,15 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Shogundo
+Abyssmaw
 Level: 28
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
+- Crunch
+- Aqua Jet
+- Ice Fang
+- Leer
 
 Nibblenny
 Level: 26
@@ -13104,11 +13627,15 @@ EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
 
-Pyukumuku
+Divingel
 Level: 28
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Careful
+- Ice Punch
+- Iron Head
+- Tackle
+- Iron Defense
 
 === TRAINER_BETH ===
 Name: BETH
@@ -13153,12 +13680,15 @@ EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
 
-Pyukumuku
+Divingel
 Level: 26
-Ability: Innards Out
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Careful
+- Ice Punch
+- Smart Strike
+- Tackle
+- Iron Defense
 
 Rouxie
 Level: 28
@@ -13236,12 +13766,15 @@ EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
-Legionyx
+Wombrawl
 Level: 45
-Ability: Battle Armor
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Adamant
+- Earthquake
+- Close Combat
+- Thunder Punch
+- Bulk Up
 
 === TRAINER_GRACE ===
 Name: GRACE
@@ -13258,12 +13791,15 @@ EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
-Pyukumbra
+Bathysbell
 Level: 43
-Ability: Innards Out
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Aqua Tail
+- Recover
 
 Basaltrum
 Level: 44
@@ -13329,11 +13865,15 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Dondozo
+Dreadgulp
 Level: 42
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Parroreef
 Level: 43
@@ -13371,11 +13911,15 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Shogundo
+Dreadgulp
 Level: 44
 EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Reedly
 Level: 45
@@ -13391,12 +13935,15 @@ EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Adamant
 
-Pyukumbra
+Bathysbell
 Level: 46
-Ability: Innards Out
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Aqua Tail
+- Recover
 
 Lantide
 Level: 47
@@ -13413,18 +13960,25 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Pyukumbra
+Bathysbell
 Level: 44
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Aqua Tail
+- Recover
 
-Shogundo
+Dreadgulp
 Level: 46
-Ability: Unaware
 EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Nautalisk
 Level: 47
@@ -13475,12 +14029,15 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Modest
 
-Shogundo
+Abyssmaw
 Level: 35
-Ability: Unaware
 EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Ice Fang
+- Leer
 
 Marshesty
 Level: 36
@@ -13524,7 +14081,7 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
 
-Dracovish
+Riftjaw
 Level: 37
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -13559,11 +14116,15 @@ EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Careful
 
-Masquerain
+Skimurai
 Level: 37
 EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- Sacred Sword
+- Swords Dance
 
 === TRAINER_SIENNA ===
 Name: SIENNA
@@ -13574,7 +14135,7 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Surskit
+Sedgeskit
 Level: 44
 EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -13594,11 +14155,15 @@ EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Jolly
 
-Shogundo
+Dreadgulp
 Level: 47
 EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 === TRAINER_DEBRA ===
 Name: DEBRA
@@ -13615,12 +14180,15 @@ EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Adamant
 
-Shogundo
+Dreadgulp
 Level: 36
-Ability: Unaware
 EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Lantide
 Level: 37
@@ -13658,11 +14226,15 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Pyukumbra
+Bathysbell
 Level: 38
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Aqua Tail
+- Iron Defense
 
 Skimurai
 Level: 36
@@ -13693,11 +14265,15 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Masquerain
+Skimurai
 Level: 37
 EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- Sacred Sword
+- Swords Dance
 
 SPECIES_ETOUFFAERIE
 Level: 35
@@ -13721,11 +14297,15 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Dondozo
+Dreadgulp
 Level: 45
 EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Parroreef
 Level: 47
@@ -13770,17 +14350,25 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Dondozo
+Dreadgulp
 Level: 45
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
-Masquerain
+Skimurai
 Level: 44
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- Sacred Sword
+- Swords Dance
 
 === TRAINER_JENNY_4 ===
 Name: JENNY
@@ -13818,11 +14406,15 @@ EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Adamant
 
-Dondozo
+Dreadgulp
 Level: 50
 EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Borealisk
 Level: 50
@@ -13923,7 +14515,7 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Dhelmise
+Dinghoul
 Level: 27
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
@@ -14122,7 +14714,7 @@ EVs: 0 HP / 24 Atk / 0 Def / 24 SpA / 0 SpD / 48 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Naive
 
-Dhelmise
+Dinghoul
 Level: 34
 EVs: 52 HP / 44 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -14246,11 +14838,15 @@ EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Jolly
 
-Comfey
+Rouxie
 Level: 29
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
+- Bubble Beam
+- Dazzling Gleam
+- Flame Burst
+- Water Pulse
 
 === TRAINER_AMY_AND_LIV_3 ===
 Name: AMY & LIV
@@ -14267,7 +14863,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
-Orthworm
+Boribble
 Level: 10
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -14512,11 +15108,15 @@ EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Adamant
 
-Legionyx
+Grandribbon
 Level: 49
 EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Adamant
+- Close Combat
+- Play Rough
+- Aerial Ace
+- Bulk Up
 
 === TRAINER_LEONARD ===
 Name: LEONARD
@@ -14623,11 +15223,15 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Legionyx
+Wombrawl
 Level: 43
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
+- Earthquake
+- Close Combat
+- Thunder Punch
+- Bulk Up
 
 Ratapult
 Level: 43
@@ -14711,12 +15315,15 @@ EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Jolly
 
-Heatmor
+Incensage
 Level: 30
-Ability: Gluttony
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Modest
+- Psyshock
+- Lava Plume
+- Smokescreen
+- Psybeam
 
 Pumimp
 Level: 31
@@ -14854,11 +15461,15 @@ EVs: 0 HP / 0 Atk / 0 Def / 52 SpA / 0 SpD / 44 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Timid
 
-Shogundo
+Abyssmaw
 Level: 33
 EVs: 52 HP / 0 Atk / 44 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Ice Fang
+- Leer
 
 === TRAINER_AURON ===
 Name: AURON
@@ -14903,11 +15514,15 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Legionyx
+Wombrawl
 Level: 37
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Adamant
+- Drill Run
+- Brick Break
+- Thunder Punch
+- Bulk Up
 
 Dojoyama
 Level: 35
@@ -15008,12 +15623,15 @@ EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Adamant
 
-Legionyx
+Grandribbon
 Level: 36
-Ability: Battle Armor
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Adamant
+- Brick Break
+- Play Rough
+- Aerial Ace
+- Bulk Up
 
 Yogamingo
 Level: 35
@@ -15037,17 +15655,25 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-Carbink
+Geogryph
 Level: 37
 EVs: 128 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 Nature: Careful
+- Earthquake
+- Dragon Claw
+- Body Press
+- Iron Defense
 
-Bellowtorch
+Incensage
 Level: 37
 EVs: 132 HP / 0 Atk / 0 Def / 124 SpA / 0 SpD / 0 Spe
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 Orthauger
 Level: 36
@@ -15077,12 +15703,15 @@ EVs: 20 HP / 0 Atk / 0 Def / 0 SpA / 12 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Calm
 
-Comfey
+Rouxie
 Level: 23
-Ability: Flower Veil
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
+- Bubble Beam
+- Draining Kiss
+- Acid Spray
+- Water Pulse
 
 Fumidge
 Level: 24
@@ -15163,11 +15792,15 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Comfey
+Rouxie
 Level: 29
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
+- Bubble Beam
+- Dazzling Gleam
+- Flame Burst
+- Water Pulse
 
 SPECIES_FORSAKNIT
 Level: 29
@@ -15184,11 +15817,15 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Carbink
+Etchling
 Level: 32
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Careful
+- Dig
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 SPECIES_TEMPERION
 Level: 32
@@ -15753,11 +16390,15 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Heatmor
+Incensage
 Level: 34
 EVs: 132 HP / 0 Atk / 0 Def / 124 SpA / 0 SpD / 0 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 Brambunny
 Level: 35
@@ -15794,7 +16435,7 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Orthworm
+Boribble
 Level: 22
 EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
@@ -15919,11 +16560,15 @@ EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Jolly
 
-Mawile
+Bulliont
 Level: 24
 EVs: 20 HP / 12 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Adamant
+- Bug Bite
+- Smart Strike
+- Crunch
+- Iron Defense
 
 Clipjaw
 Level: 24
@@ -15976,11 +16621,15 @@ EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
 
-Comfey
+Rouxie
 Level: 28
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
+- Bubble Beam
+- Dazzling Gleam
+- Flame Burst
+- Water Pulse
 
 === TRAINER_ISAAC_4 ===
 Name: ISAAC
@@ -16009,7 +16658,7 @@ EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Impish
 
-Dhelmise
+Dinghoul
 Level: 31
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
@@ -16042,11 +16691,15 @@ EVs: 52 HP / 0 Atk / 44 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Impish
 
-Falinks
+Wombrawl
 Level: 34
 EVs: 52 HP / 44 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Adamant
+- Drill Run
+- Brick Break
+- Thunder Punch
+- Bulk Up
 
 Crysoner
 Level: 34
@@ -16093,12 +16746,15 @@ EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
 
-Carbink
+Etchling
 Level: 23
-Ability: Clear Body
 EVs: 16 HP / 0 Atk / 8 Def / 0 SpA / 8 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Careful
+- Dig
+- Dragon Breath
+- Rock Throw
+- Iron Defense
 
 Simmerian
 Level: 24
@@ -16170,11 +16826,15 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Carbink
+Etchling
 Level: 29
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Careful
+- Dig
+- Dragon Claw
+- Rock Throw
+- Iron Defense
 
 SPECIES_GLINTLET
 Level: 27
@@ -16209,7 +16869,7 @@ EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Impish
 
-Orthworm
+Boribble
 Level: 24
 EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -16248,11 +16908,15 @@ EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
 
-Heatmor
+Censprig
 Level: 28
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
+- Psyshock
+- Lava Plume
+- Smokescreen
+- Psybeam
 
 Matchlit
 Level: 28
@@ -16266,11 +16930,15 @@ EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
 
-Comfey
+Rouxie
 Level: 28
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
+- Bubble Beam
+- Dazzling Gleam
+- Flame Burst
+- Water Pulse
 
 Starglim
 Level: 28
@@ -16311,7 +16979,7 @@ EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Jolly
 
-Dhelmise
+Dinghoul
 Level: 31
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
@@ -16391,11 +17059,15 @@ EVs: 68 HP / 0 Atk / 0 Def / 0 SpA / 60 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Calm
 
-Comfey
+Etouffaerie
 Level: 38
 EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Modest
+- Scald
+- Moonblast
+- Flame Burst
+- Dazzling Gleam
 
 === TRAINER_LORENZO ===
 Name: LORENZO
@@ -16413,11 +17085,15 @@ EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
 
-Carbink
+Geogryph
 Level: 40
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Careful
+- Earthquake
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 Poislug
 Level: 42
@@ -16456,12 +17132,15 @@ EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Impish
 
-Falinks
+Burrumble
 Level: 23
-Ability: Battle Armor
 EVs: 20 HP / 12 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Adamant
+- Bulldoze
+- Brick Break
+- Rock Throw
+- Leer
 
 Cobblub
 Level: 23
@@ -16575,11 +17254,15 @@ Items: Full Restore
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
-Heatmor
+Incensage
 Level: 34
 EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 Slushling
 Level: 35
@@ -16639,12 +17322,15 @@ Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Comfey
+Rouxie
 Level: 21
-Ability: Flower Veil
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
+- Water Pulse
+- Draining Kiss
+- Acid Spray
+- Fairy Wind
 
 Aurmite
 Level: 22
@@ -16682,11 +17368,15 @@ EVs: 0 HP / 24 Atk / 0 Def / 24 SpA / 0 SpD / 48 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Naive
 
-Falinks
+Burrumble
 Level: 33
 EVs: 52 HP / 44 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Adamant
+- Bulldoze
+- Brick Break
+- Thunder Punch
+- Bulk Up
 
 === TRAINER_CATHERINE_3 ===
 Name: CATHERINE
@@ -16922,7 +17612,7 @@ EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Impish
 
-Orthworm
+Boribble
 Level: 31
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
@@ -16937,11 +17627,14 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Carbink
+Etchling
 Level: 14
-Ability: Clear Body
 Nature: Hardy
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+- Bulldoze
+- Twister
+- Rock Throw
+- Mud Slap
 
 Pyram
 Level: 14
@@ -16964,12 +17657,15 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Falinks
+Tusslet
 Level: 18
-Ability: Battle Armor
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
+- Bulldoze
+- Rock Smash
+- Rock Throw
+- Leer
 
 Twirlace
 Level: 21
@@ -17151,11 +17847,15 @@ EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Modest
 
-Pyukumbra
+Bathysbell
 Level: 49
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Aqua Tail
+- Recover
 
 === TRAINER_GRUNT_MT_CHIMNEY_2 ===
 Name: GRUNT
@@ -17214,7 +17914,7 @@ EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Careful
 
-Dracovish
+Riftjaw
 Level: 37
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -17451,11 +18151,15 @@ EVs: 52 HP / 0 Atk / 0 Def / 44 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
 
-Heatmor
+Incensage
 Level: 34
 EVs: 52 HP / 0 Atk / 0 Def / 44 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 === TRAINER_GRUNT_SPACE_CENTER_5 ===
 Name: GRUNT
@@ -17556,11 +18260,15 @@ EVs: 52 HP / 0 Atk / 44 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Impish
 
-Heatmor
+Incensage
 Level: 34
 EVs: 52 HP / 0 Atk / 0 Def / 44 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 === TRAINER_MACEY ===
 Name: MACEY
@@ -17648,11 +18356,15 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-Carbink
+Geogryph
 Level: 37
 EVs: 128 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 Nature: Careful
+- Earthquake
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 Canopoth
 Level: 37
@@ -17811,7 +18523,7 @@ EVs: 132 HP / 0 Atk / 0 Def / 0 SpA / 124 SpD / 0 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Calm
 
-Dhelmise
+Dinghoul
 Level: 36
 EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
@@ -17826,11 +18538,15 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Mawile
+Aurmite
 Level: 15
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
+- Bug Bite
+- Metal Claw
+- Bite
+- Pay Day
 
 Siltseer
 Level: 17
@@ -17895,14 +18611,17 @@ EVs: 160 HP / 0 Atk / 80 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Careful
 
-Bellowtorch
+Incensage
 Level: 43
-Ability: Flash Fire
 EVs: 164 HP / 0 Atk / 0 Def / 156 SpA / 0 SpD / 0 Spe
 IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
-Orthworm @ Sitrus Berry
+Boribble @ Sitrus Berry
 Level: 44
 Ability: Earth Eater
 EVs: 164 HP / 0 Atk / 156 Def / 0 SpA / 0 SpD / 0 Spe
@@ -18046,17 +18765,25 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Mawlicious
+Bulliont
 Level: 29
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
+- X Scissor
+- Iron Head
+- Crunch
+- Iron Defense
 
-Comfey
+Rouxie
 Level: 29
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
+- Bubble Beam
+- Dazzling Gleam
+- Flame Burst
+- Water Pulse
 
 === TRAINER_HALEY_3 ===
 Name: HALEY
@@ -18067,11 +18794,15 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Floralei
+Etouffaerie
 Level: 32
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Modest
+- Scald
+- Dazzling Gleam
+- Flame Burst
+- Bubble Beam
 
 SPECIES_NEURILIT
 Level: 32
@@ -18109,11 +18840,15 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Mawlicious
+Hoardoptera
 Level: 38
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Adamant
+- X Scissor
+- Iron Head
+- Crunch
+- Iron Defense
 
 SPECIES_TEMPERION
 Level: 38
@@ -18149,11 +18884,15 @@ EVs: 20 HP / 0 Atk / 0 Def / 0 SpA / 12 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Calm
 
-Mawile
+Bulliont
 Level: 24
 EVs: 20 HP / 12 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Adamant
+- Bug Bite
+- Smart Strike
+- Crunch
+- Iron Defense
 
 === TRAINER_ROBIN ===
 Name: ROBIN
@@ -18213,12 +18952,15 @@ EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Adamant
 
-Dondozo
+Dreadgulp
 Level: 50
-Ability: Unaware
 EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 === TRAINER_CRISSY ===
 Name: CRISSY
@@ -18229,12 +18971,15 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Masquerain
+Skimurai
 Level: 48
-Ability: Intimidate
 EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- Sacred Sword
+- Swords Dance
 
 SPECIES_ETOUFFAERIE
 Level: 49
@@ -18266,7 +19011,7 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Surskit
+Sedgeskit
 Level: 8
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -18287,7 +19032,7 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Surskit
+Sedgeskit
 Level: 9
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -18500,11 +19245,15 @@ EVs: 0 HP / 52 Atk / 0 Def / 0 SpA / 0 SpD / 44 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Jolly
 
-Masquerain
+Skimurai
 Level: 34
 EVs: 0 HP / 52 Atk / 0 Def / 0 SpA / 0 SpD / 44 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- X Scissor
+- Swords Dance
 
 === TRAINER_JAMES_5 ===
 Name: JAMES
@@ -18731,7 +19480,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Timid
 
-Orthworm
+Boribble
 Level: 30
 Ability: Earth Eater
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
@@ -18842,7 +19591,7 @@ EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
 
-Orthworm
+Boribble
 Level: 27
 EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
@@ -18869,11 +19618,15 @@ EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Modest
 
-Carbink
+Etchling
 Level: 30
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Careful
+- Dig
+- Dragon Claw
+- Rock Throw
+- Iron Defense
 
 Lunatone
 Level: 30
@@ -18908,11 +19661,15 @@ EVs: 52 HP / 0 Atk / 44 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Impish
 
-Carbink
+Etchling
 Level: 33
 EVs: 48 HP / 0 Atk / 24 Def / 0 SpA / 24 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Careful
+- Dig
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 Barrowraith
 Level: 33
@@ -18929,11 +19686,15 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Carbink
+Geogryph
 Level: 37
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Careful
+- Earthquake
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 Monolyth
 Level: 37
@@ -18962,11 +19723,15 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Falinks
+Wombrawl
 Level: 40
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Adamant
+- Earthquake
+- Brick Break
+- Thunder Punch
+- Bulk Up
 
 Silketch
 Level: 41
@@ -19360,12 +20125,15 @@ EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
 
-Majeteor
+Pyrampere
 Level: 40
-Ability: Shields Down
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 === TRAINER_ASHLEY ===
 Name: ASHLEY
@@ -19390,12 +20158,15 @@ EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
 
-Majeteor
+Pyrampere
 Level: 40
-Ability: Shields Down
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 === TRAINER_WALLY_MAUVILLE ===
 Name: WALLY
@@ -19529,11 +20300,15 @@ EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
 IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Modest
 
-Bellowtorch
+Incensage
 Level: 58
 EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
 IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 Bathysbell
 Level: 59
@@ -19862,7 +20637,7 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Dracovish
+Riftjaw
 Level: 45
 EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
@@ -19916,11 +20691,15 @@ EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Modest
 
-Pyukumbra
+Bathysbell
 Level: 48
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Aqua Tail
+- Recover
 
 === TRAINER_ROGER ===
 Name: ROGER
@@ -19937,11 +20716,15 @@ EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Modest
 
-Pyukumuku
+Bathysbell
 Level: 47
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Aqua Tail
+- Recover
 
 Parroreef
 Level: 48
@@ -19965,7 +20748,7 @@ EVs: 196 HP / 0 Atk / 188 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 Nature: Impish
 
-Dhelmise @ Sitrus Berry
+Dinghoul @ Sitrus Berry
 Level: 47
 Ability: Steelworker
 EVs: 196 HP / 188 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -19994,12 +20777,15 @@ EVs: 196 HP / 0 Atk / 0 Def / 188 SpA / 0 SpD / 0 Spe
 IVs: 17 HP / 0 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 Nature: Modest
 
-Bellowtorch @ Sitrus Berry
+Incensage @ Sitrus Berry
 Level: 46
-Ability: Flash Fire
 EVs: 196 HP / 0 Atk / 0 Def / 188 SpA / 0 SpD / 0 Spe
 IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 Smogre
 Level: 48
@@ -20058,24 +20844,27 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Dracovish
+Riftjaw
 Level: 45
 EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Adamant
 
-Surskit
+Sedgeskit
 Level: 46
 EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Jolly
 
-Dondozo
+Dreadgulp
 Level: 48
-Ability: Unaware
 EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Borealisk
 Level: 49
@@ -20126,18 +20915,25 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Modest
 
-Pyukumbra
+Bathysbell
 Level: 35
-Ability: Innards Out
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Body Press
+- Iron Defense
 
-Masquerain
+Skimurai
 Level: 37
 EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- Sacred Sword
+- Swords Dance
 
 === TRAINER_TISHA ===
 Name: TISHA
@@ -20168,7 +20964,7 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
 
-Dracovish
+Riftjaw
 Level: 37
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -20211,24 +21007,35 @@ Music: Twins
 Double Battle: No
 AI: Check Bad Move
 
-Falinks
+Wombrawl
 Level: 42
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
+- Earthquake
+- Brick Break
+- Thunder Punch
+- Bulk Up
 
-Floralei
+Etouffaerie
 Level: 44
-Ability: Flower Veil
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
+- Scald
+- Moonblast
+- Flame Burst
+- Dazzling Gleam
 
-Carbrilliant
+Geogryph
 Level: 45
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Careful
+- Earthquake
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 === TRAINER_TYRA_AND_IVY ===
 Name: TYRA & IVY
@@ -20296,12 +21103,15 @@ EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
 
-Mawlicious
+Bulliont
 Level: 29
-Ability: Intimidate
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
+- X Scissor
+- Iron Head
+- Crunch
+- Iron Defense
 
 Orthauger
 Level: 30
@@ -20416,12 +21226,15 @@ EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Impish
 
-Mawlicious
+Hoardoptera
 Level: 36
-Ability: Intimidate
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Adamant
+- X Scissor
+- Iron Head
+- Crunch
+- Iron Defense
 
 Citadice
 Level: 37
@@ -20438,7 +21251,7 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Dhelmise
+Dinghoul
 Level: 42
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -20500,11 +21313,15 @@ EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Careful
 
-Floralei
+Etouffaerie
 Level: 48
 EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Modest
+- Scald
+- Moonblast
+- Flame Burst
+- Dazzling Gleam
 
 === TRAINER_LILA_AND_ROY_4 ===
 Name: LILA & ROY
@@ -20570,11 +21387,15 @@ EVs: 36 HP / 0 Atk / 0 Def / 0 SpA / 28 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Calm
 
-Comfey
+Rouxie
 Level: 28
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
+- Bubble Beam
+- Dazzling Gleam
+- Flame Burst
+- Water Pulse
 
 === TRAINER_CHRIS ===
 Name: CHRIS
@@ -20591,11 +21412,15 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
 
-Pyukumuku
+Bathysbell
 Level: 35
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Body Press
+- Iron Defense
 
 Rouxie
 Level: 37
@@ -20712,7 +21537,7 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Surskit
+Sedgeskit
 Level: 19
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
@@ -20905,18 +21730,25 @@ EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
 
-Mawlicious
+Ferrule
 Level: 28
-Ability: Intimidate
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
+- Iron Head
+- Headbutt
+- Iron Defense
+- Smart Strike
 
-Mawile
+Bulliont
 Level: 29
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
+- X Scissor
+- Iron Head
+- Crunch
+- Iron Defense
 
 === TRAINER_BIANCA ===
 Name: BIANCA
@@ -21026,7 +21858,7 @@ EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Jolly
 
-Surskit
+Sedgeskit
 Level: 28
 Ability: Swift Swim
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
@@ -21061,7 +21893,7 @@ EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
 
-Orthworm
+Boribble
 Level: 29
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
@@ -21221,11 +22053,15 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Heatmor
+Incensage
 Level: 40
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 Cindillo
 Level: 44
@@ -21312,11 +22148,15 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Heatmor
+Incensage
 Level: 40
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 Matchlit
 Level: 42
@@ -21375,11 +22215,15 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Heatmor
+Incensage
 Level: 40
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 Coilkind
 Level: 41
@@ -21613,11 +22457,15 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Heatmor
+Incensage
 Level: 40
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 Clodlet
 Level: 42
@@ -21771,11 +22619,15 @@ EVs: 0 HP / 0 Atk / 0 Def / 164 SpA / 0 SpD / 156 Spe
 IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
-Bellowtorch
+Incensage
 Level: 44
 EVs: 164 HP / 0 Atk / 0 Def / 156 SpA / 0 SpD / 0 Spe
 IVs: 17 HP / 0 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 === TRAINER_DARCY ===
 Name: DARCY
@@ -21841,7 +22693,7 @@ EVs: 196 HP / 0 Atk / 188 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
 Nature: Impish
 
-Orthworm
+Boribble
 Level: 48
 EVs: 196 HP / 0 Atk / 188 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
@@ -21862,7 +22714,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
-Surskit
+Sedgeskit
 Level: 15
 Ability: Swift Swim
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -21897,7 +22749,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
-Surskit
+Sedgeskit
 Level: 16
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -21933,11 +22785,15 @@ Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Minior
+Galesycam
 Level: 28
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-Nature: Careful
+Nature: Calm
+- Mega Drain
+- Air Slash
+- Gust
+- Leech Seed
 
 Piflet
 Level: 26
@@ -22061,11 +22917,15 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
 
-Minior
+Pyram
 Level: 22
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
+- Rock Slide
+- Spark
+- Bulldoze
+- Thunder Wave
 
 === TRAINER_CELIA ===
 Name: CELIA
@@ -22217,12 +23077,15 @@ Nature: Modest
 - Leech Seed
 - Thunder Wave
 
-Mawile
+Bulliont
 Level: 28
-Ability: Huge Power
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
+- X Scissor
+- Iron Head
+- Crunch
+- Iron Defense
 
 SPECIES_CLIPJAW
 Level: 29
@@ -22754,11 +23617,15 @@ EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
 
-Comfey
+Etouffaerie
 Level: 42
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
+- Scald
+- Moonblast
+- Flame Burst
+- Dazzling Gleam
 
 Poislug
 Level: 43
@@ -22793,11 +23660,15 @@ EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Careful
 
-Falinks
+Wombrawl
 Level: 41
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Adamant
+- Earthquake
+- Brick Break
+- Thunder Punch
+- Bulk Up
 
 Snowbrick
 Level: 42
@@ -22926,11 +23797,15 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
-Carbrilliant
+Geogryph
 Level: 41
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Careful
+- Earthquake
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 Barrowraith
 Level: 41
@@ -23014,11 +23889,15 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Careful
 
-Carbrilliant
+Geogryph
 Level: 52
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Careful
+- Earthquake
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 Barrowraith
 Level: 52
@@ -23096,11 +23975,15 @@ EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 Nature: Adamant
 
-Legionyx
+Wombrawl
 Level: 42
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 Nature: Adamant
+- Earthquake
+- Brick Break
+- Thunder Punch
+- Bulk Up
 
 SPECIES_KINETRIC
 Level: 44
@@ -23143,11 +24026,15 @@ EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 Nature: Modest
 
-Legionyx
+Wombrawl
 Level: 48
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 Nature: Adamant
+- Earthquake
+- Close Combat
+- Thunder Punch
+- Bulk Up
 
 Bambutsu
 Level: 50
@@ -23172,11 +24059,15 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
-Legionyx
+Grandribbon
 Level: 51
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 Nature: Adamant
+- Close Combat
+- Play Rough
+- Aerial Ace
+- Bulk Up
 
 Dojoyama
 Level: 51
@@ -23419,12 +24310,15 @@ EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Modest
 
-Carbrilliant @ Sitrus Berry
+Geogryph @ Sitrus Berry
 Level: 44
-Ability: Clear Body
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Careful
+- Earthquake
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 === TRAINER_FLANNERY_3 ===
 Name: FLANNERY
@@ -23466,12 +24360,15 @@ EVs: 100 HP / 0 Atk / 0 Def / 0 SpA / 92 SpD / 0 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Calm
 
-Carbrilliant @ Sitrus Berry
+Geogryph @ Sitrus Berry
 Level: 50
-Ability: Clear Body
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Careful
+- Earthquake
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 === TRAINER_FLANNERY_4 ===
 Name: FLANNERY
@@ -23507,11 +24404,15 @@ EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Impish
 
-Majeteor
+Pyrampere
 Level: 54
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 Barrowraith @ Sitrus Berry
 Level: 56
@@ -23769,11 +24670,15 @@ EVs: 0 HP / 196 Atk / 0 Def / 0 SpA / 0 SpD / 188 Spe
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 Nature: Jolly
 
-Majeteor
+Pyrampere
 Level: 42
 EVs: 192 HP / 0 Atk / 96 Def / 0 SpA / 96 SpD / 0 Spe
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 Aerogate
 Level: 45
@@ -23787,11 +24692,15 @@ EVs: 192 HP / 0 Atk / 96 Def / 0 SpA / 96 SpD / 0 Spe
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 Nature: Careful
 
-Masquerain
+Skimurai
 Level: 48
 EVs: 0 HP / 196 Atk / 0 Def / 0 SpA / 0 SpD / 188 Spe
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- Sacred Sword
+- Swords Dance
 
 Mantakite @ Sitrus Berry
 Level: 50
@@ -23822,11 +24731,15 @@ EVs: 196 HP / 0 Atk / 188 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 Nature: Impish
 
-Majeteor
+Pyrampere
 Level: 50
 EVs: 192 HP / 0 Atk / 96 Def / 0 SpA / 96 SpD / 0 Spe
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 Parasolus
 Level: 51
@@ -23857,17 +24770,25 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
-Masquerain
+Skimurai
 Level: 54
 EVs: 0 HP / 196 Atk / 0 Def / 0 SpA / 0 SpD / 188 Spe
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- Sacred Sword
+- Swords Dance
 
-Majeteor
+Pyrampere
 Level: 55
 EVs: 192 HP / 0 Atk / 96 Def / 0 SpA / 96 SpD / 0 Spe
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 Aerogate
 Level: 56
@@ -23928,11 +24849,15 @@ EVs: 192 HP / 0 Atk / 96 Def / 0 SpA / 96 SpD / 0 Spe
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 Nature: Careful
 
-Majeteor
+Pyrampere
 Level: 61
 EVs: 192 HP / 0 Atk / 96 Def / 0 SpA / 96 SpD / 0 Spe
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 Nature: Careful
+- Stone Edge
+- Wild Charge
+- Bulldoze
+- Thunder Wave
 
 Mantakite @ Sitrus Berry
 Level: 63
@@ -24075,12 +25000,15 @@ EVs: 252 HP / 0 Atk / 0 Def / 252 SpA / 4 SpD / 0 Spe
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Modest
 
-Dondozo @ Sitrus Berry
+Dreadgulp @ Sitrus Berry
 Level: 63
-Ability: Unaware
 EVs: 252 HP / 0 Atk / 252 Def / 0 SpA / 4 SpD / 0 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 === TRAINER_TATE_AND_LIZA_5 ===
 Name: TATE&LIZA
@@ -24122,12 +25050,15 @@ EVs: 252 HP / 0 Atk / 4 Def / 0 SpA / 252 SpD / 0 Spe
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 Nature: Quiet
 
-Floralei @ Sitrus Berry
+Etouffaerie @ Sitrus Berry
 Level: 68
-Ability: Flower Veil
 EVs: 252 HP / 0 Atk / 0 Def / 252 SpA / 4 SpD / 0 Spe
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Modest
+- Scald
+- Moonblast
+- Flame Burst
+- Dazzling Gleam
 
 === TRAINER_JUAN_2 ===
 Name: JUAN
@@ -24145,11 +25076,15 @@ EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 Nature: Adamant
 
-Dondozo
+Dreadgulp
 Level: 51
 EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Borealisk
 Level: 54
@@ -24186,11 +25121,15 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
-Dondozo
+Dreadgulp
 Level: 56
 EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Dracovore
 Level: 57
@@ -24245,11 +25184,15 @@ EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
 IVs: 29 HP / 0 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 Nature: Modest
 
-Pyukumbra
+Bathysbell
 Level: 59
 EVs: 224 HP / 0 Atk / 112 Def / 0 SpA / 112 SpD / 0 Spe
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 Nature: Careful
+- Ice Spinner
+- Iron Head
+- Aqua Tail
+- Recover
 
 Parroreef
 Level: 61
@@ -24280,11 +25223,15 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
-Dondozo
+Dreadgulp
 Level: 64
 EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 Nature: Impish
+- Crunch
+- Liquidation
+- Psychic Fangs
+- Leer
 
 Dracovore
 Level: 66
@@ -24292,11 +25239,15 @@ EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 Nature: Adamant
 
-Masquerain
+Skimurai
 Level: 64
 EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 Nature: Jolly
+- Iron Head
+- Liquidation
+- Sacred Sword
+- Swords Dance
 
 Borealisk
 Level: 66
@@ -24363,11 +25314,15 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-Minior
+Galesycam
 Level: 38
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-Nature: Careful
+Nature: Calm
+- Mega Drain
+- Air Slash
+- Gust
+- Leech Seed
 
 Drizzlet
 Level: 39
@@ -24413,12 +25368,15 @@ EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
 
-Mawlicious
+Bulliont
 Level: 28
-Ability: Intimidate
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
+- X Scissor
+- Iron Head
+- Crunch
+- Iron Defense
 
 Whimsiwish
 Level: 29
@@ -24427,12 +25385,15 @@ EVs: 68 HP / 0 Atk / 0 Def / 0 SpA / 60 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Calm
 
-Carbink
+Etchling
 Level: 29
-Ability: Clear Body
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Careful
+- Dig
+- Dragon Claw
+- Rock Throw
+- Iron Defense
 
 Pyrampere
 Level: 30
@@ -24649,11 +25610,15 @@ EVs: 0 HP / 52 Atk / 0 Def / 0 SpA / 0 SpD / 44 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Jolly
 
-Falinks
+Burrumble
 Level: 33
 EVs: 52 HP / 44 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Adamant
+- Bulldoze
+- Brick Break
+- Thunder Punch
+- Bulk Up
 
 Bambutsu
 Level: 33
@@ -24676,11 +25641,15 @@ EVs: 52 HP / 44 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Adamant
 
-Falinks
+Wombrawl
 Level: 35
 EVs: 52 HP / 44 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Adamant
+- Drill Run
+- Brick Break
+- Thunder Punch
+- Bulk Up
 
 Burrumble
 Level: 35
@@ -24697,11 +25666,15 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Legionyx
+Wombrawl
 Level: 38
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Adamant
+- Drill Run
+- Brick Break
+- Thunder Punch
+- Bulk Up
 
 Dojoyama
 Level: 38
@@ -24880,11 +25853,15 @@ EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
 
-Legionyx
+Grandribbon
 Level: 43
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
+- Close Combat
+- Play Rough
+- Aerial Ace
+- Bulk Up
 
 Wombrawl
 Level: 43
@@ -24934,11 +25911,15 @@ EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Adamant
 
-Legionyx
+Wombrawl
 Level: 48
 EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Adamant
+- Earthquake
+- Close Combat
+- Thunder Punch
+- Bulk Up
 
 Yogamingo
 Level: 48
@@ -24985,7 +25966,7 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-Dhelmise
+Dinghoul
 Level: 41
 EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
@@ -24997,12 +25978,15 @@ EVs: 0 HP / 0 Atk / 0 Def / 132 SpA / 0 SpD / 124 Spe
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 Nature: Timid
 
-Mawlicious @ Sitrus Berry
+Hoardoptera @ Sitrus Berry
 Level: 41
-Ability: Intimidate
 EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 Nature: Adamant
+- X Scissor
+- Iron Head
+- Crunch
+- Iron Defense
 
 === TRAINER_CRISTIN_4 ===
 Name: CRISTIN
@@ -25179,13 +26163,17 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-Carbink
+Etchling
 Level: 29
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Careful
+- Dig
+- Dragon Claw
+- Rock Throw
+- Iron Defense
 
-Orthworm
+Boribble
 Level: 29
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
@@ -25200,11 +26188,15 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-Carbink
+Etchling
 Level: 31
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Careful
+- Dig
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 Cobblub
 Level: 31
@@ -25266,11 +26258,15 @@ EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Impish
 
-Carbink
+Geogryph
 Level: 37
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Careful
+- Earthquake
+- Dragon Claw
+- Body Press
+- Iron Defense
 
 === TRAINER_GABRIELLE_2 ===
 Name: GABRIELLE
@@ -25356,11 +26352,15 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Modest
 
-Bellowtorch
+Incensage
 Level: 37
 EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Modest
+- Psychic
+- Lava Plume
+- Smokescreen
+- Psyshock
 
 === TRAINER_GABRIELLE_4 ===
 Name: GABRIELLE
@@ -25446,7 +26446,7 @@ EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
 
-Dhelmise
+Dinghoul
 Level: 41
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
@@ -25461,11 +26461,15 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Floralei
+Etouffaerie
 Level: 38
 EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Modest
+- Scald
+- Moonblast
+- Flame Burst
+- Dazzling Gleam
 
 Foldrake
 Level: 38
@@ -25482,11 +26486,15 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Mawile
+Hoardoptera
 Level: 40
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Adamant
+- X Scissor
+- Iron Head
+- Crunch
+- Iron Defense
 
 Chloraflora
 Level: 40
@@ -25509,11 +26517,15 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Mawlicious
+Hoardoptera
 Level: 42
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
+- X Scissor
+- Iron Head
+- Crunch
+- Iron Defense
 
 Wreckquiem
 Level: 42
@@ -25536,11 +26548,15 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Mawile
+Hoardoptera
 Level: 44
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
+- X Scissor
+- Iron Head
+- Crunch
+- Iron Defense
 
 SPECIES_TEMPERION
 Level: 44
@@ -25602,12 +26618,15 @@ EVs: 0 HP / 8 Atk / 0 Def / 8 SpA / 0 SpD / 16 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Naive
 
-Comfey
+Rouxie
 Level: 22
-Ability: Flower Veil
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
+- Bubble Beam
+- Draining Kiss
+- Acid Spray
+- Water Pulse
 
 Napparition
 Level: 23
@@ -25638,19 +26657,25 @@ EVs: 20 HP / 0 Atk / 0 Def / 0 SpA / 12 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Calm
 
-Masquerain
+Skimurai
 Level: 22
-Ability: Intimidate
 EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Jolly
+- Iron Head
+- Razor Shell
+- X Scissor
+- Bug Bite
 
-Carbink
+Etchling
 Level: 23
-Ability: Clear Body
 EVs: 16 HP / 0 Atk / 8 Def / 0 SpA / 8 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Careful
+- Dig
+- Dragon Breath
+- Rock Throw
+- Iron Defense
 
 Ferrule
 Level: 24
@@ -25707,7 +26732,10 @@ Gender: Female
 Music: Male
 Double Battle: No
 
-SPECIES_SHOGUNDO
+Guldeep
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Water Gun
+- Bite
+- Leer
 

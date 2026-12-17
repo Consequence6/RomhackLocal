@@ -3061,9 +3061,9 @@ static const struct TrainerHillFloor sFloors_Unique[] = {
                                         },
                                     [2] =
                                         {
-                                            .species = SPECIES_LEGIONYX,
+                                            .species = SPECIES_WOMBRAWL,
                                             .heldItem = ITEM_BRIGHT_POWDER,
-                                            .moves = {MOVE_CLOSE_COMBAT, MOVE_IRON_HEAD, MOVE_BRICK_BREAK, MOVE_SMART_STRIKE},
+                                            .moves = {MOVE_EARTHQUAKE, MOVE_CLOSE_COMBAT, MOVE_STONE_EDGE, MOVE_BULK_UP},
                                             .hpEV = 252,
                                             .speedEV = 252,
                                             .spDefenseEV = 6,
@@ -4063,9 +4063,9 @@ static const struct TrainerHillFloor sFloors_Expert[] = {
                                         },
                                     [3] =
                                         {
-                                            .species = SPECIES_PYUKUMBRA,
+                                            .species = SPECIES_BATHYSBELL,
                                             .heldItem = ITEM_PERSIM_BERRY,
-                                            .moves = {MOVE_PROTECT, MOVE_LIQUIDATION, MOVE_BRINE, MOVE_WATER_PULSE},
+                                            .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER},
                                             .hpEV = 252,
                                             .attackEV = 252,
                                             .spDefenseEV = 6,

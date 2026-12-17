@@ -1926,4 +1926,11 @@ enum __attribute__((packed)) Species
 
 #define SPECIES_SHINY_TAG 5000
 
+
+// Afterlight regional replacements: stable numeric species IDs.
+#define SPECIES_SEDGESKIT SPECIES_SURSKIT
+#define SPECIES_BORIBBLE SPECIES_ORTHWORM
+#define SPECIES_RIFTJAW SPECIES_DRACOVISH
+#define SPECIES_DINGHOUL SPECIES_DHELMISE
+
 #endif  // GUARD_CONSTANTS_SPECIES_H

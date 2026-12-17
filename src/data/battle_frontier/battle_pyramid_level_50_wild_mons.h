@@ -251,10 +251,10 @@ static const struct PyramidWildMon sLevel50WildMons_Round5[] =
         .moves = {MOVE_EARTHQUAKE, MOVE_DRAGON_CLAW, MOVE_DRAGON_BREATH, MOVE_DIG}
     },
     {
-        .species = SPECIES_FLORALEI,
+        .species = SPECIES_ETOUFFAERIE,
         .lvl = 45,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_PSYCHIC, MOVE_GIGA_DRAIN, MOVE_MOONBLAST, MOVE_DAZZLING_GLEAM}
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND}
     }
 };
 
@@ -481,10 +481,10 @@ static const struct PyramidWildMon sLevel50WildMons_Round10[] =
         .moves = {MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_DRILL_RUN, MOVE_IRON_HEAD}
     },
     {
-        .species = SPECIES_PYUKUMBRA,
+        .species = SPECIES_BATHYSBELL,
         .lvl = 42,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_SURF, MOVE_MUD_SHOT, MOVE_LIQUIDATION, MOVE_BRINE}
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER}
     },
     {
         .species = SPECIES_LUNATONE,
@@ -833,10 +833,10 @@ static const struct PyramidWildMon sLevel50WildMons_Round16[] =
 static const struct PyramidWildMon sLevel50WildMons_Round17[] =
 {
     {
-        .species = SPECIES_MAWILE,
+        .species = SPECIES_HOARDOPTERA,
         .lvl = 42,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_CRUNCH, MOVE_TOXIC, MOVE_ICE_BEAM, MOVE_NONE}
+        .moves = {MOVE_X_SCISSOR, MOVE_IRON_HEAD, MOVE_EARTHQUAKE, MOVE_IRON_DEFENSE}
     },
     {
         .species = SPECIES_VOLTFORGE,

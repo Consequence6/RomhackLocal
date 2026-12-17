@@ -13,22 +13,22 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round1[] =
         .moves = {MOVE_THUNDER_WAVE, MOVE_THUNDERBOLT, MOVE_QUICK_ATTACK, MOVE_SPARK}
     },
     {
-        .species = SPECIES_FLORALEI,
+        .species = SPECIES_ROUXIE,
         .lvl = 13,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_DISARMING_VOICE, MOVE_FAIRY_WIND, MOVE_MAGICAL_LEAF, MOVE_MEGA_DRAIN}
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND}
     },
     {
-        .species = SPECIES_FLORALEI,
+        .species = SPECIES_ROUXIE,
         .lvl = 13,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_DISARMING_VOICE, MOVE_FAIRY_WIND, MOVE_MAGICAL_LEAF, MOVE_MEGA_DRAIN}
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND}
     },
     {
-        .species = SPECIES_FLORALEI,
+        .species = SPECIES_ROUXIE,
         .lvl = 8,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_GIGA_DRAIN, MOVE_PROTECT, MOVE_DISARMING_VOICE, MOVE_FAIRY_WIND}
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND}
     },
     {
         .species = SPECIES_GLOAMBIT,
@@ -65,10 +65,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round2[] =
         .moves = {MOVE_GIGA_DRAIN, MOVE_MAGICAL_LEAF, MOVE_MEGA_DRAIN, MOVE_ABSORB}
     },
     {
-        .species = SPECIES_FLORALEI,
+        .species = SPECIES_ROUXIE,
         .lvl = 12,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_PSYBEAM, MOVE_DISARMING_VOICE, MOVE_FAIRY_WIND, MOVE_MEGA_DRAIN}
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND}
     },
     {
         .species = SPECIES_NIBNOX,
@@ -77,10 +77,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round2[] =
         .moves = {MOVE_POISON_FANG, MOVE_CRUNCH, MOVE_POISON_STING, MOVE_SCRATCH}
     },
     {
-        .species = SPECIES_MAWLICIOUS,
+        .species = SPECIES_AURMITE,
         .lvl = 7,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_METAL_CLAW, MOVE_FAIRY_WIND, MOVE_ASTONISH, MOVE_BITE}
+        .moves = {MOVE_X_SCISSOR, MOVE_IRON_HEAD, MOVE_BODY_SLAM, MOVE_IRON_DEFENSE}
     },
     {
         .species = SPECIES_LILIP,
@@ -89,38 +89,38 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round2[] =
         .moves = {MOVE_PROTECT, MOVE_RAIN_DANCE, MOVE_WATER_GUN, MOVE_ABSORB}
     },
     {
-        .species = SPECIES_MAJETEOR,
+        .species = SPECIES_PYRAM,
         .lvl = 5,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_ROCK_THROW, MOVE_TACKLE, MOVE_HARDEN, MOVE_NONE}
+        .moves = {MOVE_HEAD_SMASH, MOVE_WILD_CHARGE, MOVE_EARTHQUAKE, MOVE_THUNDER_WAVE}
     },
     {
-        .species = SPECIES_PYUKUMBRA,
+        .species = SPECIES_DIVINGEL,
         .lvl = 5,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_TOXIC, MOVE_WATER_GUN, MOVE_BIDE, MOVE_HARDEN}
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER}
     }
 };
 
 static const struct PyramidWildMon sOpenLevelWildMons_Round3[] =
 {
     {
-        .species = SPECIES_FLORALEI,
+        .species = SPECIES_ROUXIE,
         .lvl = 13,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_DISARMING_VOICE, MOVE_FAIRY_WIND, MOVE_MAGICAL_LEAF, MOVE_MEGA_DRAIN}
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND}
     },
     {
-        .species = SPECIES_PYUKUMBRA,
+        .species = SPECIES_DIVINGEL,
         .lvl = 13,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_WATER_PULSE, MOVE_WATER_GUN, MOVE_COUNTER, MOVE_BIDE}
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER}
     },
     {
-        .species = SPECIES_CARBRILLIANT,
+        .species = SPECIES_ETCHLING,
         .lvl = 11,
         .abilityNum = 1,
-        .moves = {MOVE_ROCK_SLIDE, MOVE_PROTECT, MOVE_ROCK_THROW, MOVE_ANCIENT_POWER}
+        .moves = {MOVE_EARTHQUAKE, MOVE_DRAGON_CLAW, MOVE_STONE_EDGE, MOVE_IRON_DEFENSE}
     },
     {
         .species = SPECIES_SKIMURAI,
@@ -135,10 +135,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round3[] =
         .moves = {MOVE_FIRE_PUNCH, MOVE_TACKLE, MOVE_LOW_KICK, MOVE_LEER}
     },
     {
-        .species = SPECIES_FLORALEI,
+        .species = SPECIES_ROUXIE,
         .lvl = 6,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_PROTECT, MOVE_FAIRY_WIND, MOVE_ABSORB, MOVE_GROWL}
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND}
     },
     {
         .species = SPECIES_NAPPARITION,
@@ -147,10 +147,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round3[] =
         .moves = {MOVE_WILL_O_WISP, MOVE_CONFUSE_RAY, MOVE_ASTONISH, MOVE_LICK}
     },
     {
-        .species = SPECIES_BELLOWTORCH,
+        .species = SPECIES_CENSPRIG,
         .lvl = 5,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_FLAMETHROWER, MOVE_SOLAR_BEAM, MOVE_OVERHEAT, MOVE_EMBER}
+        .moves = {MOVE_PSYCHIC, MOVE_LAVA_PLUME, MOVE_FOCUS_BLAST, MOVE_WILL_O_WISP}
     }
 };
 
@@ -175,10 +175,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round4[] =
         .moves = {MOVE_SHADOW_BALL, MOVE_ASTONISH, MOVE_YAWN, MOVE_LICK}
     },
     {
-        .species = SPECIES_PYUKUMBRA,
+        .species = SPECIES_DIVINGEL,
         .lvl = 6,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_WATER_GUN, MOVE_BIDE, MOVE_HARDEN, MOVE_NONE}
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER}
     },
     {
         .species = SPECIES_BAITKIT,
@@ -199,10 +199,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round4[] =
         .moves = {MOVE_FURY_CUTTER, MOVE_PAY_DAY, MOVE_TACKLE, MOVE_NONE}
     },
     {
-        .species = SPECIES_FLORALEI,
+        .species = SPECIES_ROUXIE,
         .lvl = 5,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_FAIRY_WIND, MOVE_ABSORB, MOVE_GROWL, MOVE_NONE}
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND}
     }
 };
 
@@ -215,10 +215,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round5[] =
         .moves = {MOVE_THUNDERBOLT, MOVE_WEATHER_BALL, MOVE_TACKLE, MOVE_EMBER}
     },
     {
-        .species = SPECIES_PYUKUMBRA,
+        .species = SPECIES_DIVINGEL,
         .lvl = 10,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_TOXIC, MOVE_PROTECT, MOVE_WATER_GUN, MOVE_COUNTER}
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER}
     },
     {
         .species = SPECIES_SOLROCK,
@@ -239,10 +239,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round5[] =
         .moves = {MOVE_EARTHQUAKE, MOVE_ANCIENT_POWER, MOVE_PSYCHIC, MOVE_ROCK_THROW}
     },
     {
-        .species = SPECIES_FLORALEI,
+        .species = SPECIES_ROUXIE,
         .lvl = 6,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_PROTECT, MOVE_FAIRY_WIND, MOVE_ABSORB, MOVE_GROWL}
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND}
     },
     {
         .species = SPECIES_ETCHLING,
@@ -251,20 +251,20 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round5[] =
         .moves = {MOVE_EARTHQUAKE, MOVE_DRAGON_CLAW, MOVE_DRAGON_BREATH, MOVE_TWISTER}
     },
     {
-        .species = SPECIES_FLORALEI,
+        .species = SPECIES_ROUXIE,
         .lvl = 5,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_PSYCHIC, MOVE_GIGA_DRAIN, MOVE_FAIRY_WIND, MOVE_ABSORB}
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND}
     }
 };
 
 static const struct PyramidWildMon sOpenLevelWildMons_Round6[] =
 {
     {
-        .species = SPECIES_CARBRILLIANT,
+        .species = SPECIES_ETCHLING,
         .lvl = 10,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_ROCK_SLIDE, MOVE_ROCK_THROW, MOVE_ANCIENT_POWER, MOVE_FAIRY_WIND}
+        .moves = {MOVE_EARTHQUAKE, MOVE_DRAGON_CLAW, MOVE_STONE_EDGE, MOVE_IRON_DEFENSE}
     },
     {
         .species = SPECIES_TUSSLET,
@@ -279,10 +279,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round6[] =
         .moves = {MOVE_CONFUSION, MOVE_TACKLE, MOVE_ROCK_SMASH, MOVE_GROWL}
     },
     {
-        .species = SPECIES_PYUKUMBRA,
+        .species = SPECIES_DIVINGEL,
         .lvl = 8,
         .abilityNum = 1,
-        .moves = {MOVE_TOXIC, MOVE_WATER_GUN, MOVE_BIDE, MOVE_MUD_SLAP}
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER}
     },
     {
         .species = SPECIES_CLAY_GRUB,
@@ -303,10 +303,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round6[] =
         .moves = {MOVE_CONFUSION, MOVE_SWIFT, MOVE_GROWL, MOVE_NONE}
     },
     {
-        .species = SPECIES_CARBRILLIANT,
+        .species = SPECIES_ETCHLING,
         .lvl = 5,
         .abilityNum = 1,
-        .moves = {MOVE_ROCK_SLIDE, MOVE_PROTECT, MOVE_ROCK_THROW, MOVE_TACKLE}
+        .moves = {MOVE_EARTHQUAKE, MOVE_DRAGON_CLAW, MOVE_STONE_EDGE, MOVE_IRON_DEFENSE}
     }
 };
 
@@ -337,10 +337,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round7[] =
         .moves = {MOVE_ICE_BEAM, MOVE_POWDER_SNOW, MOVE_ROCK_THROW, MOVE_TACKLE}
     },
     {
-        .species = SPECIES_FLORALEI,
+        .species = SPECIES_ROUXIE,
         .lvl = 6,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_PSYCHIC, MOVE_FAIRY_WIND, MOVE_ABSORB, MOVE_GROWL}
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND}
     },
     {
         .species = SPECIES_SKIMURAI,
@@ -377,16 +377,16 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round8[] =
         .moves = {MOVE_THUNDERBOLT, MOVE_WEATHER_BALL, MOVE_TACKLE, MOVE_EMBER}
     },
     {
-        .species = SPECIES_FLORALEI,
+        .species = SPECIES_ROUXIE,
         .lvl = 8,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_SHADOW_BALL, MOVE_DISARMING_VOICE, MOVE_FAIRY_WIND, MOVE_ABSORB}
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND}
     },
     {
-        .species = SPECIES_PYUKUMBRA,
+        .species = SPECIES_DIVINGEL,
         .lvl = 8,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_PROTECT, MOVE_WATER_GUN, MOVE_BIDE, MOVE_MUD_SLAP}
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER}
     },
     {
         .species = SPECIES_FOLDIDGE,
@@ -441,16 +441,16 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round9[] =
         .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_FURY_CUTTER, MOVE_WATER_GUN}
     },
     {
-        .species = SPECIES_MAJETEOR,
+        .species = SPECIES_PYRAM,
         .lvl = 6,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_PSYCHIC, MOVE_ROCK_THROW, MOVE_TACKLE, MOVE_HARDEN}
+        .moves = {MOVE_HEAD_SMASH, MOVE_WILD_CHARGE, MOVE_EARTHQUAKE, MOVE_THUNDER_WAVE}
     },
     {
-        .species = SPECIES_MAWLICIOUS,
+        .species = SPECIES_AURMITE,
         .lvl = 6,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_FIRE_PUNCH, MOVE_ICE_PUNCH, MOVE_FAIRY_WIND, MOVE_ASTONISH}
+        .moves = {MOVE_X_SCISSOR, MOVE_IRON_HEAD, MOVE_BODY_SLAM, MOVE_IRON_DEFENSE}
     },
     {
         .species = SPECIES_TEMPRAFORM,
@@ -469,10 +469,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round9[] =
 static const struct PyramidWildMon sOpenLevelWildMons_Round10[] =
 {
     {
-        .species = SPECIES_PYUKUMBRA,
+        .species = SPECIES_DIVINGEL,
         .lvl = 10,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_PROTECT, MOVE_WATER_GUN, MOVE_COUNTER, MOVE_BIDE}
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER}
     },
     {
         .species = SPECIES_ORTHAUGER,
@@ -481,10 +481,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round10[] =
         .moves = {MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_BULLDOZE, MOVE_METAL_CLAW}
     },
     {
-        .species = SPECIES_PYUKUMBRA,
+        .species = SPECIES_DIVINGEL,
         .lvl = 8,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_SURF, MOVE_MUD_SHOT, MOVE_WATER_GUN, MOVE_BIDE}
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER}
     },
     {
         .species = SPECIES_LUNATONE,
@@ -493,10 +493,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round10[] =
         .moves = {MOVE_HYPNOSIS, MOVE_PSYWAVE, MOVE_EXPLOSION, MOVE_NONE}
     },
     {
-        .species = SPECIES_CARBRILLIANT,
+        .species = SPECIES_ETCHLING,
         .lvl = 6,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_PROTECT, MOVE_ROCK_THROW, MOVE_TACKLE, MOVE_HARDEN}
+        .moves = {MOVE_EARTHQUAKE, MOVE_DRAGON_CLAW, MOVE_STONE_EDGE, MOVE_IRON_DEFENSE}
     },
     {
         .species = SPECIES_SKIMURAI,
@@ -505,32 +505,32 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round10[] =
         .moves = {MOVE_PROTECT, MOVE_AERIAL_ACE, MOVE_FURY_CUTTER, MOVE_WATER_GUN}
     },
     {
-        .species = SPECIES_CARBRILLIANT,
+        .species = SPECIES_ETCHLING,
         .lvl = 5,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_ROCK_THROW, MOVE_TACKLE, MOVE_HARDEN, MOVE_NONE}
+        .moves = {MOVE_EARTHQUAKE, MOVE_DRAGON_CLAW, MOVE_STONE_EDGE, MOVE_IRON_DEFENSE}
     },
     {
-        .species = SPECIES_MAWLICIOUS,
+        .species = SPECIES_AURMITE,
         .lvl = 5,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_ROCK_SLIDE, MOVE_BITE, MOVE_FAIRY_WIND, MOVE_ASTONISH}
+        .moves = {MOVE_X_SCISSOR, MOVE_IRON_HEAD, MOVE_BODY_SLAM, MOVE_IRON_DEFENSE}
     }
 };
 
 static const struct PyramidWildMon sOpenLevelWildMons_Round11[] =
 {
     {
-        .species = SPECIES_PYUKUMBRA,
+        .species = SPECIES_DIVINGEL,
         .lvl = 10,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_SURF, MOVE_WATER_GUN, MOVE_COUNTER, MOVE_BIDE}
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER}
     },
     {
-        .species = SPECIES_LEGIONYX,
+        .species = SPECIES_TUSSLET,
         .lvl = 10,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_METAL_CLAW, MOVE_TACKLE, MOVE_ROCK_TOMB, MOVE_ROCK_SMASH}
+        .moves = {MOVE_EARTHQUAKE, MOVE_CLOSE_COMBAT, MOVE_STONE_EDGE, MOVE_BULK_UP}
     },
     {
         .species = SPECIES_SPRAR,
@@ -545,38 +545,38 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round11[] =
         .moves = {MOVE_THUNDER_PUNCH, MOVE_FIRE_PUNCH, MOVE_ICE_PUNCH, MOVE_QUICK_ATTACK}
     },
     {
-        .species = SPECIES_MAWLICIOUS,
+        .species = SPECIES_AURMITE,
         .lvl = 6,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_THUNDER_PUNCH, MOVE_FIRE_PUNCH, MOVE_ICE_PUNCH, MOVE_FAIRY_WIND}
+        .moves = {MOVE_X_SCISSOR, MOVE_IRON_HEAD, MOVE_BODY_SLAM, MOVE_IRON_DEFENSE}
     },
     {
-        .species = SPECIES_FLORALEI,
+        .species = SPECIES_ROUXIE,
         .lvl = 6,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_FAIRY_WIND, MOVE_ABSORB, MOVE_GROWL, MOVE_NONE}
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND}
     },
     {
-        .species = SPECIES_LEGIONYX,
+        .species = SPECIES_TUSSLET,
         .lvl = 5,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_MEGAHORN, MOVE_ROCK_SLIDE, MOVE_TACKLE, MOVE_ROCK_SMASH}
+        .moves = {MOVE_EARTHQUAKE, MOVE_CLOSE_COMBAT, MOVE_STONE_EDGE, MOVE_BULK_UP}
     },
     {
-        .species = SPECIES_CARBRILLIANT,
+        .species = SPECIES_ETCHLING,
         .lvl = 5,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_ROCK_SLIDE, MOVE_ROCK_THROW, MOVE_TACKLE, MOVE_HARDEN}
+        .moves = {MOVE_EARTHQUAKE, MOVE_DRAGON_CLAW, MOVE_STONE_EDGE, MOVE_IRON_DEFENSE}
     }
 };
 
 static const struct PyramidWildMon sOpenLevelWildMons_Round12[] =
 {
     {
-        .species = SPECIES_SHOGUNDO,
+        .species = SPECIES_GULDEEP,
         .lvl = 10,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_SURF, MOVE_PROTECT, MOVE_WATER_PULSE, MOVE_WATER_GUN}
+        .moves = {MOVE_CRUNCH, MOVE_DIVE, MOVE_PSYCHIC_FANGS, MOVE_PROTECT}
     },
     {
         .species = SPECIES_WHIRLEAF,
@@ -631,16 +631,16 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round13[] =
         .moves = {MOVE_BUG_BITE, MOVE_FURY_CUTTER, MOVE_QUICK_ATTACK, MOVE_SCRATCH}
     },
     {
-        .species = SPECIES_CARBRILLIANT,
+        .species = SPECIES_ETCHLING,
         .lvl = 8,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_PROTECT, MOVE_ROCK_THROW, MOVE_FAIRY_WIND, MOVE_TACKLE}
+        .moves = {MOVE_EARTHQUAKE, MOVE_DRAGON_CLAW, MOVE_STONE_EDGE, MOVE_IRON_DEFENSE}
     },
     {
-        .species = SPECIES_FLORALEI,
+        .species = SPECIES_ROUXIE,
         .lvl = 8,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_PSYCHIC, MOVE_DISARMING_VOICE, MOVE_FAIRY_WIND, MOVE_ABSORB}
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND}
     },
     {
         .species = SPECIES_AURMITE,
@@ -649,10 +649,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round13[] =
         .moves = {MOVE_METAL_CLAW, MOVE_FURY_CUTTER, MOVE_PAY_DAY, MOVE_TACKLE}
     },
     {
-        .species = SPECIES_LEGIONYX,
+        .species = SPECIES_TUSSLET,
         .lvl = 6,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_MEGAHORN, MOVE_BRICK_BREAK, MOVE_ROCK_SLIDE, MOVE_TACKLE}
+        .moves = {MOVE_EARTHQUAKE, MOVE_CLOSE_COMBAT, MOVE_STONE_EDGE, MOVE_BULK_UP}
     },
     {
         .species = SPECIES_AURMITE,
@@ -713,10 +713,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round14[] =
         .moves = {MOVE_PROTECT, MOVE_SNARL, MOVE_SCRATCH, MOVE_LEER}
     },
     {
-        .species = SPECIES_BELLOWTORCH,
+        .species = SPECIES_CENSPRIG,
         .lvl = 5,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_OVERHEAT, MOVE_PROTECT, MOVE_EMBER, MOVE_METAL_CLAW}
+        .moves = {MOVE_PSYCHIC, MOVE_LAVA_PLUME, MOVE_FOCUS_BLAST, MOVE_WILL_O_WISP}
     },
     {
         .species = SPECIES_BAITKIT,
@@ -735,22 +735,22 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round15[] =
         .moves = {MOVE_ICE_BEAM, MOVE_AQUA_JET, MOVE_FURY_CUTTER, MOVE_WATER_GUN}
     },
     {
-        .species = SPECIES_SHOGUNDO,
+        .species = SPECIES_GULDEEP,
         .lvl = 10,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_WATER_PULSE, MOVE_ICE_BEAM, MOVE_HEADBUTT, MOVE_WATER_GUN}
+        .moves = {MOVE_CRUNCH, MOVE_DIVE, MOVE_PSYCHIC_FANGS, MOVE_PROTECT}
     },
     {
-        .species = SPECIES_PYUKUMBRA,
+        .species = SPECIES_DIVINGEL,
         .lvl = 8,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_PROTECT, MOVE_SURF, MOVE_WATER_GUN, MOVE_BIDE}
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER}
     },
     {
-        .species = SPECIES_SHOGUNDO,
+        .species = SPECIES_GULDEEP,
         .lvl = 8,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_ROCK_TOMB, MOVE_SURF, MOVE_WATER_GUN, MOVE_TACKLE}
+        .moves = {MOVE_CRUNCH, MOVE_DIVE, MOVE_PSYCHIC_FANGS, MOVE_PROTECT}
     },
     {
         .species = SPECIES_LILIP,
@@ -759,10 +759,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round15[] =
         .moves = {MOVE_PROTECT, MOVE_ICE_BEAM, MOVE_WATER_GUN, MOVE_ABSORB}
     },
     {
-        .species = SPECIES_PYUKUMBRA,
+        .species = SPECIES_DIVINGEL,
         .lvl = 6,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_WATER_GUN, MOVE_BIDE, MOVE_HARDEN, MOVE_NONE}
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER}
     },
     {
         .species = SPECIES_TEMPRAFORM,
@@ -787,10 +787,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round16[] =
         .moves = {MOVE_NIGHT_SHADE, MOVE_WILL_O_WISP, MOVE_SHADOW_BALL, MOVE_PROTECT}
     },
     {
-        .species = SPECIES_FLORALEI,
+        .species = SPECIES_ROUXIE,
         .lvl = 10,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_SHADOW_BALL, MOVE_DISARMING_VOICE, MOVE_FAIRY_WIND, MOVE_MEGA_DRAIN}
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND}
     },
     {
         .species = SPECIES_WRECKQUIEM,
@@ -823,20 +823,20 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round16[] =
         .moves = {MOVE_PROTECT, MOVE_FURY_CUTTER, MOVE_SCRATCH, MOVE_LEER}
     },
     {
-        .species = SPECIES_FLORALEI,
+        .species = SPECIES_ROUXIE,
         .lvl = 5,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_PSYCHIC, MOVE_FAIRY_WIND, MOVE_ABSORB, MOVE_GROWL}
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND}
     }
 };
 
 static const struct PyramidWildMon sOpenLevelWildMons_Round17[] =
 {
     {
-        .species = SPECIES_MAWILE,
+        .species = SPECIES_AURMITE,
         .lvl = 10,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_CRUNCH, MOVE_TOXIC, MOVE_ICE_BEAM, MOVE_NONE}
+        .moves = {MOVE_X_SCISSOR, MOVE_IRON_HEAD, MOVE_BODY_SLAM, MOVE_IRON_DEFENSE}
     },
     {
         .species = SPECIES_TEMPRAFORM,
@@ -863,16 +863,16 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round17[] =
         .moves = {MOVE_FURY_CUTTER, MOVE_PAY_DAY, MOVE_TACKLE, MOVE_NONE}
     },
     {
-        .species = SPECIES_MAWLICIOUS,
+        .species = SPECIES_AURMITE,
         .lvl = 6,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_PROTECT, MOVE_FAIRY_WIND, MOVE_ASTONISH, MOVE_BITE}
+        .moves = {MOVE_X_SCISSOR, MOVE_IRON_HEAD, MOVE_BODY_SLAM, MOVE_IRON_DEFENSE}
     },
     {
-        .species = SPECIES_LEGIONYX,
+        .species = SPECIES_TUSSLET,
         .lvl = 5,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_TACKLE, MOVE_ROCK_SMASH, MOVE_LEER, MOVE_NONE}
+        .moves = {MOVE_EARTHQUAKE, MOVE_CLOSE_COMBAT, MOVE_STONE_EDGE, MOVE_BULK_UP}
     },
     {
         .species = SPECIES_CORONOVA,
@@ -897,10 +897,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round18[] =
         .moves = {MOVE_EARTHQUAKE, MOVE_DRAGON_BREATH, MOVE_TWISTER, MOVE_MUD_SLAP}
     },
     {
-        .species = SPECIES_MAJETEOR,
+        .species = SPECIES_PYRAM,
         .lvl = 8,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_EARTHQUAKE, MOVE_PROTECT, MOVE_ROCK_THROW, MOVE_TACKLE}
+        .moves = {MOVE_HEAD_SMASH, MOVE_WILD_CHARGE, MOVE_EARTHQUAKE, MOVE_THUNDER_WAVE}
     },
     {
         .species = SPECIES_ETCHLING,
@@ -909,16 +909,16 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round18[] =
         .moves = {MOVE_EARTHQUAKE, MOVE_DRAGON_CLAW, MOVE_TWISTER, MOVE_MUD_SLAP}
     },
     {
-        .species = SPECIES_CARBRILLIANT,
+        .species = SPECIES_ETCHLING,
         .lvl = 6,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_ROCK_SLIDE, MOVE_ROCK_THROW, MOVE_TACKLE, MOVE_HARDEN}
+        .moves = {MOVE_EARTHQUAKE, MOVE_DRAGON_CLAW, MOVE_STONE_EDGE, MOVE_IRON_DEFENSE}
     },
     {
-        .species = SPECIES_PYUKUMBRA,
+        .species = SPECIES_DIVINGEL,
         .lvl = 6,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_SURF, MOVE_WATER_GUN, MOVE_BIDE, MOVE_HARDEN}
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER}
     },
     {
         .species = SPECIES_DRACOVORE,
@@ -937,10 +937,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round18[] =
 static const struct PyramidWildMon sOpenLevelWildMons_Round19[] =
 {
     {
-        .species = SPECIES_FLORALEI,
+        .species = SPECIES_ROUXIE,
         .lvl = 10,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_DISARMING_VOICE, MOVE_FAIRY_WIND, MOVE_MEGA_DRAIN, MOVE_ABSORB}
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND}
     },
     {
         .species = SPECIES_SKIMURAI,
@@ -949,10 +949,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round19[] =
         .moves = {MOVE_ICE_BEAM, MOVE_AQUA_JET, MOVE_FURY_CUTTER, MOVE_WATER_GUN}
     },
     {
-        .species = SPECIES_PYUKUMBRA,
+        .species = SPECIES_DIVINGEL,
         .lvl = 8,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_WATER_GUN, MOVE_BIDE, MOVE_MUD_SLAP, MOVE_HARDEN}
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER}
     },
     {
         .species = SPECIES_SKIMURAI,
@@ -961,22 +961,22 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round19[] =
         .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_FURY_CUTTER, MOVE_WATER_GUN}
     },
     {
-        .species = SPECIES_FLORALEI,
+        .species = SPECIES_ROUXIE,
         .lvl = 6,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_FAIRY_WIND, MOVE_ABSORB, MOVE_GROWL, MOVE_NONE}
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND}
     },
     {
-        .species = SPECIES_MAWLICIOUS,
+        .species = SPECIES_AURMITE,
         .lvl = 6,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_BITE, MOVE_FAIRY_WIND, MOVE_ASTONISH, MOVE_NONE}
+        .moves = {MOVE_X_SCISSOR, MOVE_IRON_HEAD, MOVE_BODY_SLAM, MOVE_IRON_DEFENSE}
     },
     {
-        .species = SPECIES_BELLOWTORCH,
+        .species = SPECIES_CENSPRIG,
         .lvl = 5,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_FLAMETHROWER, MOVE_WILL_O_WISP, MOVE_PROTECT, MOVE_EMBER}
+        .moves = {MOVE_PSYCHIC, MOVE_LAVA_PLUME, MOVE_FOCUS_BLAST, MOVE_WILL_O_WISP}
     },
     {
         .species = SPECIES_TEMPRAFORM,
@@ -995,10 +995,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round20[] =
         .moves = {MOVE_HYPER_BEAM, MOVE_FLAMETHROWER, MOVE_SURF, MOVE_WEATHER_BALL}
     },
     {
-        .species = SPECIES_PYUKUMBRA,
+        .species = SPECIES_DIVINGEL,
         .lvl = 10,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_TOXIC, MOVE_WATER_GUN, MOVE_COUNTER, MOVE_BIDE}
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER}
     },
     {
         .species = SPECIES_TEMPRAFORM,
@@ -1025,10 +1025,10 @@ static const struct PyramidWildMon sOpenLevelWildMons_Round20[] =
         .moves = {MOVE_PROTECT, MOVE_WATER_GUN, MOVE_HARDEN, MOVE_GUST}
     },
     {
-        .species = SPECIES_FLORALEI,
+        .species = SPECIES_ROUXIE,
         .lvl = 5,
         .abilityNum = ABILITY_RANDOM,
-        .moves = {MOVE_SHADOW_BALL, MOVE_FAIRY_WIND, MOVE_ABSORB, MOVE_GROWL}
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND}
     },
     {
         .species = SPECIES_TEMPRAFORM,

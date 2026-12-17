@@ -2197,8 +2197,8 @@ const struct TrainerMon gVerdanturfBattleTentMons[NUM_VERDANTURF_TENT_MONS] =
         .ball = BALL_POKE
     },
     [VERDANTURF_TENT_MON_WAILMER] = {
-        .species = SPECIES_SHOGUNDO,
-        .moves = {MOVE_WATER_PULSE, MOVE_CURSE, MOVE_PROTECT, MOVE_WATER_GUN},
+        .species = SPECIES_DREADGULP,
+        .moves = {MOVE_CRUNCH, MOVE_DIVE, MOVE_PSYCHIC_FANGS, MOVE_PROTECT},
         .heldItem = ITEM_WHITE_HERB,
         .ev = TRAINER_PARTY_EVS(252, 0, 0, 0, 0, 0),
         .nature = NATURE_RELAXED,
@@ -2867,8 +2867,8 @@ const struct TrainerMon gFallarborBattleTentMons[NUM_FALLARBOR_TENT_MONS] =
         .ball = BALL_POKE
     },
     [FALLARBOR_TENT_MON_MACHOKE] = {
-        .species = SPECIES_PYUKUMBRA,
-        .moves = {MOVE_COUNTER, MOVE_BRINE, MOVE_WATER_PULSE, MOVE_WATER_GUN},
+        .species = SPECIES_BATHYSBELL,
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER},
         .heldItem = ITEM_SCOPE_LENS,
         .ev = TRAINER_PARTY_EVS(0, 170, 0, 170, 170, 0),
         .nature = NATURE_NAIVE,

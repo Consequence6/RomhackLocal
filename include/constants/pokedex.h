@@ -1329,8 +1329,6 @@ enum NationalDexOrder
     F(MARKLING) \
     F(FOLDRAKE) \
     F(FABLEWYRM) \
-    F(MINIOR) \
-    F(MAJETEOR) \
     F(PEBBOOL) \
     F(CRYSONER) \
     F(THRALLETHYST) \
@@ -1339,8 +1337,6 @@ enum NationalDexOrder
     F(AURMITE) \
     F(BULLIONT) \
     F(HOARDOPTERA) \
-    F(MAWILE) \
-    F(MAWLICIOUS) \
     F(CAIRNLET) \
     F(BARROWRAITH) \
     F(TUSSLET) \
@@ -1354,14 +1350,9 @@ enum NationalDexOrder
     F(PARROREEF) \
     F(PYRAM) \
     F(PYRAMPERE) \
-    F(PYUKUMUKU) \
-    F(PYUKUMBRA) \
     F(ROUXIE) \
     F(ETOUFFAERIE) \
-    F(SHOGUNDO) \
-    F(DONDOZO) \
     F(SURSKIT) \
-    F(MASQUERAIN) \
     F(SKIMURAI) \
     F(FUMIDGE) \
     F(VENTISECT) \
@@ -1375,14 +1366,8 @@ enum NationalDexOrder
     F(PYROPHITE) \
     F(CHLORAFLORA) \
     F(PYROETTE) \
-    F(CARBINK) \
-    F(CARBRILLIANT) \
-    F(FALINKS) \
-    F(LEGIONYX) \
     F(FLURRB) \
     F(GLOBICLE) \
-    F(HEATMOR) \
-    F(BELLOWTORCH) \
     F(ORTHWORM) \
     F(ORTHAUGER) \
     F(SIMMERIAN) \
@@ -1390,8 +1375,6 @@ enum NationalDexOrder
     F(THERMACAQUE) \
     F(SLUSHLING) \
     F(SMOGRE) \
-    F(COMFEY) \
-    F(FLORALEI) \
     F(SOLROCK) \
     F(CORONOVA) \
     F(DHELMISE) \

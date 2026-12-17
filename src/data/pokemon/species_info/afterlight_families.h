@@ -1767,7 +1767,7 @@
     },
     [SPECIES_SKIMURAI] = {
         .baseHP = 70, .baseAttack = 110, .baseDefense = 65, .baseSpAttack = 75, .baseSpDefense = 75, .baseSpeed = 105,
-        .types = MON_TYPES(TYPE_BUG, TYPE_WATER),
+        .types = MON_TYPES(TYPE_STEEL, TYPE_WATER),
         .catchRate = 45, .expYield = 173, .evYield_Attack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),

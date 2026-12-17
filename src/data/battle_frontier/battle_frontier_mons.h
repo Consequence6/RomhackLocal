@@ -1073,8 +1073,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_CLAMPERL] = {
-        .species = SPECIES_SHOGUNDO,
-        .moves = {MOVE_DIVE, MOVE_AQUA_TAIL, MOVE_LIQUIDATION, MOVE_WATER_PULSE},
+        .species = SPECIES_DREADGULP,
+        .moves = {MOVE_CRUNCH, MOVE_DIVE, MOVE_PSYCHIC_FANGS, MOVE_PROTECT},
         .heldItem = ITEM_DEEP_SEA_SCALE,
         .ev = TRAINER_PARTY_EVS(170, 0, 170, 0, 0, 170),
         .nature = NATURE_DOCILE,
@@ -1105,8 +1105,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_OMANYTE] = {
-        .species = SPECIES_PYUKUMBRA,
-        .moves = {MOVE_MUD_SHOT, MOVE_WATER_GUN, MOVE_LIQUIDATION, MOVE_BRINE},
+        .species = SPECIES_BATHYSBELL,
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER},
         .heldItem = ITEM_SITRUS_BERRY,
         .ev = TRAINER_PARTY_EVS(170, 170, 0, 0, 170, 0),
         .nature = NATURE_QUIRKY,
@@ -1217,8 +1217,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_MAWILE] = {
-        .species = SPECIES_MAWILE,
-        .moves = {MOVE_CRUNCH, MOVE_FAKE_TEARS, MOVE_IRON_DEFENSE, MOVE_BATON_PASS},
+        .species = SPECIES_HOARDOPTERA,
+        .moves = {MOVE_X_SCISSOR, MOVE_IRON_HEAD, MOVE_EARTHQUAKE, MOVE_IRON_DEFENSE},
         .heldItem = ITEM_BRIGHT_POWDER,
         .ev = TRAINER_PARTY_EVS(252, 0, 0, 0, 252, 0),
         .nature = NATURE_DOCILE,
@@ -1409,8 +1409,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_WARTORTLE_1] = {
-        .species = SPECIES_PYUKUMBRA,
-        .moves = {MOVE_WATER_PULSE, MOVE_MUD_SLAP, MOVE_LIQUIDATION, MOVE_BRINE},
+        .species = SPECIES_BATHYSBELL,
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER},
         .heldItem = ITEM_FOCUS_BAND,
         .ev = TRAINER_PARTY_EVS(252, 0, 0, 0, 252, 0),
         .nature = NATURE_DOCILE,
@@ -1585,8 +1585,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_MASQUERAIN_1] = {
-        .species = SPECIES_MASQUERAIN,
-        .moves = {MOVE_SILVER_WIND, MOVE_AERIAL_ACE, MOVE_ICY_WIND, MOVE_STUN_SPORE},
+        .species = SPECIES_SKIMURAI,
+        .moves = {MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_SACRED_SWORD, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_CHERI_BERRY,
         .ev = TRAINER_PARTY_EVS(0, 252, 252, 0, 0, 0),
         .nature = NATURE_RELAXED,
@@ -1857,8 +1857,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_PRIMEAPE_1] = {
-        .species = SPECIES_PYUKUMBRA,
-        .moves = {MOVE_COUNTER, MOVE_LIQUIDATION, MOVE_BRINE, MOVE_WATER_PULSE},
+        .species = SPECIES_BATHYSBELL,
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER},
         .heldItem = ITEM_SCOPE_LENS,
         .ev = TRAINER_PARTY_EVS(170, 0, 170, 0, 0, 170),
         .nature = NATURE_QUIRKY,
@@ -2025,8 +2025,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_KINGLER_1] = {
-        .species = SPECIES_PYUKUMBRA,
-        .moves = {MOVE_MUD_SHOT, MOVE_PROTECT, MOVE_LIQUIDATION, MOVE_BRINE},
+        .species = SPECIES_BATHYSBELL,
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER},
         .heldItem = ITEM_SCOPE_LENS,
         .ev = TRAINER_PARTY_EVS(252, 0, 0, 0, 0, 252),
         .nature = NATURE_HARDY,
@@ -2057,8 +2057,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_HUNTAIL_1] = {
-        .species = SPECIES_PYUKUMBRA,
-        .moves = {MOVE_MUD_SLAP, MOVE_LIQUIDATION, MOVE_BRINE, MOVE_WATER_PULSE},
+        .species = SPECIES_BATHYSBELL,
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER},
         .heldItem = ITEM_PERSIM_BERRY,
         .ev = TRAINER_PARTY_EVS(252, 252, 0, 0, 0, 0),
         .nature = NATURE_QUIET,
@@ -2073,8 +2073,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_RELICANTH_1] = {
-        .species = SPECIES_PYUKUMBRA,
-        .moves = {MOVE_WATER_PULSE, MOVE_HARDEN, MOVE_LIQUIDATION, MOVE_BRINE},
+        .species = SPECIES_BATHYSBELL,
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER},
         .heldItem = ITEM_LIECHI_BERRY,
         .ev = TRAINER_PARTY_EVS(170, 0, 0, 0, 170, 170),
         .nature = NATURE_SASSY,
@@ -2425,8 +2425,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_MASQUERAIN_2] = {
-        .species = SPECIES_MASQUERAIN,
-        .moves = {MOVE_HYDRO_PUMP, MOVE_ICE_BEAM, MOVE_GIGA_DRAIN, MOVE_STUN_SPORE},
+        .species = SPECIES_SKIMURAI,
+        .moves = {MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_SACRED_SWORD, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_LAX_INCENSE,
         .ev = TRAINER_PARTY_EVS(0, 0, 252, 0, 252, 0),
         .nature = NATURE_QUIET,
@@ -2865,8 +2865,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_KINGLER_2] = {
-        .species = SPECIES_PYUKUMBRA,
-        .moves = {MOVE_ROCK_TOMB, MOVE_ENDURE, MOVE_LIQUIDATION, MOVE_BRINE},
+        .species = SPECIES_BATHYSBELL,
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER},
         .heldItem = ITEM_SALAC_BERRY,
         .ev = TRAINER_PARTY_EVS(252, 0, 0, 0, 0, 252),
         .nature = NATURE_ADAMANT,
@@ -2889,8 +2889,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_OCTILLERY_2] = {
-        .species = SPECIES_PYUKUMBRA,
-        .moves = {MOVE_MUD_SLAP, MOVE_LIQUIDATION, MOVE_BRINE, MOVE_WATER_PULSE},
+        .species = SPECIES_BATHYSBELL,
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER},
         .heldItem = ITEM_LAX_INCENSE,
         .ev = TRAINER_PARTY_EVS(170, 0, 170, 0, 0, 170),
         .nature = NATURE_QUIRKY,
@@ -4009,8 +4009,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_WEEZING_2] = {
-        .species = SPECIES_PYUKUMBRA,
-        .moves = {MOVE_MEMENTO, MOVE_FACADE, MOVE_LIQUIDATION, MOVE_BRINE},
+        .species = SPECIES_BATHYSBELL,
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER},
         .heldItem = ITEM_SITRUS_BERRY,
         .ev = TRAINER_PARTY_EVS(252, 252, 0, 0, 0, 0),
         .nature = NATURE_ADAMANT,
@@ -4241,8 +4241,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_TENTACRUEL_2] = {
-        .species = SPECIES_PYUKUMBRA,
-        .moves = {MOVE_TOXIC, MOVE_SURF, MOVE_LIQUIDATION, MOVE_BRINE},
+        .species = SPECIES_BATHYSBELL,
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER},
         .heldItem = ITEM_LEFTOVERS,
         .ev = TRAINER_PARTY_EVS(170, 0, 170, 0, 170, 0),
         .nature = NATURE_HARDY,
@@ -4409,8 +4409,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_TYPHLOSION_2] = {
-        .species = SPECIES_BELLOWTORCH,
-        .moves = {MOVE_FLAMETHROWER, MOVE_STEEL_BEAM, MOVE_FLASH_CANNON, MOVE_FLAME_BURST},
+        .species = SPECIES_INCENSAGE,
+        .moves = {MOVE_PSYCHIC, MOVE_LAVA_PLUME, MOVE_FOCUS_BLAST, MOVE_WILL_O_WISP},
         .heldItem = ITEM_SCOPE_LENS,
         .ev = TRAINER_PARTY_EVS(0, 170, 0, 170, 170, 0),
         .nature = NATURE_HARDY,
@@ -5177,11 +5177,11 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_TYPHLOSION_3] = {
-        .species = SPECIES_BELLOWTORCH,
-        .moves = {MOVE_OVERHEAT, MOVE_ENDURE, MOVE_STEEL_BEAM, MOVE_FLASH_CANNON},
+        .species = SPECIES_INCENSAGE,
+        .moves = {MOVE_PSYCHIC, MOVE_LAVA_PLUME, MOVE_FOCUS_BLAST, MOVE_WILL_O_WISP},
         .heldItem = ITEM_SALAC_BERRY,
         .ev = TRAINER_PARTY_EVS(0, 252, 0, 252, 0, 0),
-        .nature = NATURE_ADAMANT,
+        .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
     [FRONTIER_MON_LAPRAS_3] = {
@@ -5457,10 +5457,10 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_VILEPLUME_4] = {
-        .species = SPECIES_FLORALEI,
-        .moves = {MOVE_SOLAR_BEAM, MOVE_SYNTHESIS, MOVE_MOONBLAST, MOVE_DAZZLING_GLEAM},
+        .species = SPECIES_ETOUFFAERIE,
+        .moves = {MOVE_SCALD, MOVE_MOONBLAST, MOVE_SLUDGE_BOMB, MOVE_CALM_MIND},
         .heldItem = ITEM_QUICK_CLAW,
-        .ev = TRAINER_PARTY_EVS(0, 252, 0, 0, 252, 0),
+        .ev = TRAINER_PARTY_EVS(0, 0, 0, 252, 252, 0),
         .nature = NATURE_QUIET,
         .ball = BALL_POKE
     },
@@ -5905,8 +5905,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_AGGRON_4] = {
-        .species = SPECIES_MAJETEOR,
-        .moves = {MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_AERIAL_ACE, MOVE_BRAVE_BIRD},
+        .species = SPECIES_PYRAMPERE,
+        .moves = {MOVE_STONE_EDGE, MOVE_WILD_CHARGE, MOVE_EARTHQUAKE, MOVE_THUNDER_WAVE},
         .heldItem = ITEM_QUICK_CLAW,
         .ev = TRAINER_PARTY_EVS(252, 252, 0, 0, 0, 0),
         .nature = NATURE_ADAMANT,
@@ -5945,8 +5945,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_TYPHLOSION_4] = {
-        .species = SPECIES_BELLOWTORCH,
-        .moves = {MOVE_OVERHEAT, MOVE_STEEL_BEAM, MOVE_FLASH_CANNON, MOVE_FLAME_BURST},
+        .species = SPECIES_INCENSAGE,
+        .moves = {MOVE_PSYCHIC, MOVE_LAVA_PLUME, MOVE_FOCUS_BLAST, MOVE_WILL_O_WISP},
         .heldItem = ITEM_WHITE_HERB,
         .ev = TRAINER_PARTY_EVS(0, 170, 0, 170, 170, 0),
         .nature = NATURE_HARDY,
@@ -5961,8 +5961,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_CROBAT_4] = {
-        .species = SPECIES_MAJETEOR,
-        .moves = {MOVE_AERIAL_ACE, MOVE_BRAVE_BIRD, MOVE_STONE_EDGE, MOVE_ROCK_SLIDE},
+        .species = SPECIES_PYRAMPERE,
+        .moves = {MOVE_STONE_EDGE, MOVE_WILD_CHARGE, MOVE_EARTHQUAKE, MOVE_THUNDER_WAVE},
         .heldItem = ITEM_BRIGHT_POWDER,
         .ev = TRAINER_PARTY_EVS(0, 252, 0, 252, 0, 0),
         .nature = NATURE_ADAMANT,
@@ -6025,8 +6025,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_SALAMENCE_4] = {
-        .species = SPECIES_MAJETEOR,
-        .moves = {MOVE_EARTHQUAKE, MOVE_AERIAL_ACE, MOVE_BRAVE_BIRD, MOVE_STONE_EDGE},
+        .species = SPECIES_PYRAMPERE,
+        .moves = {MOVE_STONE_EDGE, MOVE_WILD_CHARGE, MOVE_EARTHQUAKE, MOVE_THUNDER_WAVE},
         .heldItem = ITEM_BRIGHT_POWDER,
         .ev = TRAINER_PARTY_EVS(252, 252, 0, 0, 0, 0),
         .nature = NATURE_ADAMANT,
@@ -6113,11 +6113,11 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_REGISTEEL_1] = {
-        .species = SPECIES_BELLOWTORCH,
-        .moves = {MOVE_METAL_CLAW, MOVE_AMNESIA, MOVE_REST, MOVE_STEEL_BEAM},
+        .species = SPECIES_INCENSAGE,
+        .moves = {MOVE_PSYCHIC, MOVE_LAVA_PLUME, MOVE_FOCUS_BLAST, MOVE_WILL_O_WISP},
         .heldItem = ITEM_CHESTO_BERRY,
-        .ev = TRAINER_PARTY_EVS(252, 252, 0, 0, 0, 0),
-        .nature = NATURE_ADAMANT,
+        .ev = TRAINER_PARTY_EVS(252, 0, 0, 252, 0, 0),
+        .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
     [FRONTIER_MON_LATIAS_1] = {
@@ -6169,8 +6169,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_ENTEI_2] = {
-        .species = SPECIES_BELLOWTORCH,
-        .moves = {MOVE_FIRE_BLAST, MOVE_SOLAR_BEAM, MOVE_STEEL_BEAM, MOVE_FLASH_CANNON},
+        .species = SPECIES_INCENSAGE,
+        .moves = {MOVE_PSYCHIC, MOVE_LAVA_PLUME, MOVE_FOCUS_BLAST, MOVE_WILL_O_WISP},
         .heldItem = ITEM_BRIGHT_POWDER,
         .ev = TRAINER_PARTY_EVS(0, 0, 0, 252, 252, 0),
         .nature = NATURE_MODEST,
@@ -6289,11 +6289,11 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_REGISTEEL_3] = {
-        .species = SPECIES_BELLOWTORCH,
-        .moves = {MOVE_AMNESIA, MOVE_STEEL_BEAM, MOVE_FLASH_CANNON, MOVE_FLAME_BURST},
+        .species = SPECIES_INCENSAGE,
+        .moves = {MOVE_PSYCHIC, MOVE_LAVA_PLUME, MOVE_FOCUS_BLAST, MOVE_WILL_O_WISP},
         .heldItem = ITEM_QUICK_CLAW,
         .ev = TRAINER_PARTY_EVS(170, 0, 170, 0, 0, 170),
-        .nature = NATURE_ADAMANT,
+        .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
     [FRONTIER_MON_LATIAS_3] = {
@@ -6473,8 +6473,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_MACHAMP_6] = {
-        .species = SPECIES_PYUKUMBRA,
-        .moves = {MOVE_COUNTER, MOVE_ROCK_TOMB, MOVE_LIQUIDATION, MOVE_BRINE},
+        .species = SPECIES_BATHYSBELL,
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER},
         .heldItem = ITEM_FOCUS_BAND,
         .ev = TRAINER_PARTY_EVS(252, 252, 0, 0, 0, 0),
         .nature = NATURE_ADAMANT,
@@ -6529,11 +6529,11 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_STARMIE_5] = {
-        .species = SPECIES_PYUKUMBRA,
-        .moves = {MOVE_SURF, MOVE_RECOVER, MOVE_LIGHT_SCREEN, MOVE_LIQUIDATION},
+        .species = SPECIES_BATHYSBELL,
+        .moves = {MOVE_ICE_SPINNER, MOVE_IRON_HEAD, MOVE_AQUA_TAIL, MOVE_RECOVER},
         .heldItem = ITEM_LUM_BERRY,
-        .ev = TRAINER_PARTY_EVS(0, 0, 0, 252, 252, 0),
-        .nature = NATURE_MODEST,
+        .ev = TRAINER_PARTY_EVS(0, 252, 0, 0, 252, 0),
+        .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
     [FRONTIER_MON_STARMIE_6] = {
@@ -6633,8 +6633,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_SALAMENCE_6] = {
-        .species = SPECIES_MAJETEOR,
-        .moves = {MOVE_AERIAL_ACE, MOVE_BRAVE_BIRD, MOVE_STONE_EDGE, MOVE_ROCK_SLIDE},
+        .species = SPECIES_PYRAMPERE,
+        .moves = {MOVE_STONE_EDGE, MOVE_WILD_CHARGE, MOVE_EARTHQUAKE, MOVE_THUNDER_WAVE},
         .heldItem = ITEM_LUM_BERRY,
         .ev = TRAINER_PARTY_EVS(170, 0, 170, 0, 0, 170),
         .nature = NATURE_HARDY,
@@ -6673,8 +6673,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_METAGROSS_7] = {
-        .species = SPECIES_MAWLICIOUS,
-        .moves = {MOVE_ICE_PUNCH, MOVE_THUNDER_PUNCH, MOVE_PLAY_ROUGH, MOVE_IRON_HEAD},
+        .species = SPECIES_HOARDOPTERA,
+        .moves = {MOVE_X_SCISSOR, MOVE_IRON_HEAD, MOVE_EARTHQUAKE, MOVE_IRON_DEFENSE},
         .heldItem = ITEM_SHELL_BELL,
         .ev = TRAINER_PARTY_EVS(0, 252, 0, 0, 252, 0),
         .nature = NATURE_HARDY,
@@ -6721,16 +6721,16 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_REGISTEEL_5] = {
-        .species = SPECIES_LEGIONYX,
-        .moves = {MOVE_SUBSTITUTE, MOVE_CLOSE_COMBAT, MOVE_IRON_HEAD, MOVE_BRICK_BREAK},
+        .species = SPECIES_WOMBRAWL,
+        .moves = {MOVE_EARTHQUAKE, MOVE_CLOSE_COMBAT, MOVE_STONE_EDGE, MOVE_BULK_UP},
         .heldItem = ITEM_LEFTOVERS,
         .ev = TRAINER_PARTY_EVS(170, 0, 170, 0, 0, 170),
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
     [FRONTIER_MON_REGISTEEL_6] = {
-        .species = SPECIES_LEGIONYX,
-        .moves = {MOVE_CLOSE_COMBAT, MOVE_IRON_HEAD, MOVE_BRICK_BREAK, MOVE_SMART_STRIKE},
+        .species = SPECIES_WOMBRAWL,
+        .moves = {MOVE_EARTHQUAKE, MOVE_CLOSE_COMBAT, MOVE_STONE_EDGE, MOVE_BULK_UP},
         .heldItem = ITEM_WHITE_HERB,
         .ev = TRAINER_PARTY_EVS(170, 0, 170, 0, 0, 170),
         .nature = NATURE_ADAMANT,
@@ -6801,16 +6801,16 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_DRAGONITE_1] = {
-        .species = SPECIES_MAJETEOR,
-        .moves = {MOVE_EARTHQUAKE, MOVE_AERIAL_ACE, MOVE_BRAVE_BIRD, MOVE_STONE_EDGE},
+        .species = SPECIES_PYRAMPERE,
+        .moves = {MOVE_STONE_EDGE, MOVE_WILD_CHARGE, MOVE_EARTHQUAKE, MOVE_THUNDER_WAVE},
         .heldItem = ITEM_BRIGHT_POWDER,
         .ev = TRAINER_PARTY_EVS(170, 0, 170, 0, 0, 170),
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
     [FRONTIER_MON_DRAGONITE_2] = {
-        .species = SPECIES_MAJETEOR,
-        .moves = {MOVE_EARTHQUAKE, MOVE_AERIAL_ACE, MOVE_BRAVE_BIRD, MOVE_STONE_EDGE},
+        .species = SPECIES_PYRAMPERE,
+        .moves = {MOVE_STONE_EDGE, MOVE_WILD_CHARGE, MOVE_EARTHQUAKE, MOVE_THUNDER_WAVE},
         .heldItem = ITEM_BRIGHT_POWDER,
         .ev = TRAINER_PARTY_EVS(170, 0, 170, 0, 0, 170),
         .nature = NATURE_ADAMANT,
@@ -7025,8 +7025,8 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
         .ball = BALL_POKE
     },
     [FRONTIER_MON_ENTEI_5] = {
-        .species = SPECIES_BELLOWTORCH,
-        .moves = {MOVE_FIRE_BLAST, MOVE_ENDURE, MOVE_STEEL_BEAM, MOVE_FLASH_CANNON},
+        .species = SPECIES_INCENSAGE,
+        .moves = {MOVE_PSYCHIC, MOVE_LAVA_PLUME, MOVE_FOCUS_BLAST, MOVE_WILL_O_WISP},
         .heldItem = ITEM_SALAC_BERRY,
         .ev = TRAINER_PARTY_EVS(0, 0, 252, 0, 0, 252),
         .nature = NATURE_DOCILE,
