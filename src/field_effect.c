@@ -2082,8 +2082,7 @@ static bool8 WaterfallFieldEffect_ShowMon(struct Task *task, struct ObjectEvent 
     if (!ObjectEventIsMovementOverridden(objectEvent))
     {
         ObjectEventClearHeldMovementIfFinished(objectEvent);
-        gFieldEffectArguments[0] = task->tMonId;
-        FieldEffectStart(FLDEFF_FIELD_MOVE_SHOW_MON_INIT);
+        // HM: skip the party-mon portrait and proceed to the climb.
         task->tState++;
     }
     return FALSE;
@@ -2153,8 +2152,7 @@ static bool8 DiveFieldEffect_Init(struct Task *task)
 static bool8 DiveFieldEffect_ShowMon(struct Task *task)
 {
     LockPlayerFieldControls();
-    gFieldEffectArguments[0] = task->data[15];
-    FieldEffectStart(FLDEFF_FIELD_MOVE_SHOW_MON_INIT);
+    // HM: continue to the dive warp without the party-mon portrait.
     task->data[0]++;
     return FALSE;
 }
@@ -3388,8 +3386,7 @@ static void SurfFieldEffect_ShowMon(struct Task *task)
     objectEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
     if (ObjectEventCheckHeldMovementStatus(objectEvent))
     {
-        gFieldEffectArguments[0] = task->tMonId | SHOW_MON_CRY_NO_DUCKING;
-        FieldEffectStart(FLDEFF_FIELD_MOVE_SHOW_MON_INIT);
+        // HM: jump onto the surf graphic without the party-mon portrait.
         task->tState++;
     }
 }
@@ -3522,6 +3519,7 @@ static void SpriteCB_NPCFlyOut(struct Sprite *sprite)
 u8 FldEff_UseFly(void)
 {
     u8 taskId = CreateTask(Task_FlyOut, 254);
+    gSkipShowMonAnim = TRUE; // Keep the travel sprite, skip the party-mon portrait.
     gTasks[taskId].tMonId = gFieldEffectArguments[0];
     return 0;
 }
@@ -3814,7 +3812,7 @@ static void StartFlyBirdReturnToBall(u8 spriteId)
 u8 FldEff_FlyIn(void)
 {
     CreateTask(Task_FlyIn, 254);
-    gSkipShowMonAnim = FALSE; // Clears this variable so flying via the party menu keeps the show mon animation
+    gSkipShowMonAnim = FALSE; // Clear the presentation flag after landing.
     return 0;
 }
 

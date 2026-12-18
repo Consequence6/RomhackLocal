@@ -19,6 +19,7 @@
 #include "field_control_avatar.h"
 #include "field_effect.h"
 #include "field_move.h"
+#include "braille_puzzles.h"
 #include "field_player_avatar.h"
 #include "field_screen_effect.h"
 #include "field_specials.h"
@@ -2954,11 +2955,14 @@ static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
     sPartyMenuInternal->numActions = 0;
     AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, MENU_SUMMARY);
 
-    // Afterlight: Fly and Flash are available without a learned move.
-    // Other HM actions can be triggered by interacting with the obstacle.
-    AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, FIELD_MOVE_FLY + MENU_FIELD_MOVES);
+    // Afterlight: HMs require acquisition and the badge, not a learned move.
+    // Most actions are available by interacting directly with the obstacle.
+    if (IsFieldMoveUnlocked(FIELD_MOVE_FLY))
+        AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, FIELD_MOVE_FLY + MENU_FIELD_MOVES);
     if (IsFieldMoveUnlocked(FIELD_MOVE_FLASH))
         AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, FIELD_MOVE_FLASH + MENU_FIELD_MOVES);
+    if (IsFieldMoveUnlocked(FIELD_MOVE_ROCK_SMASH) && ShouldDoBrailleRegirockEffect())
+        AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, FIELD_MOVE_ROCK_SMASH + MENU_FIELD_MOVES);
 
     // Add learned non-HM field moves, preserving the eight-entry menu limit.
     for (i = 0; i < MAX_MON_MOVES; i++)

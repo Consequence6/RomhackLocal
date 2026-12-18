@@ -102,8 +102,10 @@ PetalburgCity_WallysHouse_Text_PleaseExcuseUs:
 	.string "I'd really like you to have this.$"
 
 PetalburgCity_WallysHouse_Text_SurfGoAllSortsOfPlaces:
-	.string "If your POKéMON can SURF, you'll be\n"
-	.string "able to go to all sorts of places.$"
+	.string "HM03 is SURF. You have the\n"
+	.string "BALANCE BADGE, so you can use it.\p"
+	.string "Examine deep water to begin surfing.\n"
+	.string "No POKéMON needs to learn SURF.$"
 
 PetalburgCity_WallysHouse_Text_WallyIsComingHomeSoon:
 	.string "WALLY's coming home soon.\n"

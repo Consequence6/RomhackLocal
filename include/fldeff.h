@@ -48,6 +48,7 @@ bool8 FldEff_UseDig(void);
 // rock smash
 bool8 CheckObjectGraphicsInFrontOfPlayer(u16 graphicsId);
 u8 CreateFieldMoveTask(void);
+u8 CreateHMFieldMoveTask(void);
 bool32 SetUpFieldMove_RockSmash(void);
 bool8 FldEff_UseRockSmash(void);
 

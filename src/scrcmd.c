@@ -2300,7 +2300,7 @@ bool8 ScrCmd_checkfieldmove(struct ScriptContext *ctx)
     Script_RequestEffects(SCREFF_V1);
 
     gSpecialVar_Result = PARTY_SIZE;
-    if (doUnlockedCheck && !IsFieldMoveUnlocked(fieldMove))
+    if ((doUnlockedCheck || fieldMove <= FIELD_MOVE_WATERFALL) && !IsFieldMoveUnlocked(fieldMove))
         return FALSE;
 
     move = FieldMove_GetMoveId(fieldMove);
@@ -2310,7 +2310,9 @@ bool8 ScrCmd_checkfieldmove(struct ScriptContext *ctx)
         if (!species)
             break;
         if (!GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_IS_EGG)
-         && (fieldMove <= FIELD_MOVE_WATERFALL || MonKnowsMove(&gParties[B_TRAINER_PLAYER][i], move) == TRUE))
+         && (fieldMove <= FIELD_MOVE_WATERFALL
+          || (fieldMove == FIELD_MOVE_SECRET_POWER && FlagGet(FLAG_RECEIVED_SECRET_POWER))
+          || MonKnowsMove(&gParties[B_TRAINER_PLAYER][i], move) == TRUE))
         {
             gSpecialVar_Result = i;
             gSpecialVar_0x8004 = species;

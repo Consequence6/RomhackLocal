@@ -185,12 +185,9 @@ SlateportCity_ContestHall_Text_ImLikeMajorlyCheesed:
 
 @ Unused
 SlateportCity_ContestHall_Text_ExplainTorment:
-	.string "That's, like, TM41, you know?\n"
-	.string "Hey, it's TORMENT, you hearing me?\p"
-	.string "Like, it won't let the other guy\n"
-	.string "use the same move twice in a row, see?\p"
-	.string "Hey, now, you listen here, like,\n"
-	.string "I'm not laying a torment on you!$"
+	.string "TM12 teaches TAUNT.\p"
+	.string "It keeps a target from using status\n"
+	.string "moves for a while.$"
 
 @ Unused
 SlateportCity_ContestHall_Text_MCStepUpTakePartInContest:

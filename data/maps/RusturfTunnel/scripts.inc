@@ -491,10 +491,10 @@ RusturfTunnel_Text_YouShatteredBoulderTakeHM:
 	.string "I'd like you to have this HM.$"
 
 RusturfTunnel_Text_ExplainStrength:
-	.string "That HM contains STRENGTH.\p"
-	.string "If a muscular POKéMON were to learn\n"
-	.string "that, it would be able to move even\l"
-	.string "large boulders.$"
+	.string "HM04 is STRENGTH.\p"
+	.string "Once you earn the HEAT BADGE,\n"
+	.string "examine a large boulder to activate\l"
+	.string "STRENGTH. No move slot is needed.$"
 
 RusturfTunnel_Text_WandaReunion:
 	.string "WANDA!\n"

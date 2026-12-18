@@ -1,5 +1,7 @@
 #include "global.h"
 #include "event_data.h"
+#include "item.h"
+#include "constants/items.h"
 #include "field_move.h"
 #include "fldeff.h"
 #include "fldeff_misc.h"
@@ -19,9 +21,35 @@ static bool32 IsAlwaysTrue(enum FieldMove fieldMove)
     return TRUE;
 }
 
+// Only the eight original HMs use BADGE_UNLOCK. Receipt flags persist even
+// when an HM is stored away; inventory checks also support old saves and debug gifts.
+static const struct
+{
+    enum Item item;
+    u16 receivedFlag;
+} sFieldMoveHMs[FIELD_MOVES_COUNT] =
+{
+    [FIELD_MOVE_CUT]        = { ITEM_HM_CUT,        FLAG_RECEIVED_HM_CUT },
+    [FIELD_MOVE_FLASH]      = { ITEM_HM_FLASH,      FLAG_RECEIVED_HM_FLASH },
+    [FIELD_MOVE_ROCK_SMASH] = { ITEM_HM_ROCK_SMASH, FLAG_RECEIVED_HM_ROCK_SMASH },
+    [FIELD_MOVE_STRENGTH]   = { ITEM_HM_STRENGTH,   FLAG_RECEIVED_HM_STRENGTH },
+    [FIELD_MOVE_SURF]       = { ITEM_HM_SURF,       FLAG_RECEIVED_HM_SURF },
+    [FIELD_MOVE_FLY]        = { ITEM_HM_FLY,        FLAG_RECEIVED_HM_FLY },
+    [FIELD_MOVE_DIVE]       = { ITEM_HM_DIVE,       FLAG_RECEIVED_HM_DIVE },
+    [FIELD_MOVE_WATERFALL]  = { ITEM_HM_WATERFALL,  FLAG_RECEIVED_HM_WATERFALL },
+};
+
 static bool32 HasBadgeForFieldMove(enum FieldMove fieldMove)
 {
-    return FlagGet(gFieldMoveInfo[fieldMove].arg + FLAG_BADGE01_GET);
+    if (!FlagGet(gFieldMoveInfo[fieldMove].arg + FLAG_BADGE01_GET))
+        return FALSE;
+
+    if (sFieldMoveHMs[fieldMove].item == ITEM_NONE)
+        return TRUE;
+
+    return FlagGet(sFieldMoveHMs[fieldMove].receivedFlag)
+        || CheckBagHasItem(sFieldMoveHMs[fieldMove].item, 1)
+        || CheckPCHasItem(sFieldMoveHMs[fieldMove].item, 1);
 }
 
 const struct FieldMoveUnlock gFieldMoveUnlocks[FIELD_MOVE_UNLOCK_COUNT] =
@@ -95,7 +123,7 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
     [FIELD_MOVE_FLY] =
     {
         .fieldMoveFunc = SetUpFieldMove_Fly,
-        .unlockType = ALWAYS_UNLOCKED,
+        .unlockType = BADGE_UNLOCK,
         .moveID = MOVE_FLY,
         .partyMsgID = PARTY_MSG_CANT_USE_HERE,
         .arg = IS_FRLG ? FLAG_TO_BADGE(FLAG_BADGE03_GET) : FLAG_TO_BADGE(FLAG_BADGE06_GET),

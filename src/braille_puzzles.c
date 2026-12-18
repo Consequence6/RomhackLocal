@@ -260,7 +260,7 @@ static void DoBrailleRegisteelEffect(void)
 // this used to be FldEff_UseFlyAncientTomb . why did GF merge the 2 functions?
 bool8 FldEff_UsePuzzleEffect(void)
 {
-    u8 taskId = CreateFieldMoveTask();
+    u8 taskId = CreateHMFieldMoveTask();
 
     if (sIsRegisteelPuzzle == TRUE)
     {
