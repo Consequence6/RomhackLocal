@@ -64,7 +64,7 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_DUNOSIS] = {
-        .baseHP = 65, .baseAttack = 30, .baseDefense = 65, .baseSpAttack = 65, .baseSpDefense = 65, .baseSpeed = 30,
+        .baseHP = 60, .baseAttack = 55, .baseDefense = 60, .baseSpAttack = 55, .baseSpDefense = 60, .baseSpeed = 30,
         .types = MON_TYPES(TYPE_GROUND),
         .catchRate = 120, .expYield = 106, .evYield_HP = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
@@ -86,7 +86,7 @@
         .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_SILTSEER}),
     },
     [SPECIES_SILTSEER] = {
-        .baseHP = 80, .baseAttack = 40, .baseDefense = 85, .baseSpAttack = 90, .baseSpDefense = 85, .baseSpeed = 40,
+        .baseHP = 80, .baseAttack = 75, .baseDefense = 75, .baseSpAttack = 75, .baseSpDefense = 75, .baseSpeed = 40,
         .types = MON_TYPES(TYPE_GROUND, TYPE_PSYCHIC),
         .catchRate = 120, .expYield = 140, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
