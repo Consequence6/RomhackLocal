@@ -1895,7 +1895,7 @@
     },
     [SPECIES_VELVITTLE] = {
         .baseHP = 51, .baseAttack = 56, .baseDefense = 59, .baseSpAttack = 47, .baseSpDefense = 63, .baseSpeed = 44,
-        .types = MON_TYPES(TYPE_BUG, TYPE_POISON),
+        .types = MON_TYPES(TYPE_BUG),
         .catchRate = 120, .expYield = 106, .evYield_SpDefense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
@@ -2676,7 +2676,7 @@
     },
     [SPECIES_SPARKOEY] = {
         .baseHP = 49, .baseAttack = 71, .baseDefense = 46, .baseSpAttack = 34, .baseSpDefense = 42, .baseSpeed = 68,
-        .types = MON_TYPES(TYPE_FIGHTING, TYPE_ELECTRIC),
+        .types = MON_TYPES(TYPE_ELECTRIC),
         .catchRate = 135, .expYield = 78, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
@@ -2912,7 +2912,7 @@
     },
     [SPECIES_SHARDLE] = {
         .baseHP = 52, .baseAttack = 57, .baseDefense = 63, .baseSpAttack = 45, .baseSpDefense = 72, .baseSpeed = 31,
-        .types = MON_TYPES(TYPE_ROCK, TYPE_DARK),
+        .types = MON_TYPES(TYPE_ROCK),
         .catchRate = 135, .expYield = 80, .evYield_SpDefense = 1,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
@@ -3030,7 +3030,7 @@
     },
     [SPECIES_DROSPARK] = {
         .baseHP = 61, .baseAttack = 38, .baseDefense = 56, .baseSpAttack = 73, .baseSpDefense = 58, .baseSpeed = 39,
-        .types = MON_TYPES(TYPE_GRASS, TYPE_ELECTRIC),
+        .types = MON_TYPES(TYPE_GRASS),
         .catchRate = 135, .expYield = 81, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS),
@@ -3172,7 +3172,7 @@
 
     [SPECIES_FRILLARVA] = {
         .baseHP = 45, .baseAttack = 35, .baseDefense = 48, .baseSpAttack = 55, .baseSpDefense = 52, .baseSpeed = 45,
-        .types = MON_TYPES(TYPE_BUG, TYPE_FLYING),
+        .types = MON_TYPES(TYPE_BUG),
         .catchRate = 120, .expYield = 90, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
@@ -3196,7 +3196,7 @@
 
     [SPECIES_PLEATUPA] = {
         .baseHP = 62, .baseAttack = 35, .baseDefense = 83, .baseSpAttack = 55, .baseSpDefense = 77, .baseSpeed = 38,
-        .types = MON_TYPES(TYPE_BUG, TYPE_FLYING),
+        .types = MON_TYPES(TYPE_BUG),
         .catchRate = 120, .expYield = 112, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),

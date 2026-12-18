@@ -220,7 +220,7 @@
     },
     [SPECIES_NIPPENT] = {
         .baseHP = 40, .baseAttack = 57, .baseDefense = 40, .baseSpAttack = 41, .baseSpDefense = 45, .baseSpeed = 77,
-        .types = MON_TYPES(TYPE_ICE, TYPE_POISON),
+        .types = MON_TYPES(TYPE_ICE),
         .catchRate = 120, .expYield = 100, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
@@ -461,7 +461,7 @@
     },
     [SPECIES_SILKETCH] = {
         .baseHP = 50, .baseAttack = 46, .baseDefense = 48, .baseSpAttack = 62, .baseSpDefense = 62, .baseSpeed = 52,
-        .types = MON_TYPES(TYPE_BUG, TYPE_DRAGON),
+        .types = MON_TYPES(TYPE_BUG),
         .catchRate = 120, .expYield = 106, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
@@ -877,7 +877,7 @@
     },
     [SPECIES_TUSSLET] = {
         .baseHP = 50, .baseAttack = 72, .baseDefense = 54, .baseSpAttack = 38, .baseSpDefense = 40, .baseSpeed = 56,
-        .types = MON_TYPES(TYPE_GROUND, TYPE_FIGHTING),
+        .types = MON_TYPES(TYPE_GROUND),
         .catchRate = 120, .expYield = 103, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
