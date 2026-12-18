@@ -408,7 +408,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
 SPECIES_BRIARKIT
-Level: 12
+Level: 11
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
@@ -579,7 +579,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Mimask
-Level: 13
+Level: 14
 Ability: Cursed Body
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -724,7 +724,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Nibblenny
-Level: 19
+Level: 20
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
@@ -752,7 +752,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Piflet
-Level: 19
+Level: 21
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
@@ -1285,7 +1285,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Wishawn
-Level: 16
+Level: 15
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
@@ -1305,7 +1305,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
 Sprar
-Level: 16
+Level: 15
 Ability: Inner Focus
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -1334,7 +1334,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Impish
 
 Sprar
-Level: 38
+Level: 37
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Adamant
@@ -1408,7 +1408,7 @@ Nature: Jolly
 - Leech Seed
 
 Whimsiwish
-Level: 26
+Level: 27
 Ability: Healer
 EVs: 36 HP / 0 Atk / 0 Def / 0 SpA / 28 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -1562,7 +1562,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Naive
 
 Bagrit
-Level: 29
+Level: 28
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
@@ -1735,7 +1735,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
 Slushling
-Level: 16
+Level: 17
 Ability: Ice Body
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -1921,7 +1921,7 @@ IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
 
 Minnowisp
-Level: 22
+Level: 20
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
@@ -1953,14 +1953,14 @@ IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
 
 Minnowisp
-Level: 21
+Level: 20
 Ability: Illuminate
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
 
 Nibblenny
-Level: 22
+Level: 21
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
@@ -1975,7 +1975,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Divingel
-Level: 19
+Level: 20
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
@@ -1985,7 +1985,7 @@ Nature: Hardy
 - Metal Claw
 
 Drizzlet
-Level: 22
+Level: 21
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
@@ -2103,7 +2103,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Minnowisp
-Level: 19
+Level: 21
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
@@ -2124,7 +2124,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Rouxie
-Level: 29
+Level: 28
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
@@ -2137,7 +2137,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
 
 Minnowisp
-Level: 26
+Level: 27
 Ability: Illuminate
 EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -2436,7 +2436,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Impish
 
 Cobblub
-Level: 24
+Level: 23
 Ability: Sturdy
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -2474,7 +2474,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Calm
 
 Cairnlet
-Level: 24
+Level: 23
 Ability: Solid Rock
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -2491,7 +2491,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
 SPECIES_GLINTLET
-Level: 26
+Level: 27
 EVs: 0 HP / 32 Atk / 0 Def / 32 SpA / 0 SpD / 64 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Naive
@@ -3039,7 +3039,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Impish
 
 Nibnox
-Level: 24
+Level: 23
 Ability: Poison Touch
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -3056,7 +3056,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
 Kindlit
-Level: 26
+Level: 27
 EVs: 68 HP / 0 Atk / 0 Def / 0 SpA / 60 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Calm
@@ -3468,7 +3468,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Veilid
-Level: 21
+Level: 22
 EVs: 16 HP / 0 Atk / 0 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Calm
@@ -3829,7 +3829,7 @@ IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Impish
 
 Kilnscarab
-Level: 33
+Level: 32
 EVs: 52 HP / 0 Atk / 44 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Impish
@@ -4593,14 +4593,14 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
 
 Remephant
-Level: 29
+Level: 28
 Ability: Own Tempo
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
 
 Boribble
-Level: 30
+Level: 28
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Impish
@@ -4615,7 +4615,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Rouxie
-Level: 28
+Level: 26
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
@@ -4638,7 +4638,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Jolly
 
 Pyrophite
-Level: 28
+Level: 26
 EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Timid
@@ -4799,7 +4799,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Divingel
-Level: 29
+Level: 28
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Careful
@@ -4960,7 +4960,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Glacilance
-Level: 29
+Level: 28
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
@@ -4973,7 +4973,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
 
 Nibblenny
-Level: 26
+Level: 27
 Ability: Strong Jaw
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -5038,7 +5038,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Rouxie
-Level: 19
+Level: 20
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
@@ -5051,7 +5051,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
 
 Nibblenny
-Level: 22
+Level: 21
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
@@ -5697,7 +5697,7 @@ IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Jolly
 
 Posenk
-Level: 21
+Level: 20
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
@@ -5780,7 +5780,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Bagrit
-Level: 27
+Level: 28
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
@@ -5964,7 +5964,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
 
 Twirlace
-Level: 24
+Level: 23
 EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Jolly
@@ -5999,7 +5999,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
 
 Hopgrip
-Level: 29
+Level: 28
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Jolly
@@ -6211,7 +6211,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Coilkind
-Level: 34
+Level: 35
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Careful
@@ -6498,7 +6498,7 @@ Nature: Adamant
 - Smokescreen
 
 Censprig
-Level: 29
+Level: 28
 EVs: 32 HP / 0 Atk / 0 Def / 32 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
@@ -6508,7 +6508,7 @@ Nature: Modest
 - Smokescreen
 
 Ashoot
-Level: 30
+Level: 28
 EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Timid
@@ -6607,7 +6607,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_NEURILIT
-Level: 26
+Level: 27
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
@@ -6642,7 +6642,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Piprairie
-Level: 26
+Level: 27
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Jolly
@@ -6675,7 +6675,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Impish
 
 Clay Grub
-Level: 29
+Level: 28
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
@@ -6710,7 +6710,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Timid
 
 Ashoot
-Level: 30
+Level: 29
 EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Timid
@@ -6725,7 +6725,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Loxocall
-Level: 21
+Level: 22
 Ability: Own Tempo
 EVs: 20 HP / 12 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
@@ -6739,7 +6739,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Adamant
 
 SPECIES_NEURILIT
-Level: 24
+Level: 23
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
@@ -6824,7 +6824,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Ashoot
-Level: 26
+Level: 27
 EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Timid
@@ -6955,7 +6955,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Silketch
-Level: 34
+Level: 35
 EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Timid
@@ -6990,7 +6990,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_PARASILK
-Level: 34
+Level: 36
 Ability: ABILITY_COMPOUND_EYES
 EVs: 0 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 64 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -7018,7 +7018,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_PARASILK
-Level: 34
+Level: 35
 Ability: ABILITY_COMPOUND_EYES
 EVs: 0 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 64 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -7093,7 +7093,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Timid
 
 Clay Grub
-Level: 25
+Level: 24
 EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Impish
@@ -7236,7 +7236,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Remephant
-Level: 21
+Level: 22
 EVs: 20 HP / 12 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Adamant
@@ -7447,7 +7447,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Impish
 
 Rouxie
-Level: 24
+Level: 23
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
@@ -7596,7 +7596,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Remephant
-Level: 21
+Level: 22
 EVs: 20 HP / 12 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Adamant
@@ -7770,7 +7770,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Pebbool
-Level: 21
+Level: 22
 Ability: Battle Armor
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
@@ -8707,7 +8707,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Quillvolt
-Level: 21
+Level: 23
 EVs: 16 HP / 0 Atk / 8 Def / 0 SpA / 8 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Careful
@@ -8747,7 +8747,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Careful
 
 Pouchip
-Level: 24
+Level: 23
 EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Impish
@@ -8867,7 +8867,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Sootuft
-Level: 21
+Level: 22
 EVs: 0 HP / 0 Atk / 0 Def / 20 SpA / 0 SpD / 12 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Timid
@@ -9022,7 +9022,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
 
 SPECIES_FERRULE
-Level: 25
+Level: 24
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
@@ -9122,7 +9122,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Piprairie
-Level: 26
+Level: 27
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Jolly
@@ -9150,7 +9150,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Wishawn
-Level: 17
+Level: 15
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
@@ -9169,7 +9169,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
 Nippent
-Level: 16
+Level: 15
 Ability: Shed Skin
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -9185,7 +9185,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Bulliont
-Level: 24
+Level: 46
 EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Adamant
@@ -9195,26 +9195,26 @@ Nature: Adamant
 - Iron Defense
 
 Pyroette
-Level: 40
+Level: 47
 Ability: Overgrow
 EVs: 0 HP / 0 Atk / 0 Def / 100 SpA / 0 SpD / 92 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
 
 Serenhart
-Level: 44
+Level: 48
 EVs: 100 HP / 0 Atk / 0 Def / 0 SpA / 92 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Calm
 
 Kindlit
-Level: 14
+Level: 46
 EVs: 100 HP / 0 Atk / 0 Def / 0 SpA / 92 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Calm
 
 Etouffaerie
-Level: 33
+Level: 47
 EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
@@ -9224,7 +9224,7 @@ Nature: Modest
 - Bubble Beam
 
 SPECIES_ORTHAUGER
-Level: 47
+Level: 49
 Ability: ABILITY_EARTH_EATER
 EVs: 96 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
@@ -9332,7 +9332,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Jolly
 
 Pebbool
-Level: 29
+Level: 27
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
@@ -9405,7 +9405,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Dustbun
-Level: 21
+Level: 23
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
@@ -9527,7 +9527,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
 Divingel
-Level: 30
+Level: 29
 EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
@@ -9656,7 +9656,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Jolly
 
 Wickrime
-Level: 29
+Level: 28
 EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Timid
@@ -10066,13 +10066,13 @@ Double Battle: No
 AI: Check Bad Move
 
 Piprairie
-Level: 26
+Level: 28
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Jolly
 
 Whiffet
-Level: 27
+Level: 28
 Ability: Stench
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
@@ -10101,7 +10101,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Castform
-Level: 26
+Level: 27
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
@@ -10177,14 +10177,14 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Timid
 
 SPECIES_UMBRAVOLT
-Level: 32
+Level: 33
 Ability: Volt Absorb
 EVs: 0 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 64 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Timid
 
 Tempraform
-Level: 37
+Level: 36
 EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Modest
@@ -10205,7 +10205,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Impish
 
 Toxique
-Level: 35
+Level: 37
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Careful
@@ -10233,7 +10233,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Jolly
 
 SPECIES_NEURILIT
-Level: 24
+Level: 23
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
@@ -10275,7 +10275,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Jolly
 
 Drizzlet
-Level: 24
+Level: 23
 EVs: 16 HP / 0 Atk / 8 Def / 0 SpA / 8 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Careful
@@ -10342,13 +10342,13 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_MINNOWISP
-Level: 6
+Level: 15
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
 Lilip
-Level: 12
+Level: 16
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
@@ -10415,7 +10415,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Careful
 
 Minnowisp
-Level: 30
+Level: 29
 EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Timid
@@ -10436,7 +10436,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
 Sleetip
-Level: 8
+Level: 10
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
@@ -10479,7 +10479,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Lilip
-Level: 21
+Level: 22
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
@@ -10512,7 +10512,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Reedly
-Level: 27
+Level: 28
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
@@ -10544,7 +10544,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Rouxie
-Level: 34
+Level: 35
 EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
@@ -10572,7 +10572,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Sedgeskit
-Level: 34
+Level: 35
 EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Jolly
@@ -10600,7 +10600,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Dripir
-Level: 19
+Level: 20
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
@@ -10638,13 +10638,13 @@ Nature: Careful
 - Iron Defense
 
 Skimurai
-Level: 30
+Level: 29
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Jolly
 
 Riftjaw
-Level: 30
+Level: 29
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Adamant
@@ -10766,19 +10766,19 @@ Double Battle: No
 AI: Check Bad Move
 
 Minnowisp
-Level: 21
+Level: 36
 EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Timid
 
 Dripir
-Level: 23
+Level: 36
 EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
 
 Divingel
-Level: 26
+Level: 37
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Careful
@@ -10788,13 +10788,13 @@ Nature: Careful
 - Iron Defense
 
 Siphlet
-Level: 29
+Level: 37
 EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Timid
 
 Riftjaw
-Level: 33
+Level: 38
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Adamant
@@ -10815,7 +10815,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Sootuft
-Level: 21
+Level: 22
 EVs: 0 HP / 0 Atk / 0 Def / 20 SpA / 0 SpD / 12 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Timid
@@ -10855,7 +10855,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Impish
 
 Quillvolt
-Level: 24
+Level: 23
 EVs: 16 HP / 0 Atk / 8 Def / 0 SpA / 8 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Careful
@@ -10870,7 +10870,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Piflet
-Level: 21
+Level: 22
 EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Jolly
@@ -10983,13 +10983,13 @@ Double Battle: No
 AI: Check Bad Move
 
 Castform
-Level: 21
+Level: 22
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
 
 Pufferig
-Level: 24
+Level: 23
 EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Impish
@@ -11004,7 +11004,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Pyram
-Level: 21
+Level: 23
 EVs: 20 HP / 12 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Adamant
@@ -11126,7 +11126,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
 
 Piprairie
-Level: 25
+Level: 24
 EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Jolly
@@ -11225,7 +11225,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Hissper
-Level: 22
+Level: 23
 EVs: 0 HP / 0 Atk / 0 Def / 20 SpA / 0 SpD / 12 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Timid
@@ -11449,13 +11449,13 @@ Double Battle: No
 AI: Check Bad Move
 
 Smouldust
-Level: 29
+Level: 35
 EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Timid
 
 Posshell
-Level: 36
+Level: 37
 Ability: Gluttony
 EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -11680,13 +11680,13 @@ Double Battle: No
 AI: Check Bad Move
 
 Castform
-Level: 30
+Level: 34
 EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Modest
 
 Voltforge
-Level: 35
+Level: 36
 Ability: Flash Fire
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -11793,7 +11793,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
 Napparition
-Level: 27
+Level: 28
 Ability: Comatose
 EVs: 68 HP / 0 Atk / 0 Def / 0 SpA / 60 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
@@ -11984,13 +11984,13 @@ Double Battle: No
 AI: Check Bad Move
 
 Breezray
-Level: 34
+Level: 36
 EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Timid
 
 SPECIES_CAPOWING
-Level: 35
+Level: 36
 Ability: ABILITY_TECHNICIAN
 EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -12033,7 +12033,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Modest
 
 Pufferig
-Level: 38
+Level: 36
 EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Impish
@@ -12048,7 +12048,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Breezray
-Level: 34
+Level: 35
 EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Timid
@@ -12297,7 +12297,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_SKIPPLE
-Level: 21
+Level: 22
 Ability: ABILITY_STURDY
 EVs: 16 HP / 0 Atk / 16 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
@@ -12349,7 +12349,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Jolly
 
 Drizzlet
-Level: 38
+Level: 37
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Careful
@@ -12554,7 +12554,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Modest
 
 Baitkit
-Level: 38
+Level: 37
 EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Timid
@@ -12569,7 +12569,7 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint
 
 SPECIES_GLIMGRIFT
-Level: 34
+Level: 35
 Ability: ABILITY_CUTE_CHARM
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -12583,7 +12583,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Impish
 
 Poislug
-Level: 38
+Level: 37
 EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Modest
@@ -12625,7 +12625,7 @@ Music: Girl
 Double Battle: No
 
 Divingel
-Level: 29
+Level: 28
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Careful
@@ -12663,7 +12663,7 @@ Music: Suspicious
 Double Battle: No
 
 Mimask
-Level: 26
+Level: 28
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Careful
@@ -12697,7 +12697,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Calm
 
 Baitkit
-Level: 29
+Level: 27
 EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Timid
@@ -12847,7 +12847,7 @@ IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
 
 Amperoo
-Level: 20
+Level: 19
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
@@ -12857,7 +12857,7 @@ Nature: Hardy
 - Leer
 
 Posenk
-Level: 21
+Level: 19
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
@@ -12872,7 +12872,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Twirlace
-Level: 18
+Level: 20
 Ability: Cute Charm
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
@@ -12901,7 +12901,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Twirlace
-Level: 20
+Level: 19
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
@@ -12928,7 +12928,7 @@ IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
 
 Posenk
-Level: 20
+Level: 19
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
@@ -12943,7 +12943,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Burrumble
-Level: 21
+Level: 22
 EVs: 20 HP / 12 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Adamant
@@ -12988,14 +12988,14 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Jolly
 
 Posenk
-Level: 23
+Level: 22
 Ability: Own Tempo
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
 
 Bagrit
-Level: 24
+Level: 22
 EVs: 20 HP / 12 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Adamant
@@ -13115,14 +13115,14 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
 
 Pufferig
-Level: 28
+Level: 27
 Ability: Fluffy
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
 
 Siphlet
-Level: 29
+Level: 27
 EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Timid
@@ -13335,7 +13335,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
 
 Divingel
-Level: 26
+Level: 27
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Careful
@@ -13392,7 +13392,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Abyssmaw
-Level: 28
+Level: 27
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
@@ -13416,7 +13416,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
 
 Divingel
-Level: 28
+Level: 27
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Careful
@@ -13521,13 +13521,13 @@ IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
 
 Dripir
-Level: 21
+Level: 20
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
 
 Nibblenny
-Level: 22
+Level: 20
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
@@ -14176,7 +14176,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_SULFIZZ
-Level: 26
+Level: 28
 EVs: 0 HP / 16 Atk / 0 Def / 16 SpA / 0 SpD / 32 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Naive
@@ -14217,7 +14217,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Timid
 
 Slovenleaf
-Level: 29
+Level: 28
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
@@ -14245,7 +14245,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
 
 Slovenleaf
-Level: 29
+Level: 28
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
@@ -14266,7 +14266,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
 
 Ashoot
-Level: 30
+Level: 28
 EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Timid
@@ -14288,7 +14288,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Calm
 
 SPECIES_PYROPHITE
-Level: 24
+Level: 22
 EVs: 0 HP / 8 Atk / 0 Def / 8 SpA / 0 SpD / 16 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Naive
@@ -14365,7 +14365,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Sootuft
-Level: 26
+Level: 27
 EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Timid
@@ -14577,7 +14577,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
 
 Rimelet
-Level: 26
+Level: 27
 Ability: Swarm
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -14715,7 +14715,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_AMPEROO
-Level: 19
+Level: 21
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
@@ -14736,7 +14736,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Bagrit
-Level: 19
+Level: 20
 Ability: Guts
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
@@ -14812,7 +14812,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
 
 Hopgrip
-Level: 22
+Level: 21
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
@@ -14906,21 +14906,21 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
 
 Sprar
-Level: 26
+Level: 27
 Ability: Inner Focus
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Adamant
 
 Burrumble
-Level: 25
+Level: 27
 Ability: Guts
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Adamant
 
 Twirlace
-Level: 26
+Level: 27
 Ability: Cute Charm
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -15121,7 +15121,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
 Snowbrick
-Level: 30
+Level: 29
 EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
@@ -15425,13 +15425,13 @@ Double Battle: No
 AI: Check Bad Move
 
 Cairnlet
-Level: 21
+Level: 23
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
 
 Wishawn
-Level: 22
+Level: 23
 Ability: Healer
 EVs: 20 HP / 0 Atk / 0 Def / 0 SpA / 12 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
@@ -15463,7 +15463,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_GLINTLET
-Level: 20
+Level: 18
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
@@ -15483,7 +15483,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
 Clodlet
-Level: 20
+Level: 18
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
@@ -16201,7 +16201,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Careful
 
 Pebbool
-Level: 25
+Level: 24
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
@@ -16216,7 +16216,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Rimelet
-Level: 30
+Level: 29
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Jolly
@@ -16471,7 +16471,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Nippent
-Level: 22
+Level: 23
 EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Jolly
@@ -16505,7 +16505,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Calm
 
 Wishawn
-Level: 25
+Level: 24
 EVs: 20 HP / 0 Atk / 0 Def / 0 SpA / 12 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Calm
@@ -16796,7 +16796,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Calm
 
 Etouffaerie
-Level: 38
+Level: 37
 EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Modest
@@ -16851,7 +16851,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Lunatone
-Level: 21
+Level: 22
 Ability: Levitate
 EVs: 20 HP / 0 Atk / 0 Def / 0 SpA / 12 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
@@ -16987,13 +16987,13 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
 Incensage
-Level: 34
+Level: 36
 EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
 
 Slushling
-Level: 35
+Level: 36
 Ability: Ice Body
 EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -17051,7 +17051,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Rouxie
-Level: 21
+Level: 22
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
@@ -17384,7 +17384,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Tusslet
-Level: 18
+Level: 20
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
@@ -17416,7 +17416,7 @@ IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
 
 Bagrit
-Level: 21
+Level: 20
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
@@ -17438,7 +17438,7 @@ IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
 
 Tusslet
-Level: 21
+Level: 19
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
@@ -18454,7 +18454,7 @@ Double Battle: No
 AI: Basic Trainer
 
 SPECIES_GLINTLET
-Level: 26
+Level: 27
 EVs: 0 HP / 16 Atk / 0 Def / 16 SpA / 0 SpD / 32 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Naive
@@ -18587,7 +18587,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Dustbun
-Level: 21
+Level: 22
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
@@ -18632,7 +18632,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
 
 Lilip
-Level: 24
+Level: 23
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
@@ -18742,7 +18742,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_FRILLARVA
-Level: 9
+Level: 10
 Ability: ABILITY_SWARM
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -18797,7 +18797,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Spoolit
-Level: 34
+Level: 36
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Careful
@@ -18810,7 +18810,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Jolly
 
 Bulliont
-Level: 38
+Level: 37
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Adamant
@@ -18838,14 +18838,14 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Careful
 
 Fumidge
-Level: 37
+Level: 36
 Ability: White Smoke
 EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Modest
 
 Velvittle
-Level: 38
+Level: 36
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Adamant
@@ -18860,7 +18860,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Foldidge
-Level: 34
+Level: 35
 EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Jolly
@@ -18887,7 +18887,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
 Fumidge
-Level: 12
+Level: 11
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
@@ -19008,7 +19008,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_SNEAKAT
-Level: 26
+Level: 27
 Ability: ABILITY_SAND_RUSH
 EVs: 32 HP / 32 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -19040,7 +19040,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Pebbool
-Level: 26
+Level: 27
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
@@ -19095,7 +19095,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
 
 Pebbool
-Level: 30
+Level: 29
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Modest
@@ -19116,7 +19116,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
 
 Clinkstone
-Level: 30
+Level: 29
 EVs: 36 HP / 0 Atk / 0 Def / 0 SpA / 28 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Calm
@@ -19131,7 +19131,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Cobblub
-Level: 21
+Level: 22
 EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Impish
@@ -19215,14 +19215,14 @@ Double Battle: No
 AI: Check Bad Move
 
 Pebbool
-Level: 8
+Level: 9
 Ability: Battle Armor
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
 Cobblub
-Level: 7
+Level: 9
 Ability: Sturdy
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -19277,7 +19277,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
 Pebbool
-Level: 16
+Level: 15
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
@@ -19604,7 +19604,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Slovenleaf
-Level: 19
+Level: 21
 Ability: Leaf Guard
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
@@ -19742,7 +19742,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Calm
 
 SPECIES_VULPITHORN
-Level: 38
+Level: 37
 EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Jolly
@@ -20684,7 +20684,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Jolly
 
 SPECIES_PYROPHITE
-Level: 29
+Level: 28
 EVs: 0 HP / 16 Atk / 0 Def / 16 SpA / 0 SpD / 32 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Naive
@@ -20734,7 +20734,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_FERRULE
-Level: 27
+Level: 29
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
@@ -20755,21 +20755,21 @@ Double Battle: No
 AI: Check Bad Move
 
 Clipjaw
-Level: 19
+Level: 20
 Ability: Light Metal
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
 
 Foldidge
-Level: 21
+Level: 20
 Ability: Sharpness
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
 
 SPECIES_STITCHIT
-Level: 22
+Level: 21
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
@@ -20784,7 +20784,7 @@ Double Battle: No
 AI: Basic Trainer
 
 SPECIES_AMPEROO
-Level: 27
+Level: 28
 Ability: Guts
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
@@ -21117,7 +21117,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Modest
 
 Minnowisp
-Level: 38
+Level: 37
 EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Timid
@@ -21211,7 +21211,7 @@ IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
 
 Lilip
-Level: 22
+Level: 20
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Hardy
@@ -21226,20 +21226,20 @@ Double Battle: No
 AI: Check Bad Move
 
 Sedgeskit
-Level: 19
+Level: 21
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
 
 Lilip
-Level: 20
+Level: 21
 Ability: Rain Dish
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
 
 Sleetip
-Level: 21
+Level: 22
 Ability: Torrent
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
@@ -21267,7 +21267,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Calm
 
 Bulliont
-Level: 24
+Level: 23
 Ability: Strong Jaw
 EVs: 20 HP / 12 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -21283,7 +21283,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Neurilit
-Level: 21
+Level: 23
 EVs: 0 HP / 0 Atk / 0 Def / 16 SpA / 0 SpD / 16 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Timid
@@ -21315,7 +21315,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Pouchip
-Level: 21
+Level: 22
 EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Impish
@@ -21385,7 +21385,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Ashoot
-Level: 26
+Level: 27
 EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Timid
@@ -21413,7 +21413,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Dustbun
-Level: 26
+Level: 27
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
@@ -21448,7 +21448,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Slovenleaf
-Level: 26
+Level: 27
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Impish
@@ -21482,7 +21482,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_PYROPHITE
-Level: 26
+Level: 27
 EVs: 0 HP / 16 Atk / 0 Def / 16 SpA / 0 SpD / 32 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Naive
@@ -21526,7 +21526,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Jolly
 
 Piflet
-Level: 29
+Level: 28
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Jolly
@@ -21555,7 +21555,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Jolly
 
 Drizzlet
-Level: 29
+Level: 28
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Careful
@@ -21583,7 +21583,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
 
 Boribble
-Level: 29
+Level: 28
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
@@ -21611,21 +21611,21 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
 
 Mimask
-Level: 28
+Level: 27
 Ability: Cursed Body
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Careful
 
 Remephant
-Level: 28
+Level: 27
 Ability: Own Tempo
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
 
 Divingel
-Level: 29
+Level: 27
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
@@ -21640,7 +21640,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Whiffet
-Level: 27
+Level: 29
 EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Careful
@@ -21661,7 +21661,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Siphlet
-Level: 27
+Level: 28
 EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Timid
@@ -21701,7 +21701,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Naive
 
 SPECIES_NEURILIT
-Level: 30
+Level: 29
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Modest
@@ -21716,7 +21716,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Gecklick
-Level: 34
+Level: 35
 EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Jolly
@@ -22479,7 +22479,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Jolly
 
 Pufferig
-Level: 25
+Level: 26
 Ability: Fluffy
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -22577,7 +22577,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Whirleaf
-Level: 19
+Level: 20
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
@@ -22626,7 +22626,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Jolly
 
 Slovenleaf
-Level: 29
+Level: 28
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
@@ -22667,7 +22667,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Timid
 
 Cairnlet
-Level: 29
+Level: 28
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
@@ -22695,7 +22695,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
 
 Clodlet
-Level: 29
+Level: 28
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
@@ -22723,7 +22723,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Calm
 
 Pumimp
-Level: 29
+Level: 28
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
@@ -22764,7 +22764,7 @@ Nature: Adamant
 - Iron Defense
 
 SPECIES_CLIPJAW
-Level: 29
+Level: 28
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
@@ -22807,7 +22807,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_VULPITHORN
-Level: 29
+Level: 28
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Jolly
@@ -22820,14 +22820,14 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
 
 Rimadder
-Level: 26
+Level: 27
 Ability: Shed Skin
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Jolly
 
 Rimelet
-Level: 29
+Level: 28
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Jolly
@@ -22968,7 +22968,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_NEURILIT
-Level: 22
+Level: 23
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Modest
@@ -23009,7 +23009,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
 
 Starglim
-Level: 25
+Level: 24
 EVs: 0 HP / 0 Atk / 0 Def / 20 SpA / 0 SpD / 12 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Timid
@@ -23024,13 +23024,13 @@ Double Battle: No
 AI: Check Bad Move
 
 Twirlace
-Level: 22
+Level: 23
 EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Jolly
 
 Tusslet
-Level: 25
+Level: 24
 EVs: 20 HP / 12 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Adamant
@@ -23081,7 +23081,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Pyram
-Level: 34
+Level: 36
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Adamant
@@ -23109,7 +23109,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Cindacotta
-Level: 34
+Level: 35
 EVs: 68 HP / 0 Atk / 0 Def / 0 SpA / 60 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Calm
@@ -23143,7 +23143,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Siphlet
-Level: 34
+Level: 35
 EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Timid
@@ -26249,7 +26249,7 @@ Music: Intense
 Double Battle: No
 
 Solrock
-Level: 21
+Level: 22
 EVs: 16 HP / 0 Atk / 8 Def / 0 SpA / 8 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Careful
@@ -26269,7 +26269,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Calm
 
 SPECIES_FERRULE
-Level: 24
+Level: 23
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
@@ -26283,7 +26283,7 @@ Music: Intense
 Double Battle: No
 
 SPECIES_GLINTLET
-Level: 21
+Level: 22
 EVs: 0 HP / 8 Atk / 0 Def / 8 SpA / 0 SpD / 16 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Naive
@@ -26348,7 +26348,7 @@ Nature: Careful
 - Iron Defense
 
 Ferrule
-Level: 24
+Level: 23
 Ability: Battle Armor
 EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
