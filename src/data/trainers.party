@@ -9980,14 +9980,14 @@ Double Battle: No
 AI: Check Bad Move
 
 Pouchip
-Level: 8
+Level: 7
 Ability: Gluttony
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
 Piflet
-Level: 9
+Level: 8
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
@@ -10403,13 +10403,13 @@ Double Battle: No
 AI: Check Bad Move
 
 Quillvolt
-Level: 9
+Level: 8
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
 Pyram
-Level: 8
+Level: 7
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
@@ -18840,15 +18840,14 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Nippent
-Level: 8
-Ability: Shed Skin
+Piprairie
+Level: 7
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
 Wishawn
-Level: 9
+Level: 8
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
@@ -19180,14 +19179,14 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_FRILLARVA
-Level: 8
+Level: 7
 Ability: ABILITY_SWARM
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Timid
 
-Rimelet
-Level: 9
+Silketch
+Level: 8
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
@@ -27995,4 +27994,3 @@ Double Battle: No
 SPECIES_PUMIMP
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-

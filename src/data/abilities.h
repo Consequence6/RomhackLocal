@@ -455,12 +455,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_PLUS] =
     {
         .name = _("Plus"),
-        .description =
-        #if B_PLUS_MINUS_INTERACTION >= GEN_5
-            COMPOUND_STRING("Ups Sp. Atk with Minus."),
-        #else
-            COMPOUND_STRING("Plus or Minus ups Sp. Atk."),
-        #endif
+        .description = COMPOUND_STRING("Status moves raise Sp. Atk."),
         .aiRating = 0,
     },
 
