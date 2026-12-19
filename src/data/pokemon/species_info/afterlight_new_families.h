@@ -2,7 +2,7 @@
     [SPECIES_POUCHIP] = {
         .baseHP = 60, .baseAttack = 53, .baseDefense = 60, .baseSpAttack = 33, .baseSpDefense = 54, .baseSpeed = 40,
         .types = MON_TYPES(TYPE_NORMAL),
-        .catchRate = 120, .expYield = 99, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 60, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_GLUTTONY, ABILITY_THICK_FAT, ABILITY_HEALER }, .bodyColor = BODY_COLOR_GRAY,
@@ -25,7 +25,7 @@
     [SPECIES_POSSHELL] = {
         .baseHP = 85, .baseAttack = 73, .baseDefense = 82, .baseSpAttack = 39, .baseSpDefense = 73, .baseSpeed = 48,
         .types = MON_TYPES(TYPE_NORMAL),
-        .catchRate = 120, .expYield = 132, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 142, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_GLUTTONY, ABILITY_THICK_FAT, ABILITY_HEALER }, .bodyColor = BODY_COLOR_GRAY,
@@ -48,7 +48,7 @@
     [SPECIES_MATRIOSSUM] = {
         .baseHP = 110, .baseAttack = 90, .baseDefense = 100, .baseSpAttack = 50, .baseSpDefense = 90, .baseSpeed = 65,
         .types = MON_TYPES(TYPE_NORMAL),
-        .catchRate = 45, .expYield = 178, .evYield_Defense = 2,
+        .catchRate = 45, .expYield = 253, .evYield_Defense = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_GLUTTONY, ABILITY_THICK_FAT, ABILITY_HEALER }, .bodyColor = BODY_COLOR_GRAY,
@@ -70,7 +70,7 @@
     [SPECIES_PIPRAIRIE] = {
         .baseHP = 46, .baseAttack = 67, .baseDefense = 40, .baseSpAttack = 36, .baseSpDefense = 46, .baseSpeed = 75,
         .types = MON_TYPES(TYPE_NORMAL),
-        .catchRate = 120, .expYield = 102, .evYield_Speed = 1,
+        .catchRate = 120, .expYield = 62, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SCRAPPY, ABILITY_SOUNDPROOF, ABILITY_STAKEOUT }, .bodyColor = BODY_COLOR_GRAY,
@@ -93,7 +93,7 @@
     [SPECIES_HOLLEROY] = {
         .baseHP = 70, .baseAttack = 95, .baseDefense = 60, .baseSpAttack = 65, .baseSpDefense = 75, .baseSpeed = 95,
         .types = MON_TYPES(TYPE_NORMAL),
-        .catchRate = 45, .expYield = 165, .evYield_Speed = 2,
+        .catchRate = 45, .expYield = 161, .evYield_Speed = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SCRAPPY, ABILITY_SOUNDPROOF, ABILITY_STAKEOUT }, .bodyColor = BODY_COLOR_GRAY,
@@ -115,7 +115,7 @@
     [SPECIES_MATCHLIT] = {
         .baseHP = 45, .baseAttack = 67, .baseDefense = 41, .baseSpAttack = 56, .baseSpDefense = 41, .baseSpeed = 70,
         .types = MON_TYPES(TYPE_FIRE),
-        .catchRate = 120, .expYield = 106, .evYield_Speed = 1,
+        .catchRate = 120, .expYield = 64, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_BLAZE, ABILITY_FLASH_FIRE, ABILITY_HUSTLE }, .bodyColor = BODY_COLOR_GRAY,
@@ -160,7 +160,7 @@
     [SPECIES_CINDILLO] = {
         .baseHP = 65, .baseAttack = 63, .baseDefense = 87, .baseSpAttack = 33, .baseSpDefense = 52, .baseSpeed = 30,
         .types = MON_TYPES(TYPE_FIRE),
-        .catchRate = 120, .expYield = 109, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_FLAME_BODY, ABILITY_MAGMA_ARMOR, ABILITY_STAMINA }, .bodyColor = BODY_COLOR_GRAY,
@@ -205,7 +205,7 @@
     [SPECIES_DRIPIR] = {
         .baseHP = 74, .baseAttack = 34, .baseDefense = 53, .baseSpAttack = 63, .baseSpDefense = 67, .baseSpeed = 39,
         .types = MON_TYPES(TYPE_WATER),
-        .catchRate = 120, .expYield = 109, .evYield_HP = 1,
+        .catchRate = 120, .expYield = 66, .evYield_HP = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_WATER_ABSORB, ABILITY_OWN_TEMPO, ABILITY_RAIN_DISH }, .bodyColor = BODY_COLOR_GRAY,
@@ -228,7 +228,7 @@
     [SPECIES_AQUAPIR] = {
         .baseHP = 110, .baseAttack = 70, .baseDefense = 75, .baseSpAttack = 95, .baseSpDefense = 90, .baseSpeed = 60,
         .types = MON_TYPES(TYPE_WATER),
-        .catchRate = 45, .expYield = 172, .evYield_HP = 2,
+        .catchRate = 45, .expYield = 175, .evYield_HP = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_WATER_ABSORB, ABILITY_OWN_TEMPO, ABILITY_RAIN_DISH }, .bodyColor = BODY_COLOR_GRAY,
@@ -250,7 +250,7 @@
     [SPECIES_SIPHLET] = {
         .baseHP = 46, .baseAttack = 56, .baseDefense = 40, .baseSpAttack = 60, .baseSpDefense = 46, .baseSpeed = 82,
         .types = MON_TYPES(TYPE_WATER),
-        .catchRate = 120, .expYield = 109, .evYield_Speed = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_TORRENT, ABILITY_SUCTION_CUPS, ABILITY_MEGA_LAUNCHER }, .bodyColor = BODY_COLOR_GRAY,
@@ -295,7 +295,7 @@
     [SPECIES_QUILLVOLT] = {
         .baseHP = 55, .baseAttack = 61, .baseDefense = 71, .baseSpAttack = 37, .baseSpDefense = 52, .baseSpeed = 34,
         .types = MON_TYPES(TYPE_ELECTRIC),
-        .catchRate = 120, .expYield = 102, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 62, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_STATIC, ABILITY_IRON_BARBS, ABILITY_WHITE_SMOKE }, .bodyColor = BODY_COLOR_GRAY,
@@ -318,7 +318,7 @@
     [SPECIES_BRISTORM] = {
         .baseHP = 75, .baseAttack = 81, .baseDefense = 91, .baseSpAttack = 44, .baseSpDefense = 78, .baseSpeed = 41,
         .types = MON_TYPES(TYPE_ELECTRIC),
-        .catchRate = 120, .expYield = 135, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 143, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_STATIC, ABILITY_IRON_BARBS, ABILITY_WHITE_SMOKE }, .bodyColor = BODY_COLOR_GRAY,
@@ -341,7 +341,7 @@
     [SPECIES_QUILLOSSUS] = {
         .baseHP = 100, .baseAttack = 85, .baseDefense = 125, .baseSpAttack = 60, .baseSpDefense = 80, .baseSpeed = 65,
         .types = MON_TYPES(TYPE_ELECTRIC),
-        .catchRate = 45, .expYield = 182, .evYield_SpDefense = 2,
+        .catchRate = 45, .expYield = 260, .evYield_SpDefense = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_STATIC, ABILITY_IRON_BARBS, ABILITY_WHITE_SMOKE }, .bodyColor = BODY_COLOR_GRAY,
@@ -363,7 +363,7 @@
     [SPECIES_GECKLICK] = {
         .baseHP = 40, .baseAttack = 68, .baseDefense = 41, .baseSpAttack = 51, .baseSpDefense = 46, .baseSpeed = 84,
         .types = MON_TYPES(TYPE_ELECTRIC),
-        .catchRate = 120, .expYield = 109, .evYield_Speed = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_COMPOUND_EYES, ABILITY_LIMBER, ABILITY_STRONG_JAW }, .bodyColor = BODY_COLOR_GRAY,
@@ -408,7 +408,7 @@
     [SPECIES_TUMBLEVER] = {
         .baseHP = 46, .baseAttack = 61, .baseDefense = 54, .baseSpAttack = 42, .baseSpDefense = 40, .baseSpeed = 77,
         .types = MON_TYPES(TYPE_GRASS),
-        .catchRate = 120, .expYield = 106, .evYield_Speed = 1,
+        .catchRate = 120, .expYield = 64, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_OVERGROW, ABILITY_RECKLESS, ABILITY_INFILTRATOR }, .bodyColor = BODY_COLOR_GRAY,
@@ -431,7 +431,7 @@
     [SPECIES_BRAMBUNNY] = {
         .baseHP = 70, .baseAttack = 95, .baseDefense = 70, .baseSpAttack = 65, .baseSpDefense = 65, .baseSpeed = 110,
         .types = MON_TYPES(TYPE_GRASS),
-        .catchRate = 45, .expYield = 170, .evYield_Speed = 2,
+        .catchRate = 45, .expYield = 166, .evYield_Speed = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_OVERGROW, ABILITY_RECKLESS, ABILITY_INFILTRATOR }, .bodyColor = BODY_COLOR_GRAY,
@@ -453,7 +453,7 @@
     [SPECIES_SLOVENLEAF] = {
         .baseHP = 78, .baseAttack = 48, .baseDefense = 74, .baseSpAttack = 44, .baseSpDefense = 71, .baseSpeed = 25,
         .types = MON_TYPES(TYPE_GRASS),
-        .catchRate = 120, .expYield = 112, .evYield_HP = 1,
+        .catchRate = 120, .expYield = 68, .evYield_HP = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_LEAF_GUARD, ABILITY_FLOWER_VEIL, ABILITY_UNAWARE }, .bodyColor = BODY_COLOR_GRAY,
@@ -498,7 +498,7 @@
     [SPECIES_GLINTLET] = {
         .baseHP = 45, .baseAttack = 51, .baseDefense = 49, .baseSpAttack = 68, .baseSpDefense = 47, .baseSpeed = 70,
         .types = MON_TYPES(TYPE_ICE),
-        .catchRate = 120, .expYield = 109, .evYield_Speed = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_ILLUMINATE, ABILITY_SNOW_CLOAK, ABILITY_MAGIC_BOUNCE }, .bodyColor = BODY_COLOR_GRAY,
@@ -521,7 +521,7 @@
     [SPECIES_RIMEFLECT] = {
         .baseHP = 70, .baseAttack = 80, .baseDefense = 75, .baseSpAttack = 110, .baseSpDefense = 80, .baseSpeed = 95,
         .types = MON_TYPES(TYPE_ICE),
-        .catchRate = 45, .expYield = 175, .evYield_SpAttack = 2,
+        .catchRate = 45, .expYield = 177, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_ILLUMINATE, ABILITY_SNOW_CLOAK, ABILITY_MAGIC_BOUNCE }, .bodyColor = BODY_COLOR_GRAY,
@@ -543,7 +543,7 @@
     [SPECIES_SNOWBRICK] = {
         .baseHP = 70, .baseAttack = 45, .baseDefense = 110, .baseSpAttack = 35, .baseSpDefense = 60, .baseSpeed = 20,
         .types = MON_TYPES(TYPE_ICE),
-        .catchRate = 120, .expYield = 112, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 68, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_ICE_BODY, ABILITY_BATTLE_ARMOR, ABILITY_FILTER }, .bodyColor = BODY_COLOR_GRAY,
@@ -566,7 +566,7 @@
     [SPECIES_CITADICE] = {
         .baseHP = 105, .baseAttack = 70, .baseDefense = 170, .baseSpAttack = 40, .baseSpDefense = 100, .baseSpeed = 25,
         .types = MON_TYPES(TYPE_ICE),
-        .catchRate = 45, .expYield = 175, .evYield_Defense = 2,
+        .catchRate = 45, .expYield = 177, .evYield_Defense = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_ICE_BODY, ABILITY_BATTLE_ARMOR, ABILITY_FILTER }, .bodyColor = BODY_COLOR_GRAY,
@@ -588,7 +588,7 @@
     [SPECIES_HOPGRIP] = {
         .baseHP = 45, .baseAttack = 72, .baseDefense = 45, .baseSpAttack = 38, .baseSpDefense = 45, .baseSpeed = 80,
         .types = MON_TYPES(TYPE_FIGHTING),
-        .catchRate = 120, .expYield = 107, .evYield_Speed = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_IRON_FIST, ABILITY_LIMBER, ABILITY_RECKLESS }, .bodyColor = BODY_COLOR_GRAY,
@@ -633,7 +633,7 @@
     [SPECIES_POSENK] = {
         .baseHP = 55, .baseAttack = 35, .baseDefense = 65, .baseSpAttack = 75, .baseSpDefense = 75, .baseSpeed = 25,
         .types = MON_TYPES(TYPE_FIGHTING),
-        .catchRate = 120, .expYield = 109, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 66, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_OWN_TEMPO, ABILITY_HEALER, ABILITY_ANALYTIC }, .bodyColor = BODY_COLOR_GRAY,
@@ -656,7 +656,7 @@
     [SPECIES_YOGAMINGO] = {
         .baseHP = 80, .baseAttack = 55, .baseDefense = 90, .baseSpAttack = 120, .baseSpDefense = 125, .baseSpeed = 40,
         .types = MON_TYPES(TYPE_FIGHTING),
-        .catchRate = 45, .expYield = 175, .evYield_SpDefense = 2,
+        .catchRate = 45, .expYield = 177, .evYield_SpDefense = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_OWN_TEMPO, ABILITY_HEALER, ABILITY_ANALYTIC }, .bodyColor = BODY_COLOR_GRAY,
@@ -678,7 +678,7 @@
     [SPECIES_POISLUG] = {
         .baseHP = 65, .baseAttack = 38, .baseDefense = 70, .baseSpAttack = 71, .baseSpDefense = 61, .baseSpeed = 25,
         .types = MON_TYPES(TYPE_POISON),
-        .catchRate = 120, .expYield = 109, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 66, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_LIQUID_OOZE, ABILITY_WATER_COMPACTION, ABILITY_CORROSION }, .bodyColor = BODY_COLOR_GRAY,
@@ -723,7 +723,7 @@
     [SPECIES_NIBNOX] = {
         .baseHP = 45, .baseAttack = 72, .baseDefense = 45, .baseSpAttack = 38, .baseSpDefense = 45, .baseSpeed = 85,
         .types = MON_TYPES(TYPE_POISON),
-        .catchRate = 120, .expYield = 109, .evYield_Speed = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_POISON_TOUCH, ABILITY_INFILTRATOR, ABILITY_STRONG_JAW }, .bodyColor = BODY_COLOR_GRAY,
@@ -768,7 +768,7 @@
     [SPECIES_GRAINAMEL] = {
         .baseHP = 46, .baseAttack = 46, .baseDefense = 55, .baseSpAttack = 77, .baseSpDefense = 51, .baseSpeed = 55,
         .types = MON_TYPES(TYPE_GROUND),
-        .catchRate = 120, .expYield = 109, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 66, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SAND_STREAM, ABILITY_SAND_RUSH, ABILITY_UNRESTRAINED }, .bodyColor = BODY_COLOR_GRAY,
@@ -813,7 +813,7 @@
     [SPECIES_CLODLET] = {
         .baseHP = 75, .baseAttack = 45, .baseDefense = 110, .baseSpAttack = 25, .baseSpDefense = 50, .baseSpeed = 25,
         .types = MON_TYPES(TYPE_GROUND),
-        .catchRate = 120, .expYield = 109, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_STAMINA, ABILITY_SAP_SIPPER, ABILITY_WATER_ABSORB }, .bodyColor = BODY_COLOR_GRAY,
@@ -858,7 +858,7 @@
     [SPECIES_BREEZRAY] = {
         .baseHP = 45, .baseAttack = 46, .baseDefense = 40, .baseSpAttack = 77, .baseSpDefense = 47, .baseSpeed = 75,
         .types = MON_TYPES(TYPE_FLYING),
-        .catchRate = 120, .expYield = 109, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 66, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_WIND_POWER, ABILITY_CLOUD_NINE, ABILITY_AERILATE }, .bodyColor = BODY_COLOR_GRAY,
@@ -903,7 +903,7 @@
     [SPECIES_PUFFERIG] = {
         .baseHP = 79, .baseAttack = 43, .baseDefense = 75, .baseSpAttack = 45, .baseSpDefense = 58, .baseSpeed = 30,
         .types = MON_TYPES(TYPE_FLYING),
-        .catchRate = 120, .expYield = 109, .evYield_HP = 1,
+        .catchRate = 120, .expYield = 66, .evYield_HP = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_FLUFFY, ABILITY_OVERCOAT, ABILITY_WHITE_SMOKE }, .bodyColor = BODY_COLOR_GRAY,
@@ -948,7 +948,7 @@
     [SPECIES_STARGLIM] = {
         .baseHP = 46, .baseAttack = 37, .baseDefense = 45, .baseSpAttack = 81, .baseSpDefense = 65, .baseSpeed = 56,
         .types = MON_TYPES(TYPE_PSYCHIC),
-        .catchRate = 120, .expYield = 109, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 66, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_ILLUMINATE, ABILITY_TRACE, ABILITY_COMPETITIVE }, .bodyColor = BODY_COLOR_GRAY,
@@ -993,7 +993,7 @@
     [SPECIES_REMEPHANT] = {
         .baseHP = 65, .baseAttack = 65, .baseDefense = 65, .baseSpAttack = 40, .baseSpDefense = 55, .baseSpeed = 20,
         .types = MON_TYPES(TYPE_PSYCHIC),
-        .catchRate = 120, .expYield = 102, .evYield_HP = 1,
+        .catchRate = 120, .expYield = 62, .evYield_HP = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_OWN_TEMPO, ABILITY_THICK_FAT, ABILITY_ANALYTIC }, .bodyColor = BODY_COLOR_GRAY,
@@ -1016,7 +1016,7 @@
     [SPECIES_LOXOCALL] = {
         .baseHP = 90, .baseAttack = 95, .baseDefense = 90, .baseSpAttack = 45, .baseSpDefense = 65, .baseSpeed = 35,
         .types = MON_TYPES(TYPE_PSYCHIC),
-        .catchRate = 120, .expYield = 139, .evYield_Attack = 1,
+        .catchRate = 120, .expYield = 147, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_OWN_TEMPO, ABILITY_THICK_FAT, ABILITY_ANALYTIC }, .bodyColor = BODY_COLOR_GRAY,
@@ -1039,7 +1039,7 @@
     [SPECIES_MNEMONARCH] = {
         .baseHP = 115, .baseAttack = 130, .baseDefense = 110, .baseSpAttack = 55, .baseSpDefense = 85, .baseSpeed = 30,
         .types = MON_TYPES(TYPE_PSYCHIC),
-        .catchRate = 45, .expYield = 182, .evYield_Attack = 2,
+        .catchRate = 45, .expYield = 265, .evYield_Attack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_OWN_TEMPO, ABILITY_THICK_FAT, ABILITY_ANALYTIC }, .bodyColor = BODY_COLOR_GRAY,
@@ -1061,7 +1061,7 @@
     [SPECIES_FOLDIDGE] = {
         .baseHP = 40, .baseAttack = 72, .baseDefense = 50, .baseSpAttack = 38, .baseSpDefense = 45, .baseSpeed = 75,
         .types = MON_TYPES(TYPE_BUG),
-        .catchRate = 120, .expYield = 106, .evYield_Speed = 1,
+        .catchRate = 120, .expYield = 64, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SHARPNESS, ABILITY_SWARM, ABILITY_SUPER_LUCK }, .bodyColor = BODY_COLOR_GRAY,
@@ -1084,7 +1084,7 @@
     [SPECIES_CREASCYTHE] = {
         .baseHP = 60, .baseAttack = 110, .baseDefense = 70, .baseSpAttack = 60, .baseSpDefense = 70, .baseSpeed = 110,
         .types = MON_TYPES(TYPE_BUG),
-        .catchRate = 45, .expYield = 172, .evYield_Speed = 2,
+        .catchRate = 45, .expYield = 168, .evYield_Speed = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SHARPNESS, ABILITY_SWARM, ABILITY_SUPER_LUCK }, .bodyColor = BODY_COLOR_GRAY,
@@ -1106,7 +1106,7 @@
     [SPECIES_SPOOLIT] = {
         .baseHP = 65, .baseAttack = 40, .baseDefense = 75, .baseSpAttack = 60, .baseSpDefense = 65, .baseSpeed = 25,
         .types = MON_TYPES(TYPE_BUG),
-        .catchRate = 120, .expYield = 109, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SHIELD_DUST, ABILITY_SOUNDPROOF, ABILITY_PRANKSTER }, .bodyColor = BODY_COLOR_GRAY,
@@ -1151,7 +1151,7 @@
     [SPECIES_COBBLUB] = {
         .baseHP = 65, .baseAttack = 55, .baseDefense = 110, .baseSpAttack = 30, .baseSpDefense = 45, .baseSpeed = 25,
         .types = MON_TYPES(TYPE_ROCK),
-        .catchRate = 120, .expYield = 109, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_STURDY, ABILITY_SOLID_ROCK, ABILITY_SAND_STREAM }, .bodyColor = BODY_COLOR_GRAY,
@@ -1196,7 +1196,7 @@
     [SPECIES_CLINKSTONE] = {
         .baseHP = 65, .baseAttack = 35, .baseDefense = 65, .baseSpAttack = 60, .baseSpDefense = 85, .baseSpeed = 20,
         .types = MON_TYPES(TYPE_ROCK),
-        .catchRate = 120, .expYield = 109, .evYield_SpDefense = 1,
+        .catchRate = 120, .expYield = 66, .evYield_SpDefense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SOUNDPROOF, ABILITY_PRESSURE, ABILITY_LEVITATE }, .bodyColor = BODY_COLOR_GRAY,
@@ -1241,7 +1241,7 @@
     [SPECIES_NAPPARITION] = {
         .baseHP = 75, .baseAttack = 35, .baseDefense = 50, .baseSpAttack = 35, .baseSpDefense = 100, .baseSpeed = 25,
         .types = MON_TYPES(TYPE_GHOST),
-        .catchRate = 120, .expYield = 106, .evYield_SpDefense = 1,
+        .catchRate = 120, .expYield = 64, .evYield_SpDefense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_COMATOSE, ABILITY_CURSED_BODY, ABILITY_FLUFFY }, .bodyColor = BODY_COLOR_GRAY,
@@ -1264,7 +1264,7 @@
     [SPECIES_SLUMBERWIGHT] = {
         .baseHP = 125, .baseAttack = 75, .baseDefense = 80, .baseSpAttack = 55, .baseSpDefense = 145, .baseSpeed = 30,
         .types = MON_TYPES(TYPE_GHOST),
-        .catchRate = 45, .expYield = 175, .evYield_SpDefense = 2,
+        .catchRate = 45, .expYield = 177, .evYield_SpDefense = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_COMATOSE, ABILITY_CURSED_BODY, ABILITY_FLUFFY }, .bodyColor = BODY_COLOR_GRAY,
@@ -1286,7 +1286,7 @@
     [SPECIES_CHIMEFAWN] = {
         .baseHP = 65, .baseAttack = 60, .baseDefense = 65, .baseSpAttack = 65, .baseSpDefense = 65, .baseSpeed = 60,
         .types = MON_TYPES(TYPE_GHOST),
-        .catchRate = 120, .expYield = 125, .evYield_HP = 1,
+        .catchRate = 120, .expYield = 72, .evYield_HP = 1,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_SOUNDPROOF, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_GRAY,
@@ -1309,7 +1309,7 @@
     [SPECIES_KNELLHART] = {
         .baseHP = 100, .baseAttack = 135, .baseDefense = 115, .baseSpAttack = 75, .baseSpDefense = 110, .baseSpeed = 65,
         .types = MON_TYPES(TYPE_GHOST, TYPE_STEEL),
-        .catchRate = 3, .expYield = 198, .evYield_Attack = 2,
+        .catchRate = 3, .expYield = 186, .evYield_Attack = 2,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_DEATH_KNELL, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_GRAY,
@@ -1331,7 +1331,7 @@
     [SPECIES_BROODLET] = {
         .baseHP = 50, .baseAttack = 80, .baseDefense = 55, .baseSpAttack = 40, .baseSpDefense = 45, .baseSpeed = 60,
         .types = MON_TYPES(TYPE_DRAGON),
-        .catchRate = 120, .expYield = 109, .evYield_Attack = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_STRONG_JAW, ABILITY_OWN_TEMPO, ABILITY_MOLD_BREAKER }, .bodyColor = BODY_COLOR_GRAY,
@@ -1354,7 +1354,7 @@
     [SPECIES_HATCHYDRA] = {
         .baseHP = 75, .baseAttack = 110, .baseDefense = 75, .baseSpAttack = 50, .baseSpDefense = 65, .baseSpeed = 75,
         .types = MON_TYPES(TYPE_DRAGON),
-        .catchRate = 120, .expYield = 148, .evYield_Attack = 1,
+        .catchRate = 120, .expYield = 147, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_STRONG_JAW, ABILITY_OWN_TEMPO, ABILITY_MOLD_BREAKER }, .bodyColor = BODY_COLOR_GRAY,
@@ -1377,7 +1377,7 @@
     [SPECIES_HYDRANTICS] = {
         .baseHP = 100, .baseAttack = 145, .baseDefense = 95, .baseSpAttack = 65, .baseSpDefense = 80, .baseSpeed = 115,
         .types = MON_TYPES(TYPE_DRAGON),
-        .catchRate = 45, .expYield = 198, .evYield_Attack = 2,
+        .catchRate = 45, .expYield = 268, .evYield_Attack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_STRONG_JAW, ABILITY_OWN_TEMPO, ABILITY_MOLD_BREAKER }, .bodyColor = BODY_COLOR_GRAY,
@@ -1399,7 +1399,7 @@
     [SPECIES_PENNANT] = {
         .baseHP = 65, .baseAttack = 75, .baseDefense = 65, .baseSpAttack = 55, .baseSpDefense = 65, .baseSpeed = 55,
         .types = MON_TYPES(TYPE_DRAGON),
-        .catchRate = 120, .expYield = 125, .evYield_Attack = 1,
+        .catchRate = 120, .expYield = 72, .evYield_Attack = 1,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_INNER_FOCUS, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_GRAY,
@@ -1422,7 +1422,7 @@
     [SPECIES_REGABANNER] = {
         .baseHP = 95, .baseAttack = 130, .baseDefense = 115, .baseSpAttack = 85, .baseSpDefense = 95, .baseSpeed = 80,
         .types = MON_TYPES(TYPE_DRAGON, TYPE_STEEL),
-        .catchRate = 3, .expYield = 198, .evYield_Attack = 2,
+        .catchRate = 3, .expYield = 186, .evYield_Attack = 2,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_UNFALLEN_BANNER, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_GRAY,
@@ -1444,7 +1444,7 @@
     [SPECIES_BAITKIT] = {
         .baseHP = 46, .baseAttack = 42, .baseDefense = 39, .baseSpAttack = 72, .baseSpDefense = 45, .baseSpeed = 81,
         .types = MON_TYPES(TYPE_DARK),
-        .catchRate = 120, .expYield = 107, .evYield_Speed = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_STAKEOUT, ABILITY_INFILTRATOR, ABILITY_ILLUSION }, .bodyColor = BODY_COLOR_GRAY,
@@ -1489,7 +1489,7 @@
     [SPECIES_MIMASK] = {
         .baseHP = 60, .baseAttack = 40, .baseDefense = 75, .baseSpAttack = 55, .baseSpDefense = 50, .baseSpeed = 30,
         .types = MON_TYPES(TYPE_DARK),
-        .catchRate = 120, .expYield = 102, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 62, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_CURSED_BODY, ABILITY_WANDERING_SPIRIT, ABILITY_PRANKSTER }, .bodyColor = BODY_COLOR_GRAY,
@@ -1512,7 +1512,7 @@
     [SPECIES_MARIONOX] = {
         .baseHP = 85, .baseAttack = 55, .baseDefense = 100, .baseSpAttack = 65, .baseSpDefense = 75, .baseSpeed = 45,
         .types = MON_TYPES(TYPE_DARK),
-        .catchRate = 120, .expYield = 140, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 147, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_CURSED_BODY, ABILITY_WANDERING_SPIRIT, ABILITY_PRANKSTER }, .bodyColor = BODY_COLOR_GRAY,
@@ -1535,7 +1535,7 @@
     [SPECIES_PUPPETRICK] = {
         .baseHP = 100, .baseAttack = 60, .baseDefense = 130, .baseSpAttack = 60, .baseSpDefense = 120, .baseSpeed = 45,
         .types = MON_TYPES(TYPE_DARK),
-        .catchRate = 45, .expYield = 182, .evYield_Defense = 2,
+        .catchRate = 45, .expYield = 260, .evYield_Defense = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_CURSED_BODY, ABILITY_WANDERING_SPIRIT, ABILITY_PRANKSTER }, .bodyColor = BODY_COLOR_GRAY,
@@ -1557,7 +1557,7 @@
     [SPECIES_FERRULE] = {
         .baseHP = 55, .baseAttack = 47, .baseDefense = 101, .baseSpAttack = 32, .baseSpDefense = 61, .baseSpeed = 34,
         .types = MON_TYPES(TYPE_STEEL),
-        .catchRate = 120, .expYield = 109, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_BATTLE_ARMOR, ABILITY_HEATPROOF, ABILITY_STAMINA }, .bodyColor = BODY_COLOR_GRAY,
@@ -1602,7 +1602,7 @@
     [SPECIES_CLIPJAW] = {
         .baseHP = 56, .baseAttack = 36, .baseDefense = 71, .baseSpAttack = 76, .baseSpDefense = 45, .baseSpeed = 46,
         .types = MON_TYPES(TYPE_STEEL),
-        .catchRate = 120, .expYield = 109, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 66, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_LIGHT_METAL, ABILITY_BULLETPROOF, ABILITY_SHEER_FORCE }, .bodyColor = BODY_COLOR_GRAY,
@@ -1647,7 +1647,7 @@
     [SPECIES_WISHAWN] = {
         .baseHP = 55, .baseAttack = 30, .baseDefense = 45, .baseSpAttack = 70, .baseSpDefense = 75, .baseSpeed = 35,
         .types = MON_TYPES(TYPE_FAIRY),
-        .catchRate = 120, .expYield = 102, .evYield_SpDefense = 1,
+        .catchRate = 120, .expYield = 62, .evYield_SpDefense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_HEALER, ABILITY_NATURAL_CURE, ABILITY_MAGIC_BOUNCE }, .bodyColor = BODY_COLOR_GRAY,
@@ -1670,7 +1670,7 @@
     [SPECIES_WHIMSIWISH] = {
         .baseHP = 75, .baseAttack = 40, .baseDefense = 65, .baseSpAttack = 95, .baseSpDefense = 100, .baseSpeed = 45,
         .types = MON_TYPES(TYPE_FAIRY),
-        .catchRate = 120, .expYield = 139, .evYield_SpDefense = 1,
+        .catchRate = 120, .expYield = 147, .evYield_SpDefense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_HEALER, ABILITY_NATURAL_CURE, ABILITY_MAGIC_BOUNCE }, .bodyColor = BODY_COLOR_GRAY,
@@ -1693,7 +1693,7 @@
     [SPECIES_SERENHART] = {
         .baseHP = 100, .baseAttack = 45, .baseDefense = 85, .baseSpAttack = 115, .baseSpDefense = 135, .baseSpeed = 45,
         .types = MON_TYPES(TYPE_FAIRY),
-        .catchRate = 45, .expYield = 182, .evYield_SpDefense = 2,
+        .catchRate = 45, .expYield = 265, .evYield_SpDefense = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_HEALER, ABILITY_NATURAL_CURE, ABILITY_MAGIC_BOUNCE }, .bodyColor = BODY_COLOR_GRAY,
@@ -1715,7 +1715,7 @@
     [SPECIES_DUSTBUN] = {
         .baseHP = 65, .baseAttack = 42, .baseDefense = 74, .baseSpAttack = 61, .baseSpDefense = 52, .baseSpeed = 36,
         .types = MON_TYPES(TYPE_FAIRY),
-        .catchRate = 120, .expYield = 109, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_FLUFFY, ABILITY_FLAME_BODY, ABILITY_TRIAGE }, .bodyColor = BODY_COLOR_GRAY,
@@ -1760,7 +1760,7 @@
     [SPECIES_SLEETIP] = {
         .baseHP = 51, .baseAttack = 42, .baseDefense = 52, .baseSpAttack = 65, .baseSpDefense = 45, .baseSpeed = 55,
         .types = MON_TYPES(TYPE_WATER, TYPE_ICE),
-        .catchRate = 120, .expYield = 102, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 62, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_TORRENT, ABILITY_ICE_BODY, ABILITY_SLUSH_RUSH }, .bodyColor = BODY_COLOR_GRAY,
@@ -1783,7 +1783,7 @@
     [SPECIES_GLACILANCE] = {
         .baseHP = 77, .baseAttack = 55, .baseDefense = 76, .baseSpAttack = 92, .baseSpDefense = 65, .baseSpeed = 55,
         .types = MON_TYPES(TYPE_WATER, TYPE_ICE),
-        .catchRate = 120, .expYield = 139, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 147, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_TORRENT, ABILITY_ICE_BODY, ABILITY_SLUSH_RUSH }, .bodyColor = BODY_COLOR_GRAY,
@@ -1806,7 +1806,7 @@
     [SPECIES_BOREALISK] = {
         .baseHP = 100, .baseAttack = 75, .baseDefense = 90, .baseSpAttack = 115, .baseSpDefense = 80, .baseSpeed = 65,
         .types = MON_TYPES(TYPE_WATER, TYPE_ICE),
-        .catchRate = 45, .expYield = 182, .evYield_SpAttack = 2,
+        .catchRate = 45, .expYield = 265, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_TORRENT, ABILITY_ICE_BODY, ABILITY_SLUSH_RUSH }, .bodyColor = BODY_COLOR_GRAY,
@@ -1828,7 +1828,7 @@
     [SPECIES_CLAY_GRUB] = {
         .baseHP = 55, .baseAttack = 60, .baseDefense = 90, .baseSpAttack = 25, .baseSpDefense = 50, .baseSpeed = 20,
         .types = MON_TYPES(TYPE_BUG, TYPE_GROUND),
-        .catchRate = 120, .expYield = 99, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 60, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_STURDY, ABILITY_BATTLE_ARMOR, ABILITY_WATER_ABSORB }, .bodyColor = BODY_COLOR_GRAY,
@@ -1851,7 +1851,7 @@
     [SPECIES_KILNSCARAB] = {
         .baseHP = 75, .baseAttack = 85, .baseDefense = 125, .baseSpAttack = 35, .baseSpDefense = 65, .baseSpeed = 35,
         .types = MON_TYPES(TYPE_BUG, TYPE_GROUND),
-        .catchRate = 120, .expYield = 139, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 147, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_STURDY, ABILITY_BATTLE_ARMOR, ABILITY_WATER_ABSORB }, .bodyColor = BODY_COLOR_GRAY,
@@ -1874,7 +1874,7 @@
     [SPECIES_BASTIBEETLE] = {
         .baseHP = 95, .baseAttack = 105, .baseDefense = 155, .baseSpAttack = 35, .baseSpDefense = 95, .baseSpeed = 30,
         .types = MON_TYPES(TYPE_BUG, TYPE_GROUND),
-        .catchRate = 45, .expYield = 182, .evYield_Defense = 2,
+        .catchRate = 45, .expYield = 260, .evYield_Defense = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_STURDY, ABILITY_BATTLE_ARMOR, ABILITY_WATER_ABSORB }, .bodyColor = BODY_COLOR_GRAY,
@@ -1896,7 +1896,7 @@
     [SPECIES_VELVITTLE] = {
         .baseHP = 51, .baseAttack = 56, .baseDefense = 59, .baseSpAttack = 47, .baseSpDefense = 63, .baseSpeed = 44,
         .types = MON_TYPES(TYPE_BUG),
-        .catchRate = 120, .expYield = 106, .evYield_SpDefense = 1,
+        .catchRate = 120, .expYield = 64, .evYield_SpDefense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SHIELD_DUST, ABILITY_POISON_TOUCH, ABILITY_TINTED_LENS }, .bodyColor = BODY_COLOR_GRAY,
@@ -1919,7 +1919,7 @@
     [SPECIES_VELVENOM] = {
         .baseHP = 85, .baseAttack = 90, .baseDefense = 75, .baseSpAttack = 70, .baseSpDefense = 105, .baseSpeed = 50,
         .types = MON_TYPES(TYPE_BUG, TYPE_POISON),
-        .catchRate = 45, .expYield = 172, .evYield_SpDefense = 2,
+        .catchRate = 45, .expYield = 166, .evYield_SpDefense = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SHIELD_DUST, ABILITY_POISON_TOUCH, ABILITY_TINTED_LENS }, .bodyColor = BODY_COLOR_GRAY,
@@ -1941,7 +1941,7 @@
     [SPECIES_WHIFFET] = {
         .baseHP = 65, .baseAttack = 38, .baseDefense = 62, .baseSpAttack = 45, .baseSpDefense = 85, .baseSpeed = 40,
         .types = MON_TYPES(TYPE_POISON, TYPE_NORMAL),
-        .catchRate = 120, .expYield = 111, .evYield_SpDefense = 1,
+        .catchRate = 120, .expYield = 67, .evYield_SpDefense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_STENCH, ABILITY_AROMA_VEIL, ABILITY_NEUTRALIZING_GAS }, .bodyColor = BODY_COLOR_GRAY,
@@ -1986,7 +1986,7 @@
     [SPECIES_RIMELET] = {
         .baseHP = 41, .baseAttack = 62, .baseDefense = 50, .baseSpAttack = 52, .baseSpDefense = 45, .baseSpeed = 80,
         .types = MON_TYPES(TYPE_ICE, TYPE_BUG),
-        .catchRate = 120, .expYield = 109, .evYield_Speed = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SWARM, ABILITY_COMPOUND_EYES, ABILITY_SNIPER }, .bodyColor = BODY_COLOR_GRAY,
@@ -2031,7 +2031,7 @@
     [SPECIES_COILKIND] = {
         .baseHP = 60, .baseAttack = 55, .baseDefense = 75, .baseSpAttack = 70, .baseSpDefense = 45, .baseSpeed = 25,
         .types = MON_TYPES(TYPE_FIRE, TYPE_ELECTRIC),
-        .catchRate = 120, .expYield = 109, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_FLASH_FIRE, ABILITY_ELECTROMORPHOSIS, ABILITY_MAGMA_ARMOR }, .bodyColor = BODY_COLOR_GRAY,
@@ -2076,7 +2076,7 @@
     [SPECIES_HISSPER] = {
         .baseHP = 41, .baseAttack = 37, .baseDefense = 40, .baseSpAttack = 82, .baseSpDefense = 55, .baseSpeed = 75,
         .types = MON_TYPES(TYPE_GHOST, TYPE_ELECTRIC),
-        .catchRate = 120, .expYield = 109, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 66, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_ILLUMINATE, ABILITY_INFILTRATOR, ABILITY_DROUGHT }, .bodyColor = BODY_COLOR_GRAY,
@@ -2121,7 +2121,7 @@
     [SPECIES_SPRAR] = {
         .baseHP = 51, .baseAttack = 67, .baseDefense = 65, .baseSpAttack = 37, .baseSpDefense = 55, .baseSpeed = 55,
         .types = MON_TYPES(TYPE_FIGHTING, TYPE_GRASS),
-        .catchRate = 120, .expYield = 109, .evYield_Attack = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_INNER_FOCUS, ABILITY_SHARPNESS, ABILITY_SCRAPPY }, .bodyColor = BODY_COLOR_GRAY,
@@ -2166,7 +2166,7 @@
     [SPECIES_WICKRIME] = {
         .baseHP = 47, .baseAttack = 60, .baseDefense = 45, .baseSpAttack = 76, .baseSpDefense = 46, .baseSpeed = 56,
         .types = MON_TYPES(TYPE_FIRE, TYPE_ICE),
-        .catchRate = 120, .expYield = 109, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 66, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_BLAZE, ABILITY_ICE_BODY, ABILITY_MAGIC_GUARD }, .bodyColor = BODY_COLOR_GRAY,
@@ -2211,7 +2211,7 @@
     [SPECIES_TWIRLACE] = {
         .baseHP = 51, .baseAttack = 66, .baseDefense = 50, .baseSpAttack = 42, .baseSpDefense = 50, .baseSpeed = 71,
         .types = MON_TYPES(TYPE_FIGHTING, TYPE_FAIRY),
-        .catchRate = 120, .expYield = 109, .evYield_Speed = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_CUTE_CHARM, ABILITY_OWN_TEMPO, ABILITY_TECHNICIAN }, .bodyColor = BODY_COLOR_GRAY,
@@ -2256,7 +2256,7 @@
     [SPECIES_BAGRIT] = {
         .baseHP = 85, .baseAttack = 65, .baseDefense = 65, .baseSpAttack = 25, .baseSpDefense = 65, .baseSpeed = 25,
         .types = MON_TYPES(TYPE_FIGHTING, TYPE_GROUND),
-        .catchRate = 120, .expYield = 109, .evYield_HP = 1,
+        .catchRate = 120, .expYield = 66, .evYield_HP = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_GUTS, ABILITY_THICK_FAT, ABILITY_IRON_FIST }, .bodyColor = BODY_COLOR_GRAY,
@@ -2301,7 +2301,7 @@
     [SPECIES_DRIZZLET] = {
         .baseHP = 60, .baseAttack = 43, .baseDefense = 71, .baseSpAttack = 55, .baseSpDefense = 71, .baseSpeed = 30,
         .types = MON_TYPES(TYPE_WATER, TYPE_FLYING),
-        .catchRate = 120, .expYield = 109, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_DRIZZLE, ABILITY_CLOUD_NINE, ABILITY_RAIN_DISH }, .bodyColor = BODY_COLOR_GRAY,
@@ -2348,7 +2348,7 @@
     [SPECIES_STITCHIT] = {
         .baseHP = 57, .baseAttack = 41, .baseDefense = 51, .baseSpAttack = 48, .baseSpDefense = 78, .baseSpeed = 35,
         .types = MON_TYPES(TYPE_NORMAL, TYPE_GHOST),
-        .catchRate = 135, .expYield = 78, .evYield_SpDefense = 1,
+        .catchRate = 135, .expYield = 62, .evYield_SpDefense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
         .abilities = { ABILITY_FLUFFY, ABILITY_PRESSURE, ABILITY_INFILTRATOR }, .bodyColor = BODY_COLOR_BROWN,
@@ -2372,7 +2372,7 @@
     [SPECIES_FORSAKNIT] = {
         .baseHP = 95, .baseAttack = 75, .baseDefense = 72, .baseSpAttack = 85, .baseSpDefense = 128, .baseSpeed = 45,
         .types = MON_TYPES(TYPE_NORMAL, TYPE_GHOST),
-        .catchRate = 45, .expYield = 155, .evYield_SpDefense = 2,
+        .catchRate = 45, .expYield = 175, .evYield_SpDefense = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
         .abilities = { ABILITY_FLUFFY, ABILITY_PRESSURE, ABILITY_INFILTRATOR }, .bodyColor = BODY_COLOR_BROWN,
@@ -2395,7 +2395,7 @@
     [SPECIES_CENSPRIG] = {
         .baseHP = 53, .baseAttack = 38, .baseDefense = 51, .baseSpAttack = 72, .baseSpDefense = 64, .baseSpeed = 47,
         .types = MON_TYPES(TYPE_PSYCHIC, TYPE_FIRE),
-        .catchRate = 135, .expYield = 81, .evYield_SpAttack = 1,
+        .catchRate = 135, .expYield = 66, .evYield_SpAttack = 1,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
         .abilities = { ABILITY_FLASH_FIRE, ABILITY_SERENE_GRACE, ABILITY_COMPETITIVE }, .bodyColor = BODY_COLOR_BROWN,
@@ -2419,7 +2419,7 @@
     [SPECIES_INCENSAGE] = {
         .baseHP = 80, .baseAttack = 70, .baseDefense = 78, .baseSpAttack = 112, .baseSpDefense = 95, .baseSpeed = 80,
         .types = MON_TYPES(TYPE_PSYCHIC, TYPE_FIRE),
-        .catchRate = 45, .expYield = 160, .evYield_SpAttack = 2,
+        .catchRate = 45, .expYield = 179, .evYield_SpAttack = 2,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
         .abilities = { ABILITY_FLASH_FIRE, ABILITY_SERENE_GRACE, ABILITY_COMPETITIVE }, .bodyColor = BODY_COLOR_BROWN,
@@ -2442,7 +2442,7 @@
     [SPECIES_NEURILIT] = {
         .baseHP = 45, .baseAttack = 34, .baseDefense = 43, .baseSpAttack = 80, .baseSpDefense = 54, .baseSpeed = 74,
         .types = MON_TYPES(TYPE_ELECTRIC, TYPE_PSYCHIC),
-        .catchRate = 135, .expYield = 82, .evYield_SpAttack = 1,
+        .catchRate = 135, .expYield = 66, .evYield_SpAttack = 1,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
         .abilities = { ABILITY_TRACE, ABILITY_COMPETITIVE, ABILITY_LEVITATE }, .bodyColor = BODY_COLOR_PURPLE,
@@ -2466,7 +2466,7 @@
     [SPECIES_PSYNAPSE] = {
         .baseHP = 70, .baseAttack = 65, .baseDefense = 70, .baseSpAttack = 118, .baseSpDefense = 77, .baseSpeed = 122,
         .types = MON_TYPES(TYPE_ELECTRIC, TYPE_PSYCHIC),
-        .catchRate = 45, .expYield = 162, .evYield_Speed = 2,
+        .catchRate = 45, .expYield = 182, .evYield_Speed = 2,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
         .abilities = { ABILITY_TRACE, ABILITY_COMPETITIVE, ABILITY_LEVITATE }, .bodyColor = BODY_COLOR_PURPLE,
@@ -2489,7 +2489,7 @@
     [SPECIES_GLOAMBIT] = {
         .baseHP = 50, .baseAttack = 43, .baseDefense = 46, .baseSpAttack = 73, .baseSpDefense = 57, .baseSpeed = 65,
         .types = MON_TYPES(TYPE_DARK, TYPE_ELECTRIC),
-        .catchRate = 135, .expYield = 84, .evYield_SpAttack = 1,
+        .catchRate = 135, .expYield = 66, .evYield_SpAttack = 1,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
         .abilities = { ABILITY_VOLT_ABSORB, ABILITY_INFILTRATOR, ABILITY_LEVITATE }, .bodyColor = BODY_COLOR_BLACK,
@@ -2513,7 +2513,7 @@
     [SPECIES_UMBRAVOLT] = {
         .baseHP = 80, .baseAttack = 75, .baseDefense = 78, .baseSpAttack = 107, .baseSpDefense = 85, .baseSpeed = 90,
         .types = MON_TYPES(TYPE_DARK, TYPE_ELECTRIC),
-        .catchRate = 45, .expYield = 160, .evYield_Speed = 2,
+        .catchRate = 45, .expYield = 179, .evYield_Speed = 2,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
         .abilities = { ABILITY_VOLT_ABSORB, ABILITY_INFILTRATOR, ABILITY_LEVITATE }, .bodyColor = BODY_COLOR_BLACK,
@@ -2536,7 +2536,7 @@
     [SPECIES_WHIRLEAF] = {
         .baseHP = 44, .baseAttack = 40, .baseDefense = 40, .baseSpAttack = 65, .baseSpDefense = 55, .baseSpeed = 76,
         .types = MON_TYPES(TYPE_GRASS, TYPE_FLYING),
-        .catchRate = 135, .expYield = 80, .evYield_Speed = 1,
+        .catchRate = 135, .expYield = 64, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS),
         .abilities = { ABILITY_CLOUD_NINE, ABILITY_CHLOROPHYLL, ABILITY_OVERGROW }, .bodyColor = BODY_COLOR_GREEN,
@@ -2560,7 +2560,7 @@
     [SPECIES_GALESYCAM] = {
         .baseHP = 69, .baseAttack = 55, .baseDefense = 65, .baseSpAttack = 105, .baseSpDefense = 81, .baseSpeed = 123,
         .types = MON_TYPES(TYPE_GRASS, TYPE_FLYING),
-        .catchRate = 45, .expYield = 154, .evYield_Speed = 2,
+        .catchRate = 45, .expYield = 175, .evYield_Speed = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS),
         .abilities = { ABILITY_CLOUD_NINE, ABILITY_CHLOROPHYLL, ABILITY_OVERGROW }, .bodyColor = BODY_COLOR_GREEN,
@@ -2583,7 +2583,7 @@
     [SPECIES_ETCHLING] = {
         .baseHP = 60, .baseAttack = 65, .baseDefense = 90, .baseSpAttack = 34, .baseSpDefense = 55, .baseSpeed = 26,
         .types = MON_TYPES(TYPE_GROUND, TYPE_DRAGON),
-        .catchRate = 135, .expYield = 82, .evYield_Defense = 1,
+        .catchRate = 135, .expYield = 66, .evYield_Defense = 1,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
         .abilities = { ABILITY_BATTLE_ARMOR, ABILITY_SOLID_ROCK, ABILITY_SAND_STREAM }, .bodyColor = BODY_COLOR_BROWN,
@@ -2607,7 +2607,7 @@
     [SPECIES_GEOGRYPH] = {
         .baseHP = 100, .baseAttack = 100, .baseDefense = 135, .baseSpAttack = 62, .baseSpDefense = 95, .baseSpeed = 48,
         .types = MON_TYPES(TYPE_GROUND, TYPE_DRAGON),
-        .catchRate = 45, .expYield = 170, .evYield_Defense = 2,
+        .catchRate = 45, .expYield = 186, .evYield_Defense = 2,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
         .abilities = { ABILITY_BATTLE_ARMOR, ABILITY_SOLID_ROCK, ABILITY_SAND_STREAM }, .bodyColor = BODY_COLOR_BROWN,
@@ -2630,7 +2630,7 @@
     [SPECIES_VEILID] = {
         .baseHP = 49, .baseAttack = 39, .baseDefense = 45, .baseSpAttack = 66, .baseSpDefense = 79, .baseSpeed = 47,
         .types = MON_TYPES(TYPE_PSYCHIC, TYPE_DARK),
-        .catchRate = 135, .expYield = 81, .evYield_SpDefense = 1,
+        .catchRate = 135, .expYield = 66, .evYield_SpDefense = 1,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
         .abilities = { ABILITY_SYNCHRONIZE, ABILITY_INFILTRATOR, ABILITY_MAGIC_BOUNCE }, .bodyColor = BODY_COLOR_PURPLE,
@@ -2654,7 +2654,7 @@
     [SPECIES_MASQUILE] = {
         .baseHP = 84, .baseAttack = 68, .baseDefense = 73, .baseSpAttack = 88, .baseSpDefense = 122, .baseSpeed = 80,
         .types = MON_TYPES(TYPE_PSYCHIC, TYPE_DARK),
-        .catchRate = 45, .expYield = 160, .evYield_SpDefense = 2,
+        .catchRate = 45, .expYield = 179, .evYield_SpDefense = 2,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
         .abilities = { ABILITY_SYNCHRONIZE, ABILITY_INFILTRATOR, ABILITY_MAGIC_BOUNCE }, .bodyColor = BODY_COLOR_PURPLE,
@@ -2677,7 +2677,7 @@
     [SPECIES_SPARKOEY] = {
         .baseHP = 49, .baseAttack = 71, .baseDefense = 46, .baseSpAttack = 34, .baseSpDefense = 42, .baseSpeed = 68,
         .types = MON_TYPES(TYPE_ELECTRIC),
-        .catchRate = 135, .expYield = 78, .evYield_Attack = 1,
+        .catchRate = 135, .expYield = 62, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_RECKLESS, ABILITY_MOTOR_DRIVE, ABILITY_GUTS }, .bodyColor = BODY_COLOR_BROWN,
@@ -2701,7 +2701,7 @@
     [SPECIES_AMPEROO] = {
         .baseHP = 68, .baseAttack = 91, .baseDefense = 66, .baseSpAttack = 49, .baseSpDefense = 57, .baseSpeed = 81,
         .types = MON_TYPES(TYPE_FIGHTING, TYPE_ELECTRIC),
-        .catchRate = 90, .expYield = 103, .evYield_Attack = 1,
+        .catchRate = 90, .expYield = 144, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_RECKLESS, ABILITY_MOTOR_DRIVE, ABILITY_GUTS }, .bodyColor = BODY_COLOR_BROWN,
@@ -2725,7 +2725,7 @@
     [SPECIES_KINETRIC] = {
         .baseHP = 85, .baseAttack = 120, .baseDefense = 80, .baseSpAttack = 70, .baseSpDefense = 75, .baseSpeed = 110,
         .types = MON_TYPES(TYPE_FIGHTING, TYPE_ELECTRIC),
-        .catchRate = 45, .expYield = 167, .evYield_Attack = 2,
+        .catchRate = 45, .expYield = 265, .evYield_Attack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_RECKLESS, ABILITY_MOTOR_DRIVE, ABILITY_GUTS }, .bodyColor = BODY_COLOR_BROWN,
@@ -2748,7 +2748,7 @@
     [SPECIES_DUNUZZLE] = {
         .baseHP = 64, .baseAttack = 57, .baseDefense = 76, .baseSpAttack = 39, .baseSpDefense = 53, .baseSpeed = 31,
         .types = MON_TYPES(TYPE_GROUND, TYPE_FAIRY),
-        .catchRate = 135, .expYield = 80, .evYield_Defense = 1,
+        .catchRate = 135, .expYield = 64, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SAND_STREAM, ABILITY_CUTE_CHARM, ABILITY_SOLID_ROCK }, .bodyColor = BODY_COLOR_YELLOW,
@@ -2772,7 +2772,7 @@
     [SPECIES_SILICELLE] = {
         .baseHP = 105, .baseAttack = 88, .baseDefense = 125, .baseSpAttack = 70, .baseSpDefense = 87, .baseSpeed = 45,
         .types = MON_TYPES(TYPE_GROUND, TYPE_FAIRY),
-        .catchRate = 45, .expYield = 161, .evYield_Defense = 2,
+        .catchRate = 45, .expYield = 180, .evYield_Defense = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SAND_STREAM, ABILITY_CUTE_CHARM, ABILITY_SOLID_ROCK }, .bodyColor = BODY_COLOR_YELLOW,
@@ -2795,7 +2795,7 @@
     [SPECIES_GULDEEP] = {
         .baseHP = 65, .baseAttack = 72, .baseDefense = 48, .baseSpAttack = 35, .baseSpDefense = 52, .baseSpeed = 28,
         .types = MON_TYPES(TYPE_DARK, TYPE_WATER),
-        .catchRate = 135, .expYield = 75, .evYield_Attack = 1,
+        .catchRate = 135, .expYield = 60, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2),
         .abilities = { ABILITY_STRONG_JAW, ABILITY_WATER_ABSORB, ABILITY_INTIMIDATE }, .bodyColor = BODY_COLOR_BLACK,
@@ -2819,7 +2819,7 @@
     [SPECIES_ABYSSMAW] = {
         .baseHP = 90, .baseAttack = 94, .baseDefense = 66, .baseSpAttack = 45, .baseSpDefense = 72, .baseSpeed = 36,
         .types = MON_TYPES(TYPE_DARK, TYPE_WATER),
-        .catchRate = 90, .expYield = 101, .evYield_Attack = 1,
+        .catchRate = 90, .expYield = 142, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2),
         .abilities = { ABILITY_STRONG_JAW, ABILITY_WATER_ABSORB, ABILITY_INTIMIDATE }, .bodyColor = BODY_COLOR_BLACK,
@@ -2843,7 +2843,7 @@
     [SPECIES_DREADGULP] = {
         .baseHP = 120, .baseAttack = 118, .baseDefense = 87, .baseSpAttack = 65, .baseSpDefense = 104, .baseSpeed = 46,
         .types = MON_TYPES(TYPE_DARK, TYPE_WATER),
-        .catchRate = 45, .expYield = 167, .evYield_HP = 2,
+        .catchRate = 45, .expYield = 265, .evYield_HP = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2),
         .abilities = { ABILITY_STRONG_JAW, ABILITY_WATER_ABSORB, ABILITY_INTIMIDATE }, .bodyColor = BODY_COLOR_BLACK,
@@ -2866,7 +2866,7 @@
     [SPECIES_BRIARKIT] = {
         .baseHP = 51, .baseAttack = 67, .baseDefense = 46, .baseSpAttack = 45, .baseSpDefense = 50, .baseSpeed = 66,
         .types = MON_TYPES(TYPE_DARK, TYPE_GRASS),
-        .catchRate = 135, .expYield = 81, .evYield_Speed = 1,
+        .catchRate = 135, .expYield = 66, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_HARVEST, ABILITY_TOUGH_CLAWS, ABILITY_OVERGROW }, .bodyColor = BODY_COLOR_GREEN,
@@ -2890,7 +2890,7 @@
     [SPECIES_VULPITHORN] = {
         .baseHP = 76, .baseAttack = 108, .baseDefense = 72, .baseSpAttack = 72, .baseSpDefense = 77, .baseSpeed = 100,
         .types = MON_TYPES(TYPE_DARK, TYPE_GRASS),
-        .catchRate = 45, .expYield = 157, .evYield_Attack = 2,
+        .catchRate = 45, .expYield = 175, .evYield_Attack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_HARVEST, ABILITY_TOUGH_CLAWS, ABILITY_OVERGROW }, .bodyColor = BODY_COLOR_GREEN,
@@ -2913,7 +2913,7 @@
     [SPECIES_SHARDLE] = {
         .baseHP = 52, .baseAttack = 57, .baseDefense = 63, .baseSpAttack = 45, .baseSpDefense = 72, .baseSpeed = 31,
         .types = MON_TYPES(TYPE_ROCK),
-        .catchRate = 135, .expYield = 80, .evYield_SpDefense = 1,
+        .catchRate = 135, .expYield = 64, .evYield_SpDefense = 1,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
         .abilities = { ABILITY_CLEAR_BODY, ABILITY_PRESSURE, ABILITY_MAGIC_BOUNCE }, .bodyColor = BODY_COLOR_PURPLE,
@@ -2937,7 +2937,7 @@
     [SPECIES_OBSCIDIAN] = {
         .baseHP = 73, .baseAttack = 77, .baseDefense = 78, .baseSpAttack = 61, .baseSpDefense = 98, .baseSpeed = 43,
         .types = MON_TYPES(TYPE_ROCK, TYPE_DARK),
-        .catchRate = 90, .expYield = 108, .evYield_SpDefense = 1,
+        .catchRate = 90, .expYield = 147, .evYield_SpDefense = 1,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
         .abilities = { ABILITY_CLEAR_BODY, ABILITY_PRESSURE, ABILITY_MAGIC_BOUNCE }, .bodyColor = BODY_COLOR_PURPLE,
@@ -2961,7 +2961,7 @@
     [SPECIES_MIRRORGUE] = {
         .baseHP = 95, .baseAttack = 100, .baseDefense = 90, .baseSpAttack = 80, .baseSpDefense = 120, .baseSpeed = 55,
         .types = MON_TYPES(TYPE_ROCK, TYPE_DARK),
-        .catchRate = 45, .expYield = 174, .evYield_SpDefense = 2,
+        .catchRate = 45, .expYield = 265, .evYield_SpDefense = 2,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
         .abilities = { ABILITY_CLEAR_BODY, ABILITY_PRESSURE, ABILITY_MAGIC_BOUNCE }, .bodyColor = BODY_COLOR_PURPLE,
@@ -2984,7 +2984,7 @@
     [SPECIES_SULFIZZ] = {
         .baseHP = 60, .baseAttack = 70, .baseDefense = 49, .baseSpAttack = 48, .baseSpDefense = 54, .baseSpeed = 49,
         .types = MON_TYPES(TYPE_POISON, TYPE_FIRE),
-        .catchRate = 135, .expYield = 82, .evYield_Attack = 1,
+        .catchRate = 135, .expYield = 66, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_CORROSION, ABILITY_WHITE_SMOKE, ABILITY_FLASH_FIRE }, .bodyColor = BODY_COLOR_BLACK,
@@ -3008,7 +3008,7 @@
     [SPECIES_SCORCHUNK] = {
         .baseHP = 100, .baseAttack = 110, .baseDefense = 81, .baseSpAttack = 75, .baseSpDefense = 85, .baseSpeed = 59,
         .types = MON_TYPES(TYPE_POISON, TYPE_FIRE),
-        .catchRate = 45, .expYield = 158, .evYield_Attack = 2,
+        .catchRate = 45, .expYield = 177, .evYield_Attack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_CORROSION, ABILITY_WHITE_SMOKE, ABILITY_FLASH_FIRE }, .bodyColor = BODY_COLOR_BLACK,
@@ -3031,7 +3031,7 @@
     [SPECIES_DROSPARK] = {
         .baseHP = 61, .baseAttack = 38, .baseDefense = 56, .baseSpAttack = 73, .baseSpDefense = 58, .baseSpeed = 39,
         .types = MON_TYPES(TYPE_GRASS),
-        .catchRate = 135, .expYield = 81, .evYield_SpAttack = 1,
+        .catchRate = 135, .expYield = 66, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS),
         .abilities = { ABILITY_VOLT_ABSORB, ABILITY_OVERGROW, ABILITY_LIQUID_OOZE }, .bodyColor = BODY_COLOR_GREEN,
@@ -3055,7 +3055,7 @@
     [SPECIES_DROSURGE] = {
         .baseHP = 98, .baseAttack = 72, .baseDefense = 86, .baseSpAttack = 108, .baseSpDefense = 75, .baseSpeed = 76,
         .types = MON_TYPES(TYPE_GRASS, TYPE_ELECTRIC),
-        .catchRate = 45, .expYield = 160, .evYield_SpAttack = 2,
+        .catchRate = 45, .expYield = 179, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS),
         .abilities = { ABILITY_VOLT_ABSORB, ABILITY_OVERGROW, ABILITY_LIQUID_OOZE }, .bodyColor = BODY_COLOR_GREEN,
@@ -3078,7 +3078,7 @@
     [SPECIES_FUNGLOW] = {
         .baseHP = 68, .baseAttack = 42, .baseDefense = 67, .baseSpAttack = 58, .baseSpDefense = 68, .baseSpeed = 27,
         .types = MON_TYPES(TYPE_ELECTRIC, TYPE_POISON),
-        .catchRate = 135, .expYield = 82, .evYield_HP = 1,
+        .catchRate = 135, .expYield = 66, .evYield_HP = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS),
         .abilities = { ABILITY_EFFECT_SPORE, ABILITY_REGENERATOR, ABILITY_OVERGROW }, .bodyColor = BODY_COLOR_PURPLE,
@@ -3102,7 +3102,7 @@
     [SPECIES_GALVANOX] = {
         .baseHP = 105, .baseAttack = 70, .baseDefense = 100, .baseSpAttack = 95, .baseSpDefense = 115, .baseSpeed = 35,
         .types = MON_TYPES(TYPE_ELECTRIC, TYPE_POISON),
-        .catchRate = 45, .expYield = 161, .evYield_SpDefense = 2,
+        .catchRate = 45, .expYield = 180, .evYield_SpDefense = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS),
         .abilities = { ABILITY_EFFECT_SPORE, ABILITY_REGENERATOR, ABILITY_OVERGROW }, .bodyColor = BODY_COLOR_PURPLE,
@@ -3125,7 +3125,7 @@
     [SPECIES_MIASLET] = {
         .baseHP = 56, .baseAttack = 38, .baseDefense = 52, .baseSpAttack = 72, .baseSpDefense = 62, .baseSpeed = 45,
         .types = MON_TYPES(TYPE_POISON, TYPE_PSYCHIC),
-        .catchRate = 135, .expYield = 81, .evYield_SpAttack = 1,
+        .catchRate = 135, .expYield = 66, .evYield_SpAttack = 1,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
         .abilities = { ABILITY_LIQUID_OOZE, ABILITY_SYNCHRONIZE, ABILITY_MAGIC_GUARD }, .bodyColor = BODY_COLOR_PURPLE,
@@ -3149,7 +3149,7 @@
     [SPECIES_DELIRIELLE] = {
         .baseHP = 90, .baseAttack = 68, .baseDefense = 80, .baseSpAttack = 115, .baseSpDefense = 95, .baseSpeed = 72,
         .types = MON_TYPES(TYPE_POISON, TYPE_PSYCHIC),
-        .catchRate = 45, .expYield = 161, .evYield_SpAttack = 2,
+        .catchRate = 45, .expYield = 180, .evYield_SpAttack = 2,
         .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
         .abilities = { ABILITY_LIQUID_OOZE, ABILITY_SYNCHRONIZE, ABILITY_MAGIC_GUARD }, .bodyColor = BODY_COLOR_PURPLE,
@@ -3173,7 +3173,7 @@
     [SPECIES_FRILLARVA] = {
         .baseHP = 45, .baseAttack = 35, .baseDefense = 48, .baseSpAttack = 55, .baseSpDefense = 52, .baseSpeed = 45,
         .types = MON_TYPES(TYPE_BUG),
-        .catchRate = 120, .expYield = 90, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 56, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
         .abilities = { ABILITY_SWARM, ABILITY_SHIELD_DUST, ABILITY_COMPOUND_EYES }, .bodyColor = BODY_COLOR_GREEN,
@@ -3197,7 +3197,7 @@
     [SPECIES_PLEATUPA] = {
         .baseHP = 62, .baseAttack = 35, .baseDefense = 83, .baseSpAttack = 55, .baseSpDefense = 77, .baseSpeed = 38,
         .types = MON_TYPES(TYPE_BUG),
-        .catchRate = 120, .expYield = 112, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 128, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
         .abilities = { ABILITY_SHED_SKIN, ABILITY_SHIELD_DUST, ABILITY_COMPOUND_EYES }, .bodyColor = BODY_COLOR_GREEN,
@@ -3221,7 +3221,7 @@
     [SPECIES_PARASILK] = {
         .baseHP = 77, .baseAttack = 55, .baseDefense = 72, .baseSpAttack = 112, .baseSpDefense = 94, .baseSpeed = 105,
         .types = MON_TYPES(TYPE_BUG, TYPE_FLYING),
-        .catchRate = 45, .expYield = 165, .evYield_SpAttack = 2,
+        .catchRate = 45, .expYield = 260, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
         .abilities = { ABILITY_SWARM, ABILITY_SHIELD_DUST, ABILITY_COMPOUND_EYES }, .bodyColor = BODY_COLOR_GREEN,
@@ -3244,7 +3244,7 @@
     [SPECIES_SKIPPLE] = {
         .baseHP = 50, .baseAttack = 60, .baseDefense = 80, .baseSpAttack = 35, .baseSpDefense = 55, .baseSpeed = 45,
         .types = MON_TYPES(TYPE_ROCK, TYPE_FLYING),
-        .catchRate = 120, .expYield = 104, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
         .abilities = { ABILITY_STURDY, ABILITY_BATTLE_ARMOR, ABILITY_SOLID_ROCK }, .bodyColor = BODY_COLOR_GRAY,
@@ -3268,7 +3268,7 @@
     [SPECIES_CAIRROC] = {
         .baseHP = 85, .baseAttack = 93, .baseDefense = 137, .baseSpAttack = 52, .baseSpDefense = 91, .baseSpeed = 57,
         .types = MON_TYPES(TYPE_ROCK, TYPE_FLYING),
-        .catchRate = 45, .expYield = 165, .evYield_Defense = 2,
+        .catchRate = 45, .expYield = 179, .evYield_Defense = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
         .abilities = { ABILITY_STURDY, ABILITY_BATTLE_ARMOR, ABILITY_SOLID_ROCK }, .bodyColor = BODY_COLOR_GRAY,
@@ -3291,7 +3291,7 @@
     [SPECIES_FLITFLIT] = {
         .baseHP = 48, .baseAttack = 65, .baseDefense = 43, .baseSpAttack = 40, .baseSpDefense = 48, .baseSpeed = 81,
         .types = MON_TYPES(TYPE_FIGHTING, TYPE_FLYING),
-        .catchRate = 120, .expYield = 104, .evYield_Speed = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_LIMBER, ABILITY_TECHNICIAN, ABILITY_DEFIANT }, .bodyColor = BODY_COLOR_BROWN,
@@ -3315,7 +3315,7 @@
     [SPECIES_CAPOWING] = {
         .baseHP = 72, .baseAttack = 116, .baseDefense = 69, .baseSpAttack = 58, .baseSpDefense = 73, .baseSpeed = 124,
         .types = MON_TYPES(TYPE_FIGHTING, TYPE_FLYING),
-        .catchRate = 45, .expYield = 164, .evYield_Speed = 2,
+        .catchRate = 45, .expYield = 178, .evYield_Speed = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_LIMBER, ABILITY_TECHNICIAN, ABILITY_DEFIANT }, .bodyColor = BODY_COLOR_BROWN,
@@ -3338,7 +3338,7 @@
     [SPECIES_ZEPPLIT] = {
         .baseHP = 52, .baseAttack = 35, .baseDefense = 48, .baseSpAttack = 66, .baseSpDefense = 58, .baseSpeed = 61,
         .types = MON_TYPES(TYPE_ELECTRIC, TYPE_FLYING),
-        .catchRate = 120, .expYield = 102, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 64, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
         .abilities = { ABILITY_VOLT_ABSORB, ABILITY_MOTOR_DRIVE, ABILITY_WIND_POWER }, .bodyColor = BODY_COLOR_YELLOW,
@@ -3362,7 +3362,7 @@
     [SPECIES_FULMIGALE] = {
         .baseHP = 72, .baseAttack = 45, .baseDefense = 65, .baseSpAttack = 90, .baseSpDefense = 78, .baseSpeed = 72,
         .types = MON_TYPES(TYPE_ELECTRIC, TYPE_FLYING),
-        .catchRate = 120, .expYield = 135, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 147, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
         .abilities = { ABILITY_VOLT_ABSORB, ABILITY_MOTOR_DRIVE, ABILITY_WIND_POWER }, .bodyColor = BODY_COLOR_YELLOW,
@@ -3386,7 +3386,7 @@
     [SPECIES_STRATOVOLT] = {
         .baseHP = 104, .baseAttack = 57, .baseDefense = 89, .baseSpAttack = 120, .baseSpDefense = 106, .baseSpeed = 59,
         .types = MON_TYPES(TYPE_ELECTRIC, TYPE_FLYING),
-        .catchRate = 45, .expYield = 171, .evYield_SpAttack = 2,
+        .catchRate = 45, .expYield = 265, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
         .abilities = { ABILITY_VOLT_ABSORB, ABILITY_MOTOR_DRIVE, ABILITY_WIND_POWER }, .bodyColor = BODY_COLOR_YELLOW,
@@ -3409,7 +3409,7 @@
     [SPECIES_HUSHLET] = {
         .baseHP = 62, .baseAttack = 36, .baseDefense = 49, .baseSpAttack = 62, .baseSpDefense = 78, .baseSpeed = 43,
         .types = MON_TYPES(TYPE_PSYCHIC, TYPE_FLYING),
-        .catchRate = 120, .expYield = 106, .evYield_SpDefense = 1,
+        .catchRate = 120, .expYield = 66, .evYield_SpDefense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
         .abilities = { ABILITY_FOREWARN, ABILITY_INSOMNIA, ABILITY_MAGIC_GUARD }, .bodyColor = BODY_COLOR_PURPLE,
@@ -3433,7 +3433,7 @@
     [SPECIES_AURORACLE] = {
         .baseHP = 99, .baseAttack = 47, .baseDefense = 76, .baseSpAttack = 98, .baseSpDefense = 143, .baseSpeed = 57,
         .types = MON_TYPES(TYPE_PSYCHIC, TYPE_FLYING),
-        .catchRate = 45, .expYield = 166, .evYield_SpDefense = 2,
+        .catchRate = 45, .expYield = 180, .evYield_SpDefense = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
         .abilities = { ABILITY_FOREWARN, ABILITY_INSOMNIA, ABILITY_MAGIC_GUARD }, .bodyColor = BODY_COLOR_PURPLE,
@@ -3456,7 +3456,7 @@
     [SPECIES_SNEAKAT] = {
         .baseHP = 55, .baseAttack = 73, .baseDefense = 58, .baseSpAttack = 35, .baseSpDefense = 50, .baseSpeed = 54,
         .types = MON_TYPES(TYPE_DARK, TYPE_GROUND),
-        .catchRate = 120, .expYield = 104, .evYield_Attack = 1,
+        .catchRate = 120, .expYield = 66, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SAND_RUSH, ABILITY_INTIMIDATE, ABILITY_STAKEOUT }, .bodyColor = BODY_COLOR_BROWN,
@@ -3480,7 +3480,7 @@
     [SPECIES_DUNAMBUSH] = {
         .baseHP = 101, .baseAttack = 119, .baseDefense = 96, .baseSpAttack = 52, .baseSpDefense = 78, .baseSpeed = 69,
         .types = MON_TYPES(TYPE_DARK, TYPE_GROUND),
-        .catchRate = 45, .expYield = 165, .evYield_Attack = 2,
+        .catchRate = 45, .expYield = 179, .evYield_Attack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SAND_RUSH, ABILITY_INTIMIDATE, ABILITY_STAKEOUT }, .bodyColor = BODY_COLOR_BROWN,
@@ -3503,7 +3503,7 @@
     [SPECIES_WISPNIP] = {
         .baseHP = 53, .baseAttack = 42, .baseDefense = 53, .baseSpAttack = 58, .baseSpDefense = 66, .baseSpeed = 48,
         .types = MON_TYPES(TYPE_DARK, TYPE_FAIRY),
-        .catchRate = 120, .expYield = 102, .evYield_SpDefense = 1,
+        .catchRate = 120, .expYield = 64, .evYield_SpDefense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY),
         .abilities = { ABILITY_CUTE_CHARM, ABILITY_FRISK, ABILITY_PRANKSTER }, .bodyColor = BODY_COLOR_PURPLE,
@@ -3527,7 +3527,7 @@
     [SPECIES_GLIMGRIFT] = {
         .baseHP = 73, .baseAttack = 54, .baseDefense = 75, .baseSpAttack = 80, .baseSpDefense = 91, .baseSpeed = 57,
         .types = MON_TYPES(TYPE_DARK, TYPE_FAIRY),
-        .catchRate = 120, .expYield = 138, .evYield_SpDefense = 1,
+        .catchRate = 120, .expYield = 147, .evYield_SpDefense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY),
         .abilities = { ABILITY_CUTE_CHARM, ABILITY_FRISK, ABILITY_PRANKSTER }, .bodyColor = BODY_COLOR_PURPLE,
@@ -3551,7 +3551,7 @@
     [SPECIES_COVETWISH] = {
         .baseHP = 100, .baseAttack = 65, .baseDefense = 108, .baseSpAttack = 96, .baseSpDefense = 116, .baseSpeed = 55,
         .types = MON_TYPES(TYPE_DARK, TYPE_FAIRY),
-        .catchRate = 45, .expYield = 173, .evYield_SpDefense = 2,
+        .catchRate = 45, .expYield = 265, .evYield_SpDefense = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY),
         .abilities = { ABILITY_CUTE_CHARM, ABILITY_FRISK, ABILITY_PRANKSTER }, .bodyColor = BODY_COLOR_PURPLE,

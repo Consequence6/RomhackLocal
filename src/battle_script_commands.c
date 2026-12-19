@@ -9292,6 +9292,56 @@ u8 GetFirstFaintedPartyIndex(enum BattlerId battler)
     return PARTY_SIZE;
 }
 
+// Afterlight: an additional 20% multiplicative EXP reduction per level above
+// the defeated Pokemon. Underlevelled recipients retain normal catch-up EXP.
+// Q48 coefficients are rounded up; splitting the multiplication avoids 64-bit
+// overflow and retains integer-floor precision for normal in-game EXP awards.
+static const u64 sAfterlightOverlevelExpScale[] =
+{
+    225179981368525ULL, 180143985094820ULL, 144115188075856ULL, 115292150460685ULL, 92233720368548ULL,
+    73786976294839ULL, 59029581035871ULL, 47223664828697ULL, 37778931862958ULL, 30223145490366ULL,
+    24178516392293ULL, 19342813113835ULL, 15474250491068ULL, 12379400392854ULL, 9903520314284ULL,
+    7922816251427ULL, 6338253001142ULL, 5070602400913ULL, 4056481920731ULL, 3245185536585ULL,
+    2596148429268ULL, 2076918743414ULL, 1661534994732ULL, 1329227995785ULL, 1063382396628ULL,
+    850705917303ULL, 680564733842ULL, 544451787074ULL, 435561429659ULL, 348449143728ULL,
+    278759314982ULL, 223007451986ULL, 178405961589ULL, 142724769271ULL, 114179815417ULL,
+    91343852334ULL, 73075081867ULL, 58460065494ULL, 46768052395ULL, 37414441916ULL,
+    29931553533ULL, 23945242827ULL, 19156194261ULL, 15324955409ULL, 12259964327ULL,
+    9807971462ULL, 7846377170ULL, 6277101736ULL, 5021681389ULL, 4017345111ULL,
+    3213876089ULL, 2571100871ULL, 2056880697ULL, 1645504558ULL, 1316403646ULL,
+    1053122917ULL, 842498334ULL, 673998667ULL, 539198934ULL, 431359147ULL,
+    345087318ULL, 276069854ULL, 220855884ULL, 176684707ULL, 141347766ULL,
+    113078213ULL, 90462570ULL, 72370056ULL, 57896045ULL, 46316836ULL,
+    37053469ULL, 29642775ULL, 23714220ULL, 18971376ULL, 15177101ULL,
+    12141681ULL, 9713345ULL, 7770676ULL, 6216541ULL, 4973233ULL,
+    3978586ULL, 3182869ULL, 2546295ULL, 2037036ULL, 1629629ULL,
+    1303704ULL, 1042963ULL, 834370ULL, 667496ULL, 533997ULL,
+    427198ULL, 341758ULL, 273407ULL, 218726ULL, 174981ULL,
+    139985ULL, 111988ULL, 89590ULL, 71672ULL,
+};
+
+static s32 ApplyAfterlightOverlevelExpPenalty(s32 amount, u8 recipientLevel, u8 opponentLevel)
+{
+    u32 gap;
+    u64 factor;
+    u64 high;
+    u64 low;
+    u32 adjusted;
+
+    if (amount <= 0 || recipientLevel <= opponentLevel)
+        return amount;
+
+    gap = recipientLevel - opponentLevel;
+    if (gap > ARRAY_COUNT(sAfterlightOverlevelExpScale))
+        return 1;
+
+    factor = sAfterlightOverlevelExpScale[gap - 1];
+    high = (u64)amount * (factor >> 32);
+    low = (u64)amount * (u32)factor;
+    adjusted = (high + (low >> 32)) >> 16;
+    return adjusted == 0 ? 1 : adjusted;
+}
+
 void ApplyExperienceMultipliers(s32 *expAmount, u8 expGetterMonId, u8 faintedBattler)
 {
     enum HoldEffect holdEffect = GetMonHoldEffect(&gParties[B_TRAINER_PLAYER][expGetterMonId]);
@@ -9319,6 +9369,11 @@ void ApplyExperienceMultipliers(s32 *expAmount, u8 expGetterMonId, u8 faintedBat
 
         *expAmount = value + 1;
     }
+
+    *expAmount = ApplyAfterlightOverlevelExpPenalty(
+        *expAmount,
+        GetMonData(&gParties[B_TRAINER_PLAYER][expGetterMonId], MON_DATA_LEVEL),
+        gBattleMons[faintedBattler].level);
 }
 
 void BS_ItemRestoreHP(void)
