@@ -7,12 +7,19 @@ ROOT = Path(__file__).resolve().parents[1]
 STAGES = {
     'Niplup': ('Niplup', 'Shivergeist', 'Emperish'),
     'Dunosis': ('Dunosis', 'Siltseer', 'Djinolith'),
-    'Grapbel': ('SPECIES_BELDENT', 'Ferrocity', 'Victorque'),
+    'Grapbel': ('Grapbel', 'Ferrocity', 'Victorque'),
 }
+SPECIES_IDS = {'Grapbel': 'BELDENT'}
 EXPECTED = {'TREECKO': 'Niplup', 'TORCHIC': 'Dunosis', 'MUDKIP': 'Grapbel'}
 BATTLES = {'Route103': ('ROUTE_103', 0), 'Route110': ('ROUTE_110', 1),
-           'Route119': ('ROUTE_119', 1), 'RustboroCity': ('RUSTBORO', 1),
+           'Route119': ('ROUTE_119', 2), 'RustboroCity': ('RUSTBORO', 1),
            'LilycoveCity': ('LILYCOVE', 2)}
+
+def party_has_species(party, name):
+    species_id = 'SPECIES_' + SPECIES_IDS.get(name, name.upper())
+    tokens = '|'.join(re.escape(token) for token in (name, species_id))
+    return re.search(r'^(?:' + tokens + r')(?: @[^\n]+)?\nLevel:', party, re.M) is not None
+
 
 def check():
     selection = (ROOT / 'src/starter_choose.c').read_text()
@@ -39,7 +46,7 @@ def check():
                 assert trainer, label
                 expected = STAGES[EXPECTED[suffix]][stage]
                 party = parties[trainer[1]]
-                starters = [n for family in STAGES.values() for n in family if re.search(r'^'+re.escape(n)+r'(?: @[^\n]+)?\nLevel:',party,re.M)]
+                starters = [n for family in STAGES.values() for n in family if party_has_species(party, n)]
                 assert starters == [expected], (trainer[1], starters, expected)
                 count += 1
     assert count == 30
