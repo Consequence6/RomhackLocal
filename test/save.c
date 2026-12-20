@@ -3,17 +3,20 @@
 #include "test/test.h"
 #include "pokedex_flags.h"
 
-// Pin the shipped Batch 2 layout. Fixed arrays and the reserved overflow
-// keep this size stable when species are added. This is not a pre-Batch-2
-// save migration: that older layout was 15612 bytes rather than 15620.
-#define T_SAVEBLOCK1_SIZE 15620
+// Pin the v0.2.4.2 expanded-bag layout. Legacy saves require the external
+// converter; SaveBlock2 and SaveBlock3 retain their previous layout.
+#define T_SAVEBLOCK1_SIZE 17052
 #define T_SAVEBLOCK2_SIZE 3884
 #define T_SAVEBLOCK3_SIZE 4
-#define T_POKEMONSTORAGE_SIZE 34144
+#define T_POKEMONSTORAGE_SIZE 31736
 
-TEST("SaveBlock1 matches the Afterlight save layout")
+TEST("SaveBlock1 matches the expanded-bag Afterlight layout")
 {
     EXPECT_EQ(sizeof(struct SaveBlock1), T_SAVEBLOCK1_SIZE);
+    EXPECT_EQ(sizeof(struct ItemSlot), 4);
+    EXPECT_EQ(sizeof(struct Bag), 2176);
+    EXPECT_EQ(offsetof(struct SaveBlock1, bag), 0x560);
+    EXPECT_EQ(offsetof(struct SaveBlock1, pokeblocks), 0xDE0);
 }
 
 TEST("Pokedex overflow reuses reserved save bytes without moving the base flags")
@@ -75,9 +78,12 @@ TEST("SaveBlock3 is backwards compatible")
     EXPECT_EQ(sizeof(struct SaveBlock3), T_SAVEBLOCK3_SIZE);
 }
 
-TEST("PokemonStorage is backwards compatible")
+TEST("PokemonStorage matches the 13-box expanded-bag layout")
 {
     EXPECT_EQ(sizeof(struct PokemonStorage), T_POKEMONSTORAGE_SIZE);
+    EXPECT_EQ(TOTAL_BOXES_COUNT, 13);
+    EXPECT_EQ(offsetof(struct PokemonStorage, boxNames), 31204);
+    EXPECT_EQ(offsetof(struct PokemonStorage, fusions), 31336);
 }
 
 #undef T_SAVEBLOCK1_SIZE

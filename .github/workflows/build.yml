@@ -1,5 +1,5 @@
 name: CI
-run-name: v0.2.4.1
+run-name: v0.2.4.2
 
 on:
   workflow_dispatch:
@@ -169,6 +169,8 @@ jobs:
 
       - name: Check fixed Pokedex save storage
         run: python3 tools/check_afterlight_save.py
+      - name: Check expanded bag save conversion
+        run: python3 tools/check_expanded_bag_save.py
       - name: Check rival starter matchups
         run: python3 tools/check_rival_starters.py
 

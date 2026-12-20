@@ -1,0 +1,46 @@
+AFTERLIGHT v0.2.4.2 — EXPANDED BAG SAVE MIGRATION
+
+This release changes the save format. A raw v0.2.4.1-layout save must be
+converted before using it with the expanded-bag ROM. Emulator save states
+from the old ROM must not be loaded into the new ROM.
+
+New pocket capacities:
+  General items 240; Key items 64; Poke Balls 32; TMs/HMs 128; Berries 80.
+PC storage is now 13 boxes (390 Pokemon), rather than 14 boxes (420).
+The fifth SaveBlock1 sector takes the sector freed by shrinking PC storage.
+
+MIGRATING AN EXISTING SAVE
+1. Keep backups of the old ROM and your original raw .sav file.
+2. In the old ROM, empty Box 14 and select a different box. Save twice so
+   both alternating save slots contain this safe state, then close the game.
+3. From the source repository, run:
+     python3 tools/convert_afterlight_bag_save.py old.sav new.sav
+   The converter requires a 128 KiB raw flash save and a new output filename.
+   It refuses invalid/incomplete slots, an occupied/selected Box 14, unsafe
+   quantities, unexpected PC tail data, or overwriting an existing file.
+4. Build the v0.2.4.2 ROM, then use only the converted save with it. Match
+   the save filename to the ROM as required by your emulator.
+5. Load through the in-game Continue menu. Check party, bag, PC, position
+   and badges; save and reload successfully before retiring the old backup.
+
+No converter is needed for a new game begun on the new ROM. Conversion is
+one-way; do not use the converted save with the old ROM.
+
+VALIDATION
+The exact bag/PC offset assertions remain enabled in src/save.c. Native
+save tests pin SaveBlock1 to 17052 bytes and PokemonStorage to 31736 bytes,
+including the new bag end and box/fusion metadata offsets. SaveBlock2 and
+SaveBlock3 retain their existing size checks.
+
+Run:
+  python3 tools/check_afterlight_save.py
+  python3 tools/check_expanded_bag_save.py
+
+The conversion regression uses synthetic rotated save slots and checks all
+28 checksums at the engine's data lengths, encrypted pocket expansion,
+post-bag data, boxes 1-13, names, wallpapers, fusion records, SaveBlock3 and
+special-sector preservation, rejection of unsafe input, and overwrite
+protection. It also compiles source bag/PC field declarations against the
+ABI sizes enforced by the ROM assertions. This is not a complete ROM build
+or emulator save/reload test. Those remain required before relying on the
+new save format. No user save was converted as part of this source commit.

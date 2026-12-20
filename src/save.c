@@ -62,7 +62,8 @@ struct
     SAVEBLOCK_CHUNK(struct SaveBlock1, 0), // SECTOR_ID_SAVEBLOCK1_START
     SAVEBLOCK_CHUNK(struct SaveBlock1, 1),
     SAVEBLOCK_CHUNK(struct SaveBlock1, 2),
-    SAVEBLOCK_CHUNK(struct SaveBlock1, 3), // SECTOR_ID_SAVEBLOCK1_END
+    SAVEBLOCK_CHUNK(struct SaveBlock1, 3),
+    SAVEBLOCK_CHUNK(struct SaveBlock1, 4), // SECTOR_ID_SAVEBLOCK1_END
 
     SAVEBLOCK_CHUNK(struct PokemonStorage, 0), // SECTOR_ID_PKMN_STORAGE_START
     SAVEBLOCK_CHUNK(struct PokemonStorage, 1),
@@ -71,12 +72,21 @@ struct
     SAVEBLOCK_CHUNK(struct PokemonStorage, 4),
     SAVEBLOCK_CHUNK(struct PokemonStorage, 5),
     SAVEBLOCK_CHUNK(struct PokemonStorage, 6),
-    SAVEBLOCK_CHUNK(struct PokemonStorage, 7),
-    SAVEBLOCK_CHUNK(struct PokemonStorage, 8), // SECTOR_ID_PKMN_STORAGE_END
+    SAVEBLOCK_CHUNK(struct PokemonStorage, 7), // SECTOR_ID_PKMN_STORAGE_END
 };
 
 // These will produce an error if a save struct is larger than the space
 // alloted for it in the flash.
+// Guard the exact on-disk layout used by the external save converter.
+STATIC_ASSERT(sizeof(struct ItemSlot) == 4, AfterlightBagItemSlotSize);
+STATIC_ASSERT(sizeof(struct Bag) == 2176, AfterlightExpandedBagSize);
+STATIC_ASSERT(offsetof(struct SaveBlock1, bag) == 0x560, AfterlightBagOffset);
+STATIC_ASSERT(offsetof(struct SaveBlock1, pokeblocks) == 0xDE0, AfterlightBagEnd);
+STATIC_ASSERT(sizeof(struct BoxPokemon) == 80, AfterlightBoxPokemonSize);
+STATIC_ASSERT(sizeof(struct Pokemon) == 100, AfterlightPartyPokemonSize);
+STATIC_ASSERT(offsetof(struct PokemonStorage, boxNames) == 31204, AfterlightBoxNamesOffset);
+STATIC_ASSERT(offsetof(struct PokemonStorage, fusions) == 31336, AfterlightFusionOffset);
+STATIC_ASSERT(sizeof(struct PokemonStorage) == 31736, AfterlightStorageSize);
 STATIC_ASSERT(sizeof(struct SaveBlock3) <= SAVE_BLOCK_3_CHUNK_SIZE * NUM_SECTORS_PER_SLOT, SaveBlock3FreeSpace);
 STATIC_ASSERT(sizeof(struct SaveBlock2) <= SECTOR_DATA_SIZE, SaveBlock2FreeSpace);
 STATIC_ASSERT(sizeof(struct SaveBlock1) <= SECTOR_DATA_SIZE * (SECTOR_ID_SAVEBLOCK1_END - SECTOR_ID_SAVEBLOCK1_START + 1), SaveBlock1FreeSpace);
