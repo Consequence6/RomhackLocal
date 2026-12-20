@@ -6,6 +6,8 @@ MauvilleCity_GameCorner_MapScripts::
 	.set TM_PSYCHIC_COINS, 3500
 	.set TM_FLAMETHROWER_COINS, 4000
 	.set TM_BRICK_BREAK_COINS, 4000
+	.set TM_AURA_SPHERE_COINS, 4000
+	.set TM_CALM_MIND_COINS, 2500
 	.set TM_ICE_BEAM_COINS, 4000
 	.set DOLL_COINS, 1000
 
@@ -241,7 +243,9 @@ MauvilleCity_GameCorner_EventScript_ChooseTMPrize::
 	case 2, MauvilleCity_GameCorner_EventScript_TMFlamethrower
 	case 3, MauvilleCity_GameCorner_EventScript_TMBrickBreak
 	case 4, MauvilleCity_GameCorner_EventScript_TMIceBeam
-	case 5, MauvilleCity_GameCorner_EventScript_CancelTMSelect
+	case 5, MauvilleCity_GameCorner_EventScript_TMAuraSphere
+	case 6, MauvilleCity_GameCorner_EventScript_TMCalmMind
+	case 7, MauvilleCity_GameCorner_EventScript_CancelTMSelect
 	goto MauvilleCity_GameCorner_EventScript_CancelTMSelect
 	end
 
@@ -295,6 +299,8 @@ MauvilleCity_GameCorner_EventScript_ConfirmTMPrize::
 	case 3, MauvilleCity_GameCorner_EventScript_BuyTMFlamethrower
 	case 4, MauvilleCity_GameCorner_EventScript_BuyTMBrickBreak
 	case 5, MauvilleCity_GameCorner_EventScript_BuyTMIceBeam
+	case 6, MauvilleCity_GameCorner_EventScript_BuyTMAuraSphere
+	case 7, MauvilleCity_GameCorner_EventScript_BuyTMCalmMind
 	end
 
 MauvilleCity_GameCorner_EventScript_BuyTMLiquidation::
@@ -788,9 +794,52 @@ MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase:
 
 MauvilleCity_GameCorner_EventScript_TMAlreadyOwned::
 	msgbox MauvilleCity_GameCorner_Text_TMAlreadyOwned, MSGBOX_DEFAULT
+	hidecoinsbox
 	release
 	end
 
 MauvilleCity_GameCorner_Text_TMAlreadyOwned:
 	.string "You already own that TM!\n"
 	.string "It can be used as often as you like.$"
+
+MauvilleCity_GameCorner_EventScript_TMAuraSphere::
+	checkitem ITEM_TM_AURA_SPHERE
+	goto_if_eq VAR_RESULT, TRUE, MauvilleCity_GameCorner_EventScript_TMAlreadyOwned
+	setvar VAR_TEMP_1, 6
+	bufferitemname STR_VAR_1, ITEM_TM_AURA_SPHERE
+	setvar VAR_0x8004, ITEM_TM_AURA_SPHERE
+	goto MauvilleCity_GameCorner_EventScript_ConfirmTMPrize
+
+MauvilleCity_GameCorner_EventScript_BuyTMAuraSphere::
+	checkcoins VAR_TEMP_2
+	goto_if_lt VAR_TEMP_2, TM_AURA_SPHERE_COINS, MauvilleCity_GameCorner_EventScript_NotEnoughCoinsForTM
+	checkitemspace ITEM_TM_AURA_SPHERE
+	goto_if_eq VAR_RESULT, FALSE, MauvilleCity_GameCorner_EventScript_NoRoomForTM
+	removecoins TM_AURA_SPHERE_COINS
+	additem ITEM_TM_AURA_SPHERE
+	updatecoinsbox
+	playse SE_SHOP
+	msgbox MauvilleCity_GameCorner_Text_HereYouGo, MSGBOX_DEFAULT
+	goto MauvilleCity_GameCorner_EventScript_ReturnToChooseTMPrize
+	end
+
+MauvilleCity_GameCorner_EventScript_TMCalmMind::
+	checkitem ITEM_TM_CALM_MIND
+	goto_if_eq VAR_RESULT, TRUE, MauvilleCity_GameCorner_EventScript_TMAlreadyOwned
+	setvar VAR_TEMP_1, 7
+	bufferitemname STR_VAR_1, ITEM_TM_CALM_MIND
+	setvar VAR_0x8004, ITEM_TM_CALM_MIND
+	goto MauvilleCity_GameCorner_EventScript_ConfirmTMPrize
+
+MauvilleCity_GameCorner_EventScript_BuyTMCalmMind::
+	checkcoins VAR_TEMP_2
+	goto_if_lt VAR_TEMP_2, TM_CALM_MIND_COINS, MauvilleCity_GameCorner_EventScript_NotEnoughCoinsForTM
+	checkitemspace ITEM_TM_CALM_MIND
+	goto_if_eq VAR_RESULT, FALSE, MauvilleCity_GameCorner_EventScript_NoRoomForTM
+	removecoins TM_CALM_MIND_COINS
+	additem ITEM_TM_CALM_MIND
+	updatecoinsbox
+	playse SE_SHOP
+	msgbox MauvilleCity_GameCorner_Text_HereYouGo, MSGBOX_DEFAULT
+	goto MauvilleCity_GameCorner_EventScript_ReturnToChooseTMPrize
+	end
