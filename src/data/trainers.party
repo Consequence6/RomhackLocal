@@ -1722,27 +1722,27 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_AMPEROO
-Level: 19
+Level: 29
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
 
 Nibnox
-Level: 17
+Level: 27
 Ability: Poison Touch
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
 Slushling
-Level: 17
+Level: 27
 Ability: Ice Body
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
-Velvittle
-Level: 19
+SPECIES_VELVENOM
+Level: 29
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
@@ -6048,19 +6048,19 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_FULMIGALE
+SPECIES_BRISTORM
 Level: 27
-Ability: ABILITY_VOLT_ABSORB
+Ability: ABILITY_STATIC
 EVs: 16 HP / 0 Atk / 0 Def / 16 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-Nature: Modest
+Nature: Adamant
 
-SPECIES_CHROMATOX
+SPECIES_PYRAMPERE
 Level: 29
-Ability: Liquid Ooze
+Ability: ABILITY_RECKLESS
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-Nature: Modest
+Nature: Adamant
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_7 ===
 Name: GRUNT
@@ -6140,9 +6140,9 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_VELVENOM
+SPECIES_GECKLICK
 Level: 27
-Ability: Shield Dust
+Ability: ABILITY_COMPOUND_EYES
 EVs: 20 HP / 12 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Adamant
@@ -6154,12 +6154,12 @@ EVs: 16 HP / 0 Atk / 0 Def / 16 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
 
-SPECIES_TOXIQUE
+SPECIES_NEURILIT
 Level: 29
-Ability: Stench
+Ability: ABILITY_TRACE
 EVs: 16 HP / 0 Atk / 8 Def / 0 SpA / 8 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-Nature: Careful
+Nature: Modest
 
 === TRAINER_FERNANDO_1 ===
 Name: FERNANDO
@@ -8434,49 +8434,49 @@ Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-SPECIES_VELVITTLE
+SPECIES_BRISTORM
 Level: 28
-Ability: ABILITY_TINTED_LENS
+Ability: ABILITY_STATIC
 EVs: 64 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Adamant
-- Toxic Spikes
-- Bug Bite
-- Poison Fang
-- Aerial Ace
+- Spark
+- Pin Missile
+- Bulldoze
+- Thunder Wave
 
-SPECIES_POISLUG
+SPECIES_FULMIGALE
 Level: 29
-Ability: ABILITY_LIQUID_OOZE
+Ability: ABILITY_VOLT_ABSORB
 EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Modest
-- Acid Spray
-- Venoshock
-- Water Pulse
-- Clear Smog
+- Shock Wave
+- Air Cutter
+- Thunder Wave
+- Roost
 
-SPECIES_RIMADDER @ ITEM_POISON_BARB
+SPECIES_AMPEROO @ ITEM_MAGNET
 Level: 29
-Ability: ABILITY_STRONG_JAW
-EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-Nature: Jolly
-- Ice Fang
-- Poison Fang
-- Crunch
-- Glare
-
-SPECIES_NIBNOX @ ITEM_SITRUS_BERRY
-Level: 31
-Ability: ABILITY_STRONG_JAW
+Ability: ABILITY_RECKLESS
 EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Adamant
-- Poison Jab
-- Crunch
-- Dig
-- Ice Fang
+- Spark
+- Force Palm
+- Rock Tomb
+- Mach Punch
+
+SPECIES_PYRAMPERE @ ITEM_SITRUS_BERRY
+Level: 31
+Ability: ABILITY_RECKLESS
+EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Nature: Adamant
+- Spark
+- Rock Slide
+- Bulldoze
+- Thunder Wave
 
 === TRAINER_FLANNERY_1 ===
 Name: FLANNERY
@@ -10097,19 +10097,19 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Nibnox
+SPECIES_AMPEROO
 Level: 27
-Ability: Poison Touch
+Ability: ABILITY_RECKLESS
 EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-Nature: Jolly
+Nature: Adamant
 
-SPECIES_SMOGRE
+SPECIES_BRISTORM
 Level: 29
-Ability: Ice Body
+Ability: ABILITY_STATIC
 EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-Nature: Impish
+Nature: Adamant
 
 === TRAINER_QUINCY ===
 Name: QUINCY
@@ -20125,23 +20125,23 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Nibnox
+SPECIES_BRISTORM
 Level: 27
-Ability: Poison Touch
+Ability: ABILITY_STATIC
 EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-Nature: Jolly
+Nature: Adamant
 
-Rimadder
+SPECIES_AMPEROO
 Level: 28
-Ability: Shed Skin
+Ability: ABILITY_RECKLESS
 EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-Nature: Jolly
+Nature: Adamant
 
-SPECIES_CHROMATOX
+SPECIES_NEURILIT
 Level: 29
-Ability: Liquid Ooze
+Ability: ABILITY_TRACE
 EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
@@ -24716,71 +24716,71 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
-SPECIES_CRYOBRA @ ITEM_NEVER_MELT_ICE
+SPECIES_QUILLOSSUS @ ITEM_NEVER_MELT_ICE
 Level: 53
-Ability: ABILITY_CORROSION
+Ability: ABILITY_STATIC
 EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-Nature: Jolly
-- Ice Spinner
-- Gunk Shot
-- Earthquake
-- Glare
+Nature: Adamant
+- Arc Crash
+- Body Press
+- Thunder Wave
+- Spark
 
-SPECIES_VENOSHREW @ ITEM_BLACK_SLUDGE
+SPECIES_STRATOVOLT @ ITEM_LEFTOVERS
 Level: 53
-Ability: ABILITY_STRONG_JAW
+Ability: ABILITY_VOLT_ABSORB
 EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-Nature: Jolly
-- Gunk Shot
-- Crunch
-- Poison Jab
-- Toxic
-
-SPECIES_SMOGRE @ ITEM_BLACK_SLUDGE
-Level: 55
-Ability: ABILITY_ICE_BODY
-EVs: 64 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-Nature: Adamant
-- Ice Spinner
-- Gunk Shot
-- Earthquake
-- Toxic
-
-SPECIES_CHROMATOX @ ITEM_BLACK_SLUDGE
-Level: 56
-Ability: ABILITY_CORROSION
-EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Modest
-- Sludge Wave
-- Ice Beam
-- Shadow Ball
-- Toxic
-
-SPECIES_VELVENOM @ ITEM_BLACK_SLUDGE
-Level: 55
-Ability: ABILITY_TINTED_LENS
-EVs: 64 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-Nature: Adamant
-- Leech Life
-- Gunk Shot
-- Psychic Fangs
-- Toxic
-
-SPECIES_TOXIQUE @ ITEM_SITRUS_BERRY
-Level: 57
-Ability: ABILITY_NEUTRALIZING_GAS
-EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-Nature: Modest
-- Sludge Wave
-- Hyper Voice
 - Thunderbolt
-- Toxic
+- Air Slash
+- Energy Ball
+- Roost
+
+SPECIES_KINETRIC @ ITEM_LEFTOVERS
+Level: 55
+Ability: ABILITY_RECKLESS
+EVs: 64 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Nature: Adamant
+- Wild Charge
+- Close Combat
+- Bulk Up
+- Spark
+
+SPECIES_VOLTFORGE @ ITEM_LEFTOVERS
+Level: 56
+Ability: ABILITY_FLASH_FIRE
+EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Nature: Modest
+- Thunderbolt
+- Flamethrower
+- Flash Cannon
+- Spark
+
+SPECIES_PSYNAPSE @ ITEM_LEFTOVERS
+Level: 55
+Ability: ABILITY_TRACE
+EVs: 64 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Nature: Modest
+- Thunderbolt
+- Psychic
+- Shock Wave
+- Electro Ball
+
+SPECIES_GALVANOX @ ITEM_SITRUS_BERRY
+Level: 57
+Ability: ABILITY_EFFECT_SPORE
+EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Nature: Modest
+- Thunderbolt
+- Sludge Bomb
+- Giga Drain
+- Thunder Wave
 
 === TRAINER_WATTSON_3 ===
 Name: WATTSON
@@ -24792,71 +24792,71 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
-SPECIES_VELVENOM @ ITEM_BLACK_SLUDGE
+SPECIES_QUILLOSSUS @ ITEM_LEFTOVERS
 Level: 59
-Ability: ABILITY_TINTED_LENS
+Ability: ABILITY_STATIC
 EVs: 64 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Adamant
-- Leech Life
-- Gunk Shot
-- Psychic Fangs
-- Toxic
+- Arc Crash
+- Body Press
+- Thunder Wave
+- Spark
 
-SPECIES_CRYOBRA @ ITEM_NEVER_MELT_ICE
+SPECIES_STRATOVOLT @ ITEM_NEVER_MELT_ICE
 Level: 61
-Ability: ABILITY_CORROSION
+Ability: ABILITY_VOLT_ABSORB
 EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-Nature: Jolly
-- Ice Spinner
-- Gunk Shot
-- Earthquake
-- Glare
-
-SPECIES_CHROMATOX @ ITEM_BLACK_SLUDGE
-Level: 61
-Ability: ABILITY_CORROSION
-EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Modest
-- Sludge Wave
-- Ice Beam
-- Shadow Ball
-- Toxic
-
-SPECIES_VENOSHREW @ ITEM_BLACK_SLUDGE
-Level: 64
-Ability: ABILITY_STRONG_JAW
-EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-Nature: Jolly
-- Gunk Shot
-- Crunch
-- Poison Jab
-- Toxic
-
-SPECIES_TOXIQUE @ ITEM_BLACK_SLUDGE
-Level: 64
-Ability: ABILITY_NEUTRALIZING_GAS
-EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-Nature: Modest
-- Sludge Wave
-- Hyper Voice
 - Thunderbolt
-- Toxic
+- Air Slash
+- Energy Ball
+- Roost
 
-SPECIES_SMOGRE @ ITEM_SITRUS_BERRY
-Level: 66
-Ability: ABILITY_ICE_BODY
-EVs: 64 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+SPECIES_KINETRIC @ ITEM_LEFTOVERS
+Level: 61
+Ability: ABILITY_RECKLESS
+EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Adamant
-- Ice Spinner
-- Gunk Shot
-- Earthquake
-- Toxic
+- Wild Charge
+- Close Combat
+- Bulk Up
+- Spark
+
+SPECIES_VOLTFORGE @ ITEM_LEFTOVERS
+Level: 64
+Ability: ABILITY_FLASH_FIRE
+EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Nature: Modest
+- Thunderbolt
+- Flamethrower
+- Flash Cannon
+- Spark
+
+SPECIES_PSYNAPSE @ ITEM_LEFTOVERS
+Level: 64
+Ability: ABILITY_TRACE
+EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Nature: Modest
+- Thunderbolt
+- Psychic
+- Shock Wave
+- Electro Ball
+
+SPECIES_GALVANOX @ ITEM_SITRUS_BERRY
+Level: 66
+Ability: ABILITY_EFFECT_SPORE
+EVs: 64 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Nature: Modest
+- Thunderbolt
+- Sludge Bomb
+- Giga Drain
+- Thunder Wave
 
 === TRAINER_WATTSON_4 ===
 Name: WATTSON
@@ -24868,71 +24868,71 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
-SPECIES_CRYOBRA @ ITEM_NEVER_MELT_ICE
+SPECIES_QUILLOSSUS @ ITEM_NEVER_MELT_ICE
 Level: 69
-Ability: ABILITY_CORROSION
+Ability: ABILITY_STATIC
 EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-Nature: Jolly
-- Ice Spinner
-- Gunk Shot
-- Earthquake
-- Glare
-
-SPECIES_VELVENOM @ ITEM_BLACK_SLUDGE
-Level: 71
-Ability: ABILITY_TINTED_LENS
-EVs: 64 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Adamant
-- Leech Life
-- Gunk Shot
-- Psychic Fangs
-- Toxic
+- Arc Crash
+- Body Press
+- Thunder Wave
+- Spark
 
-SPECIES_VENOSHREW @ ITEM_BLACK_SLUDGE
+SPECIES_STRATOVOLT @ ITEM_LEFTOVERS
 Level: 71
-Ability: ABILITY_STRONG_JAW
-EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-Nature: Jolly
-- Gunk Shot
-- Crunch
-- Poison Jab
-- Toxic
-
-SPECIES_SMOGRE @ ITEM_BLACK_SLUDGE
-Level: 74
-Ability: ABILITY_ICE_BODY
+Ability: ABILITY_VOLT_ABSORB
 EVs: 64 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-Nature: Adamant
-- Ice Spinner
-- Gunk Shot
-- Earthquake
-- Toxic
-
-SPECIES_TOXIQUE @ ITEM_BLACK_SLUDGE
-Level: 74
-Ability: ABILITY_NEUTRALIZING_GAS
-EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Modest
-- Sludge Wave
-- Hyper Voice
 - Thunderbolt
-- Toxic
+- Air Slash
+- Energy Ball
+- Roost
 
-SPECIES_CHROMATOX @ ITEM_SITRUS_BERRY
-Level: 76
-Ability: ABILITY_CORROSION
+SPECIES_KINETRIC @ ITEM_LEFTOVERS
+Level: 71
+Ability: ABILITY_RECKLESS
+EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Nature: Adamant
+- Wild Charge
+- Close Combat
+- Bulk Up
+- Spark
+
+SPECIES_VOLTFORGE @ ITEM_LEFTOVERS
+Level: 74
+Ability: ABILITY_FLASH_FIRE
+EVs: 64 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Nature: Modest
+- Thunderbolt
+- Flamethrower
+- Flash Cannon
+- Spark
+
+SPECIES_PSYNAPSE @ ITEM_LEFTOVERS
+Level: 74
+Ability: ABILITY_TRACE
 EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Modest
-- Sludge Wave
-- Ice Beam
-- Shadow Ball
-- Toxic
+- Thunderbolt
+- Psychic
+- Shock Wave
+- Electro Ball
+
+SPECIES_GALVANOX @ ITEM_SITRUS_BERRY
+Level: 76
+Ability: ABILITY_EFFECT_SPORE
+EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Nature: Modest
+- Thunderbolt
+- Sludge Bomb
+- Giga Drain
+- Thunder Wave
 
 === TRAINER_WATTSON_5 ===
 Name: WATTSON
@@ -24944,71 +24944,71 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
-SPECIES_TOXIQUE @ ITEM_BLACK_SLUDGE
+SPECIES_QUILLOSSUS @ ITEM_LEFTOVERS
 Level: 75
-Ability: ABILITY_NEUTRALIZING_GAS
+Ability: ABILITY_STATIC
 EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Nature: Adamant
+- Arc Crash
+- Body Press
+- Thunder Wave
+- Spark
+
+SPECIES_STRATOVOLT @ ITEM_LEFTOVERS
+Level: 76
+Ability: ABILITY_VOLT_ABSORB
+EVs: 64 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Modest
-- Sludge Wave
-- Hyper Voice
 - Thunderbolt
-- Toxic
+- Air Slash
+- Energy Ball
+- Roost
 
-SPECIES_VELVENOM @ ITEM_BLACK_SLUDGE
+SPECIES_KINETRIC @ ITEM_NEVER_MELT_ICE
 Level: 76
-Ability: ABILITY_TINTED_LENS
-EVs: 64 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: ABILITY_RECKLESS
+EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Adamant
-- Leech Life
-- Gunk Shot
-- Psychic Fangs
-- Toxic
+- Wild Charge
+- Close Combat
+- Bulk Up
+- Spark
 
-SPECIES_CRYOBRA @ ITEM_NEVER_MELT_ICE
-Level: 76
-Ability: ABILITY_CORROSION
-EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-Nature: Jolly
-- Ice Spinner
-- Gunk Shot
-- Earthquake
-- Glare
-
-SPECIES_VENOSHREW @ ITEM_BLACK_SLUDGE
+SPECIES_VOLTFORGE @ ITEM_LEFTOVERS
 Level: 77
-Ability: ABILITY_STRONG_JAW
+Ability: ABILITY_FLASH_FIRE
 EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-Nature: Jolly
-- Gunk Shot
-- Crunch
-- Poison Jab
-- Toxic
+Nature: Modest
+- Thunderbolt
+- Flamethrower
+- Flash Cannon
+- Spark
 
-SPECIES_CHROMATOX @ ITEM_BLACK_SLUDGE
+SPECIES_PSYNAPSE @ ITEM_LEFTOVERS
 Level: 78
-Ability: ABILITY_CORROSION
+Ability: ABILITY_TRACE
 EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Modest
-- Sludge Wave
-- Ice Beam
-- Shadow Ball
-- Toxic
+- Thunderbolt
+- Psychic
+- Shock Wave
+- Electro Ball
 
-SPECIES_SMOGRE @ ITEM_SITRUS_BERRY
+SPECIES_GALVANOX @ ITEM_SITRUS_BERRY
 Level: 78
-Ability: ABILITY_ICE_BODY
+Ability: ABILITY_EFFECT_SPORE
 EVs: 64 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-Nature: Adamant
-- Ice Spinner
-- Gunk Shot
-- Earthquake
-- Toxic
+Nature: Modest
+- Thunderbolt
+- Sludge Bomb
+- Giga Drain
+- Thunder Wave
 
 === TRAINER_FLANNERY_2 ===
 Name: FLANNERY
@@ -26539,33 +26539,33 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-Rimadder
+SPECIES_FUNGLOW
 Level: 27
-Ability: Shed Skin
+Ability: ABILITY_EFFECT_SPORE
 EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-Nature: Jolly
-
-SPECIES_SMOGRE
-Level: 28
-Ability: Ice Body
-EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-Nature: Impish
-
-SPECIES_VENOSHREW
-Level: 28
-Ability: Poison Touch
-EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-Nature: Jolly
-
-SPECIES_CHROMATOX
-Level: 29
-Ability: Liquid Ooze
-EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
+
+SPECIES_BRISTORM
+Level: 28
+Ability: ABILITY_STATIC
+EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Nature: Adamant
+
+SPECIES_FULMIGALE
+Level: 28
+Ability: ABILITY_VOLT_ABSORB
+EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Nature: Modest
+
+SPECIES_PYRAMPERE
+Level: 29
+Ability: ABILITY_RECKLESS
+EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Nature: Adamant
 
 === TRAINER_DARIUS ===
 Name: DARIUS

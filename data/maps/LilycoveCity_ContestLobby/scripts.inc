@@ -310,6 +310,10 @@ LilycoveCity_ContestLobby_Movement_LinkArtistReturnToPlayer:
 
 @ EventScript_SpeakToContestReceptionist either ends or returns after a contest entry is submitted
 LilycoveCity_ContestLobby_EventScript_ContestReceptionist::
+	lockall
+	msgbox Afterlight_Text_ContestsClosed, MSGBOX_DEFAULT
+	releaseall
+	end
 	special ClearLinkContestFlags
 	specialvar VAR_RESULT, IsContestDebugActive  @ Always FALSE
 	goto_if_eq VAR_RESULT, TRUE, LilycoveCity_ContestLobby_EventScript_SetDebug
@@ -611,6 +615,10 @@ LilycoveCity_ContestLobby_EventScript_FaceOriginalDirection::
 	end
 
 LilycoveCity_ContestLobby_EventScript_LinkContestReceptionist::
+	lockall
+	msgbox Afterlight_Text_ContestsClosed, MSGBOX_DEFAULT
+	releaseall
+	end
 	special ClearLinkContestFlags
 	lock
 	faceplayer
@@ -1073,3 +1081,6 @@ LilycoveCity_ContestLobby_Text_MadePokeblocksWithFamily:
 	.string "I bet you can make smoother, better\n"
 	.string "{POKEBLOCK}S if you have more people.$"
 
+Afterlight_Text_ContestsClosed:
+	.string "Contest registration is closed.\n"
+	.string "Please enjoy the rest of your visit!$"

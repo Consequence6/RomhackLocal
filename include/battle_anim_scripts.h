@@ -1025,4 +1025,6 @@ extern const u8 gBattleAnimSpecial_MonToSubstitute[];
 extern const u8 gBattleAnimSpecial_CriticalCaptureBallThrow[];
 extern const u8 gBattleAnimGeneral_ProtectedItself[];
 
+extern const u8 gBattleAnimGeneral_Overgrowth[];
+
 #endif // GUARD_BATTLE_ANIM_SCRIPTS_H

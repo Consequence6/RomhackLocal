@@ -35058,3 +35058,12 @@ gBattleAnimGeneral_ProtectedItself::
 	waitforvisualfinish
 	clearmonbg ANIM_ATTACKER
 	end
+
+@ Overgrowth weather: green field pulse; restore palettes before returning.
+gBattleAnimGeneral_Overgrowth::
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, (F_PAL_BG | F_PAL_BATTLERS_2), 2, 0, 7, RGB(5, 24, 5)
+	waitforvisualfinish
+	delay 16
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, (F_PAL_BG | F_PAL_BATTLERS_2), 2, 7, 0, RGB(5, 24, 5)
+	waitforvisualfinish
+	end

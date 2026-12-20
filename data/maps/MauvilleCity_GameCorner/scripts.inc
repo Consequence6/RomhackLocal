@@ -246,30 +246,40 @@ MauvilleCity_GameCorner_EventScript_ChooseTMPrize::
 	end
 
 MauvilleCity_GameCorner_EventScript_TMLiquidation::
+	checkitem ITEM_TM_LIQUIDATION
+	goto_if_eq VAR_RESULT, TRUE, MauvilleCity_GameCorner_EventScript_TMAlreadyOwned
 	setvar VAR_TEMP_1, 1
 	bufferitemname STR_VAR_1, ITEM_TM_LIQUIDATION
 	setvar VAR_0x8004, ITEM_TM_LIQUIDATION
 	goto MauvilleCity_GameCorner_EventScript_ConfirmTMPrize
 
 MauvilleCity_GameCorner_EventScript_TMPsychic::
+	checkitem ITEM_TM_PSYCHIC
+	goto_if_eq VAR_RESULT, TRUE, MauvilleCity_GameCorner_EventScript_TMAlreadyOwned
 	setvar VAR_TEMP_1, 2
 	bufferitemname STR_VAR_1, ITEM_TM_PSYCHIC
 	setvar VAR_0x8004, ITEM_TM_PSYCHIC
 	goto MauvilleCity_GameCorner_EventScript_ConfirmTMPrize
 
 MauvilleCity_GameCorner_EventScript_TMFlamethrower::
+	checkitem ITEM_TM_FLAMETHROWER
+	goto_if_eq VAR_RESULT, TRUE, MauvilleCity_GameCorner_EventScript_TMAlreadyOwned
 	setvar VAR_TEMP_1, 3
 	bufferitemname STR_VAR_1, ITEM_TM_FLAMETHROWER
 	setvar VAR_0x8004, ITEM_TM_FLAMETHROWER
 	goto MauvilleCity_GameCorner_EventScript_ConfirmTMPrize
 
 MauvilleCity_GameCorner_EventScript_TMThunderbolt::
+	checkitem ITEM_TM_THUNDERBOLT
+	goto_if_eq VAR_RESULT, TRUE, MauvilleCity_GameCorner_EventScript_TMAlreadyOwned
 	setvar VAR_TEMP_1, 4
 	bufferitemname STR_VAR_1, ITEM_TM_THUNDERBOLT
 	setvar VAR_0x8004, ITEM_TM_THUNDERBOLT
 	goto MauvilleCity_GameCorner_EventScript_ConfirmTMPrize
 
 MauvilleCity_GameCorner_EventScript_TMIceBeam::
+	checkitem ITEM_TM_ICE_BEAM
+	goto_if_eq VAR_RESULT, TRUE, MauvilleCity_GameCorner_EventScript_TMAlreadyOwned
 	setvar VAR_TEMP_1, 5
 	bufferitemname STR_VAR_1, ITEM_TM_ICE_BEAM
 	setvar VAR_0x8004, ITEM_TM_ICE_BEAM
@@ -776,3 +786,11 @@ MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase:
 	.string "You can't play if you don't have\n"
 	.string "a COIN CASE.$"
 
+MauvilleCity_GameCorner_EventScript_TMAlreadyOwned::
+	msgbox MauvilleCity_GameCorner_Text_TMAlreadyOwned, MSGBOX_DEFAULT
+	release
+	end
+
+MauvilleCity_GameCorner_Text_TMAlreadyOwned:
+	.string "You already own that TM!\n"
+	.string "It can be used as often as you like.$"

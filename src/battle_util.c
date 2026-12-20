@@ -289,7 +289,7 @@ const struct BattleWeatherInfo gBattleWeatherInfo[BATTLE_WEATHER_COUNT] = {
         .moveStartMessage = B_MSG_STARTED_OVERGROWTH_MOVE,
         .endMessage = B_MSG_WEATHER_END_OVERGROWTH,
         .continuesMessage = B_MSG_WEATHER_TURN_OVERGROWTH,
-        .animation = 0,
+        .animation = B_ANIM_OVERGROWTH_CONTINUES,
         .type = BATTLE_WEATHER_OVERGROWTH,
     },
 };
