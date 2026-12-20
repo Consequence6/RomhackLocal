@@ -206,7 +206,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
-Riftjaw
+SPECIES_DRACOVORE
 Level: 57
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -385,7 +385,7 @@ EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
-Castform
+SPECIES_TEMPRAFORM
 Level: 57
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -563,7 +563,7 @@ EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
 
-Riftjaw
+SPECIES_DRACOVORE
 Level: 58
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
@@ -757,7 +757,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 Nature: Hardy
 
-Sedgeskit
+SPECIES_SKIMURAI
 Level: 22
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
@@ -1143,7 +1143,7 @@ EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Nature: Adamant
 
-Riftjaw
+SPECIES_DRACOVORE
 Level: 48
 EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
@@ -1590,7 +1590,7 @@ EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Modest
 
-Dinghoul
+SPECIES_WRECKQUIEM
 Level: 55
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -2201,7 +2201,7 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Riftjaw
+SPECIES_DRACOVORE
 Level: 45
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -2877,7 +2877,7 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-Castform
+SPECIES_TEMPRAFORM
 Level: 38
 EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
@@ -4146,7 +4146,7 @@ EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Jolly
 
-Dinghoul
+SPECIES_WRECKQUIEM
 Level: 55
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -4687,7 +4687,7 @@ EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Careful
 
-Clay Grub
+SPECIES_BASTIBEETLE
 Level: 34
 Ability: Sturdy
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
@@ -5064,7 +5064,7 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Riftjaw
+SPECIES_DRACOVORE
 Level: 55
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -5185,7 +5185,7 @@ EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
-Riftjaw
+SPECIES_DRACOVORE
 Level: 58
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
@@ -5549,7 +5549,7 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Riftjaw
+SPECIES_DRACOVORE
 Level: 45
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -5583,7 +5583,7 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Sedgeskit
+SPECIES_SKIMURAI
 Level: 55
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -6673,7 +6673,7 @@ EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Impish
 
-Clay Grub
+SPECIES_KILNSCARAB
 Level: 30
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
@@ -6765,7 +6765,7 @@ EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Jolly
 
-Clay Grub
+SPECIES_BASTIBEETLE
 Level: 34
 Ability: Sturdy
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
@@ -6932,7 +6932,7 @@ EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Impish
 
-Dinghoul
+SPECIES_WRECKQUIEM
 Level: 47
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -7050,7 +7050,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
 
-Sedgeskit
+SPECIES_SKIMURAI
 Level: 53
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
@@ -7091,7 +7091,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 20 SpA / 0 SpD / 12 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Timid
 
-Clay Grub
+SPECIES_KILNSCARAB
 Level: 25
 EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -7106,7 +7106,7 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Sedgeskit
+SPECIES_SKIMURAI
 Level: 40
 EVs: 0 HP / 52 Atk / 0 Def / 0 SpA / 0 SpD / 44 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -8488,7 +8488,7 @@ Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-SPECIES_CINDILLO @ ITEM_ORAN_BERRY
+SPECIES_PYROSCALE @ ITEM_ORAN_BERRY
 Level: 34
 Ability: ABILITY_STAMINA
 EVs: 96 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -8553,7 +8553,7 @@ Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-SPECIES_POSSHELL @ ITEM_LEFTOVERS
+SPECIES_MATRIOSSUM @ ITEM_LEFTOVERS
 Level: 40
 Ability: ABILITY_THICK_FAT
 EVs: 128 HP / 0 Atk / 128 Def / 0 SpA / 0 SpD / 0 Spe
@@ -9736,7 +9736,7 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-Dinghoul @ Sitrus Berry
+SPECIES_WRECKQUIEM @ Sitrus Berry
 Level: 50
 Ability: Steelworker
 EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -10506,7 +10506,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
-Sedgeskit
+SPECIES_SKIMURAI
 Level: 22
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -10724,7 +10724,7 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Sedgeskit
+SPECIES_SKIMURAI
 Level: 24
 EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -10881,7 +10881,7 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move / Try To Faint
 
-Riftjaw
+SPECIES_DRACOVORE
 Level: 46
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -10946,7 +10946,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Timid
 
-Riftjaw
+SPECIES_DRACOVORE
 Level: 62
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -11530,7 +11530,7 @@ EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Careful
 
-Castform
+SPECIES_TEMPRAFORM
 Level: 40
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
@@ -11832,7 +11832,7 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Castform
+SPECIES_TEMPRAFORM
 Level: 58
 EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
@@ -11959,7 +11959,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
-Riftjaw
+SPECIES_DRACOVORE
 Level: 72
 Ability: Water Absorb
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -11988,7 +11988,7 @@ EVs: 0 HP / 164 Atk / 0 Def / 0 SpA / 0 SpD / 156 Spe
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 Nature: Jolly
 
-Riftjaw @ Sitrus Berry
+SPECIES_DRACOVORE @ Sitrus Berry
 Level: 58
 Ability: Water Absorb
 EVs: 164 HP / 156 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -12434,7 +12434,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
-Sedgeskit
+SPECIES_SKIMURAI
 Level: 55
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -12875,7 +12875,7 @@ EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
 
-Sedgeskit
+SPECIES_SKIMURAI
 Level: 30
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
@@ -13359,7 +13359,7 @@ EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Adamant
 
-Sedgeskit
+SPECIES_SKIMURAI
 Level: 35
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
@@ -14010,7 +14010,7 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
 
-Riftjaw
+SPECIES_DRACOVORE
 Level: 61
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -14060,7 +14060,7 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Sedgeskit
+SPECIES_SKIMURAI
 Level: 59
 EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -14612,7 +14612,7 @@ EVs: 48 HP / 48 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Adamant
 
-Dinghoul
+SPECIES_WRECKQUIEM
 Level: 40
 EVs: 52 HP / 44 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -16624,7 +16624,7 @@ EVs: 0 HP / 8 Atk / 0 Def / 8 SpA / 0 SpD / 16 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Nature: Naive
 
-Clay Grub
+SPECIES_KILNSCARAB
 Level: 24
 EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
@@ -18081,7 +18081,7 @@ EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Careful
 
-Riftjaw
+SPECIES_DRACOVORE
 Level: 61
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -18688,7 +18688,7 @@ EVs: 132 HP / 0 Atk / 0 Def / 0 SpA / 124 SpD / 0 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Calm
 
-Dinghoul
+SPECIES_WRECKQUIEM
 Level: 60
 EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
@@ -19536,7 +19536,7 @@ EVs: 32 HP / 32 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
 
-Clay Grub
+SPECIES_KILNSCARAB
 Level: 31
 Ability: Sturdy
 EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
@@ -20999,7 +20999,7 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Riftjaw
+SPECIES_DRACOVORE
 Level: 60
 EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
@@ -21110,7 +21110,7 @@ EVs: 196 HP / 0 Atk / 188 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 Nature: Impish
 
-Dinghoul @ Sitrus Berry
+SPECIES_WRECKQUIEM @ Sitrus Berry
 Level: 63
 Ability: Steelworker
 EVs: 196 HP / 188 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -21202,13 +21202,13 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Riftjaw
+SPECIES_DRACOVORE
 Level: 61
 EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Adamant
 
-Sedgeskit
+SPECIES_SKIMURAI
 Level: 62
 EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
@@ -21315,7 +21315,7 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
 
-Riftjaw
+SPECIES_DRACOVORE
 Level: 61
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -21599,7 +21599,7 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Dinghoul
+SPECIES_WRECKQUIEM
 Level: 55
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -21722,7 +21722,7 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Castform
+SPECIES_TEMPRAFORM
 Level: 41
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
@@ -22207,7 +22207,7 @@ EVs: 32 HP / 0 Atk / 32 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Impish
 
-Sedgeskit
+SPECIES_SKIMURAI
 Level: 30
 Ability: Swift Swim
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
@@ -23050,7 +23050,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
-Sedgeskit
+SPECIES_SKIMURAI
 Level: 39
 Ability: Swift Swim
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -23085,7 +23085,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
-Sedgeskit
+SPECIES_SKIMURAI
 Level: 42
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -23160,7 +23160,7 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Castform
+SPECIES_TEMPRAFORM
 Level: 41
 EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
@@ -24130,9 +24130,8 @@ Nature: Modest
 - Psychic
 - Light Screen
 
-SPECIES_CRYSONER @ ITEM_HARD_STONE
+SPECIES_THRALLETHYST @ ITEM_HARD_STONE
 Level: 50
-Ability: ABILITY_BATTLE_ARMOR
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Modest
@@ -26648,7 +26647,7 @@ EVs: 68 HP / 0 Atk / 0 Def / 0 SpA / 60 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Calm
 
-Etchling
+SPECIES_GEOGRYPH
 Level: 85
 EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -27229,7 +27228,7 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-Dinghoul
+SPECIES_WRECKQUIEM
 Level: 52
 EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
@@ -27701,7 +27700,7 @@ EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
 
-Dinghoul
+SPECIES_WRECKQUIEM
 Level: 52
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe

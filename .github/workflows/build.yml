@@ -172,6 +172,9 @@ jobs:
       - name: Check rival starter matchups
         run: python3 tools/check_rival_starters.py
 
+      - name: Check trainer evolution stages
+        run: python3 tools/check_trainer_evolutions.py
+
       - name: Check that SUMMARY.md includes markdown doc files
         run: python3 .github/docs_validate/inclusive_summary.py
 
