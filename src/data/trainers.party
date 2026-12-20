@@ -667,7 +667,7 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Modest
 
-Piflet
+SPECIES_MAGPILLAGE
 Level: 47
 Ability: Pickpocket
 EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
@@ -1391,7 +1391,7 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_PYROPHITE
+SPECIES_PYROETTE
 Level: 44
 EVs: 0 HP / 16 Atk / 0 Def / 16 SpA / 0 SpD / 32 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
@@ -1414,7 +1414,7 @@ EVs: 36 HP / 0 Atk / 0 Def / 0 SpA / 28 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Calm
 
-Bulliont
+SPECIES_HOARDOPTERA
 Level: 45
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
@@ -2754,7 +2754,7 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-Rimadder
+SPECIES_CRYOBRA
 Level: 36
 EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
@@ -3054,7 +3054,7 @@ Items: Super Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-Kindlit
+SPECIES_CINDACOTTA
 Level: 30
 EVs: 68 HP / 0 Atk / 0 Def / 0 SpA / 60 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
@@ -4111,7 +4111,7 @@ EVs: 0 HP / 16 Atk / 0 Def / 16 SpA / 0 SpD / 32 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Naive
 
-Kindlit
+SPECIES_CINDACOTTA
 Level: 34
 Ability: Flame Body
 EVs: 36 HP / 0 Atk / 0 Def / 0 SpA / 28 SpD / 0 Spe
@@ -4636,7 +4636,7 @@ EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Jolly
 
-Pyrophite
+SPECIES_PYROETTE
 Level: 43
 EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
@@ -4658,7 +4658,7 @@ EVs: 80 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Adamant
 
-Rimadder
+SPECIES_CRYOBRA
 Level: 57
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -6408,7 +6408,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Timid
 
-SPECIES_PYROPHITE
+SPECIES_PYROETTE
 Level: 36
 EVs: 0 HP / 16 Atk / 0 Def / 16 SpA / 0 SpD / 32 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
@@ -6443,7 +6443,7 @@ EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Jolly
 
-Kindlit
+SPECIES_CINDACOTTA
 Level: 36
 EVs: 36 HP / 0 Atk / 0 Def / 0 SpA / 28 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
@@ -6471,7 +6471,7 @@ EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Modest
 
-SPECIES_PYROPHITE
+SPECIES_PYROETTE
 Level: 36
 EVs: 0 HP / 16 Atk / 0 Def / 16 SpA / 0 SpD / 32 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
@@ -7464,7 +7464,7 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Solrock
+SPECIES_CORONOVA
 Level: 54
 EVs: 48 HP / 0 Atk / 24 Def / 0 SpA / 24 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -7509,7 +7509,7 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Lunatone
+SPECIES_LUNACLYSM
 Level: 45
 EVs: 68 HP / 0 Atk / 0 Def / 0 SpA / 60 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -7622,7 +7622,7 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Lunatone
+SPECIES_LUNACLYSM
 Level: 63
 EVs: 84 HP / 0 Atk / 0 Def / 0 SpA / 76 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -7684,7 +7684,7 @@ EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
-Solrock
+SPECIES_CORONOVA
 Level: 65
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
@@ -7746,7 +7746,7 @@ EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Modest
 
-Solrock
+SPECIES_CORONOVA
 Level: 56
 Ability: Levitate
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
@@ -9132,9 +9132,8 @@ EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Calm
 
-Rimadder
+SPECIES_CRYOBRA
 Level: 52
-Ability: Shed Skin
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Jolly
@@ -9338,7 +9337,7 @@ Music: Twins
 Double Battle: No
 AI: Check Bad Move
 
-Bulliont
+SPECIES_HOARDOPTERA
 Level: 78
 EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -9361,7 +9360,7 @@ EVs: 100 HP / 0 Atk / 0 Def / 0 SpA / 92 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Calm
 
-Kindlit
+SPECIES_CINDACOTTA
 Level: 79
 EVs: 100 HP / 0 Atk / 0 Def / 0 SpA / 92 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -9607,7 +9606,7 @@ Music: Twins
 Double Battle: No
 AI: Check Bad Move
 
-Bulliont
+SPECIES_HOARDOPTERA
 Level: 36
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
@@ -9715,7 +9714,7 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-Bulliont
+SPECIES_HOARDOPTERA
 Level: 45
 EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
@@ -9837,7 +9836,7 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
-Piflet
+SPECIES_MAGPILLAGE
 Level: 34
 EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
@@ -11966,7 +11965,7 @@ EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
 
-Pyrophite
+SPECIES_PYROETTE
 Level: 73
 Ability: Overgrow
 EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
@@ -12677,7 +12676,7 @@ EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Impish
 
-Piflet
+SPECIES_MAGPILLAGE
 Level: 61
 EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -12927,7 +12926,7 @@ Gender: Male
 Music: Suspicious
 Double Battle: No
 
-Bulliont
+SPECIES_HOARDOPTERA
 Level: 39
 EVs: 52 HP / 44 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -13254,7 +13253,7 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Piflet
+SPECIES_MAGPILLAGE
 Level: 28
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -14334,7 +14333,7 @@ EVs: 0 HP / 16 Atk / 0 Def / 16 SpA / 0 SpD / 32 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Naive
 
-Pyrophite
+SPECIES_PYROETTE
 Level: 37
 Ability: Overgrow
 EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
@@ -14362,7 +14361,7 @@ EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Jolly
 
-Pyrophite
+SPECIES_PYROETTE
 Level: 37
 Ability: Overgrow
 EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
@@ -15387,9 +15386,8 @@ EVs: 160 HP / 0 Atk / 80 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Careful
 
-Rimadder
+SPECIES_CRYOBRA
 Level: 57
-Ability: Shed Skin
 EVs: 0 HP / 164 Atk / 0 Def / 0 SpA / 0 SpD / 156 Spe
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 Nature: Jolly
@@ -15448,7 +15446,7 @@ EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Nature: Adamant
 
-Bulliont
+SPECIES_HOARDOPTERA
 Level: 60
 Ability: Strong Jaw
 EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -16940,7 +16938,7 @@ EVs: 16 HP / 0 Atk / 8 Def / 0 SpA / 8 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Careful
 
-Kindlit
+SPECIES_CINDACOTTA
 Level: 25
 EVs: 20 HP / 0 Atk / 0 Def / 0 SpA / 12 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -17208,7 +17206,7 @@ EVs: 52 HP / 0 Atk / 0 Def / 44 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
 
-Rimadder
+SPECIES_CRYOBRA
 Level: 40
 EVs: 0 HP / 52 Atk / 0 Def / 0 SpA / 0 SpD / 44 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -17346,7 +17344,7 @@ EVs: 52 HP / 0 Atk / 0 Def / 44 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Modest
 
-Bulliont
+SPECIES_HOARDOPTERA
 Level: 39
 EVs: 52 HP / 44 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -17754,7 +17752,7 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Kindlit
+SPECIES_CINDACOTTA
 Level: 32
 EVs: 36 HP / 0 Atk / 0 Def / 0 SpA / 28 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
@@ -17960,7 +17958,7 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-Rimadder
+SPECIES_CRYOBRA
 Level: 60
 EVs: 0 HP / 196 Atk / 0 Def / 0 SpA / 0 SpD / 188 Spe
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
@@ -18248,7 +18246,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Timid
 
-Solrock
+SPECIES_CORONOVA
 Level: 65
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
@@ -18438,7 +18436,7 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Lunatone
+SPECIES_LUNACLYSM
 Level: 63
 EVs: 84 HP / 0 Atk / 0 Def / 0 SpA / 76 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -18537,9 +18535,8 @@ EVs: 132 HP / 0 Atk / 124 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 Nature: Impish
 
-Rimadder
+SPECIES_CRYOBRA
 Level: 60
-Ability: Shed Skin
 EVs: 0 HP / 132 Atk / 0 Def / 0 SpA / 0 SpD / 124 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Jolly
@@ -18653,7 +18650,7 @@ EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
 
-Kindlit
+SPECIES_CINDACOTTA
 Level: 35
 EVs: 68 HP / 0 Atk / 0 Def / 0 SpA / 60 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
@@ -18793,7 +18790,7 @@ Nature: Modest
 - Smokescreen
 - Psyshock
 
-Boribble @ Sitrus Berry
+SPECIES_ORTHAUGER @ Sitrus Berry
 Level: 57
 Ability: Earth Eater
 EVs: 164 HP / 0 Atk / 156 Def / 0 SpA / 0 SpD / 0 Spe
@@ -19265,7 +19262,7 @@ EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Jolly
 
-Bulliont
+SPECIES_HOARDOPTERA
 Level: 45
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -19436,7 +19433,7 @@ EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Adamant
 
-Bulliont
+SPECIES_HOARDOPTERA
 Level: 45
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
@@ -20168,7 +20165,7 @@ EVs: 0 HP / 16 Atk / 0 Def / 16 SpA / 0 SpD / 32 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Naive
 
-Pyrophite
+SPECIES_PYROETTE
 Level: 36
 Ability: Overgrow
 EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
@@ -20480,7 +20477,7 @@ EVs: 224 HP / 0 Atk / 112 Def / 0 SpA / 112 SpD / 0 Spe
 IVs: 23 HP / 23 Atk / 23 Def / 23 SpA / 23 SpD / 23 Spe
 Nature: Careful
 
-SPECIES_PYROPHITE
+SPECIES_PYROETTE
 Level: 78
 EVs: 0 HP / 112 Atk / 0 Def / 112 SpA / 0 SpD / 224 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
@@ -21450,7 +21447,7 @@ EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
 
-Bulliont
+SPECIES_HOARDOPTERA
 Level: 72
 EVs: 36 HP / 28 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
@@ -22185,7 +22182,7 @@ EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Jolly
 
-Piflet
+SPECIES_MAGPILLAGE
 Level: 30
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
@@ -22257,7 +22254,7 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Piflet
+SPECIES_MAGPILLAGE
 Level: 28
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
@@ -22930,7 +22927,7 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-SPECIES_PYROPHITE
+SPECIES_PYROETTE
 Level: 53
 EVs: 0 HP / 80 Atk / 0 Def / 80 SpA / 0 SpD / 160 Spe
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
@@ -23010,7 +23007,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 Multi Party: Half
 
-SPECIES_PYROPHITE
+SPECIES_PYROETTE
 Level: 63
 EVs: 0 HP / 96 Atk / 0 Def / 96 SpA / 0 SpD / 192 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
@@ -23029,7 +23026,7 @@ EVs: 196 HP / 0 Atk / 188 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
 Nature: Impish
 
-Boribble
+SPECIES_ORTHAUGER
 Level: 64
 EVs: 196 HP / 0 Atk / 188 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
@@ -23375,7 +23372,7 @@ EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Careful
 
-Kindlit
+SPECIES_CINDACOTTA
 Level: 30
 Ability: Flame Body
 EVs: 36 HP / 0 Atk / 0 Def / 0 SpA / 28 SpD / 0 Spe
@@ -23478,9 +23475,8 @@ EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Impish
 
-Rimadder
+SPECIES_CRYOBRA
 Level: 41
-Ability: Shed Skin
 EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Jolly
@@ -23717,14 +23713,14 @@ EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 Nature: Adamant
 
-Bulliont
+SPECIES_HOARDOPTERA
 Level: 59
 Ability: Strong Jaw
 EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Adamant
 
-Rimadder
+SPECIES_CRYOBRA
 Level: 60
 EVs: 0 HP / 132 Atk / 0 Def / 0 SpA / 0 SpD / 124 Spe
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
@@ -23773,7 +23769,7 @@ EVs: 68 HP / 0 Atk / 0 Def / 0 SpA / 60 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Calm
 
-SPECIES_PYROPHITE
+SPECIES_PYROETTE
 Level: 44
 EVs: 0 HP / 32 Atk / 0 Def / 32 SpA / 0 SpD / 64 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
@@ -24216,7 +24212,7 @@ Nature: Adamant
 - Earthquake
 - Iron Defense
 
-SPECIES_LUNATONE @ ITEM_HARD_STONE
+SPECIES_LUNACLYSM @ ITEM_HARD_STONE
 Level: 59
 Ability: ABILITY_LEVITATE
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -24335,7 +24331,7 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
-SPECIES_SOLROCK @ ITEM_HARD_STONE
+SPECIES_CORONOVA @ ITEM_HARD_STONE
 Level: 71
 Ability: ABILITY_LEVITATE
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -26083,7 +26079,7 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
-SPECIES_SOLROCK @ ITEM_HARD_STONE
+SPECIES_CORONOVA @ ITEM_HARD_STONE
 Level: 79
 Ability: ABILITY_LEVITATE
 EVs: 252 HP / 252 Atk / 4 Def / 0 SpA / 0 SpD / 0 Spe
@@ -26094,7 +26090,7 @@ Nature: Adamant
 - Flare Blitz
 - Earthquake
 
-SPECIES_LUNATONE @ ITEM_HARD_STONE
+SPECIES_LUNACLYSM @ ITEM_HARD_STONE
 Level: 80
 Ability: ABILITY_LEVITATE
 EVs: 252 HP / 4 Atk / 0 Def / 252 SpA / 0 SpD / 0 Spe
@@ -26630,7 +26626,7 @@ EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
 
-Bulliont
+SPECIES_HOARDOPTERA
 Level: 84
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -27559,7 +27555,7 @@ EVs: 0 HP / 24 Atk / 0 Def / 24 SpA / 0 SpD / 48 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Naive
 
-Bulliont
+SPECIES_HOARDOPTERA
 Level: 40
 EVs: 52 HP / 44 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe

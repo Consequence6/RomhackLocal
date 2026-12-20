@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check every trainer Pokemon against unconditional level-based evolution rules."""
+"""Check all trainer levels and special-method NPC evolution stages."""
 from pathlib import Path
 import re,json,collections
 root=Path(__file__).resolve().parents[1];info={};alias={};evos={}
@@ -9,9 +9,14 @@ for p in (root/'src/data/pokemon/species_info').glob('*.h'):
   if n:alias.setdefault(n[1].upper(),sid)
   e=re.search(r'\.evolutions\s*=\s*EVOLUTION\(\{EVO_LEVEL,\s*(\d+),\s*SPECIES_(\w+)\}\)',b)
   if e:evos[sid]=(int(e[1]),e[2])
+# NPC-only standards; player evolution mechanics remain unchanged.
+NPC_SPECIAL_EVOLUTIONS = {'PIFLET': (26, ('MAGPILLAGE',)), 'KINDLIT': (24, ('CINDACOTTA',)), 'RIMADDER': (36, ('CRYOBRA',)), 'BULLIONT': (36, ('HOARDOPTERA',)), 'PYROPHITE': (36, ('CHLORAFLORA', 'PYROETTE')), 'ORTHWORM': (36, ('ORTHAUGER',)), 'SOLROCK': (40, ('CORONOVA',)), 'LUNATONE': (40, ('LUNACLYSM',))}
+
 def evolve(sid,level):
  seen=set()
  while sid in evos and level>=evos[sid][0] and sid not in seen:seen.add(sid);sid=evos[sid][1]
+ if sid in NPC_SPECIAL_EVOLUTIONS and level >= NPC_SPECIAL_EVOLUTIONS[sid][0]:
+  return NPC_SPECIAL_EVOLUTIONS[sid][1][0]
  return sid
 
 if __name__ == '__main__':
@@ -38,4 +43,4 @@ if __name__ == '__main__':
         errors.append(f'Parsed {count} of {expected} trainer Pokemon')
     if errors:
         raise SystemExit('\n'.join(errors))
-    print(f'PASS: {team_count} teams, {count} Pokemon; no overdue unconditional level evolutions.')
+    print(f'PASS: {team_count} teams, {count} Pokemon; no overdue level evolutions or special-method NPC stages.')
