@@ -363,6 +363,11 @@ s32 AfterlightAbilityEffect(enum AbilityEffect event, enum BattlerId battler, en
     {
         if (ability == ABILITY_SHIFTING_SANDS)
         {
+            // Form changes also run switch-in ability checks. Only a real
+            // entry may start sandstorm; otherwise a sun-driven form change
+            // immediately reverts its own weather and repeats the move canceler.
+            if (!gBattleStruct->battlerState[battler].switchIn)
+                return 0;
             if (TryChangeBattleWeather(battler, BATTLE_WEATHER_SANDSTORM, ability) != WEATHER_FAILURE_SUCCESS) return 0;
             gBattlerAbility = gBattleScripting.battler = battler;
             BattleScriptCall(BattleScript_WeatherAbilityActivates);

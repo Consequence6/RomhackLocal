@@ -2090,6 +2090,11 @@ static const u16 sAfterlightAuditSILTSEERTeachableLearnset[] = {
     MOVE_ZEN_HEADBUTT,
     MOVE_HIGH_HORSEPOWER,
     MOVE_SCORCHING_SANDS,
+    MOVE_FLAME_CHARGE,
+    MOVE_FLAMETHROWER,
+    MOVE_FIRE_BLAST,
+    MOVE_MYSTICAL_FIRE,
+    MOVE_AURA_SPHERE,
     MOVE_UNAVAILABLE,
 };
 static const struct LevelUpMove sAfterlightAuditDJINOLITHLevelUpLearnset[] = {
@@ -2177,6 +2182,11 @@ static const u16 sAfterlightAuditDJINOLITHTeachableLearnset[] = {
     MOVE_ZEN_HEADBUTT,
     MOVE_HIGH_HORSEPOWER,
     MOVE_SCORCHING_SANDS,
+    MOVE_FLAME_CHARGE,
+    MOVE_FLAMETHROWER,
+    MOVE_FIRE_BLAST,
+    MOVE_MYSTICAL_FIRE,
+    MOVE_AURA_SPHERE,
     MOVE_UNAVAILABLE,
 };
 static const struct LevelUpMove sAfterlightAuditBELDENTLevelUpLearnset[] = {
