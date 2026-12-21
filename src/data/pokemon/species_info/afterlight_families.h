@@ -219,9 +219,9 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_NIPPENT] = {
-        .baseHP = 40, .baseAttack = 57, .baseDefense = 40, .baseSpAttack = 41, .baseSpDefense = 45, .baseSpeed = 77,
+        .baseHP = 42, .baseAttack = 60, .baseDefense = 42, .baseSpAttack = 43, .baseSpDefense = 47, .baseSpeed = 81,
         .types = MON_TYPES(TYPE_ICE),
-        .catchRate = 120, .expYield = 60, .evYield_Speed = 1,
+        .catchRate = 120, .expYield = 63, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SHED_SKIN, ABILITY_STRONG_JAW, ABILITY_MERCILESS }, .bodyColor = BODY_COLOR_GRAY,
@@ -238,12 +238,12 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditNIPPENTLevelUpLearnset, .teachableLearnset = sAfterlightAuditNIPPENTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 19, SPECIES_RIMADDER}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_RIMADDER}),
     },
     [SPECIES_RIMADDER] = {
-        .baseHP = 55, .baseAttack = 80, .baseDefense = 55, .baseSpAttack = 55, .baseSpDefense = 60, .baseSpeed = 95,
+        .baseHP = 59, .baseAttack = 86, .baseDefense = 59, .baseSpAttack = 59, .baseSpDefense = 65, .baseSpeed = 102,
         .types = MON_TYPES(TYPE_ICE, TYPE_POISON),
-        .catchRate = 120, .expYield = 142, .evYield_Speed = 1,
+        .catchRate = 120, .expYield = 153, .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SHED_SKIN, ABILITY_STRONG_JAW, ABILITY_MERCILESS }, .bodyColor = BODY_COLOR_GRAY,
@@ -260,7 +260,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditRIMADDERLevelUpLearnset, .teachableLearnset = sAfterlightAuditRIMADDERTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_CRYOBRA, CONDITIONS({IF_MIN_OVERWORLD_STEPS, 2000})}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 45, SPECIES_CRYOBRA}),
     },
     [SPECIES_CRYOBRA] = {
         .baseHP = 70, .baseAttack = 110, .baseDefense = 70, .baseSpAttack = 75, .baseSpDefense = 80, .baseSpeed = 120,
@@ -284,9 +284,9 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_SLUSHLING] = {
-        .baseHP = 74, .baseAttack = 47, .baseDefense = 78, .baseSpAttack = 45, .baseSpDefense = 60, .baseSpeed = 26,
+        .baseHP = 75, .baseAttack = 48, .baseDefense = 79, .baseSpAttack = 46, .baseSpDefense = 61, .baseSpeed = 26,
         .types = MON_TYPES(TYPE_ICE, TYPE_POISON),
-        .catchRate = 120, .expYield = 66, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 67, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_ICE_BODY, ABILITY_LIQUID_OOZE, ABILITY_TOXIC_DEBRIS }, .bodyColor = BODY_COLOR_GRAY,
@@ -303,7 +303,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditSLUSHLINGLevelUpLearnset, .teachableLearnset = sAfterlightAuditSLUSHLINGTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_SMOGRE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_SMOGRE}),
     },
     [SPECIES_SMOGRE] = {
         .baseHP = 105, .baseAttack = 75, .baseDefense = 110, .baseSpAttack = 65, .baseSpDefense = 80, .baseSpeed = 65,
@@ -346,7 +346,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditCAIRNLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditCAIRNLETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_BARROWRAITH}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_BARROWRAITH}),
     },
     [SPECIES_BARROWRAITH] = {
         .baseHP = 90, .baseAttack = 45, .baseDefense = 110, .baseSpAttack = 110, .baseSpDefense = 115, .baseSpeed = 30,
@@ -411,12 +411,12 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditCRYSONERLevelUpLearnset, .teachableLearnset = sAfterlightAuditCRYSONERTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 33, SPECIES_THRALLETHYST}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 41, SPECIES_THRALLETHYST}),
     },
     [SPECIES_THRALLETHYST] = {
-        .baseHP = 95, .baseAttack = 40, .baseDefense = 80, .baseSpAttack = 120, .baseSpDefense = 80, .baseSpeed = 65,
+        .baseHP = 98, .baseAttack = 41, .baseDefense = 83, .baseSpAttack = 124, .baseSpDefense = 82, .baseSpeed = 67,
         .types = MON_TYPES(TYPE_ROCK, TYPE_GHOST),
-        .catchRate = 45, .expYield = 250, .evYield_SpAttack = 2,
+        .catchRate = 45, .expYield = 258, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_UNSHACKLED, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_GRAY,
@@ -437,9 +437,9 @@
         .formChangeTable = sAfterlightThrallethystFormChangeTable,
     },
     [SPECIES_THRALLETHYST_UNBOUND] = {
-        .baseHP = 95, .baseAttack = 40, .baseDefense = 80, .baseSpAttack = 120, .baseSpDefense = 80, .baseSpeed = 65,
+        .baseHP = 98, .baseAttack = 41, .baseDefense = 83, .baseSpAttack = 124, .baseSpDefense = 82, .baseSpeed = 67,
         .types = MON_TYPES(TYPE_ROCK, TYPE_GHOST),
-        .catchRate = 45, .expYield = 250, .evYield_SpAttack = 2,
+        .catchRate = 45, .expYield = 258, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_UNSHACKLED, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_GRAY,
@@ -460,9 +460,9 @@
         .formChangeTable = sAfterlightThrallethystFormChangeTable,
     },
     [SPECIES_SILKETCH] = {
-        .baseHP = 50, .baseAttack = 46, .baseDefense = 48, .baseSpAttack = 62, .baseSpDefense = 62, .baseSpeed = 52,
+        .baseHP = 55, .baseAttack = 50, .baseDefense = 52, .baseSpAttack = 68, .baseSpDefense = 68, .baseSpeed = 57,
         .types = MON_TYPES(TYPE_BUG),
-        .catchRate = 120, .expYield = 64, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 70, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_COMPOUND_EYES, ABILITY_SWARM, ABILITY_PLUS }, .bodyColor = BODY_COLOR_GRAY,
@@ -479,7 +479,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditSILKETCHLevelUpLearnset, .teachableLearnset = sAfterlightAuditSILKETCHTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_MOSAIGON}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 44, SPECIES_MOSAIGON}),
     },
     [SPECIES_MOSAIGON] = {
         .baseHP = 75, .baseAttack = 75, .baseDefense = 65, .baseSpAttack = 115, .baseSpDefense = 95, .baseSpeed = 110,
@@ -503,9 +503,9 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_AURMITE] = {
-        .baseHP = 45, .baseAttack = 75, .baseDefense = 60, .baseSpAttack = 30, .baseSpDefense = 45, .baseSpeed = 45,
+        .baseHP = 47, .baseAttack = 79, .baseDefense = 63, .baseSpAttack = 32, .baseSpDefense = 47, .baseSpeed = 47,
         .types = MON_TYPES(TYPE_BUG, TYPE_STEEL),
-        .catchRate = 120, .expYield = 60, .evYield_Attack = 1,
+        .catchRate = 120, .expYield = 63, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_STRONG_JAW, ABILITY_PICKUP, ABILITY_PICKPOCKET }, .bodyColor = BODY_COLOR_GRAY,
@@ -522,12 +522,12 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditAURMITELevelUpLearnset, .teachableLearnset = sAfterlightAuditAURMITETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 19, SPECIES_BULLIONT}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_BULLIONT}),
     },
     [SPECIES_BULLIONT] = {
-        .baseHP = 65, .baseAttack = 100, .baseDefense = 90, .baseSpAttack = 40, .baseSpDefense = 60, .baseSpeed = 55,
+        .baseHP = 68, .baseAttack = 105, .baseDefense = 94, .baseSpAttack = 42, .baseSpDefense = 63, .baseSpeed = 58,
         .types = MON_TYPES(TYPE_BUG, TYPE_STEEL),
-        .catchRate = 120, .expYield = 143, .evYield_Attack = 1,
+        .catchRate = 120, .expYield = 150, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_STRONG_JAW, ABILITY_PICKUP, ABILITY_PICKPOCKET }, .bodyColor = BODY_COLOR_GRAY,
@@ -544,7 +544,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditBULLIONTLevelUpLearnset, .teachableLearnset = sAfterlightAuditBULLIONTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_HOARDOPTERA, CONDITIONS({IF_USED_MOVE_X_TIMES, MOVE_PAY_DAY, 20})}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 46, SPECIES_HOARDOPTERA, CONDITIONS({IF_USED_MOVE_X_TIMES, MOVE_PAY_DAY, 20})}),
     },
     [SPECIES_HOARDOPTERA] = {
         .baseHP = 90, .baseAttack = 130, .baseDefense = 120, .baseSpAttack = 45, .baseSpDefense = 85, .baseSpeed = 45,
@@ -587,7 +587,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditKINDLITLevelUpLearnset, .teachableLearnset = sAfterlightAuditKINDLITTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_CINDACOTTA, CONDITIONS({IF_MIN_FRIENDSHIP, FRIENDSHIP_EVO_THRESHOLD})}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_CINDACOTTA, CONDITIONS({IF_MIN_FRIENDSHIP, FRIENDSHIP_EVO_THRESHOLD})}),
     },
     [SPECIES_CINDACOTTA] = {
         .baseHP = 95, .baseAttack = 65, .baseDefense = 85, .baseSpAttack = 95, .baseSpDefense = 125, .baseSpeed = 35,
@@ -611,9 +611,9 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_ROUXIE] = {
-        .baseHP = 60, .baseAttack = 43, .baseDefense = 50, .baseSpAttack = 82, .baseSpDefense = 62, .baseSpeed = 33,
+        .baseHP = 61, .baseAttack = 44, .baseDefense = 51, .baseSpAttack = 83, .baseSpDefense = 63, .baseSpeed = 33,
         .types = MON_TYPES(TYPE_WATER, TYPE_FAIRY),
-        .catchRate = 120, .expYield = 66, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 67, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SPICY, ABILITY_DAMP, ABILITY_WATER_ABSORB }, .bodyColor = BODY_COLOR_GRAY,
@@ -630,7 +630,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditROUXIELevelUpLearnset, .teachableLearnset = sAfterlightAuditROUXIETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_ETOUFFAERIE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_ETOUFFAERIE}),
     },
     [SPECIES_ETOUFFAERIE] = {
         .baseHP = 85, .baseAttack = 75, .baseDefense = 75, .baseSpAttack = 100, .baseSpDefense = 95, .baseSpeed = 70,
@@ -654,9 +654,9 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_LILIP] = {
-        .baseHP = 55, .baseAttack = 43, .baseDefense = 45, .baseSpAttack = 60, .baseSpDefense = 72, .baseSpeed = 25,
+        .baseHP = 56, .baseAttack = 44, .baseDefense = 46, .baseSpAttack = 61, .baseSpDefense = 73, .baseSpeed = 25,
         .types = MON_TYPES(TYPE_GRASS, TYPE_WATER),
-        .catchRate = 120, .expYield = 60, .evYield_SpDefense = 1,
+        .catchRate = 120, .expYield = 61, .evYield_SpDefense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_RAIN_DISH, ABILITY_FLOWER_VEIL, ABILITY_OVERGROW }, .bodyColor = BODY_COLOR_GRAY,
@@ -673,12 +673,12 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditLILIPLevelUpLearnset, .teachableLearnset = sAfterlightAuditLILIPTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 17, SPECIES_REEDLY}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_REEDLY}),
     },
     [SPECIES_REEDLY] = {
-        .baseHP = 75, .baseAttack = 57, .baseDefense = 65, .baseSpAttack = 80, .baseSpDefense = 93, .baseSpeed = 30,
+        .baseHP = 79, .baseAttack = 60, .baseDefense = 68, .baseSpAttack = 84, .baseSpDefense = 98, .baseSpeed = 31,
         .types = MON_TYPES(TYPE_GRASS, TYPE_WATER),
-        .catchRate = 120, .expYield = 142, .evYield_SpDefense = 1,
+        .catchRate = 120, .expYield = 149, .evYield_SpDefense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_RAIN_DISH, ABILITY_FLOWER_VEIL, ABILITY_OVERGROW }, .bodyColor = BODY_COLOR_GRAY,
@@ -695,7 +695,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditREEDLYLevelUpLearnset, .teachableLearnset = sAfterlightAuditREEDLYTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 33, SPECIES_MARSHESTY}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 43, SPECIES_MARSHESTY}),
     },
     [SPECIES_MARSHESTY] = {
         .baseHP = 110, .baseAttack = 75, .baseDefense = 90, .baseSpAttack = 100, .baseSpDefense = 105, .baseSpeed = 35,
@@ -738,7 +738,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditFLURRBLevelUpLearnset, .teachableLearnset = sAfterlightAuditFLURRBTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_GLOBICLE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_GLOBICLE}),
     },
     [SPECIES_GLOBICLE] = {
         .baseHP = 80, .baseAttack = 65, .baseDefense = 65, .baseSpAttack = 110, .baseSpDefense = 105, .baseSpeed = 85,
@@ -762,9 +762,9 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_DIVINGEL] = {
-        .baseHP = 55, .baseAttack = 65, .baseDefense = 100, .baseSpAttack = 40, .baseSpDefense = 55, .baseSpeed = 25,
+        .baseHP = 57, .baseAttack = 67, .baseDefense = 103, .baseSpAttack = 41, .baseSpDefense = 56, .baseSpeed = 26,
         .types = MON_TYPES(TYPE_ICE, TYPE_STEEL),
-        .catchRate = 120, .expYield = 68, .evYield_Defense = 1,
+        .catchRate = 120, .expYield = 70, .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_BATTLE_ARMOR, ABILITY_HEATPROOF, ABILITY_WATER_ABSORB }, .bodyColor = BODY_COLOR_GRAY,
@@ -781,7 +781,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditDIVINGELLevelUpLearnset, .teachableLearnset = sAfterlightAuditDIVINGELTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_BATHYSBELL}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_BATHYSBELL}),
     },
     [SPECIES_BATHYSBELL] = {
         .baseHP = 85, .baseAttack = 95, .baseDefense = 145, .baseSpAttack = 50, .baseSpDefense = 100, .baseSpeed = 35,
@@ -805,9 +805,9 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_SIMMERIAN] = {
-        .baseHP = 55, .baseAttack = 55, .baseDefense = 45, .baseSpAttack = 65, .baseSpDefense = 50, .baseSpeed = 40,
+        .baseHP = 56, .baseAttack = 56, .baseDefense = 46, .baseSpAttack = 66, .baseSpDefense = 51, .baseSpeed = 40,
         .types = MON_TYPES(TYPE_WATER, TYPE_FIRE),
-        .catchRate = 120, .expYield = 62, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 63, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_THICK_FAT, ABILITY_MAGMA_ARMOR, ABILITY_STEAM_ENGINE }, .bodyColor = BODY_COLOR_BROWN,
@@ -826,12 +826,12 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewSIMMERIAN, gOverworldPalette_AfterlightNewSIMMERIAN)
         .levelUpLearnset = sAfterlightAuditSIMMERIANLevelUpLearnset, .teachableLearnset = sAfterlightAuditSIMMERIANTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_ONSENIAN}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 23, SPECIES_ONSENIAN}),
     },
     [SPECIES_ONSENIAN] = {
-        .baseHP = 75, .baseAttack = 75, .baseDefense = 65, .baseSpAttack = 85, .baseSpDefense = 70, .baseSpeed = 40,
+        .baseHP = 79, .baseAttack = 79, .baseDefense = 68, .baseSpAttack = 89, .baseSpDefense = 73, .baseSpeed = 42,
         .types = MON_TYPES(TYPE_WATER, TYPE_FIRE),
-        .catchRate = 120, .expYield = 143, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 150, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_THICK_FAT, ABILITY_MAGMA_ARMOR, ABILITY_STEAM_ENGINE }, .bodyColor = BODY_COLOR_BROWN,
@@ -850,7 +850,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewONSENIAN, gOverworldPalette_AfterlightNewONSENIAN)
         .levelUpLearnset = sAfterlightAuditONSENIANLevelUpLearnset, .teachableLearnset = sAfterlightAuditONSENIANTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 35, SPECIES_THERMACAQUE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 46, SPECIES_THERMACAQUE}),
     },
     [SPECIES_THERMACAQUE] = {
         .baseHP = 110, .baseAttack = 100, .baseDefense = 90, .baseSpAttack = 105, .baseSpDefense = 80, .baseSpeed = 35,
@@ -876,9 +876,9 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_TUSSLET] = {
-        .baseHP = 50, .baseAttack = 72, .baseDefense = 54, .baseSpAttack = 38, .baseSpDefense = 40, .baseSpeed = 56,
+        .baseHP = 51, .baseAttack = 73, .baseDefense = 55, .baseSpAttack = 38, .baseSpDefense = 41, .baseSpeed = 57,
         .types = MON_TYPES(TYPE_GROUND),
-        .catchRate = 120, .expYield = 62, .evYield_Attack = 1,
+        .catchRate = 120, .expYield = 63, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_GUTS, ABILITY_IRON_FIST, ABILITY_ANGER_POINT }, .bodyColor = BODY_COLOR_GRAY,
@@ -895,12 +895,12 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditTUSSLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditTUSSLETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 19, SPECIES_BURRUMBLE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_BURRUMBLE}),
     },
     [SPECIES_BURRUMBLE] = {
-        .baseHP = 75, .baseAttack = 96, .baseDefense = 78, .baseSpAttack = 47, .baseSpDefense = 55, .baseSpeed = 59,
+        .baseHP = 78, .baseAttack = 101, .baseDefense = 82, .baseSpAttack = 49, .baseSpDefense = 58, .baseSpeed = 62,
         .types = MON_TYPES(TYPE_GROUND, TYPE_FIGHTING),
-        .catchRate = 120, .expYield = 143, .evYield_Attack = 1,
+        .catchRate = 120, .expYield = 150, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_GUTS, ABILITY_IRON_FIST, ABILITY_ANGER_POINT }, .bodyColor = BODY_COLOR_GRAY,
@@ -917,7 +917,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditBURRUMBLELevelUpLearnset, .teachableLearnset = sAfterlightAuditBURRUMBLETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_WOMBRAWL}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 45, SPECIES_WOMBRAWL}),
     },
     [SPECIES_WOMBRAWL] = {
         .baseHP = 105, .baseAttack = 120, .baseDefense = 100, .baseSpAttack = 65, .baseSpDefense = 80, .baseSpeed = 45,
@@ -960,7 +960,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditPYRAMLevelUpLearnset, .teachableLearnset = sAfterlightAuditPYRAMTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 27, SPECIES_PYRAMPERE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 31, SPECIES_PYRAMPERE}),
     },
     [SPECIES_PYRAMPERE] = {
         .baseHP = 80, .baseAttack = 105, .baseDefense = 90, .baseSpAttack = 75, .baseSpDefense = 70, .baseSpeed = 85,
@@ -984,9 +984,9 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_MARKLING] = {
-        .baseHP = 45, .baseAttack = 36, .baseDefense = 48, .baseSpAttack = 57, .baseSpDefense = 65, .baseSpeed = 49,
+        .baseHP = 49, .baseAttack = 40, .baseDefense = 53, .baseSpAttack = 63, .baseSpDefense = 71, .baseSpeed = 54,
         .types = MON_TYPES(TYPE_FAIRY),
-        .catchRate = 120, .expYield = 60, .evYield_SpDefense = 1,
+        .catchRate = 120, .expYield = 66, .evYield_SpDefense = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_PRANKSTER, ABILITY_TRACE, ABILITY_MAGIC_GUARD }, .bodyColor = BODY_COLOR_GRAY,
@@ -1003,12 +1003,12 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditMARKLINGLevelUpLearnset, .teachableLearnset = sAfterlightAuditMARKLINGTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_FOLDRAKE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_FOLDRAKE}),
     },
     [SPECIES_FOLDRAKE] = {
-        .baseHP = 60, .baseAttack = 60, .baseDefense = 62, .baseSpAttack = 90, .baseSpDefense = 75, .baseSpeed = 63,
+        .baseHP = 66, .baseAttack = 66, .baseDefense = 68, .baseSpAttack = 99, .baseSpDefense = 82, .baseSpeed = 69,
         .types = MON_TYPES(TYPE_FAIRY, TYPE_DRAGON),
-        .catchRate = 120, .expYield = 143, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 157, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_PRANKSTER, ABILITY_TRACE, ABILITY_MAGIC_GUARD }, .bodyColor = BODY_COLOR_GRAY,
@@ -1025,7 +1025,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditFOLDRAKELevelUpLearnset, .teachableLearnset = sAfterlightAuditFOLDRAKETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_FABLEWYRM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 54, SPECIES_FABLEWYRM}),
     },
     [SPECIES_FABLEWYRM] = {
         .baseHP = 85, .baseAttack = 80, .baseDefense = 80, .baseSpAttack = 120, .baseSpDefense = 105, .baseSpeed = 80,
@@ -1068,12 +1068,12 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditPIFLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditPIFLETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_MAGPILLAGE, CONDITIONS({IF_USED_MOVE_X_TIMES, MOVE_PAY_DAY, 20})}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_MAGPILLAGE, CONDITIONS({IF_USED_MOVE_X_TIMES, MOVE_PAY_DAY, 20})}),
     },
     [SPECIES_MAGPILLAGE] = {
-        .baseHP = 65, .baseAttack = 90, .baseDefense = 60, .baseSpAttack = 65, .baseSpDefense = 75, .baseSpeed = 105,
+        .baseHP = 67, .baseAttack = 92, .baseDefense = 61, .baseSpAttack = 66, .baseSpDefense = 77, .baseSpeed = 107,
         .types = MON_TYPES(TYPE_DARK, TYPE_FLYING),
-        .catchRate = 45, .expYield = 161, .evYield_Speed = 2,
+        .catchRate = 45, .expYield = 164, .evYield_Speed = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_PICKPOCKET, ABILITY_TREASURE_HOARD, ABILITY_EARLY_BIRD }, .bodyColor = BODY_COLOR_GRAY,
@@ -1111,7 +1111,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditMINNOWISPLevelUpLearnset, .teachableLearnset = sAfterlightAuditMINNOWISPTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_LANTIDE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_LANTIDE}),
     },
     [SPECIES_LANTIDE] = {
         .baseHP = 65, .baseAttack = 65, .baseDefense = 55, .baseSpAttack = 120, .baseSpDefense = 80, .baseSpeed = 115,
@@ -1135,9 +1135,9 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_NIBBLENNY] = {
-        .baseHP = 60, .baseAttack = 77, .baseDefense = 63, .baseSpAttack = 43, .baseSpDefense = 45, .baseSpeed = 42,
+        .baseHP = 61, .baseAttack = 78, .baseDefense = 64, .baseSpAttack = 44, .baseSpDefense = 46, .baseSpeed = 42,
         .types = MON_TYPES(TYPE_WATER),
-        .catchRate = 120, .expYield = 66, .evYield_Attack = 1,
+        .catchRate = 120, .expYield = 67, .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_STRONG_JAW, ABILITY_DAMP, ABILITY_EARTH_EATER }, .bodyColor = BODY_COLOR_GRAY,
@@ -1154,7 +1154,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditNIBBLENNYLevelUpLearnset, .teachableLearnset = sAfterlightAuditNIBBLENNYTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 29, SPECIES_PARROREEF}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_PARROREEF}),
     },
     [SPECIES_PARROREEF] = {
         .baseHP = 95, .baseAttack = 115, .baseDefense = 100, .baseSpAttack = 65, .baseSpDefense = 75, .baseSpeed = 50,
@@ -1178,9 +1178,9 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_PUMIMP] = {
-        .baseHP = 65, .baseAttack = 40, .baseDefense = 70, .baseSpAttack = 80, .baseSpDefense = 50, .baseSpeed = 25,
+        .baseHP = 66, .baseAttack = 41, .baseDefense = 71, .baseSpAttack = 81, .baseSpDefense = 51, .baseSpeed = 25,
         .types = MON_TYPES(TYPE_FIRE, TYPE_ROCK),
-        .catchRate = 120, .expYield = 66, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 67, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_FLAME_BODY, ABILITY_SOLID_ROCK, ABILITY_LEVITATE }, .bodyColor = BODY_COLOR_GRAY,
@@ -1197,7 +1197,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditPUMIMPLevelUpLearnset, .teachableLearnset = sAfterlightAuditPUMIMPTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_CALDOGRE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_CALDOGRE}),
     },
     [SPECIES_CALDOGRE] = {
         .baseHP = 110, .baseAttack = 60, .baseDefense = 105, .baseSpAttack = 125, .baseSpDefense = 75, .baseSpeed = 25,
@@ -1240,12 +1240,12 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditFUMIDGELevelUpLearnset, .teachableLearnset = sAfterlightAuditFUMIDGETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 23, SPECIES_VENTISECT}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_VENTISECT}),
     },
     [SPECIES_VENTISECT] = {
-        .baseHP = 75, .baseAttack = 75, .baseDefense = 65, .baseSpAttack = 100, .baseSpDefense = 85, .baseSpeed = 80,
+        .baseHP = 73, .baseAttack = 74, .baseDefense = 64, .baseSpAttack = 98, .baseSpDefense = 83, .baseSpeed = 78,
         .types = MON_TYPES(TYPE_BUG, TYPE_FIRE),
-        .catchRate = 45, .expYield = 168, .evYield_SpAttack = 2,
+        .catchRate = 45, .expYield = 164, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_WHITE_SMOKE, ABILITY_SWARM, ABILITY_SHEER_FORCE }, .bodyColor = BODY_COLOR_GRAY,
@@ -1283,12 +1283,12 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditSOOTUFTLevelUpLearnset, .teachableLearnset = sAfterlightAuditSOOTUFTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_SMOULDUST}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 25, SPECIES_SMOULDUST}),
     },
     [SPECIES_SMOULDUST] = {
-        .baseHP = 75, .baseAttack = 65, .baseDefense = 60, .baseSpAttack = 105, .baseSpDefense = 85, .baseSpeed = 90,
+        .baseHP = 74, .baseAttack = 64, .baseDefense = 60, .baseSpAttack = 104, .baseSpDefense = 84, .baseSpeed = 89,
         .types = MON_TYPES(TYPE_NORMAL, TYPE_FIRE),
-        .catchRate = 45, .expYield = 168, .evYield_SpAttack = 2,
+        .catchRate = 45, .expYield = 166, .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_OVERCOAT, ABILITY_WHITE_SMOKE, ABILITY_FLAME_BODY }, .bodyColor = BODY_COLOR_GRAY,
@@ -1307,9 +1307,9 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_ASHOOT] = {
-        .baseHP = 50, .baseAttack = 40, .baseDefense = 50, .baseSpAttack = 65, .baseSpDefense = 60, .baseSpeed = 35,
+        .baseHP = 53, .baseAttack = 42, .baseDefense = 52, .baseSpAttack = 68, .baseSpDefense = 63, .baseSpeed = 37,
         .types = MON_TYPES(TYPE_GRASS, TYPE_FIRE),
-        .catchRate = 120, .expYield = 60, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 63, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_OVERGROW, ABILITY_LEAF_GUARD, ABILITY_FLASH_FIRE }, .bodyColor = BODY_COLOR_GRAY,
@@ -1326,12 +1326,12 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditASHOOTLevelUpLearnset, .teachableLearnset = sAfterlightAuditASHOOTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 19, SPECIES_PYROPHITE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_PYROPHITE}),
     },
     [SPECIES_PYROPHITE] = {
-        .baseHP = 70, .baseAttack = 55, .baseDefense = 70, .baseSpAttack = 90, .baseSpDefense = 80, .baseSpeed = 45,
+        .baseHP = 71, .baseAttack = 56, .baseDefense = 71, .baseSpAttack = 91, .baseSpDefense = 81, .baseSpeed = 45,
         .types = MON_TYPES(TYPE_GRASS, TYPE_FIRE),
-        .catchRate = 120, .expYield = 143, .evYield_SpAttack = 1,
+        .catchRate = 120, .expYield = 145, .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_OVERGROW, ABILITY_LEAF_GUARD, ABILITY_FLASH_FIRE }, .bodyColor = BODY_COLOR_GRAY,
@@ -1552,9 +1552,9 @@
         .formChangeTable = sAfterlightTempraformFormChangeTable,
     },
     [SPECIES_WRECKQUIEM] = {
-        .baseHP = 90, .baseAttack = 140, .baseDefense = 115, .baseSpAttack = 60, .baseSpDefense = 95, .baseSpeed = 45,
+        .baseHP = 88, .baseAttack = 138, .baseDefense = 113, .baseSpAttack = 59, .baseSpDefense = 93, .baseSpeed = 44,
         .types = MON_TYPES(TYPE_GRASS, TYPE_GHOST),
-        .catchRate = 45, .expYield = 186, .evYield_Attack = 2,
+        .catchRate = 45, .expYield = 183, .evYield_Attack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_STEELWORKER, ABILITY_SHIPWRECK, ABILITY_NONE }, .bodyColor = BODY_COLOR_GRAY,
@@ -1772,9 +1772,9 @@
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_SKIMURAI] = {
-        .baseHP = 70, .baseAttack = 105, .baseDefense = 65, .baseSpAttack = 75, .baseSpDefense = 75, .baseSpeed = 100,
+        .baseHP = 69, .baseAttack = 103, .baseDefense = 64, .baseSpAttack = 73, .baseSpDefense = 73, .baseSpeed = 98,
         .types = MON_TYPES(TYPE_STEEL, TYPE_WATER),
-        .catchRate = 45, .expYield = 172, .evYield_Attack = 2,
+        .catchRate = 45, .expYield = 168, .evYield_Attack = 2,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SHARPNESS, ABILITY_SWIFT_SWIM, ABILITY_TECHNICIAN }, .bodyColor = BODY_COLOR_GRAY,

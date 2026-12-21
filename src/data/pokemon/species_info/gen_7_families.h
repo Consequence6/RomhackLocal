@@ -5632,7 +5632,7 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3DHELMISE, gOverworldPalette_AfterlightBatch3DHELMISE)
         .levelUpLearnset = sAfterlightAuditDHELMISELevelUpLearnset,
         .teachableLearnset = sAfterlightAuditDHELMISETeachableLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_WRECKQUIEM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 44, SPECIES_WRECKQUIEM}),
     },
 #endif //P_FAMILY_DHELMISE
 

@@ -76,7 +76,9 @@ static bool32 TryFormChangeBeforeMove(void)
 
 static enum CancelerResult CancelerStanceChangeOne(struct BattleCalcValues *cv)
 {
-    if (B_STANCE_CHANGE_FAIL < GEN_7 && gChosenMove == cv->move && TryFormChangeBeforeMove())
+    // Shifting Sands sequences its form and weather together in phase two.
+    if (GetBattlerAbility(gBattlerAttacker) != ABILITY_SHIFTING_SANDS
+        && B_STANCE_CHANGE_FAIL < GEN_7 && gChosenMove == cv->move && TryFormChangeBeforeMove())
         return CANCELER_RESULT_RUN_SCRIPT_AND_INCREMENT;
     return CANCELER_RESULT_SUCCESS;
 }
@@ -638,6 +640,12 @@ static enum CancelerResult CancelerThaw(struct BattleCalcValues *cv)
 
 static enum CancelerResult CancelerStanceChangeTwo(struct BattleCalcValues *cv)
 {
+    if (GetBattlerAbility(cv->battlerAtk) == ABILITY_SHIFTING_SANDS && TryFormChangeBeforeMove())
+    {
+        gBattleStruct->afterlight[cv->battlerAtk].shiftingSandsWeatherPending = TRUE;
+        // Replay this phase after the form animation, then start its weather.
+        return CANCELER_RESULT_RUN_SCRIPT;
+    }
     if (AfterlightTryInclement(cv->battlerAtk, cv->move))
         return CANCELER_RESULT_RUN_SCRIPT;
     if (B_STANCE_CHANGE_FAIL >= GEN_7 && gChosenMove == cv->move && TryFormChangeBeforeMove())

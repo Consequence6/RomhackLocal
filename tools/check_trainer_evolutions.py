@@ -9,8 +9,29 @@ for p in (root/'src/data/pokemon/species_info').glob('*.h'):
   if n:alias.setdefault(n[1].upper(),sid)
   e=re.search(r'\.evolutions\s*=\s*EVOLUTION\(\{EVO_LEVEL,\s*(\d+),\s*SPECIES_(\w+)\}\)',b)
   if e:evos[sid]=(int(e[1]),e[2])
-# NPC-only standards; player evolution mechanics remain unchanged.
-NPC_SPECIAL_EVOLUTIONS = {'PIFLET': (26, ('MAGPILLAGE',)), 'KINDLIT': (24, ('CINDACOTTA',)), 'RIMADDER': (36, ('CRYOBRA',)), 'BULLIONT': (36, ('HOARDOPTERA',)), 'PYROPHITE': (36, ('CHLORAFLORA', 'PYROETTE')), 'ORTHWORM': (36, ('ORTHAUGER',)), 'SOLROCK': (40, ('CORONOVA',)), 'LUNATONE': (40, ('LUNACLYSM',))}
+# NPC-only standards, bounded by the current minimum evolution levels.
+NPC_SPECIAL_EVOLUTIONS = {'PIFLET': (26, ('MAGPILLAGE',)), 'KINDLIT': (24, ('CINDACOTTA',)), 'BULLIONT': (36, ('HOARDOPTERA',)), 'PYROPHITE': (36, ('CHLORAFLORA', 'PYROETTE')), 'ORTHWORM': (36, ('ORTHAUGER',)), 'SOLROCK': (40, ('CORONOVA',)), 'LUNATONE': (40, ('LUNACLYSM',))}
+
+
+# Special conditions may still apply to the player; NPCs must respect their
+# current minimum level as well as the roster policy above.
+for sid, (threshold, targets) in list(NPC_SPECIAL_EVOLUTIONS.items()):
+    match = re.search(r'\{EVO_LEVEL,\s*(\d+),', info.get(sid, ''))
+    if match:
+        NPC_SPECIAL_EVOLUTIONS[sid] = (max(threshold, int(match[1])), targets)
+
+# Only enforce minimum stages for active regional species. Multiple evolution
+# paths to a target use the earliest legal level.
+dex = (root / 'include/constants/pokedex.h').read_text()
+section = dex.split('#define FOREACH_SPECIES_IN_HOENN_DEX_ORDER(F)', 1)[1].split('enum HoennDexOrder', 1)[0]
+active = set(re.findall(r'F\((\w+)\)', section))
+active = { {'CASTFORM': 'CASTFORM_NORMAL', 'GRAPBEL': 'BELDENT', 'SEDGESKIT': 'SURSKIT', 'BORIBBLE': 'ORTHWORM', 'RIFTJAW': 'DRACOVISH', 'DINGHOUL': 'DHELMISE'}.get(sid, sid) for sid in active }
+minimums = {}
+for sid in active:
+    for match in re.finditer(r'\{EVO_LEVEL,\s*(\d+),\s*SPECIES_(\w+)', info.get(sid, '')):
+        level, target = int(match[1]), match[2]
+        if target in active and level:
+            minimums[target] = min(level, minimums.get(target, level))
 
 def evolve(sid,level):
  seen=set()
@@ -35,6 +56,8 @@ if __name__ == '__main__':
             if not sid or sid not in info:
                 errors.append(f'{match[1]}: unrecognized species {token}')
                 continue
+            if sid in minimums and level < minimums[sid]:
+                errors.append(f'{match[1]}: Lv. {level} {token} evolves no earlier than Lv. {minimums[sid]}')
             target = evolve(sid, level)
             if target != sid:
                 errors.append(f'{match[1]}: Lv. {level} {token} should be SPECIES_{target}')
@@ -43,4 +66,4 @@ if __name__ == '__main__':
         errors.append(f'Parsed {count} of {expected} trainer Pokemon')
     if errors:
         raise SystemExit('\n'.join(errors))
-    print(f'PASS: {team_count} teams, {count} Pokemon; no overdue level evolutions or special-method NPC stages.')
+    print(f'PASS: {team_count} teams, {count} Pokemon; no overdue or premature regional evolution stages.')

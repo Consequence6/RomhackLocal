@@ -597,6 +597,7 @@ struct AfterlightAbilityState
     bool8 plotTwistUsed;
     bool8 unfallenBannerPending;
     u8 healerNextSlot;
+    bool8 shiftingSandsWeatherPending;
 };
 
 struct BattleStruct

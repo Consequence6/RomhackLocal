@@ -6443,7 +6443,7 @@ const struct SpeciesInfo gSpeciesInfoGen8[] =
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3DRACOVISH, gOverworldPalette_AfterlightBatch3DRACOVISH)
         .levelUpLearnset = sAfterlightAuditDRACOVISHLevelUpLearnset,
         .teachableLearnset = sAfterlightAuditDRACOVISHTeachableLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 42, SPECIES_DRACOVORE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 52, SPECIES_DRACOVORE}),
     },
 #endif //P_FAMILY_DRACOVISH
 

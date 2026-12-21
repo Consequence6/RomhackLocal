@@ -1,5 +1,5 @@
 name: CI
-run-name: v0.2.4.2
+run-name: v0.2.4.3
 
 on:
   workflow_dispatch:
@@ -173,6 +173,9 @@ jobs:
         run: python3 tools/check_expanded_bag_save.py
       - name: Check rival starter matchups
         run: python3 tools/check_rival_starters.py
+
+      - name: Check Shifting Sands form and weather ordering
+        run: python3 tools/check_shifting_sands.py
 
       - name: Check trainer evolution stages
         run: python3 tools/check_trainer_evolutions.py

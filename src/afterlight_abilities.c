@@ -55,6 +55,7 @@ void AfterlightBeginMove(enum BattlerId battler, enum Move move)
     s->eventMask = 0;
     gBattleStruct->afterlight[GetOppositeBattler(battler)].eventMask = 0;
     s->currentMove = move;
+    s->shiftingSandsWeatherPending = FALSE;
     s->repeatDamage = !s->pressureReset && s->hasPreviousMove && s->previousMove == move && s->lastActionTurn + 1 == gBattleTurnCounter;
     if (s->lastActionTurn != gBattleTurnCounter || !s->hasPreviousMove)
     {
@@ -308,7 +309,12 @@ bool32 AfterlightTryInclement(enum BattlerId battler, enum Move move)
     enum Ability ability = GetBattlerAbility(battler);
     if (ability == ABILITY_SHIFTING_SANDS)
     {
-        weather = IsBattleMoveStatus(move) ? BATTLE_WEATHER_SANDSTORM : BATTLE_WEATHER_SUN;
+        if (!gBattleStruct->afterlight[battler].shiftingSandsWeatherPending)
+            return FALSE;
+        // Consume before scheduling scripts so retries cannot re-trigger it.
+        gBattleStruct->afterlight[battler].shiftingSandsWeatherPending = FALSE;
+        weather = gBattleMons[battler].species == SPECIES_DJINOLITH_MANIFEST
+            ? BATTLE_WEATHER_SUN : BATTLE_WEATHER_SANDSTORM;
         if (TryChangeBattleWeather(battler, weather, ability) != WEATHER_FAILURE_SUCCESS) return FALSE;
         gBattlerAbility = gBattleScripting.battler = battler;
         gLastUsedAbility = ability;
@@ -363,9 +369,7 @@ s32 AfterlightAbilityEffect(enum AbilityEffect event, enum BattlerId battler, en
     {
         if (ability == ABILITY_SHIFTING_SANDS)
         {
-            // Form changes also run switch-in ability checks. Only a real
-            // entry may start sandstorm; otherwise a sun-driven form change
-            // immediately reverts its own weather and repeats the move canceler.
+            // Form-change callbacks are not a new field entry.
             if (!gBattleStruct->battlerState[battler].switchIn)
                 return 0;
             if (TryChangeBattleWeather(battler, BATTLE_WEATHER_SANDSTORM, ability) != WEATHER_FAILURE_SUCCESS) return 0;

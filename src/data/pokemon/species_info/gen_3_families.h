@@ -3129,12 +3129,12 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
 #if P_FAMILY_SURSKIT
     [SPECIES_SURSKIT] =
     {
-        .baseHP        = 40,
-        .baseAttack    = 30,
-        .baseDefense   = 32,
-        .baseSpeed     = 65,
-        .baseSpAttack  = 50,
-        .baseSpDefense = 52,
+        .baseHP        = 48,
+        .baseAttack    = 36,
+        .baseDefense   = 38,
+        .baseSpeed     = 77,
+        .baseSpAttack  = 59,
+        .baseSpDefense = 62,
         .types = MON_TYPES(TYPE_STEEL, TYPE_WATER),
         .catchRate = 200,
         .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 54 : 63,
@@ -3183,7 +3183,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .levelUpLearnset = sAfterlightAuditSURSKITLevelUpLearnset,
         .teachableLearnset = sAfterlightAuditSURSKITTeachableLearnset,
         .eggMoveLearnset = sSurskitEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_SKIMURAI}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_SKIMURAI}),
     },
 
     [SPECIES_MASQUERAIN] =
@@ -9237,7 +9237,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .eggMoveLearnset = sCastformEggMoveLearnset,
         .formSpeciesIdTable = sCastformFormSpeciesIdTable,
         .formChangeTable = sCastformFormChangeTable,
-        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_TEMPRAFORM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_TEMPRAFORM}),
     },
 
     [SPECIES_CASTFORM_SUNNY] =
@@ -9319,7 +9319,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .eggMoveLearnset = sCastformEggMoveLearnset,
         .formSpeciesIdTable = sCastformFormSpeciesIdTable,
         .formChangeTable = sCastformFormChangeTable,
-        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_TEMPRAFORM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_TEMPRAFORM}),
     },
 
     [SPECIES_CASTFORM_RAINY] =
@@ -9399,7 +9399,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .eggMoveLearnset = sCastformEggMoveLearnset,
         .formSpeciesIdTable = sCastformFormSpeciesIdTable,
         .formChangeTable = sCastformFormChangeTable,
-        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_TEMPRAFORM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_TEMPRAFORM}),
     },
 
     [SPECIES_CASTFORM_SNOWY] =
@@ -9480,7 +9480,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .eggMoveLearnset = sCastformEggMoveLearnset,
         .formSpeciesIdTable = sCastformFormSpeciesIdTable,
         .formChangeTable = sCastformFormChangeTable,
-        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_TEMPRAFORM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_TEMPRAFORM}),
     },
     [SPECIES_CASTFORM_SANDY] =
     {
@@ -9559,7 +9559,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .eggMoveLearnset = sCastformEggMoveLearnset,
         .formSpeciesIdTable = sCastformFormSpeciesIdTable,
         .formChangeTable = sCastformFormChangeTable,
-        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_TEMPRAFORM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_TEMPRAFORM}),
     },
 
     [SPECIES_CASTFORM_OVERGROWN] =
@@ -9639,7 +9639,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .eggMoveLearnset = sCastformEggMoveLearnset,
         .formSpeciesIdTable = sCastformFormSpeciesIdTable,
         .formChangeTable = sCastformFormChangeTable,
-        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_TEMPRAFORM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_TEMPRAFORM}),
     },
 
 #endif //P_FAMILY_CASTFORM
