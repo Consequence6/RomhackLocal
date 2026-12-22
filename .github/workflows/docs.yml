@@ -12,7 +12,7 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
       - name: Install latest mdbook
@@ -27,7 +27,7 @@ jobs:
           cd docs
           mdbook build
       - name: Upload documentation book
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: Afterlight-developer-documentation
           path: docs/book
