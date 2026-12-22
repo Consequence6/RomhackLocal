@@ -266,7 +266,7 @@ SINGLE_BATTLE_TEST("Primordial Sea replaces overworld weather with Gen8 rules")
         NOT MESSAGE("But it failed!");
     } THEN {
         EXPECT_EQ(gBattleWeather, B_WEATHER_RAIN_PRIMAL);
-        EXPECT_EQ(gBattleStruct->overworldWeatherPresent, FALSE);
+        EXPECT(!gBattleStruct->overworldWeatherPresent);
         ResetStartingStatuses();
     }
 }

@@ -292,7 +292,7 @@ SINGLE_BATTLE_TEST("Desolate Land replaces overworld weather with Gen8 rules")
         NOT MESSAGE("But it failed!");
     } THEN {
         EXPECT_EQ(gBattleWeather, B_WEATHER_SUN_PRIMAL);
-        EXPECT_EQ(gBattleStruct->overworldWeatherPresent, FALSE);
+        EXPECT(!gBattleStruct->overworldWeatherPresent);
         ResetStartingStatuses();
     }
 }
