@@ -1688,7 +1688,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewWHIMSIWISH, gOverworldPalette_AfterlightNewWHIMSIWISH)
         .levelUpLearnset = sAfterlightAuditWHIMSIWISHLevelUpLearnset, .teachableLearnset = sAfterlightAuditWHIMSIWISHTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 48, SPECIES_SERENHART}),
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_SHINY_STONE, SPECIES_SERENHART}),
     },
     [SPECIES_SERENHART] = {
         .baseHP = 100, .baseAttack = 45, .baseDefense = 85, .baseSpAttack = 115, .baseSpDefense = 135, .baseSpeed = 45,
@@ -3380,7 +3380,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3FULMIGALE, gOverworldPalette_AfterlightBatch3FULMIGALE)
         .levelUpLearnset = sAfterlightNewFULMIGALELevelUpLearnset, .teachableLearnset = sAfterlightNewFULMIGALETeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 49, SPECIES_STRATOVOLT}),
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_THUNDER_STONE, SPECIES_STRATOVOLT}),
     },
 
     [SPECIES_STRATOVOLT] = {
@@ -3545,7 +3545,7 @@
             sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightBatch3GLIMGRIFT, gOverworldPalette_AfterlightBatch3GLIMGRIFT)
         .levelUpLearnset = sAfterlightNewGLIMGRIFTLevelUpLearnset, .teachableLearnset = sAfterlightNewGLIMGRIFTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 49, SPECIES_COVETWISH}),
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_DUSK_STONE, SPECIES_COVETWISH}),
     },
 
     [SPECIES_COVETWISH] = {

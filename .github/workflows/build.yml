@@ -180,6 +180,9 @@ jobs:
       - name: Check fossil revival and species integration
         run: python3 tools/check_fossils.py
 
+      - name: Check stone evolution methods and wild availability
+        run: python3 tools/check_stone_evolutions.py
+
       - name: Check trainer evolution stages
         run: python3 tools/check_trainer_evolutions.py
 

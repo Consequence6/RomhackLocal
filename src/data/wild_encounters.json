@@ -3462,7 +3462,7 @@
               {
                 "min_level": 43,
                 "max_level": 43,
-                "species": "SPECIES_VELVENOM"
+                "species": "SPECIES_MAGPILLAGE"
               }
             ]
           },
@@ -7102,7 +7102,7 @@
               {
                 "min_level": 32,
                 "max_level": 32,
-                "species": "SPECIES_CHLORAFLORA"
+                "species": "SPECIES_PYROPHITE"
               },
               {
                 "min_level": 29,

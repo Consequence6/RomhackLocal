@@ -1068,7 +1068,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditPIFLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditPIFLETTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_MAGPILLAGE, CONDITIONS({IF_USED_MOVE_X_TIMES, MOVE_PAY_DAY, 20})}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_MAGPILLAGE, CONDITIONS({IF_USED_MOVE_X_TIMES, MOVE_PAY_DAY, 20})}),
     },
     [SPECIES_MAGPILLAGE] = {
         .baseHP = 67, .baseAttack = 92, .baseDefense = 61, .baseSpAttack = 66, .baseSpDefense = 77, .baseSpeed = 107,
