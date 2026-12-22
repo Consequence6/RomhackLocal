@@ -205,4 +205,8 @@ static const struct SpriteFrameImage sPicTable_AfterlightBatch3LUNATONE[] = { ov
 static const struct SpriteFrameImage sPicTable_AfterlightBatch3LUNACLYSM[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3LUNACLYSM, 4, 4) };
 static const struct SpriteFrameImage sPicTable_AfterlightBatch3SOLROCK[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3SOLROCK, 4, 4) };
 static const struct SpriteFrameImage sPicTable_AfterlightBatch3CORONOVA[] = { overworld_ascending_frames(gObjectEventPic_AfterlightBatch3CORONOVA, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightNewSPOROCK[] = { overworld_ascending_frames(gObjectEventPic_AfterlightNewSPOROCK, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightNewEXEGGNEISS[] = { overworld_ascending_frames(gObjectEventPic_AfterlightNewEXEGGNEISS, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightNewRIMEPRINT[] = { overworld_ascending_frames(gObjectEventPic_AfterlightNewRIMEPRINT, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightNewCRYOLITH[] = { overworld_ascending_frames(gObjectEventPic_AfterlightNewCRYOLITH, 4, 4) };
 #endif

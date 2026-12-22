@@ -3570,3 +3570,98 @@
         .levelUpLearnset = sAfterlightNewCOVETWISHLevelUpLearnset, .teachableLearnset = sAfterlightNewCOVETWISHTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
+
+// Afterlight fossil families
+    [SPECIES_SPOROCK] = {
+        .baseHP = 75, .baseAttack = 85, .baseDefense = 95, .baseSpAttack = 50, .baseSpDefense = 65, .baseSpeed = 30,
+        .types = MON_TYPES(TYPE_ROCK, TYPE_GRASS),
+        .catchRate = 120, .expYield = 70, .evYield_Defense = 1,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL, EGG_GROUP_GRASS),
+        .abilities = { ABILITY_ROCK_HEAD, ABILITY_LEAF_GUARD, ABILITY_OVERGROW }, .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Sporock"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_SPOROCK,
+        .categoryName = _("Fossil Seed"), .height = 5, .weight = 180,
+        .description = COMPOUND_STRING("Its stone shells shelter tiny ferns.\nThe roots bind the cluster together."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightNewSPOROCK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightNewSPOROCK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSPOROCK, .shinyPalette = gMonPalette_AfterlightNewSPOROCK,
+        .iconSprite = gMonIcon_AfterlightNewSPOROCK, .iconPalIndex = 5,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightNewSPOROCK, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewSPOROCK, gOverworldPalette_AfterlightNewSPOROCK)
+        .levelUpLearnset = sAfterlightNewSPOROCKLevelUpLearnset, .teachableLearnset = sAfterlightNewSPOROCKTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 44, SPECIES_EXEGGNEISS}),
+    },
+
+    [SPECIES_EXEGGNEISS] = {
+        .baseHP = 110, .baseAttack = 120, .baseDefense = 120, .baseSpAttack = 65, .baseSpDefense = 90, .baseSpeed = 45,
+        .types = MON_TYPES(TYPE_ROCK, TYPE_GRASS),
+        .catchRate = 45, .expYield = 180, .evYield_Attack = 2,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL, EGG_GROUP_GRASS),
+        .abilities = { ABILITY_ROCK_HEAD, ABILITY_LEAF_GUARD, ABILITY_OVERGROW }, .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Exeggneiss"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_EXEGGNEISS,
+        .categoryName = _("Fossil Grove"), .height = 20, .weight = 2200,
+        .description = COMPOUND_STRING("Ferns grow from its ancient shells.\nIts heavy body protects new shoots."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightNewEXEGGNEISS, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightNewEXEGGNEISS, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewEXEGGNEISS, .shinyPalette = gMonPalette_AfterlightNewEXEGGNEISS,
+        .iconSprite = gMonIcon_AfterlightNewEXEGGNEISS, .iconPalIndex = 5,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightNewEXEGGNEISS, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewEXEGGNEISS, gOverworldPalette_AfterlightNewEXEGGNEISS)
+        .levelUpLearnset = sAfterlightNewEXEGGNEISSLevelUpLearnset, .teachableLearnset = sAfterlightNewEXEGGNEISSTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+
+    [SPECIES_RIMEPRINT] = {
+        .baseHP = 65, .baseAttack = 40, .baseDefense = 85, .baseSpAttack = 95, .baseSpDefense = 80, .baseSpeed = 35,
+        .types = MON_TYPES(TYPE_ROCK, TYPE_ICE),
+        .catchRate = 120, .expYield = 70, .evYield_SpAttack = 1,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
+        .abilities = { ABILITY_SOLID_ROCK, ABILITY_ICE_BODY, ABILITY_SNOW_WARNING }, .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("Rimeprint"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_RIMEPRINT,
+        .categoryName = _("Frost Fossil"), .height = 6, .weight = 320,
+        .description = COMPOUND_STRING("Frozen traces of ancient plants glow\nwithin its layers of cold stone."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightNewRIMEPRINT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightNewRIMEPRINT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewRIMEPRINT, .shinyPalette = gMonPalette_AfterlightNewRIMEPRINT,
+        .iconSprite = gMonIcon_AfterlightNewRIMEPRINT, .iconPalIndex = 3,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightNewRIMEPRINT, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewRIMEPRINT, gOverworldPalette_AfterlightNewRIMEPRINT)
+        .levelUpLearnset = sAfterlightNewRIMEPRINTLevelUpLearnset, .teachableLearnset = sAfterlightNewRIMEPRINTTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 44, SPECIES_CRYOLITH}),
+    },
+
+    [SPECIES_CRYOLITH] = {
+        .baseHP = 90, .baseAttack = 55, .baseDefense = 115, .baseSpAttack = 125, .baseSpDefense = 115, .baseSpeed = 50,
+        .types = MON_TYPES(TYPE_ROCK, TYPE_ICE),
+        .catchRate = 45, .expYield = 180, .evYield_SpAttack = 2,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
+        .abilities = { ABILITY_SOLID_ROCK, ABILITY_ICE_BODY, ABILITY_SNOW_WARNING }, .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("Cryolith"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_CRYOLITH,
+        .categoryName = _("Ice Fossil"), .height = 22, .weight = 1850,
+        .description = COMPOUND_STRING("Ice binds its floating slabs together.\nIts ancient patterns shine in snow."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightNewCRYOLITH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightNewCRYOLITH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCRYOLITH, .shinyPalette = gMonPalette_AfterlightNewCRYOLITH,
+        .iconSprite = gMonIcon_AfterlightNewCRYOLITH, .iconPalIndex = 3,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightNewCRYOLITH, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightNewCRYOLITH, gOverworldPalette_AfterlightNewCRYOLITH)
+        .levelUpLearnset = sAfterlightNewCRYOLITHLevelUpLearnset, .teachableLearnset = sAfterlightNewCRYOLITHTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
