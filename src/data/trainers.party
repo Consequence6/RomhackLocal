@@ -3404,7 +3404,7 @@ Nature: Timid
 
 SPECIES_THRALLETHYST
 Level: 56
-Ability: Battle Armor
+Ability: Unshackled
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
@@ -3433,7 +3433,7 @@ Nature: Calm
 
 SPECIES_THRALLETHYST
 Level: 56
-Ability: Battle Armor
+Ability: Unshackled
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
