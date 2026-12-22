@@ -152,6 +152,20 @@ for num,k in enumerate(active,1):
   if path and (r/path[1]).is_file():
    image=c.xpath('./summary//img')[0];image.set('src','data:image/png;base64,'+base64.b64encode((r/path[1]).read_bytes()).decode())
  c.set('data-search',' '.join(''.join(c.itertext()).lower().split()))
+# Display order and every family-link label follow the same live regional order.
+container=cards[active[0]].getparent()
+assert all(cards[k].getparent() is container for k in active), 'Unexpected card grouping'
+by_id={cards[k].get('id'):(i+1,cards[k].get('data-name')) for i,k in enumerate(active)}
+for k in active:
+ container.append(cards[k])
+for c in cards.values():
+ for link in c.xpath('.//p[@class="family-links"]/a'):
+  key=link.get('href','').removeprefix('#')
+  if key in by_id:
+   number,display=by_id[key]
+   link.text=f'#{number:03} {display}'
+ c.set('data-search',' '.join(''.join(c.itertext()).lower().split()))
+assert [int(c.get('data-number')) for c in container if c.get('class')=='mon-card']==list(range(1,len(active)+1)), 'Card order differs from regional dex'
 # Refresh changed fossil text while retaining curated item location/evolution notes.
 for row in doc.xpath('//*[@id="items-table"]//tbody/tr'):
  cells=row.findall('td')

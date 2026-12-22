@@ -163,6 +163,11 @@ the next version. Old commit titles are preserved in the historical index.
   Exact weather and failure-message checks remain intact. This fixes the
   compile-time error that stopped the test job before battle tests could run.
 
+- Moved Chimefawn/Knellhart, Broodlet/Hatchydra/Hydrantics and Pennant/Regabanner
+  to the end of the regional Pokédex (#230–236), after the fossil families.
+  Corrected the website's rendered card order and family-link numbers to follow
+  the live regional order. Internal species/national IDs and save layout stay unchanged.
+
 ## Validation and outstanding checks
 
 Patch preflight/repeat checks and host-level source checks do not imply a full

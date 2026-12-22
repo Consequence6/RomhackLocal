@@ -1463,13 +1463,6 @@ enum NationalDexOrder
     F(MONOLYTH) \
     F(NAPPARITION) \
     F(SLUMBERWIGHT) \
-    F(CHIMEFAWN) \
-    F(KNELLHART) \
-    F(BROODLET) \
-    F(HATCHYDRA) \
-    F(HYDRANTICS) \
-    F(PENNANT) \
-    F(REGABANNER) \
     F(BAITKIT) \
     F(LURKINGER) \
     F(MIMASK) \
@@ -1565,7 +1558,14 @@ enum NationalDexOrder
     F(SPOROCK) \
     F(EXEGGNEISS) \
     F(RIMEPRINT) \
-    F(CRYOLITH)
+    F(CRYOLITH) \
+    F(CHIMEFAWN) \
+    F(KNELLHART) \
+    F(BROODLET) \
+    F(HATCHYDRA) \
+    F(HYDRANTICS) \
+    F(PENNANT) \
+    F(REGABANNER)
 
 enum HoennDexOrder
 {
@@ -1785,7 +1785,7 @@ enum KantoDexOrder
 };
 
 #define KANTO_DEX_COUNT (KANTO_DEX_MEW + 1)
-#define HOENN_DEX_COUNT (HOENN_DEX_CRYOLITH + 1)
+#define HOENN_DEX_COUNT (HOENN_DEX_REGABANNER + 1)
 
 #define REGIONAL_DEX_COUNT (IS_FRLG ? KANTO_DEX_COUNT : HOENN_DEX_COUNT)
 
