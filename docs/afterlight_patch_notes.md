@@ -1,6 +1,6 @@
 # Pokémon Afterlight patch notes
 
-Recovered history from v0.1.0.0 through the current v0.2.3.5 integration.
+Recovered history from v0.1.0.0 through the current v0.2.4.5 integration (built under the mistaken v0.2.3.5 label).
 These notes describe implemented changes, not a guarantee that every build
 passed ROM tests. Early work was not consistently versioned. Missing release
 notes are explicitly marked rather than reconstructed as invented releases.
@@ -113,10 +113,10 @@ The exact release label for each of these commits was not recorded in its title.
 - Applied evolution progression v0.3, stat/EXP-yield changes and corresponding
   trainer/wild stage adjustments. Rimadder became a level-45 evolution.
 
-## v0.2.3.4 — later integration, intentional version-label change
+## v0.2.4.4 — previously mislabeled v0.2.3.4
 
-This commit follows v0.2.4.3 despite its lower numeric label. Version numbers
-must not be used alone to infer save compatibility.
+This integration follows v0.2.4.3. The v0.2.3.4 label in its commits and
+artifacts was a numbering mistake, not an intentional rollback.
 
 - Allowed battle moves and abilities to replace initial overworld weather,
   retaining primal-weather restrictions.
@@ -126,7 +126,12 @@ must not be used alone to infer save compatibility.
 - Kept the expanded-bag save format and added fossil/save-layout safeguards.
 - Updated the Pokédex to all 236 regional species and corrected save documentation.
 
-## v0.2.3.5 — current
+## v0.2.4.5 — current changes, built as v0.2.3.5
+
+The intended version is v0.2.4.5. Existing commits, workflow titles and ROM
+artifacts still say v0.2.3.5. This documentation correction does not change
+`VERSION` or rename existing builds; build numbering will be corrected with
+the next version. Old commit titles are preserved in the historical index.
 
 - Bulliont evolves at level 50 without Pay Day. Higher-level existing Bulliont
   qualify on their next normal level-up.
@@ -146,12 +151,23 @@ must not be used alone to infer save compatibility.
 - Preserved explicit Gen9 overworld-weather failure tests and added Gen8
   replacement regressions for Desolate Land, Delta Stream and Primordial Sea.
 - Added the GitHub Pages Pokédex build/publishing workflow and these recovered notes.
+- Externalized full-quality website images for caching and retained an offline
+  HTML download. Source changes rebuild the core Pokédex data separately from
+  manual ROM CI; curated descriptions and scripted locations still need review.
+- Removed six tracked backup folders containing 98 files and ignored generated
+  backups, retaining their previous contents in Git history.
+- Updated 16 action references across ROM, docs and website workflows to native
+  Node.js 24 versions, removing the deprecated Node.js 20 runtime dependencies.
+- Fixed the new Gen8 weather assertions to use `EXPECT(!overworldWeatherPresent)`
+  instead of applying an equality assertion's `typeof` operation to a bit-field.
+  Exact weather and failure-message checks remain intact. This fixes the
+  compile-time error that stopped the test job before battle tests could run.
 
 ## Validation and outstanding checks
 
 Patch preflight/repeat checks and host-level source checks do not imply a full
-ROM test pass. The three new weather regressions require the next ROM-native
-CI run. No save fields change in the current test-fix/website update.
+ROM test pass. The corrected weather regressions require a fresh ROM-native
+CI run on the updated main branch. No save fields change in the current test-fix/website update.
 The ROM build/test workflow remains manual; the website workflow is separate.
 
 ## Repository commit index

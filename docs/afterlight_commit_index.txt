@@ -77,3 +77,6 @@
 - [1e590c8a62](https://github.com/Consequence6/RomhackLocal/commit/1e590c8a624bba0269de4eea2ec0b3c97fa87f09) — Verify fossil integration and document current save layout
 - [1e1ad0ec0b](https://github.com/Consequence6/RomhackLocal/commit/1e1ad0ec0baf9ca56c8309a2c670ff5e6b84e40d) — Release v0.2.3.5: Bulliont evolution and post-Flannery geographic pacing
 - [024601644b](https://github.com/Consequence6/RomhackLocal/commit/024601644b88033c08b71ed4dbfc38b5840532c5) — v0.2.3.5: integrate stone evolution methods and evolution-only encounters
+- [accad9cfd5](https://github.com/Consequence6/RomhackLocal/commit/accad9cfd54ce711d702abe6bd137d3efed3d7e2) — Prepare v0.2.3.5 test fixes, recovered patch notes and Pokédex Pages site
+- [9da3f5a6fa](https://github.com/Consequence6/RomhackLocal/commit/9da3f5a6fadcc5a0e4f250a0042f27de83fe3492) — Update workflow actions to native Node.js 24 runtimes
+- [e291d90299](https://github.com/Consequence6/RomhackLocal/commit/e291d902992eb1d267a4ed000d6e5940d1cbb9d4) — Fix bit-field assertions in overworld weather regression tests

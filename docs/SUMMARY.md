@@ -169,9 +169,9 @@
 - [Afterlight v0.2.1.11](releases/v0.2.1.11.md)
 - [Afterlight evolution shakeup](afterlight_evolution_shakeup_v0.1.md)
 
-- [Current Afterlight integration](releases/v0.2.3.4.md)
+- [v0.2.4.4 integration (historical label v0.2.3.4)](releases/v0.2.3.4.md)
 
-- [v0.2.3.5 integration](releases/v0.2.3.5.md)
+- [v0.2.4.5 integration (build label v0.2.3.5)](releases/v0.2.3.5.md)
 
 - [Recovered Afterlight patch notes](afterlight_patch_notes.md)
 - [Pokédex website](pokedex_website.md)
