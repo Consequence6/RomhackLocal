@@ -1,4 +1,5 @@
-AFTERLIGHT v0.2.4.2 — EXPANDED BAG SAVE MIGRATION
+AFTERLIGHT — EXPANDED BAG SAVE MIGRATION
+Introduced in v0.2.4.2; retained by the current v0.2.3.4 work-in-progress branch.
 
 This release changes the save format. A raw v0.2.4.1-layout save must be
 converted before using it with the expanded-bag ROM. Emulator save states
@@ -18,7 +19,7 @@ MIGRATING AN EXISTING SAVE
    The converter requires a 128 KiB raw flash save and a new output filename.
    It refuses invalid/incomplete slots, an occupied/selected Box 14, unsafe
    quantities, unexpected PC tail data, or overwriting an existing file.
-4. Build the v0.2.4.2 ROM, then use only the converted save with it. Match
+4. Build the current expanded-bag ROM, then use only the converted save with it. Match
    the save filename to the ROM as required by your emulator.
 5. Load through the in-game Continue menu. Check party, bag, PC, position
    and badges; save and reload successfully before retiring the old backup.

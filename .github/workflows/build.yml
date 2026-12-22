@@ -177,6 +177,9 @@ jobs:
       - name: Check Shifting Sands form and weather ordering
         run: python3 tools/check_shifting_sands.py
 
+      - name: Check fossil revival and species integration
+        run: python3 tools/check_fossils.py
+
       - name: Check trainer evolution stages
         run: python3 tools/check_trainer_evolutions.py
 

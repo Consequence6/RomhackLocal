@@ -78,6 +78,10 @@ struct
 // These will produce an error if a save struct is larger than the space
 // alloted for it in the flash.
 // Guard the exact on-disk layout used by the external save converter.
+// Pin the complete current format, not only each sector capacity.
+STATIC_ASSERT(sizeof(struct SaveBlock1) == 17052, AfterlightSaveBlock1Size);
+STATIC_ASSERT(sizeof(struct SaveBlock2) == 3884, AfterlightSaveBlock2Size);
+STATIC_ASSERT(sizeof(struct SaveBlock3) == 4, AfterlightSaveBlock3Size);
 STATIC_ASSERT(sizeof(struct ItemSlot) == 4, AfterlightBagItemSlotSize);
 STATIC_ASSERT(sizeof(struct Bag) == 2176, AfterlightExpandedBagSize);
 STATIC_ASSERT(offsetof(struct SaveBlock1, bag) == 0x560, AfterlightBagOffset);

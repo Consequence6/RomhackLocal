@@ -168,3 +168,5 @@
 
 - [Afterlight v0.2.1.11](releases/v0.2.1.11.md)
 - [Afterlight evolution shakeup](afterlight_evolution_shakeup_v0.1.md)
+
+- [Current Afterlight integration](releases/v0.2.3.4.md)
