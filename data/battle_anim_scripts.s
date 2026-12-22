@@ -20464,6 +20464,55 @@ gBattleAnimMove_PayDay::
 	blendoff
 	end
 
+gBattleAnimMove_Jackpot::
+	monbg ANIM_TARGET
+	splitbgprio ANIM_TARGET
+	setalpha 12, 8
+	playsewithpan SE_M_RAZOR_WIND2, SOUND_PAN_ATTACKER
+	createsprite gCoinThrowSpriteTemplate, ANIM_ATTACKER, 2, 20, 0, 0, 0, 1152
+	waitforvisualfinish
+	playsewithpan SE_M_PAY_DAY, SOUND_PAN_TARGET
+	create_basic_hitsplat_sprite ANIM_ATTACKER, 1, x=0, y=0, relative_to=ANIM_TARGET, animation=2
+	createsprite gFallingCoinSpriteTemplate, ANIM_ATTACKER, 2
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 1, 0, 6, 1
+	waitforvisualfinish
+	clearmonbg ANIM_TARGET
+	blendoff
+	goto JackpotFangStart
+
+
+JackpotFangStart:
+	playsewithpan SE_M_BITE, SOUND_PAN_TARGET
+	delay 1
+	delay 2
+	createvisualtask AnimTask_IsContest, 2
+	jumprettrue JackpotFangInContest
+	createvisualtask AnimTask_IsTargetPlayerSide, 2
+	jumpretfalse JackpotFangOnOpponent
+	goto JackpotFangOnPlayer
+JackpotFangContinue:
+	waitbgfadeout
+	createsprite gFangSpriteTemplate, ANIM_TARGET, 2
+	waitbgfadein
+	createvisualtask AnimTask_ShakeMon, 3, ANIM_TARGET, 0, 10, 10, 1
+	playsewithpan SE_M_LEER, SOUND_PAN_TARGET
+	delay 20
+	restorebg
+	waitbgfadein
+	waitforvisualfinish
+	end
+JackpotFangOnOpponent:
+	fadetobg BG_IMPACT_OPPONENT
+	goto JackpotFangContinue
+JackpotFangOnPlayer:
+	fadetobg BG_IMPACT_PLAYER
+	goto JackpotFangContinue
+JackpotFangInContest:
+	fadetobg BG_IMPACT_CONTESTS
+	goto JackpotFangContinue
+
+
+
 gBattleAnimMove_Outrage::
 	loopsewithpan SE_M_DRAGON_RAGE, SOUND_PAN_ATTACKER, 8, 3
 	blend_color_cycle selector=(F_PAL_BG | F_PAL_ATTACKER | F_PAL_TARGET), delay=2, num_blends=5, initial_blend_y=3, target_blend_y=8, color=RGB(14, 13, 0)

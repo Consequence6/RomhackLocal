@@ -1,4 +1,5 @@
 #include "global.h"
+#include "constants/map_types.h"
 #include "malloc.h"
 #include "battle.h"
 #include "battle_setup.h"
@@ -2073,4 +2074,52 @@ void CheckInteractedWithFriendsSandOrnament(void)
                 VarSet(VAR_SECRET_BASE_HIGH_TV_FLAGS, VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS) | SECRET_BASE_USED_SAND_ORNAMENT);
             break;
     }
+}
+
+// Afterlight base expansion. Dynamic warp is the return point for remote visits.
+bool32 AfterlightCanTrainAtBase(void)
+{
+    return CurMapIsSecretBase() && VarGet(VAR_CURRENT_SECRET_BASE) == 0
+        && gSaveBlock1Ptr->secretBases[0].secretBaseId != 0
+        && FlagGet(FLAG_AFTERLIGHT_BASE_TRAINING);
+}
+
+bool32 AfterlightCanBaseWarp(void)
+{
+    s16 x, y;
+    if (!gSaveBlock1Ptr->secretBases[0].secretBaseId || !FlagGet(FLAG_RECEIVED_SECRET_POWER))
+        return FALSE;
+    if (CurMapIsSecretBase())
+        return VarGet(VAR_CURRENT_SECRET_BASE) == 0;
+    if (TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING | PLAYER_AVATAR_FLAG_UNDERWATER))
+        return FALSE;
+    PlayerGetDestCoords(&x, &y);
+    x -= MAP_OFFSET;
+    y -= MAP_OFFSET;
+    if (x < 0 || y < 0 || x > 127 || y > 127)
+        return FALSE;
+    return gMapHeader.mapType == MAP_TYPE_TOWN || gMapHeader.mapType == MAP_TYPE_CITY
+        || gMapHeader.mapType == MAP_TYPE_ROUTE;
+}
+
+void AfterlightBaseWarp(void)
+{
+    s16 x, y;
+    if (!AfterlightCanBaseWarp())
+        return;
+    if (CurMapIsSecretBase())
+        SetWarpDestinationToDynamicWarp(0);
+    else
+    {
+        PlayerGetDestCoords(&x, &y);
+        x -= MAP_OFFSET;
+        y -= MAP_OFFSET;
+        if (x < 0 || y < 0 || x > 127 || y > 127)
+            return;
+        SetDynamicWarpWithCoords(0, gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum, WARP_ID_NONE, x, y);
+        sCurSecretBaseId = gSaveBlock1Ptr->secretBases[0].secretBaseId;
+        VarSet(VAR_CURRENT_SECRET_BASE, 0);
+        SetSecretBaseWarpDestination();
+    }
+    DoWarp();
 }

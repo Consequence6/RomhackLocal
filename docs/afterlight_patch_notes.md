@@ -1,6 +1,6 @@
 # Pokémon Afterlight patch notes
 
-Recovered history from v0.1.0.0 through the current v0.2.4.5 integration (built under the mistaken v0.2.3.5 label).
+Recovered history from v0.1.0.0 through the current v0.2.5.0 integration.
 These notes describe implemented changes, not a guarantee that every build
 passed ROM tests. Early work was not consistently versioned. Missing release
 notes are explicitly marked rather than reconstructed as invented releases.
@@ -126,7 +126,7 @@ artifacts was a numbering mistake, not an intentional rollback.
 - Kept the expanded-bag save format and added fossil/save-layout safeguards.
 - Updated the Pokédex to all 236 regional species and corrected save documentation.
 
-## v0.2.4.5 — current changes, built as v0.2.3.5
+## v0.2.4.5 — historical build label v0.2.3.5
 
 The intended version is v0.2.4.5. Existing commits, workflow titles and ROM
 artifacts still say v0.2.3.5. This documentation correction does not change
@@ -167,6 +167,34 @@ the next version. Old commit titles are preserved in the historical index.
   to the end of the regional Pokédex (#230–236), after the fossil families.
   Corrected the website's rendered card order and family-link numbers to follow
   the live regional order. Internal species/national IDs and save layout stay unchanged.
+
+## v0.2.5.0
+
+- Route 119 rivals: 47/47/48/48/49/50, 320 EVs and IVs 24 (intentional zeros retained).
+  Lilycove: 55/56/56/57/58/59, 416 EVs and IVs 28. All twelve variants keep their rosters.
+- Route 120: Clarissa 47/48/49, Robert 47/48/49/50 and Colin 48/49/50; shortened
+  parties retain target ace levels. Devon Scope encounters are Puppetrick 45,
+  including Steven's bridge and seven shared encounters. Overworld graphics stay unchanged.
+- Pay Day is Steel. Hoardoptera's Jackpot is Steel/physical, 100 power, 90 accuracy,
+  10 PP, scattering coins then attempting a guaranteed one-stage Defense drop.
+  It is offered on evolution and at 60, and available through relearning. Coins
+  animate before the Hyper Fang impact; existing moves and machine IDs are preserved.
+- Lunaclysm's primary ability is Lunar Frost (1.5× Ice move power); Coronova's is
+  Solar Flare (1.5× Fire move power). Other slots, types and ordinary STAB remain.
+- Experimental Secret Base upgrades: Training Station after badge 3 (15,000),
+  PC after badge 4 (10,000), Resting Bed after badge 6 plus Fly (20,000), sold by
+  Mauville Mart's Expert M. Services are accessed at your own base computer.
+  Rest is once per nurse heal. Training Kit remains saved but no longer grants editing.
+  Own-base summary: Select on Info changes ability; Start on Info cycles stat nature;
+  Select on IV/EV pages edits stats. Eligible outdoor Start menus offer Secret Power
+  warp after obtaining Secret Power and creating a base; normal door/B remain usable.
+
+The base patch uses four existing unused flags (0x21–0x24) and the existing dynamic
+warp, with no added save fields. Integration restricts purchased services to the
+player's own base. The last Training Kit-only EV-edit check and Mauville sale entry are removed.
+Return location, save/reload, relocation, healing and storage
+HP/PP behavior require in-game acceptance testing. Supplied rival/Scope tests and
+Jackpot native harness pass; full ARM build and ROM-native tests remain pending.
 
 ## Validation and outstanding checks
 

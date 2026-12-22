@@ -1,4 +1,5 @@
 #include "global.h"
+#include "secret_base.h"
 #include "main.h"
 #include "battle.h"
 #include "battle_anim.h"
@@ -1835,14 +1836,28 @@ static void Task_HandleInput(u8 taskId)
             PlaySE(SE_SELECT);
             BeginCloseSummaryScreen(taskId);
         }
-        else if (JOY_NEW(SELECT_BUTTON) && AfterlightCanEditSummary() && sMonSummaryScreen->currPageIndex == PSS_PAGE_INFO)
+        else if (JOY_NEW(START_BUTTON) && AfterlightCanEditSummary() && AfterlightCanTrainAtBase()
+              && !sMonSummaryScreen->isBoxMon && sMonSummaryScreen->currPageIndex == PSS_PAGE_INFO)
+        {
+            struct Pokemon *mon = &sMonSummaryScreen->monList.mons[sMonSummaryScreen->curMonIndex];
+            u8 nature = (GetMonData(mon, MON_DATA_HIDDEN_NATURE) + 1) % NUM_NATURES;
+            SetMonData(mon, MON_DATA_HIDDEN_NATURE, &nature);
+            CalculateMonStats(mon);
+            sMonSummaryScreen->currentMon = *mon;
+            CopyMonToSummaryStruct(&sMonSummaryScreen->currentMon);
+            FillWindowPixelBuffer(PSS_LABEL_WINDOW_PROMPT_UTILITY, PIXEL_FILL(0));
+            PutWindowTilemap(PSS_LABEL_WINDOW_PROMPT_UTILITY);
+            PrintTextOnWindow(PSS_LABEL_WINDOW_PROMPT_UTILITY, gNaturesInfo[nature].name, 0, 1, 0, 0);
+            PlaySE(SE_SELECT);
+        }
+        else if (JOY_NEW(SELECT_BUTTON) && AfterlightCanEditSummary() && AfterlightCanTrainAtBase() && sMonSummaryScreen->currPageIndex == PSS_PAGE_INFO)
         {
             AfterlightCycleAbility();
         }
         else if (JOY_NEW(SELECT_BUTTON) && AfterlightCanEditSummary() && !sMonSummaryScreen->isBoxMon
               && sMonSummaryScreen->currPageIndex == PSS_PAGE_SKILLS
               && sMonSummaryScreen->skillsPageMode != SUMMARY_SKILLS_MODE_STATS
-              && CheckBagHasItem(ITEM_AFTERLIGHT_TRAINING_KIT, 1))
+              && AfterlightCanTrainAtBase())
         {
             gTasks[taskId].data[0] = 0;
             gTasks[taskId].func = Task_AfterlightEditStats;

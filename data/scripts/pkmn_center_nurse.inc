@@ -48,6 +48,7 @@ EventScript_PkmnCenterNurse_TakeAndHealPkmn::
 	applymovement VAR_0x800B, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
 	special HealPlayerParty
+	clearflag FLAG_AFTERLIGHT_BASE_REST_USED
 	callnative UpdateFollowingPokemon
 	return
 

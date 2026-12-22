@@ -175,3 +175,5 @@
 
 - [Recovered Afterlight patch notes](afterlight_patch_notes.md)
 - [Pokédex website](pokedex_website.md)
+
+- [Afterlight v0.2.5.0](releases/v0.2.5.0.md)

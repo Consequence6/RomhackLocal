@@ -187,10 +187,10 @@ Route120_EventScript_StevenBattleKecleon::
 	applymovement LOCALID_BRIDGE_KECLEON, Movement_KecleonAppears
 	waitmovement 0
 	waitse
-	playmoncry SPECIES_MIMASK, CRY_MODE_ENCOUNTER
+	playmoncry SPECIES_PUPPETRICK, CRY_MODE_ENCOUNTER
 	delay 40
 	waitmoncry
-	setwildbattle SPECIES_MIMASK, 30
+	setwildbattle SPECIES_PUPPETRICK, 45
 	setvar VAR_0x8009, 0
 	setflag FLAG_SYS_CTRL_OBJ_DELETE
 	dowildbattle

@@ -25,7 +25,6 @@ MauvilleCity_Mart_Pokemart:
 	.2byte ITEM_GUARD_SPEC
 	.2byte ITEM_DIRE_HIT
 	.2byte ITEM_X_ACCURACY
-	.2byte ITEM_AFTERLIGHT_TRAINING_KIT
 	.2byte ITEM_ABILITY_CAPSULE
 	.2byte ITEM_ABILITY_PATCH
 	.2byte ITEM_LONELY_MINT
@@ -78,8 +77,9 @@ MauvilleCity_Mart_Pokemart:
 	pokemartlistend
 
 MauvilleCity_Mart_EventScript_ExpertM::
-	msgbox MauvilleCity_Mart_Text_ItemsToTemporarilyElevateStats, MSGBOX_NPC
-	end
+	lock
+	faceplayer
+	goto AfterlightBaseShop
 
 MauvilleCity_Mart_EventScript_Man::
 	msgbox MauvilleCity_Mart_Text_DecisionsDetermineBattle, MSGBOX_NPC
@@ -99,3 +99,55 @@ MauvilleCity_Mart_Text_DecisionsDetermineBattle:
 	.string "The TRAINER's decisions determine how\n"
 	.string "battles turn out, I think.$"
 
+AfterlightBaseShop:
+	goto_if_unset FLAG_BADGE03_GET, AfterlightBaseShopDone
+	goto_if_set FLAG_AFTERLIGHT_BASE_TRAINING, AfterlightBaseShopNextTRAINING
+	msgbox AfterlightBaseShopTextTRAINING, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, AfterlightBaseShopNextTRAINING
+	checkmoney 15000
+	goto_if_eq VAR_RESULT, FALSE, AfterlightBaseShopPoor
+	removemoney 15000
+	setflag FLAG_AFTERLIGHT_BASE_TRAINING
+	msgbox AfterlightBaseShopBought, MSGBOX_DEFAULT
+AfterlightBaseShopNextTRAINING:
+	goto_if_unset FLAG_BADGE04_GET, AfterlightBaseShopDone
+	goto_if_set FLAG_AFTERLIGHT_BASE_PC, AfterlightBaseShopNextPC
+	msgbox AfterlightBaseShopTextPC, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, AfterlightBaseShopNextPC
+	checkmoney 10000
+	goto_if_eq VAR_RESULT, FALSE, AfterlightBaseShopPoor
+	removemoney 10000
+	setflag FLAG_AFTERLIGHT_BASE_PC
+	msgbox AfterlightBaseShopBought, MSGBOX_DEFAULT
+AfterlightBaseShopNextPC:
+	goto_if_unset FLAG_BADGE06_GET, AfterlightBaseShopDone
+	goto_if_unset FLAG_RECEIVED_HM_FLY, AfterlightBaseShopDone
+	goto_if_set FLAG_AFTERLIGHT_BASE_BED, AfterlightBaseShopNextBED
+	msgbox AfterlightBaseShopTextBED, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, AfterlightBaseShopNextBED
+	checkmoney 20000
+	goto_if_eq VAR_RESULT, FALSE, AfterlightBaseShopPoor
+	removemoney 20000
+	setflag FLAG_AFTERLIGHT_BASE_BED
+	msgbox AfterlightBaseShopBought, MSGBOX_DEFAULT
+AfterlightBaseShopNextBED:
+AfterlightBaseShopDone:
+	msgbox AfterlightBaseShopDoneText, MSGBOX_DEFAULT
+	release
+	end
+AfterlightBaseShopPoor:
+	msgbox AfterlightBaseShopPoorText, MSGBOX_DEFAULT
+	release
+	end
+AfterlightBaseShopTextTRAINING:
+	.string "Buy Training Station for\n15000 POKeDOLLARS?$"
+AfterlightBaseShopTextPC:
+	.string "Buy Personal PC for\n10000 POKeDOLLARS?$"
+AfterlightBaseShopTextBED:
+	.string "Buy Resting Bed for\n20000 POKeDOLLARS?$"
+AfterlightBaseShopBought:
+	.string "Upgrade purchased!$"
+AfterlightBaseShopDoneText:
+	.string "Check back after earning badges.$"
+AfterlightBaseShopPoorText:
+	.string "You do not have enough money.$"

@@ -72,3 +72,5 @@ patch_backups/
 .afterlight_patch_backups/
 .afterlight_backups/
 _site/
+
+/afterlight_celestial_abilities_v*_backup/

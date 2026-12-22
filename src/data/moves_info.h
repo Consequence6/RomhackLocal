@@ -170,7 +170,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
             "Money is recovered after."),
         .effect = EFFECT_HIT,
         .power = 40,
-        .type = TYPE_NORMAL,
+        .type = TYPE_STEEL,
         .accuracy = 100,
         .pp = 20,
         .target = TARGET_SELECTED,

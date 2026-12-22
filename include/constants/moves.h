@@ -912,6 +912,7 @@ enum __attribute__((packed)) Move
     MOVE_HAUNTING_BLOW,
     MOVE_RIBBON_STRIKE,
     MOVE_VERDANT_FRONT,
+    MOVE_JACKPOT,
     MOVES_COUNT,
 
     // Z Moves

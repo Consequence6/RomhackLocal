@@ -3327,6 +3327,7 @@ static const u16 sAfterlightAuditBULLIONTTeachableLearnset[] = {
 };
 static const struct LevelUpMove sAfterlightAuditHOARDOPTERALevelUpLearnset[] = {
     LEVEL_UP_MOVE(0, MOVE_CRUNCH),
+    LEVEL_UP_MOVE(0, MOVE_JACKPOT),
     LEVEL_UP_MOVE(1, MOVE_PAY_DAY),
     LEVEL_UP_MOVE(1, MOVE_TACKLE),
     LEVEL_UP_MOVE(4, MOVE_FURY_CUTTER),
@@ -3345,6 +3346,7 @@ static const struct LevelUpMove sAfterlightAuditHOARDOPTERALevelUpLearnset[] = {
     LEVEL_UP_MOVE(50, MOVE_HEAVY_SLAM),
     LEVEL_UP_MOVE(56, MOVE_FIRST_IMPRESSION),
     LEVEL_UP_MOVE(60, MOVE_KNOCK_OFF),
+    LEVEL_UP_MOVE(60, MOVE_JACKPOT),
     LEVEL_UP_END
 };
 static const u16 sAfterlightAuditHOARDOPTERATeachableLearnset[] = {
@@ -3386,6 +3388,7 @@ static const u16 sAfterlightAuditHOARDOPTERATeachableLearnset[] = {
     MOVE_U_TURN,
     MOVE_X_SCISSOR,
     MOVE_SKITTER_SMACK,
+    MOVE_JACKPOT,
     MOVE_UNAVAILABLE,
 };
 static const struct LevelUpMove sAfterlightAuditKINDLITLevelUpLearnset[] = {

@@ -32,7 +32,7 @@ SecretBase_EventScript_PC::
 	waitmessage
 	waitbuttonpress
 	playse SE_SELECT
-	goto SecretBase_EventScript_PCShowMainMenu
+	goto AfterlightBaseServices
 	end
 
 SecretBase_EventScript_PCShowMainMenu::
@@ -213,3 +213,29 @@ SecretBase_Text_DiscoveredSmallCavern::
 
 SecretBase_Text_WantToMakeYourSecretBaseHere:
 	.string "Want to make your SECRET BASE here?$"
+
+AfterlightBaseServices:
+	goto_if_ne VAR_CURRENT_SECRET_BASE, 0, SecretBase_EventScript_PCShowMainMenu
+	goto_if_unset FLAG_AFTERLIGHT_BASE_BED, AfterlightBaseStorage
+	goto_if_set FLAG_AFTERLIGHT_BASE_REST_USED, AfterlightBaseStorage
+	msgbox AfterlightBaseRestText, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, AfterlightBaseStorage
+	setflag FLAG_AFTERLIGHT_BASE_REST_USED
+	special HealPlayerParty
+	callnative UpdateFollowingPokemon
+	msgbox AfterlightBaseRestDone, MSGBOX_DEFAULT
+AfterlightBaseStorage:
+	goto_if_unset FLAG_AFTERLIGHT_BASE_PC, SecretBase_EventScript_PCShowMainMenu
+	msgbox AfterlightBaseStorageText, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SecretBase_EventScript_PCShowMainMenu
+	closemessage
+	special ShowPokemonStorageSystemPC
+	waitstate
+	releaseall
+	end
+AfterlightBaseRestText:
+	.string "Rest your party? One rest per\nPOKEMON CENTER visit.$"
+AfterlightBaseRestDone:
+	.string "Your party is rested.$"
+AfterlightBaseStorageText:
+	.string "Access your Pokemon storage?$"

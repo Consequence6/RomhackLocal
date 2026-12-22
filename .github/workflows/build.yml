@@ -1,5 +1,5 @@
 name: CI
-run-name: v0.2.3.5
+run-name: v0.2.5.0
 
 on:
   workflow_dispatch:
@@ -182,6 +182,9 @@ jobs:
 
       - name: Check stone evolution methods and wild availability
         run: python3 tools/check_stone_evolutions.py
+
+      - name: Check Secret Base access and warp contracts
+        run: python3 tools/check_secret_base.py
 
       - name: Check trainer evolution stages
         run: python3 tools/check_trainer_evolutions.py

@@ -1565,6 +1565,20 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .aiRating = 6,
     },
 
+    [ABILITY_LUNAR_FROST] =
+    {
+        .name = _("Lunar Frost"),
+        .description = COMPOUND_STRING("Boosts Ice-type moves by 50%."),
+        .aiRating = 6,
+    },
+
+    [ABILITY_SOLAR_FLARE] =
+    {
+        .name = _("Solar Flare"),
+        .description = COMPOUND_STRING("Boosts Fire-type moves by 50%."),
+        .aiRating = 6,
+    },
+
     [ABILITY_BERSERK] =
     {
         .name = _("Berserk"),

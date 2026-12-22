@@ -1027,4 +1027,6 @@ extern const u8 gBattleAnimGeneral_ProtectedItself[];
 
 extern const u8 gBattleAnimGeneral_Overgrowth[];
 
+extern const u8 gBattleAnimMove_Jackpot[];
+
 #endif // GUARD_BATTLE_ANIM_SCRIPTS_H

@@ -105,7 +105,7 @@ for row in doc.xpath('//tr[@data-move]'):
  cells=row.findall('td')
  if len(cells)==3:move_cells.setdefault(row.get('data-move'),copy.deepcopy(cells[2]))
 # Current move typing/category, resolving standard latest-generation ternaries.
-ms=(r/'src/data/moves_info.h').read_text();matches=list(re.finditer(r'\[MOVE_(\w+)\]\s*=\s*\{',ms))
+ms=(r/'src/data/moves_info.h').read_text()+'\n'+(r/'src/data/moves_info/afterlight_custom_moves.h').read_text();matches=list(re.finditer(r'\[MOVE_(\w+)\]\s*=\s*\{',ms))
 for i,m in enumerate(matches):
  b=ms[m.end():matches[i+1].start() if i+1<len(matches) else len(ms)];typ=re.search(r'\.type\s*=([^,]+)',b);cat=re.search(r'DAMAGE_CATEGORY_(\w+)',b);types=re.findall(r'TYPE_(\w+)',typ[1]) if typ else []
  if types and cat:
@@ -152,6 +152,32 @@ for num,k in enumerate(active,1):
   if path and (r/path[1]).is_file():
    image=c.xpath('./summary//img')[0];image.set('src','data:image/png;base64,'+base64.b64encode((r/path[1]).read_bytes()).decode())
  c.set('data-search',' '.join(''.join(c.itertext()).lower().split()))
+# Reviewed v0.2.5.0 mechanic descriptions supplement the snapshot.
+celestial={'LUNACLYSM':('Lunar Frost','Boosts Ice-type move power by 50%.'),'CORONOVA':('Solar Flare','Boosts Fire-type move power by 50%.')}
+for sid,(ability,description) in celestial.items():
+ c=cards[sid];line=c.xpath('.//p[@class="ability-line"]')[0];line.text=(line.text or '').replace('Levitate',ability)
+ for div in c.xpath('.//dl[@class="ability-descriptions"]/div'):
+  if div.findtext('dt')=='Levitate':div.find('dt').text=ability;div.find('dd').text=description
+body=doc.get_element_by_id('new-abilities').find('.//tbody')
+for ability,description in celestial.values():
+ tr=E(body,'tr',{'data-reference-row':'','data-kind':'ability'});E(tr,'td').text=ability;E(tr,'td').text=description
+tr=E(doc.get_element_by_id('new-moves').find('.//tbody'),'tr',{'data-reference-row':'','data-kind':'move'})
+for text in ['Jackpot','Steel · Physical','100','90%','10','0','Hoardoptera signature. Scatters coins on hit, then attempts a guaranteed one-stage Defense drop. Offered on evolution and at 60; also relearnable.']:E(tr,'td').text=text
+for row in doc.xpath('//tr[@data-kind="move"]'):
+ cells=row.findall('td')
+ if cells and ''.join(cells[0].itertext()).strip()=='Pay Day':cells[1].text='Steel · Physical'
+for row in doc.xpath('//tr[@data-move="PAY_DAY"]'):
+ cells=row.findall('td')
+ if len(cells)==3:clear(cells[2]);cells[2].text='Steel';E(cells[2],'br');E(cells[2],'small').text='Physical'
+for name0 in ['Mimask','Marionox','Puppetrick']:
+ c=next(c for c in cards.values() if c.get('data-name')==name0)
+ for li in c.xpath('.//section[@class="sources-section"]//li'):
+  if any(x in ''.join(li.itertext()).lower() for x in ['devon scope','invisible','steven']):li.getparent().remove(li)
+section=cards['PUPPETRICK'].xpath('.//section[@class="sources-section"]')[0];section.xpath('./p[@class="availability"]')[0].text='Devon Scope encounters · Lv. 45';E(section,'p').text='Devon Scope: level-45 Puppetrick at Steven’s Route 120 bridge and seven shared Route 119/120 reveals. Overworld reveal graphics retain their legacy appearance.'
+for row in doc.xpath('//*[@id="items-table"]//tbody/tr'):
+ cells=row.findall('td')
+ if cells and 'Training Kit' in ''.join(cells[0].itertext()):clear(cells[1]);cells[1].text='Legacy item retained for save compatibility. Summary editing now requires a purchased Training Station and your own Secret Base.'
+E(doc.get_element_by_id('items-panel'),'p').text='Secret Base upgrades: Mauville Mart Expert M sells Training Station for 15,000 after badge 3; PC for 10,000 after badge 4; Resting Bed for 20,000 after badge 6 and Fly. Access services at your own base computer. Bed rest is once per nurse heal.'
 # Display order and every family-link label follow the same live regional order.
 container=cards[active[0]].getparent()
 assert all(cards[k].getparent() is container for k in active), 'Unexpected card grouping'
@@ -177,7 +203,7 @@ banner=html.Element('p',{'class':'preview-note'});banner.text='Version '+version
 E(banner,'a',href='patch-notes.html').text='Patch notes';E(banner,'span').text=' · ';E(banner,'a',href='Afterlight-Pokedex.html',download='').text='Download offline Pokédex';doc.find('body').insert(0,banner)
 # Remove the obsolete one-off source stamp; the source SHA above is authoritative.
 for node in doc.xpath('//p[contains(@class,"preview-note")]'):
- if node is not banner and 'source 505' in (node.text or ''):node.getparent().remove(node)
+ if node is not banner and ('source 505' in (node.text or '') or ((node.text or '').startswith('v0.2.') and 'source' in (node.text or '').lower())):node.getparent().remove(node)
 # Keep the offline artifact self-contained, then externalize deduplicated image data
 # so Pages can cache sprites/maps separately without reducing quality or animation.
 (out/'Afterlight-Pokedex.html').write_text('<!DOCTYPE html>\n'+html.tostring(doc,encoding='unicode',method='html'))

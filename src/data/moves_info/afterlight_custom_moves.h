@@ -91,3 +91,28 @@
         .mirrorMoveBanned = TRUE,
         .battleAnimScript = gBattleAnimMove_SunnyDay,
     },
+
+    [MOVE_JACKPOT] =
+    {
+        .name = COMPOUND_STRING("Jackpot"),
+        .description = COMPOUND_STRING(
+            "Scatters coins and lowers\n"
+            "the foe's Defense."),
+        .effect = EFFECT_HIT,
+        .power = 100,
+        .type = TYPE_STEEL,
+        .accuracy = 90,
+        .pp = 10,
+        .target = TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .makesContact = TRUE,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_PAYDAY,
+        }, {
+            .moveEffect = MOVE_EFFECT_STAT_MINUS,
+            .defense = 1,
+            .chance = 100,
+        }),
+        .battleAnimScript = gBattleAnimMove_Jackpot,
+    },

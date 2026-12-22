@@ -11777,20 +11777,20 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_AEROGATE
-Level: 51
+Level: 48
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
 
 SPECIES_AURORACLE
-Level: 53
+Level: 49
 Ability: ABILITY_MAGIC_GUARD
 EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Calm
 
 Galesycam
-Level: 55
+Level: 50
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Calm
@@ -11809,7 +11809,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Galesycam
-Level: 51
+Level: 47
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Calm
@@ -11819,21 +11819,21 @@ Nature: Calm
 - Leech Seed
 
 SPECIES_MANTAKITE
-Level: 53
+Level: 48
 Ability: Wind Power
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
 
 SPECIES_PARASILK
-Level: 54
+Level: 49
 Ability: ABILITY_COMPOUND_EYES
 EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
 SPECIES_SKIMURAI
-Level: 55
+Level: 50
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
@@ -12641,20 +12641,20 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_BOREALISK
-Level: 51
+Level: 47
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Modest
 
 SPECIES_AEROGATE
-Level: 53
+Level: 48
 Ability: Fluffy
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
 
 SPECIES_MIRRORGUE
-Level: 55
+Level: 49
 Ability: Magic Bounce
 EVs: 80 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -15078,10 +15078,10 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_MAGPILLAGE @ ITEM_BLACK_GLASSES
-Level: 43
+Level: 47
 Ability: ABILITY_TREASURE_HOARD
-EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 160 Atk / 0 Def / 0 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Jolly
 - Knock Off
 - Dual Wingbeat
@@ -15089,10 +15089,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_ETOUFFAERIE @ ITEM_MYSTIC_WATER
-Level: 44
+Level: 47
 Ability: ABILITY_SPICY
-EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
-IVs: 13 HP / 0 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 160 HP / 0 Atk / 0 Def / 160 SpA / 0 SpD / 0 Spe
+IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Modest
 - Scald
 - Dazzling Gleam
@@ -15100,10 +15100,10 @@ Nature: Modest
 - Energy Ball
 
 SPECIES_CHROMATOX @ ITEM_BLACK_SLUDGE
-Level: 45
+Level: 48
 Ability: ABILITY_CORROSION
-EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
-IVs: 13 HP / 0 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 160 HP / 0 Atk / 0 Def / 160 SpA / 0 SpD / 0 Spe
+IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Modest
 - Sludge Bomb
 - Water Pulse
@@ -15111,10 +15111,10 @@ Nature: Modest
 - Clear Smog
 
 SPECIES_DYNOMODO @ ITEM_MAGNET
-Level: 45
+Level: 48
 Ability: ABILITY_STRONG_JAW
-EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 160 Atk / 0 Def / 0 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Jolly
 - Thunder Fang
 - Crunch
@@ -15122,10 +15122,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_FROSTERN @ ITEM_CHARCOAL
-Level: 46
+Level: 49
 Ability: ABILITY_MAGIC_GUARD
-EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 0 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 160 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Timid
 - Ice Beam
 - Flamethrower
@@ -15133,10 +15133,10 @@ Nature: Timid
 - Will O Wisp
 
 SPECIES_VICTORQUE @ ITEM_SITRUS_BERRY
-Level: 47
+Level: 50
 Ability: ABILITY_MAGNETIC_DOMINION
-EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 160 Atk / 0 Def / 0 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Adamant
 - Iron Head
 - Drain Punch
@@ -15221,10 +15221,10 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_MAGPILLAGE @ ITEM_BLACK_GLASSES
-Level: 43
+Level: 47
 Ability: ABILITY_TREASURE_HOARD
-EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 160 Atk / 0 Def / 0 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Jolly
 - Knock Off
 - Dual Wingbeat
@@ -15232,10 +15232,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_ETOUFFAERIE @ ITEM_MYSTIC_WATER
-Level: 44
+Level: 47
 Ability: ABILITY_SPICY
-EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
-IVs: 13 HP / 0 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 160 HP / 0 Atk / 0 Def / 160 SpA / 0 SpD / 0 Spe
+IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Modest
 - Scald
 - Dazzling Gleam
@@ -15243,10 +15243,10 @@ Nature: Modest
 - Energy Ball
 
 SPECIES_CHROMATOX @ ITEM_BLACK_SLUDGE
-Level: 45
+Level: 48
 Ability: ABILITY_CORROSION
-EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
-IVs: 13 HP / 0 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 160 HP / 0 Atk / 0 Def / 160 SpA / 0 SpD / 0 Spe
+IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Modest
 - Sludge Bomb
 - Water Pulse
@@ -15254,10 +15254,10 @@ Nature: Modest
 - Clear Smog
 
 SPECIES_DYNOMODO @ ITEM_MAGNET
-Level: 45
+Level: 48
 Ability: ABILITY_STRONG_JAW
-EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 160 Atk / 0 Def / 0 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Jolly
 - Thunder Fang
 - Crunch
@@ -15265,10 +15265,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_BASTIBEETLE @ ITEM_SOFT_SAND
-Level: 46
+Level: 49
 Ability: ABILITY_WATER_ABSORB
-EVs: 80 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 160 HP / 160 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Adamant
 - Earthquake
 - X Scissor
@@ -15276,10 +15276,10 @@ Nature: Adamant
 - Stealth Rock
 
 SPECIES_EMPERISH @ ITEM_SITRUS_BERRY
-Level: 47
+Level: 50
 Ability: ABILITY_SPEED_BOOST
-EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 160 Atk / 0 Def / 0 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Adamant
 - Ice Spinner
 - Shadow Claw
@@ -15364,10 +15364,10 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_MAGPILLAGE @ ITEM_BLACK_GLASSES
-Level: 43
+Level: 47
 Ability: ABILITY_TREASURE_HOARD
-EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 160 Atk / 0 Def / 0 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Jolly
 - Knock Off
 - Dual Wingbeat
@@ -15375,10 +15375,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_ETOUFFAERIE @ ITEM_MYSTIC_WATER
-Level: 44
+Level: 47
 Ability: ABILITY_SPICY
-EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
-IVs: 13 HP / 0 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 160 HP / 0 Atk / 0 Def / 160 SpA / 0 SpD / 0 Spe
+IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Modest
 - Scald
 - Dazzling Gleam
@@ -15386,10 +15386,10 @@ Nature: Modest
 - Energy Ball
 
 SPECIES_CHROMATOX @ ITEM_BLACK_SLUDGE
-Level: 45
+Level: 48
 Ability: ABILITY_CORROSION
-EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
-IVs: 13 HP / 0 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 160 HP / 0 Atk / 0 Def / 160 SpA / 0 SpD / 0 Spe
+IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Modest
 - Sludge Bomb
 - Water Pulse
@@ -15397,10 +15397,10 @@ Nature: Modest
 - Clear Smog
 
 SPECIES_DYNOMODO @ ITEM_MAGNET
-Level: 45
+Level: 48
 Ability: ABILITY_STRONG_JAW
-EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 160 Atk / 0 Def / 0 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Jolly
 - Thunder Fang
 - Crunch
@@ -15408,10 +15408,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_PYROETTE @ ITEM_HEAT_ROCK
-Level: 46
+Level: 49
 Ability: ABILITY_FLASH_FIRE
-EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 0 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 160 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Timid
 - Sunny Day
 - Fiery Dance
@@ -15419,10 +15419,10 @@ Nature: Timid
 - Ancient Power
 
 SPECIES_DJINOLITH @ ITEM_SITRUS_BERRY
-Level: 47
+Level: 50
 Ability: ABILITY_SHIFTING_SANDS
-EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
-IVs: 13 HP / 0 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 160 HP / 0 Atk / 0 Def / 160 SpA / 0 SpD / 0 Spe
+IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Modest
 - Psychic
 - Earth Power
@@ -15507,10 +15507,10 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_MAGPILLAGE @ ITEM_BLACK_GLASSES
-Level: 43
+Level: 47
 Ability: ABILITY_TREASURE_HOARD
-EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 160 Atk / 0 Def / 0 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Jolly
 - Knock Off
 - Dual Wingbeat
@@ -15518,10 +15518,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_ETOUFFAERIE @ ITEM_MYSTIC_WATER
-Level: 44
+Level: 47
 Ability: ABILITY_SPICY
-EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
-IVs: 13 HP / 0 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 160 HP / 0 Atk / 0 Def / 160 SpA / 0 SpD / 0 Spe
+IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Modest
 - Scald
 - Dazzling Gleam
@@ -15529,10 +15529,10 @@ Nature: Modest
 - Energy Ball
 
 SPECIES_CHROMATOX @ ITEM_BLACK_SLUDGE
-Level: 45
+Level: 48
 Ability: ABILITY_CORROSION
-EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
-IVs: 13 HP / 0 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 160 HP / 0 Atk / 0 Def / 160 SpA / 0 SpD / 0 Spe
+IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Modest
 - Sludge Bomb
 - Water Pulse
@@ -15540,10 +15540,10 @@ Nature: Modest
 - Clear Smog
 
 SPECIES_DYNOMODO @ ITEM_MAGNET
-Level: 45
+Level: 48
 Ability: ABILITY_STRONG_JAW
-EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 160 Atk / 0 Def / 0 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Jolly
 - Thunder Fang
 - Crunch
@@ -15551,10 +15551,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_FROSTERN @ ITEM_CHARCOAL
-Level: 46
+Level: 49
 Ability: ABILITY_MAGIC_GUARD
-EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 0 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 160 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Timid
 - Ice Beam
 - Flamethrower
@@ -15562,10 +15562,10 @@ Nature: Timid
 - Will O Wisp
 
 SPECIES_VICTORQUE @ ITEM_SITRUS_BERRY
-Level: 47
+Level: 50
 Ability: ABILITY_MAGNETIC_DOMINION
-EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 160 Atk / 0 Def / 0 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Adamant
 - Iron Head
 - Drain Punch
@@ -15650,10 +15650,10 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_MAGPILLAGE @ ITEM_BLACK_GLASSES
-Level: 43
+Level: 47
 Ability: ABILITY_TREASURE_HOARD
-EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 160 Atk / 0 Def / 0 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Jolly
 - Knock Off
 - Dual Wingbeat
@@ -15661,10 +15661,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_ETOUFFAERIE @ ITEM_MYSTIC_WATER
-Level: 44
+Level: 47
 Ability: ABILITY_SPICY
-EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
-IVs: 13 HP / 0 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 160 HP / 0 Atk / 0 Def / 160 SpA / 0 SpD / 0 Spe
+IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Modest
 - Scald
 - Dazzling Gleam
@@ -15672,10 +15672,10 @@ Nature: Modest
 - Energy Ball
 
 SPECIES_CHROMATOX @ ITEM_BLACK_SLUDGE
-Level: 45
+Level: 48
 Ability: ABILITY_CORROSION
-EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
-IVs: 13 HP / 0 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 160 HP / 0 Atk / 0 Def / 160 SpA / 0 SpD / 0 Spe
+IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Modest
 - Sludge Bomb
 - Water Pulse
@@ -15683,10 +15683,10 @@ Nature: Modest
 - Clear Smog
 
 SPECIES_DYNOMODO @ ITEM_MAGNET
-Level: 45
+Level: 48
 Ability: ABILITY_STRONG_JAW
-EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 160 Atk / 0 Def / 0 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Jolly
 - Thunder Fang
 - Crunch
@@ -15694,10 +15694,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_BASTIBEETLE @ ITEM_SOFT_SAND
-Level: 46
+Level: 49
 Ability: ABILITY_WATER_ABSORB
-EVs: 80 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 160 HP / 160 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Adamant
 - Earthquake
 - X Scissor
@@ -15705,10 +15705,10 @@ Nature: Adamant
 - Stealth Rock
 
 SPECIES_EMPERISH @ ITEM_SITRUS_BERRY
-Level: 47
+Level: 50
 Ability: ABILITY_SPEED_BOOST
-EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 160 Atk / 0 Def / 0 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Adamant
 - Ice Spinner
 - Shadow Claw
@@ -15793,10 +15793,10 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_MAGPILLAGE @ ITEM_BLACK_GLASSES
-Level: 43
+Level: 47
 Ability: ABILITY_TREASURE_HOARD
-EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 160 Atk / 0 Def / 0 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Jolly
 - Knock Off
 - Dual Wingbeat
@@ -15804,10 +15804,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_ETOUFFAERIE @ ITEM_MYSTIC_WATER
-Level: 44
+Level: 47
 Ability: ABILITY_SPICY
-EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
-IVs: 13 HP / 0 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 160 HP / 0 Atk / 0 Def / 160 SpA / 0 SpD / 0 Spe
+IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Modest
 - Scald
 - Dazzling Gleam
@@ -15815,10 +15815,10 @@ Nature: Modest
 - Energy Ball
 
 SPECIES_CHROMATOX @ ITEM_BLACK_SLUDGE
-Level: 45
+Level: 48
 Ability: ABILITY_CORROSION
-EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
-IVs: 13 HP / 0 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 160 HP / 0 Atk / 0 Def / 160 SpA / 0 SpD / 0 Spe
+IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Modest
 - Sludge Bomb
 - Water Pulse
@@ -15826,10 +15826,10 @@ Nature: Modest
 - Clear Smog
 
 SPECIES_DYNOMODO @ ITEM_MAGNET
-Level: 45
+Level: 48
 Ability: ABILITY_STRONG_JAW
-EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 160 Atk / 0 Def / 0 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Jolly
 - Thunder Fang
 - Crunch
@@ -15837,10 +15837,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_PYROETTE @ ITEM_HEAT_ROCK
-Level: 46
+Level: 49
 Ability: ABILITY_FLASH_FIRE
-EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
-IVs: 13 HP / 0 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 160 SpA / 0 SpD / 160 Spe
+IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Timid
 - Sunny Day
 - Fiery Dance
@@ -15848,10 +15848,10 @@ Nature: Timid
 - Ancient Power
 
 SPECIES_DJINOLITH @ ITEM_SITRUS_BERRY
-Level: 47
+Level: 50
 Ability: ABILITY_SHIFTING_SANDS
-EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
-IVs: 13 HP / 0 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+EVs: 160 HP / 0 Atk / 0 Def / 160 SpA / 0 SpD / 0 Spe
+IVs: 24 HP / 0 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Nature: Modest
 - Psychic
 - Earth Power
@@ -19589,10 +19589,10 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_MAGPILLAGE @ ITEM_BLACK_GLASSES
-Level: 53
+Level: 55
 Ability: ABILITY_TREASURE_HOARD
-EVs: 0 HP / 112 Atk / 0 Def / 0 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 208 Atk / 0 Def / 0 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Jolly
 - Knock Off
 - Dual Wingbeat
@@ -19600,10 +19600,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_ETOUFFAERIE @ ITEM_MYSTIC_WATER
-Level: 54
+Level: 56
 Ability: ABILITY_SPICY
-EVs: 112 HP / 0 Atk / 0 Def / 112 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 208 HP / 0 Atk / 0 Def / 208 SpA / 0 SpD / 0 Spe
+IVs: 28 HP / 0 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Modest
 - Scald
 - Dazzling Gleam
@@ -19611,10 +19611,10 @@ Nature: Modest
 - Energy Ball
 
 SPECIES_CHROMATOX @ ITEM_BLACK_SLUDGE
-Level: 54
+Level: 56
 Ability: ABILITY_CORROSION
-EVs: 112 HP / 0 Atk / 0 Def / 112 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 208 HP / 0 Atk / 0 Def / 208 SpA / 0 SpD / 0 Spe
+IVs: 28 HP / 0 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Modest
 - Sludge Bomb
 - Water Pulse
@@ -19622,10 +19622,10 @@ Nature: Modest
 - Clear Smog
 
 SPECIES_DYNOMODO @ ITEM_MAGNET
-Level: 55
+Level: 57
 Ability: ABILITY_STRONG_JAW
-EVs: 0 HP / 112 Atk / 0 Def / 0 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 208 Atk / 0 Def / 0 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Jolly
 - Thunder Fang
 - Crunch
@@ -19633,10 +19633,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_FROSTERN @ ITEM_CHARCOAL
-Level: 56
+Level: 58
 Ability: ABILITY_MAGIC_GUARD
-EVs: 0 HP / 0 Atk / 0 Def / 112 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 208 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 0 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Timid
 - Ice Beam
 - Flamethrower
@@ -19644,10 +19644,10 @@ Nature: Timid
 - Will O Wisp
 
 SPECIES_VICTORQUE @ ITEM_SITRUS_BERRY
-Level: 57
+Level: 59
 Ability: ABILITY_MAGNETIC_DOMINION
-EVs: 0 HP / 112 Atk / 0 Def / 0 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 208 Atk / 0 Def / 0 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Adamant
 - Iron Head
 - Drain Punch
@@ -19664,10 +19664,10 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_MAGPILLAGE @ ITEM_BLACK_GLASSES
-Level: 53
+Level: 55
 Ability: ABILITY_TREASURE_HOARD
-EVs: 0 HP / 112 Atk / 0 Def / 0 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 208 Atk / 0 Def / 0 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Jolly
 - Knock Off
 - Dual Wingbeat
@@ -19675,10 +19675,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_ETOUFFAERIE @ ITEM_MYSTIC_WATER
-Level: 54
+Level: 56
 Ability: ABILITY_SPICY
-EVs: 112 HP / 0 Atk / 0 Def / 112 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 208 HP / 0 Atk / 0 Def / 208 SpA / 0 SpD / 0 Spe
+IVs: 28 HP / 0 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Modest
 - Scald
 - Dazzling Gleam
@@ -19686,10 +19686,10 @@ Nature: Modest
 - Energy Ball
 
 SPECIES_CHROMATOX @ ITEM_BLACK_SLUDGE
-Level: 54
+Level: 56
 Ability: ABILITY_CORROSION
-EVs: 112 HP / 0 Atk / 0 Def / 112 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 208 HP / 0 Atk / 0 Def / 208 SpA / 0 SpD / 0 Spe
+IVs: 28 HP / 0 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Modest
 - Sludge Bomb
 - Water Pulse
@@ -19697,10 +19697,10 @@ Nature: Modest
 - Clear Smog
 
 SPECIES_DYNOMODO @ ITEM_MAGNET
-Level: 55
+Level: 57
 Ability: ABILITY_STRONG_JAW
-EVs: 0 HP / 112 Atk / 0 Def / 0 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 208 Atk / 0 Def / 0 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Jolly
 - Thunder Fang
 - Crunch
@@ -19708,10 +19708,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_BASTIBEETLE @ ITEM_SOFT_SAND
-Level: 56
+Level: 58
 Ability: ABILITY_WATER_ABSORB
-EVs: 112 HP / 112 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 208 HP / 208 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Adamant
 - Earthquake
 - X Scissor
@@ -19719,10 +19719,10 @@ Nature: Adamant
 - Stealth Rock
 
 SPECIES_EMPERISH @ ITEM_SITRUS_BERRY
-Level: 57
+Level: 59
 Ability: ABILITY_SPEED_BOOST
-EVs: 0 HP / 112 Atk / 0 Def / 0 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 208 Atk / 0 Def / 0 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Adamant
 - Ice Spinner
 - Shadow Claw
@@ -19739,10 +19739,10 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_MAGPILLAGE @ ITEM_BLACK_GLASSES
-Level: 53
+Level: 55
 Ability: ABILITY_TREASURE_HOARD
-EVs: 0 HP / 112 Atk / 0 Def / 0 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 208 Atk / 0 Def / 0 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Jolly
 - Knock Off
 - Dual Wingbeat
@@ -19750,10 +19750,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_ETOUFFAERIE @ ITEM_MYSTIC_WATER
-Level: 54
+Level: 56
 Ability: ABILITY_SPICY
-EVs: 112 HP / 0 Atk / 0 Def / 112 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 208 HP / 0 Atk / 0 Def / 208 SpA / 0 SpD / 0 Spe
+IVs: 28 HP / 0 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Modest
 - Scald
 - Dazzling Gleam
@@ -19761,10 +19761,10 @@ Nature: Modest
 - Energy Ball
 
 SPECIES_CHROMATOX @ ITEM_BLACK_SLUDGE
-Level: 54
+Level: 56
 Ability: ABILITY_CORROSION
-EVs: 112 HP / 0 Atk / 0 Def / 112 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 208 HP / 0 Atk / 0 Def / 208 SpA / 0 SpD / 0 Spe
+IVs: 28 HP / 0 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Modest
 - Sludge Bomb
 - Water Pulse
@@ -19772,10 +19772,10 @@ Nature: Modest
 - Clear Smog
 
 SPECIES_DYNOMODO @ ITEM_MAGNET
-Level: 55
+Level: 57
 Ability: ABILITY_STRONG_JAW
-EVs: 0 HP / 112 Atk / 0 Def / 0 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 208 Atk / 0 Def / 0 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Jolly
 - Thunder Fang
 - Crunch
@@ -19783,10 +19783,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_PYROETTE @ ITEM_HEAT_ROCK
-Level: 56
+Level: 58
 Ability: ABILITY_FLASH_FIRE
-EVs: 0 HP / 0 Atk / 0 Def / 112 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 208 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 0 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Timid
 - Sunny Day
 - Fiery Dance
@@ -19794,10 +19794,10 @@ Nature: Timid
 - Ancient Power
 
 SPECIES_DJINOLITH @ ITEM_SITRUS_BERRY
-Level: 57
+Level: 59
 Ability: ABILITY_SHIFTING_SANDS
-EVs: 112 HP / 0 Atk / 0 Def / 112 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 208 HP / 0 Atk / 0 Def / 208 SpA / 0 SpD / 0 Spe
+IVs: 28 HP / 0 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Modest
 - Psychic
 - Earth Power
@@ -19814,10 +19814,10 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_MAGPILLAGE @ ITEM_BLACK_GLASSES
-Level: 53
+Level: 55
 Ability: ABILITY_TREASURE_HOARD
-EVs: 0 HP / 112 Atk / 0 Def / 0 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 208 Atk / 0 Def / 0 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Jolly
 - Knock Off
 - Dual Wingbeat
@@ -19825,10 +19825,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_ETOUFFAERIE @ ITEM_MYSTIC_WATER
-Level: 54
+Level: 56
 Ability: ABILITY_SPICY
-EVs: 112 HP / 0 Atk / 0 Def / 112 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 208 HP / 0 Atk / 0 Def / 208 SpA / 0 SpD / 0 Spe
+IVs: 28 HP / 0 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Modest
 - Scald
 - Dazzling Gleam
@@ -19836,10 +19836,10 @@ Nature: Modest
 - Energy Ball
 
 SPECIES_CHROMATOX @ ITEM_BLACK_SLUDGE
-Level: 54
+Level: 56
 Ability: ABILITY_CORROSION
-EVs: 112 HP / 0 Atk / 0 Def / 112 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 208 HP / 0 Atk / 0 Def / 208 SpA / 0 SpD / 0 Spe
+IVs: 28 HP / 0 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Modest
 - Sludge Bomb
 - Water Pulse
@@ -19847,10 +19847,10 @@ Nature: Modest
 - Clear Smog
 
 SPECIES_DYNOMODO @ ITEM_MAGNET
-Level: 55
+Level: 57
 Ability: ABILITY_STRONG_JAW
-EVs: 0 HP / 112 Atk / 0 Def / 0 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 208 Atk / 0 Def / 0 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Jolly
 - Thunder Fang
 - Crunch
@@ -19858,10 +19858,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_FROSTERN @ ITEM_CHARCOAL
-Level: 56
+Level: 58
 Ability: ABILITY_MAGIC_GUARD
-EVs: 0 HP / 0 Atk / 0 Def / 112 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 208 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 0 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Timid
 - Ice Beam
 - Flamethrower
@@ -19869,10 +19869,10 @@ Nature: Timid
 - Will O Wisp
 
 SPECIES_VICTORQUE @ ITEM_SITRUS_BERRY
-Level: 57
+Level: 59
 Ability: ABILITY_MAGNETIC_DOMINION
-EVs: 0 HP / 112 Atk / 0 Def / 0 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 208 Atk / 0 Def / 0 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Adamant
 - Iron Head
 - Drain Punch
@@ -19889,10 +19889,10 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_MAGPILLAGE @ ITEM_BLACK_GLASSES
-Level: 53
+Level: 55
 Ability: ABILITY_TREASURE_HOARD
-EVs: 0 HP / 112 Atk / 0 Def / 0 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 208 Atk / 0 Def / 0 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Jolly
 - Knock Off
 - Dual Wingbeat
@@ -19900,10 +19900,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_ETOUFFAERIE @ ITEM_MYSTIC_WATER
-Level: 54
+Level: 56
 Ability: ABILITY_SPICY
-EVs: 112 HP / 0 Atk / 0 Def / 112 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 208 HP / 0 Atk / 0 Def / 208 SpA / 0 SpD / 0 Spe
+IVs: 28 HP / 0 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Modest
 - Scald
 - Dazzling Gleam
@@ -19911,10 +19911,10 @@ Nature: Modest
 - Energy Ball
 
 SPECIES_CHROMATOX @ ITEM_BLACK_SLUDGE
-Level: 54
+Level: 56
 Ability: ABILITY_CORROSION
-EVs: 112 HP / 0 Atk / 0 Def / 112 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 208 HP / 0 Atk / 0 Def / 208 SpA / 0 SpD / 0 Spe
+IVs: 28 HP / 0 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Modest
 - Sludge Bomb
 - Water Pulse
@@ -19922,10 +19922,10 @@ Nature: Modest
 - Clear Smog
 
 SPECIES_DYNOMODO @ ITEM_MAGNET
-Level: 55
+Level: 57
 Ability: ABILITY_STRONG_JAW
-EVs: 0 HP / 112 Atk / 0 Def / 0 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 208 Atk / 0 Def / 0 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Jolly
 - Thunder Fang
 - Crunch
@@ -19933,10 +19933,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_BASTIBEETLE @ ITEM_SOFT_SAND
-Level: 56
+Level: 58
 Ability: ABILITY_WATER_ABSORB
-EVs: 112 HP / 112 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 208 HP / 208 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Adamant
 - Earthquake
 - X Scissor
@@ -19944,10 +19944,10 @@ Nature: Adamant
 - Stealth Rock
 
 SPECIES_EMPERISH @ ITEM_SITRUS_BERRY
-Level: 57
+Level: 59
 Ability: ABILITY_SPEED_BOOST
-EVs: 0 HP / 112 Atk / 0 Def / 0 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 208 Atk / 0 Def / 0 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Adamant
 - Ice Spinner
 - Shadow Claw
@@ -19964,10 +19964,10 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_MAGPILLAGE @ ITEM_BLACK_GLASSES
-Level: 53
+Level: 55
 Ability: ABILITY_TREASURE_HOARD
-EVs: 0 HP / 112 Atk / 0 Def / 0 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 208 Atk / 0 Def / 0 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Jolly
 - Knock Off
 - Dual Wingbeat
@@ -19975,10 +19975,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_ETOUFFAERIE @ ITEM_MYSTIC_WATER
-Level: 54
+Level: 56
 Ability: ABILITY_SPICY
-EVs: 112 HP / 0 Atk / 0 Def / 112 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 208 HP / 0 Atk / 0 Def / 208 SpA / 0 SpD / 0 Spe
+IVs: 28 HP / 0 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Modest
 - Scald
 - Dazzling Gleam
@@ -19986,10 +19986,10 @@ Nature: Modest
 - Energy Ball
 
 SPECIES_CHROMATOX @ ITEM_BLACK_SLUDGE
-Level: 54
+Level: 56
 Ability: ABILITY_CORROSION
-EVs: 112 HP / 0 Atk / 0 Def / 112 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 208 HP / 0 Atk / 0 Def / 208 SpA / 0 SpD / 0 Spe
+IVs: 28 HP / 0 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Modest
 - Sludge Bomb
 - Water Pulse
@@ -19997,10 +19997,10 @@ Nature: Modest
 - Clear Smog
 
 SPECIES_DYNOMODO @ ITEM_MAGNET
-Level: 55
+Level: 57
 Ability: ABILITY_STRONG_JAW
-EVs: 0 HP / 112 Atk / 0 Def / 0 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 208 Atk / 0 Def / 0 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Jolly
 - Thunder Fang
 - Crunch
@@ -20008,10 +20008,10 @@ Nature: Jolly
 - U Turn
 
 SPECIES_PYROETTE @ ITEM_HEAT_ROCK
-Level: 56
+Level: 58
 Ability: ABILITY_FLASH_FIRE
-EVs: 0 HP / 0 Atk / 0 Def / 112 SpA / 0 SpD / 112 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 208 SpA / 0 SpD / 208 Spe
+IVs: 28 HP / 0 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Timid
 - Sunny Day
 - Fiery Dance
@@ -20019,10 +20019,10 @@ Nature: Timid
 - Ancient Power
 
 SPECIES_DJINOLITH @ ITEM_SITRUS_BERRY
-Level: 57
+Level: 59
 Ability: ABILITY_SHIFTING_SANDS
-EVs: 112 HP / 0 Atk / 0 Def / 112 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 208 HP / 0 Atk / 0 Def / 208 SpA / 0 SpD / 0 Spe
+IVs: 28 HP / 0 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 Nature: Modest
 - Psychic
 - Earth Power
