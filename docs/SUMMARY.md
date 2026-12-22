@@ -170,3 +170,5 @@
 - [Afterlight evolution shakeup](afterlight_evolution_shakeup_v0.1.md)
 
 - [Current Afterlight integration](releases/v0.2.3.4.md)
+
+- [v0.2.3.5 integration](releases/v0.2.3.5.md)

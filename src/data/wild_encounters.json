@@ -857,63 +857,63 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 31,
+                "min_level": 36,
+                "max_level": 37,
                 "species": "SPECIES_BAGRIT"
               },
               {
-                "min_level": 31,
-                "max_level": 32,
+                "min_level": 37,
+                "max_level": 38,
                 "species": "SPECIES_GRAINAMEL"
               },
               {
-                "min_level": 32,
-                "max_level": 33,
+                "min_level": 38,
+                "max_level": 39,
                 "species": "SPECIES_PYRAMPERE"
               },
               {
-                "min_level": 33,
-                "max_level": 33,
+                "min_level": 39,
+                "max_level": 39,
                 "species": "SPECIES_ETCHLING"
               },
               {
-                "min_level": 30,
-                "max_level": 31,
+                "min_level": 36,
+                "max_level": 37,
                 "species": "SPECIES_POSSHELL"
               },
               {
-                "min_level": 31,
-                "max_level": 32,
+                "min_level": 37,
+                "max_level": 38,
                 "species": "SPECIES_KILNSCARAB"
               },
               {
-                "min_level": 32,
-                "max_level": 33,
+                "min_level": 38,
+                "max_level": 39,
                 "species": "SPECIES_ORTHWORM"
               },
               {
-                "min_level": 33,
-                "max_level": 33,
+                "min_level": 39,
+                "max_level": 39,
                 "species": "SPECIES_SNEAKAT"
               },
               {
-                "min_level": 30,
-                "max_level": 31,
+                "min_level": 36,
+                "max_level": 37,
                 "species": "SPECIES_GRAINAMEL"
               },
               {
-                "min_level": 31,
-                "max_level": 32,
+                "min_level": 37,
+                "max_level": 38,
                 "species": "SPECIES_GRAINAMEL"
               },
               {
-                "min_level": 32,
-                "max_level": 33,
+                "min_level": 38,
+                "max_level": 39,
                 "species": "SPECIES_GRAINAMEL"
               },
               {
-                "min_level": 33,
-                "max_level": 33,
+                "min_level": 39,
+                "max_level": 39,
                 "species": "SPECIES_GRAINAMEL"
               }
             ]
@@ -952,28 +952,28 @@
             "encounter_rate": 20,
             "mons": [
               {
-                "min_level": 20,
-                "max_level": 21,
+                "min_level": 36,
+                "max_level": 37,
                 "species": "SPECIES_GRAINAMEL"
               },
               {
-                "min_level": 21,
-                "max_level": 22,
+                "min_level": 37,
+                "max_level": 38,
                 "species": "SPECIES_BAGRIT"
               },
               {
-                "min_level": 22,
-                "max_level": 23,
+                "min_level": 38,
+                "max_level": 39,
                 "species": "SPECIES_ORTHWORM"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 39,
+                "max_level": 39,
                 "species": "SPECIES_GRAINAMEL"
               },
               {
-                "min_level": 20,
-                "max_level": 21,
+                "min_level": 36,
+                "max_level": 37,
                 "species": "SPECIES_BAGRIT"
               }
             ]
@@ -3336,63 +3336,63 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 26,
-                "max_level": 28,
+                "min_level": 39,
+                "max_level": 41,
                 "species": "SPECIES_NEURILIT"
               },
               {
-                "min_level": 28,
-                "max_level": 29,
+                "min_level": 41,
+                "max_level": 41,
                 "species": "SPECIES_FERRULE"
               },
               {
-                "min_level": 29,
-                "max_level": 30,
+                "min_level": 41,
+                "max_level": 42,
                 "species": "SPECIES_BULLIONT"
               },
               {
-                "min_level": 30,
-                "max_level": 30,
+                "min_level": 42,
+                "max_level": 42,
                 "species": "SPECIES_PYRAM"
               },
               {
-                "min_level": 26,
-                "max_level": 28,
+                "min_level": 39,
+                "max_level": 41,
                 "species": "SPECIES_GECKLICK"
               },
               {
-                "min_level": 28,
-                "max_level": 29,
+                "min_level": 41,
+                "max_level": 41,
                 "species": "SPECIES_FERRULE"
               },
               {
-                "min_level": 29,
-                "max_level": 30,
+                "min_level": 41,
+                "max_level": 42,
                 "species": "SPECIES_HISSPER"
               },
               {
-                "min_level": 30,
-                "max_level": 30,
+                "min_level": 42,
+                "max_level": 42,
                 "species": "SPECIES_NEURILIT"
               },
               {
-                "min_level": 26,
-                "max_level": 28,
+                "min_level": 39,
+                "max_level": 41,
                 "species": "SPECIES_COILKIND"
               },
               {
-                "min_level": 28,
-                "max_level": 29,
+                "min_level": 41,
+                "max_level": 41,
                 "species": "SPECIES_CLIPJAW"
               },
               {
-                "min_level": 29,
-                "max_level": 30,
+                "min_level": 41,
+                "max_level": 42,
                 "species": "SPECIES_COILKIND"
               },
               {
-                "min_level": 30,
-                "max_level": 30,
+                "min_level": 42,
+                "max_level": 42,
                 "species": "SPECIES_CLIPJAW"
               }
             ]
@@ -6862,63 +6862,63 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 26,
-                "max_level": 28,
+                "min_level": 38,
+                "max_level": 40,
                 "species": "SPECIES_GECKLICK"
               },
               {
-                "min_level": 28,
-                "max_level": 29,
+                "min_level": 40,
+                "max_level": 40,
                 "species": "SPECIES_FERRULE"
               },
               {
-                "min_level": 29,
-                "max_level": 30,
+                "min_level": 40,
+                "max_level": 41,
                 "species": "SPECIES_BULLIONT"
               },
               {
-                "min_level": 30,
-                "max_level": 30,
+                "min_level": 41,
+                "max_level": 41,
                 "species": "SPECIES_PYRAM"
               },
               {
-                "min_level": 26,
-                "max_level": 28,
+                "min_level": 38,
+                "max_level": 40,
                 "species": "SPECIES_GECKLICK"
               },
               {
-                "min_level": 28,
-                "max_level": 29,
+                "min_level": 40,
+                "max_level": 40,
                 "species": "SPECIES_FERRULE"
               },
               {
-                "min_level": 29,
-                "max_level": 30,
+                "min_level": 40,
+                "max_level": 41,
                 "species": "SPECIES_HISSPER"
               },
               {
-                "min_level": 30,
-                "max_level": 30,
+                "min_level": 41,
+                "max_level": 41,
                 "species": "SPECIES_NEURILIT"
               },
               {
-                "min_level": 26,
-                "max_level": 28,
+                "min_level": 38,
+                "max_level": 40,
                 "species": "SPECIES_COILKIND"
               },
               {
-                "min_level": 28,
-                "max_level": 29,
+                "min_level": 40,
+                "max_level": 40,
                 "species": "SPECIES_CLIPJAW"
               },
               {
-                "min_level": 29,
-                "max_level": 30,
+                "min_level": 40,
+                "max_level": 41,
                 "species": "SPECIES_COILKIND"
               },
               {
-                "min_level": 30,
-                "max_level": 30,
+                "min_level": 41,
+                "max_level": 41,
                 "species": "SPECIES_CLIPJAW"
               }
             ]
@@ -10326,63 +10326,63 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 21,
-                "max_level": 22,
+                "min_level": 36,
+                "max_level": 37,
                 "species": "SPECIES_GRAINAMEL"
               },
               {
-                "min_level": 22,
-                "max_level": 23,
+                "min_level": 37,
+                "max_level": 38,
                 "species": "SPECIES_CLINKSTONE"
               },
               {
-                "min_level": 23,
-                "max_level": 25,
+                "min_level": 38,
+                "max_level": 39,
                 "species": "SPECIES_GRAINAMEL"
               },
               {
-                "min_level": 25,
-                "max_level": 25,
+                "min_level": 39,
+                "max_level": 39,
                 "species": "SPECIES_CLINKSTONE"
               },
               {
-                "min_level": 21,
-                "max_level": 22,
+                "min_level": 36,
+                "max_level": 37,
                 "species": "SPECIES_DUNUZZLE"
               },
               {
-                "min_level": 22,
-                "max_level": 23,
+                "min_level": 37,
+                "max_level": 38,
                 "species": "SPECIES_DUNUZZLE"
               },
               {
-                "min_level": 23,
-                "max_level": 25,
+                "min_level": 38,
+                "max_level": 39,
                 "species": "SPECIES_ORTHWORM"
               },
               {
-                "min_level": 25,
-                "max_level": 25,
+                "min_level": 39,
+                "max_level": 39,
                 "species": "SPECIES_DUNUZZLE"
               },
               {
-                "min_level": 21,
-                "max_level": 22,
+                "min_level": 36,
+                "max_level": 37,
                 "species": "SPECIES_ORTHWORM"
               },
               {
-                "min_level": 22,
-                "max_level": 23,
+                "min_level": 37,
+                "max_level": 38,
                 "species": "SPECIES_SOLROCK"
               },
               {
-                "min_level": 23,
-                "max_level": 25,
+                "min_level": 38,
+                "max_level": 39,
                 "species": "SPECIES_SOLROCK"
               },
               {
-                "min_level": 25,
-                "max_level": 25,
+                "min_level": 39,
+                "max_level": 39,
                 "species": "SPECIES_SOLROCK"
               }
             ]
@@ -10395,63 +10395,63 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 21,
-                "max_level": 22,
+                "min_level": 36,
+                "max_level": 37,
                 "species": "SPECIES_GRAINAMEL"
               },
               {
-                "min_level": 22,
-                "max_level": 23,
+                "min_level": 37,
+                "max_level": 38,
                 "species": "SPECIES_CLINKSTONE"
               },
               {
-                "min_level": 23,
-                "max_level": 25,
+                "min_level": 38,
+                "max_level": 39,
                 "species": "SPECIES_GRAINAMEL"
               },
               {
-                "min_level": 25,
-                "max_level": 25,
+                "min_level": 39,
+                "max_level": 39,
                 "species": "SPECIES_CLINKSTONE"
               },
               {
-                "min_level": 21,
-                "max_level": 22,
+                "min_level": 36,
+                "max_level": 37,
                 "species": "SPECIES_ORTHWORM"
               },
               {
-                "min_level": 22,
-                "max_level": 23,
+                "min_level": 37,
+                "max_level": 38,
                 "species": "SPECIES_DUNUZZLE"
               },
               {
-                "min_level": 23,
-                "max_level": 25,
+                "min_level": 38,
+                "max_level": 39,
                 "species": "SPECIES_ORTHWORM"
               },
               {
-                "min_level": 25,
-                "max_level": 25,
+                "min_level": 39,
+                "max_level": 39,
                 "species": "SPECIES_DUNUZZLE"
               },
               {
-                "min_level": 21,
-                "max_level": 22,
+                "min_level": 36,
+                "max_level": 37,
                 "species": "SPECIES_ORTHWORM"
               },
               {
-                "min_level": 22,
-                "max_level": 23,
+                "min_level": 37,
+                "max_level": 38,
                 "species": "SPECIES_SOLROCK"
               },
               {
-                "min_level": 23,
-                "max_level": 25,
+                "min_level": 38,
+                "max_level": 39,
                 "species": "SPECIES_SOLROCK"
               },
               {
-                "min_level": 25,
-                "max_level": 25,
+                "min_level": 39,
+                "max_level": 39,
                 "species": "SPECIES_SOLROCK"
               }
             ]
@@ -10464,63 +10464,63 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 21,
-                "max_level": 22,
+                "min_level": 36,
+                "max_level": 37,
                 "species": "SPECIES_GRAINAMEL"
               },
               {
-                "min_level": 22,
-                "max_level": 23,
+                "min_level": 37,
+                "max_level": 38,
                 "species": "SPECIES_CLINKSTONE"
               },
               {
-                "min_level": 23,
-                "max_level": 25,
+                "min_level": 38,
+                "max_level": 39,
                 "species": "SPECIES_GRAINAMEL"
               },
               {
-                "min_level": 25,
-                "max_level": 25,
+                "min_level": 39,
+                "max_level": 39,
                 "species": "SPECIES_CLINKSTONE"
               },
               {
-                "min_level": 21,
-                "max_level": 22,
+                "min_level": 36,
+                "max_level": 37,
                 "species": "SPECIES_ORTHWORM"
               },
               {
-                "min_level": 22,
-                "max_level": 23,
+                "min_level": 37,
+                "max_level": 38,
                 "species": "SPECIES_DUNUZZLE"
               },
               {
-                "min_level": 23,
-                "max_level": 25,
+                "min_level": 38,
+                "max_level": 39,
                 "species": "SPECIES_ORTHWORM"
               },
               {
-                "min_level": 25,
-                "max_level": 25,
+                "min_level": 39,
+                "max_level": 39,
                 "species": "SPECIES_DUNUZZLE"
               },
               {
-                "min_level": 21,
-                "max_level": 22,
+                "min_level": 36,
+                "max_level": 37,
                 "species": "SPECIES_ORTHWORM"
               },
               {
-                "min_level": 22,
-                "max_level": 23,
+                "min_level": 37,
+                "max_level": 38,
                 "species": "SPECIES_SOLROCK"
               },
               {
-                "min_level": 23,
-                "max_level": 25,
+                "min_level": 38,
+                "max_level": 39,
                 "species": "SPECIES_SOLROCK"
               },
               {
-                "min_level": 25,
-                "max_level": 25,
+                "min_level": 39,
+                "max_level": 39,
                 "species": "SPECIES_SOLROCK"
               }
             ]
@@ -10533,63 +10533,63 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 21,
-                "max_level": 22,
+                "min_level": 36,
+                "max_level": 37,
                 "species": "SPECIES_GRAINAMEL"
               },
               {
-                "min_level": 22,
-                "max_level": 23,
+                "min_level": 37,
+                "max_level": 38,
                 "species": "SPECIES_CLINKSTONE"
               },
               {
-                "min_level": 23,
-                "max_level": 25,
+                "min_level": 38,
+                "max_level": 39,
                 "species": "SPECIES_GRAINAMEL"
               },
               {
-                "min_level": 25,
-                "max_level": 25,
+                "min_level": 39,
+                "max_level": 39,
                 "species": "SPECIES_CLINKSTONE"
               },
               {
-                "min_level": 21,
-                "max_level": 22,
+                "min_level": 36,
+                "max_level": 37,
                 "species": "SPECIES_ORTHWORM"
               },
               {
-                "min_level": 22,
-                "max_level": 23,
+                "min_level": 37,
+                "max_level": 38,
                 "species": "SPECIES_DUNUZZLE"
               },
               {
-                "min_level": 23,
-                "max_level": 25,
+                "min_level": 38,
+                "max_level": 39,
                 "species": "SPECIES_ORTHWORM"
               },
               {
-                "min_level": 25,
-                "max_level": 25,
+                "min_level": 39,
+                "max_level": 39,
                 "species": "SPECIES_DUNUZZLE"
               },
               {
-                "min_level": 21,
-                "max_level": 22,
+                "min_level": 36,
+                "max_level": 37,
                 "species": "SPECIES_ORTHWORM"
               },
               {
-                "min_level": 22,
-                "max_level": 23,
+                "min_level": 37,
+                "max_level": 38,
                 "species": "SPECIES_SOLROCK"
               },
               {
-                "min_level": 23,
-                "max_level": 25,
+                "min_level": 38,
+                "max_level": 39,
                 "species": "SPECIES_SOLROCK"
               },
               {
-                "min_level": 25,
-                "max_level": 25,
+                "min_level": 39,
+                "max_level": 39,
                 "species": "SPECIES_SOLROCK"
               }
             ]
@@ -22150,7 +22150,7 @@
               {
                 "min_level": 46,
                 "max_level": 46,
-                "species": "SPECIES_HOARDOPTERA"
+                "species": "SPECIES_BULLIONT"
               },
               {
                 "min_level": 41,
@@ -22771,7 +22771,7 @@
               {
                 "min_level": 46,
                 "max_level": 46,
-                "species": "SPECIES_HOARDOPTERA"
+                "species": "SPECIES_BULLIONT"
               },
               {
                 "min_level": 41,
@@ -22929,7 +22929,7 @@
               {
                 "min_level": 48,
                 "max_level": 48,
-                "species": "SPECIES_HOARDOPTERA"
+                "species": "SPECIES_BULLIONT"
               },
               {
                 "min_level": 50,
@@ -23205,7 +23205,7 @@
               {
                 "min_level": 48,
                 "max_level": 48,
-                "species": "SPECIES_HOARDOPTERA"
+                "species": "SPECIES_BULLIONT"
               },
               {
                 "min_level": 50,
@@ -23481,7 +23481,7 @@
               {
                 "min_level": 48,
                 "max_level": 48,
-                "species": "SPECIES_HOARDOPTERA"
+                "species": "SPECIES_BULLIONT"
               },
               {
                 "min_level": 50,

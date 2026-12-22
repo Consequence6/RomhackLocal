@@ -544,7 +544,7 @@
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditBULLIONTLevelUpLearnset, .teachableLearnset = sAfterlightAuditBULLIONTTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 46, SPECIES_HOARDOPTERA, CONDITIONS({IF_USED_MOVE_X_TIMES, MOVE_PAY_DAY, 20})}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 50, SPECIES_HOARDOPTERA}),
     },
     [SPECIES_HOARDOPTERA] = {
         .baseHP = 90, .baseAttack = 130, .baseDefense = 120, .baseSpAttack = 45, .baseSpDefense = 85, .baseSpeed = 45,

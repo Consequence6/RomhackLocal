@@ -57,6 +57,7 @@
 #include "constants/items.h"
 #include "constants/songs.h"
 #include "constants/trainers.h"
+#include "constants/flags.h"
 #include "constants/trainer_hill.h"
 #include "constants/weather.h"
 
@@ -487,11 +488,39 @@ static void DoBattlePikeWildBattle(void)
     TryUpdateGymLeaderRematchFromWild();
 }
 
+// Afterlight: two independently approaching trainers field equal-sized teams.
+static void AfterlightEqualizeSimultaneousParties(void)
+{
+    struct Pokemon *a = gParties[B_TRAINER_OPPONENT_A];
+    struct Pokemon *b = gParties[B_TRAINER_OPPONENT_B];
+    u32 na = 0, nb = 0, i;
+    while (na < PARTY_SIZE && GetMonData(&a[na], MON_DATA_SPECIES) != SPECIES_NONE)
+        na++;
+    while (nb < PARTY_SIZE && GetMonData(&b[nb], MON_DATA_SPECIES) != SPECIES_NONE)
+        nb++;
+    if (na == 0 || nb == 0 || na == nb)
+        return;
+    // Retain the final generated Pokemon (ace) when shortening a party.
+    if (na > nb)
+    {
+        if (nb > 1) a[nb - 1] = a[na - 1];
+        for (i = nb; i < na; i++) ZeroMonData(&a[i]);
+    }
+    else
+    {
+        if (na > 1) b[na - 1] = b[nb - 1];
+        for (i = na; i < nb; i++) ZeroMonData(&b[i]);
+    }
+}
+
 static void DoTrainerBattle(void)
 {
     CreateNPCTrainerParty(&gParties[B_TRAINER_OPPONENT_A][0], TRAINER_BATTLE_PARAM.opponentA);
     if (gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS && !BATTLE_TWO_VS_ONE_OPPONENT)
+    {
         CreateNPCTrainerParty(&gParties[B_TRAINER_OPPONENT_B][0], TRAINER_BATTLE_PARAM.opponentB);
+        AfterlightEqualizeSimultaneousParties();
+    }
     CreateBattleStartTask(GetTrainerBattleTransition(), 0);
     IncrementGameStat(GAME_STAT_TOTAL_BATTLES);
     IncrementGameStat(GAME_STAT_TRAINER_BATTLES);
@@ -2188,6 +2217,17 @@ void SetMultiTrainerBattle(struct ScriptContext *ctx)
     gPartnerTrainerId = TRAINER_PARTNER(ScriptReadHalfword(ctx));
 };
 
+// Route 115 south is accessible early from Rustboro. Only scale unbattled
+// first encounters once the player has reached Fallarbor.
+static bool32 AfterlightRoute115LateParty(const struct Trainer *trainer)
+{
+    return FlagGet(FLAG_VISITED_FALLARBOR_TOWN)
+        && (trainer == GetTrainerStructFromId(TRAINER_NOB_1)
+         || trainer == GetTrainerStructFromId(TRAINER_CYNDY_1)
+         || trainer == GetTrainerStructFromId(TRAINER_HECTOR)
+         || trainer == GetTrainerStructFromId(TRAINER_MARLENE));
+}
+
 void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer *trainer)
 {
     s32 i;
@@ -2210,7 +2250,14 @@ void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Traine
     for (i = 0; i < monsCount; i++)
     {
         u32 monIndex = monIndices[i];
-        GenerateMonFromTrainerMon(&party[i], &trainer->party[monIndex], trainerGen);
+        if (AfterlightRoute115LateParty(trainer))
+        {
+            struct TrainerMon adjusted = trainer->party[monIndex];
+            adjusted.lvl = 32 + (3 * i) / max(1, monsCount - 1);
+            GenerateMonFromTrainerMon(&party[i], &adjusted, trainerGen);
+        }
+        else
+            GenerateMonFromTrainerMon(&party[i], &trainer->party[monIndex], trainerGen);
     }
     Free(trainerGen);
 }
