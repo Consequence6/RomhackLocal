@@ -1,0 +1,79 @@
+- [879817d868](https://github.com/Consequence6/RomhackLocal/commit/879817d868bbb850ff327bfe8dd6537a57f6c67a) — Initial commit
+- [4d8606bfb0](https://github.com/Consequence6/RomhackLocal/commit/4d8606bfb0dc1766b07d9c8697d258ce528f6c19) — Added
+- [c1a67b78af](https://github.com/Consequence6/RomhackLocal/commit/c1a67b78af52d86f579c4ede1a9319c677cb40ba) — Update CI workflow triggers
+- [129959b3e3](https://github.com/Consequence6/RomhackLocal/commit/129959b3e37320aed01df1d503c6a600a8bc06ec) — Fixing shit? I don't know what I'm doing.
+- [f9017db9ed](https://github.com/Consequence6/RomhackLocal/commit/f9017db9ed6f359e0713d81a14509372c195f292) — Merge branch 'main' of https://github.com/Consequence6/RomhackLocal
+- [f6fc21c353](https://github.com/Consequence6/RomhackLocal/commit/f6fc21c353525a834bc356e94d4282dd640fcefd) — Update battle_end_turn.c
+- [baa113e07f](https://github.com/Consequence6/RomhackLocal/commit/baa113e07fbf85f37ea85727483e6b79b2631277) — Update pokemon_summary_screen.c
+- [fb161a09c3](https://github.com/Consequence6/RomhackLocal/commit/fb161a09c3eacf0e0c81b4b30d27926952d6aa65) — Removed Unused Map
+- [e0917e485e](https://github.com/Consequence6/RomhackLocal/commit/e0917e485ec4fd4adba5b56406acaae1bb045a0e) — Update build.yml
+- [5536ebf548](https://github.com/Consequence6/RomhackLocal/commit/5536ebf5487e4e195f74ff2649ec0dac6dd1801b) — Update build.yml
+- [cd60ef8927](https://github.com/Consequence6/RomhackLocal/commit/cd60ef8927156d99c0db0ebc39ea5d4ccdf1b9d5) — Fix Grapbel graphics and name, rival starter matchups, and Magnetic Dominion notification
+- [312d1e5dc5](https://github.com/Consequence6/RomhackLocal/commit/312d1e5dc5d9643f8ffc0c3dcab9d78d46f153e0) — Merge pull request #1 from Consequence6/fix/starter-battle-bugs
+- [bc32c0b2f3](https://github.com/Consequence6/RomhackLocal/commit/bc32c0b2f3b4cb7bf1aa55ebd738d431cf8dfefa) — Solis > Afterlight
+- [37b031d14b](https://github.com/Consequence6/RomhackLocal/commit/37b031d14b4f4082866ca4b36a5d5902a3ea417f) — Integrate Low Gear, EXP All, and level-15 Pay Day
+- [4aab037868](https://github.com/Consequence6/RomhackLocal/commit/4aab03786887050005e8f7022fbcbd1d6645de5e) — Merge branch 'main' of https://github.com/Consequence6/RomhackLocal
+- [4d3d7d2e87](https://github.com/Consequence6/RomhackLocal/commit/4d3d7d2e87d51be9deae4311ec19d93880f753eb) — Correct ability message, description width, and Afterlight test expectations
+- [d5357a4958](https://github.com/Consequence6/RomhackLocal/commit/d5357a4958dcff094842b59656420858e934db50) — Integrate QoL II, rebrand source and assets to Afterlight, and narrow CI to Emerald
+- [4464363e45](https://github.com/Consequence6/RomhackLocal/commit/4464363e455687abb1c5bb16ba5b40c3520cc7c0) — Fix Low Gear hit triggers and sprite palettes; install encounter revision v0.2
+- [49663d640d](https://github.com/Consequence6/RomhackLocal/commit/49663d640dc1d277bb63eafe822df793fa92f5d0) — Add beta Afterlight Pokedex entries and long classification display support
+- [3e670a47f4](https://github.com/Consequence6/RomhackLocal/commit/3e670a47f44c08a5be3a7307a85a2ea95941c7f4) — Integrate 104 new Fakemon, artwork, dex updates, and renames
+- [f5096d1e1a](https://github.com/Consequence6/RomhackLocal/commit/f5096d1e1a528c583a4a02290ad5b0561af80b8d) — Apply BST balancing and cumulative trainer updates
+- [417404e159](https://github.com/Consequence6/RomhackLocal/commit/417404e159476bdc3c64a721553e56d73bd4929f) — Apply role-based trainer EVs, IVs, and natures
+- [19c1012be8](https://github.com/Consequence6/RomhackLocal/commit/19c1012be8e75a9aab5bbcd156b0f86ca63fb37a) — Revise encounters and expand trainer team sizes
+- [deb43be8b4](https://github.com/Consequence6/RomhackLocal/commit/deb43be8b4da1e00a7f389fce4d612ae2f52ec92) — Fix Afterlight move-success reactions and Healer cure feedback
+- [aaab55d9aa](https://github.com/Consequence6/RomhackLocal/commit/aaab55d9aafdce0099aca69a268fa13f3311163f) — Migrate regression tests to Afterlight ability and Ice Spinner rules
+- [e8c2a9ff87](https://github.com/Consequence6/RomhackLocal/commit/e8c2a9ff8794466c83a63832ae4dfc4427462075) — Cover full-HP recovery variants and remaining ability interactions
+- [4871635e99](https://github.com/Consequence6/RomhackLocal/commit/4871635e991c4040db468a34548eab9cc5fa3a29) — Correct the expanded dex count in the save-layout test comment
+- [d66685a876](https://github.com/Consequence6/RomhackLocal/commit/d66685a8767a904064c61620bca9258a534f2c48) — Correct emulator-revealed ability and accuracy fixtures
+- [ba4fd9c1f9](https://github.com/Consequence6/RomhackLocal/commit/ba4fd9c1f94b6009499a09374250a93544b3e645) — Diversify 35 Afterlight stat spreads with deliberate tradeoffs
+- [f25b2f2d1a](https://github.com/Consequence6/RomhackLocal/commit/f25b2f2d1a888ed1550ecd1de3db7f8f776c6a60) — Complete 57-family stat pass, retire Eviolite, and grant early Exp. All
+- [b57de267ad](https://github.com/Consequence6/RomhackLocal/commit/b57de267ad77c6e1b074ac054b080175748fba80) — Merge pull request #2 from Consequence6/fix/afterlight-tests
+- [80387e0f0e](https://github.com/Consequence6/RomhackLocal/commit/80387e0f0ec37977d406b54b25afacd860240677) — Integrate complete Afterlight moves patch v0.6
+- [5d61fb2375](https://github.com/Consequence6/RomhackLocal/commit/5d61fb2375b70bfec674f76ed8e1d0969c474b97) — Exclude authored Afterlight audit arrays from teachable generation
+- [1217275cb3](https://github.com/Consequence6/RomhackLocal/commit/1217275cb3c0739cc8d1905c5606147481febfef) — Repair move-update test fixtures, text widths and AI power dispatch
+- [33977bd4e3](https://github.com/Consequence6/RomhackLocal/commit/33977bd4e32e98d1737e131fc432518b5a247333) — Include Strength's new secondary effect in Sheer Force coverage
+- [14bc40651c](https://github.com/Consequence6/RomhackLocal/commit/14bc40651c90f093f54c77125df67f1407331c27) — Serialize heal JSON consumers behind grouped map generation
+- [dda55262ab](https://github.com/Consequence6/RomhackLocal/commit/dda55262abe61cc30d4ce600ccab6ca021dc2507) — Restore compact offsets for hot battle fields during AI evaluation
+- [8d4612344b](https://github.com/Consequence6/RomhackLocal/commit/8d4612344b382c121f870a518ff72bd2ad2ce3db) — Fix remaining HM-dependent battle fixtures and isolate Ally Switch tracking
+- [d08d3735f4](https://github.com/Consequence6/RomhackLocal/commit/d08d3735f4bcb82f0eaf67e4b12e5b2ee900a1dd) — Restore complete AI switching test source
+- [1ad6b651c8](https://github.com/Consequence6/RomhackLocal/commit/1ad6b651c888007314a1438d6a2967b83c0dae9b) — Avoid repeated ability resolution in AI item and priority checks
+- [3f740b0b41](https://github.com/Consequence6/RomhackLocal/commit/3f740b0b4184534f21cd61f2e6b1c1176a4a1cf2) — Check AI performance regressions before running the full battle suite
+- [d3515eadfb](https://github.com/Consequence6/RomhackLocal/commit/d3515eadfbac78373b1458e1cbba81be2a49a840) — Correct Struggle's STAB reference and isolate attract-position tracking
+- [1f966fe199](https://github.com/Consequence6/RomhackLocal/commit/1f966fe199a3430c24cffba43afdee035e00b42e) — Assert Ally Switch positions and infatuation source directly
+- [b61fda6058](https://github.com/Consequence6/RomhackLocal/commit/b61fda6058110ca352c772558b65ad4b88932bce) — Cast infatuation bitfield for test assertion type inference
+- [d568806f05](https://github.com/Consequence6/RomhackLocal/commit/d568806f058088046f1854c28f0a8a57dcc26033) — Reschedule 82 evolution paths for earlier, strength-based progression
+- [f48986539a](https://github.com/Consequence6/RomhackLocal/commit/f48986539a415bda8459cf1aca24a8f1dac2a83d) — Version Afterlight v0.2.1.11 with the evolution shakeup
+- [2e0c714fd1](https://github.com/Consequence6/RomhackLocal/commit/2e0c714fd1cb4e4c63ec694c78f4df9d18c4680a) — Run builds manually and cancel superseded workflow runs
+- [cdec1d348d](https://github.com/Consequence6/RomhackLocal/commit/cdec1d348d79ff85968fad99ed6193619ccc7000) — Correct all rival starter matchups for Afterlight's type cycle
+- [7a8538d4d6](https://github.com/Consequence6/RomhackLocal/commit/7a8538d4d62344ae99574e2740bfad810eb5a72c) — Apply early-game and geographic balance patches
+- [be04515d75](https://github.com/Consequence6/RomhackLocal/commit/be04515d752ea6b944bb7605aa229ec1c5946253) — Apply Fakemon roster v0.3 with Batch 2 species and artwork
+- [7bc9a787a7](https://github.com/Consequence6/RomhackLocal/commit/7bc9a787a71b9fc9c72a931bfb50445e167fb104) — Apply regional roster cleanup v0.1
+- [faa29c331c](https://github.com/Consequence6/RomhackLocal/commit/faa29c331c9e81be3285c07c95099bdc4ead5dae) — Stabilize Afterlight Pokedex save storage
+- [5325cce158](https://github.com/Consequence6/RomhackLocal/commit/5325cce1589eade05f66ad980fd34511223ee346) — Refine Afterlight encounters, trainer diversity and species balance
+- [e18b46d17e](https://github.com/Consequence6/RomhackLocal/commit/e18b46d17ee000b7eec45e5938ef346e00647566) — Integrate Batch 3 gameplay, encounters and artwork
+- [0127d6254e](https://github.com/Consequence6/RomhackLocal/commit/0127d6254ecb31884827c78fe0b71215868ee8d0) — Fix Earth Eater test messages after Boribble rename
+- [58e8f6b509](https://github.com/Consequence6/RomhackLocal/commit/58e8f6b50965c85f750b3be5c9ca0adbe1213a9d) — Apply typing progression changes for v0.2.2.2
+- [c3b0f40b24](https://github.com/Consequence6/RomhackLocal/commit/c3b0f40b245242281ee68d839ca2699cb487104e) — Mirror 33 custom front sprite sheets toward the player
+- [8440c20f29](https://github.com/Consequence6/RomhackLocal/commit/8440c20f290f02e90060c05df7b6ee0fa7c921fe) — Rebalance standard trainer level spreads for v0.2.2.3
+- [896855b3cf](https://github.com/Consequence6/RomhackLocal/commit/896855b3cfab4b8955910b004d2fd32209db4496) — Apply Dunosis and Siltseer mixed stats to v0.2.2.3
+- [0845d0c8da](https://github.com/Consequence6/RomhackLocal/commit/0845d0c8da7655cda75fd656d020c861a8bd0f1c) — Integrate cumulative learnsets and sprite fixes into v0.2.2.3
+- [dcbe4e4712](https://github.com/Consequence6/RomhackLocal/commit/dcbe4e471290ed344e085b6c1802653ffa81c51f) — Apply 41 additional front sprite flips for v0.2.2.4
+- [78c8eb6ba3](https://github.com/Consequence6/RomhackLocal/commit/78c8eb6ba3d234471b09a04af931f9ae156be482) — Integrate shops, geographic balance and HM progression into v0.2.2.4
+- [253c174db7](https://github.com/Consequence6/RomhackLocal/commit/253c174db770b4f76efc6eb5fe53aa71617ca55c) — Apply 16 additional front sprite flips to v0.2.2.4
+- [8b9b2a68cd](https://github.com/Consequence6/RomhackLocal/commit/8b9b2a68cd74d08a2749503af3523d218601fd05) — Release v0.2.3.0: integrate progression, EXP and revised learnsets
+- [d021f2509a](https://github.com/Consequence6/RomhackLocal/commit/d021f2509a0871599556817052d45de3e3abbdee) — Fix rival starter validation for current trainer format and Route 119
+- [8950108701](https://github.com/Consequence6/RomhackLocal/commit/89501087019b1cf416dc59ce075c322c98170286) — Release v0.2.3.1: fishing and early balance, Dunosis coverage and Plus text
+- [301c685e4b](https://github.com/Consequence6/RomhackLocal/commit/301c685e4be84a0c45060604b74c61b264c769f5) — Tune Dewford approach and evolve overdue regular trainer Pokemon
+- [009786986b](https://github.com/Consequence6/RomhackLocal/commit/009786986bed28d473c784dd5f3b68b8c5f4f7b6) — Address Mauville playtest: Electric gym, evolved wilds and safety guards
+- [cc8040b191](https://github.com/Consequence6/RomhackLocal/commit/cc8040b19124637205237dcb78a3d48a860ee153) — Audit every trainer evolution and replace casino Thunderbolt with Brick Break
+- [cd6b1498ba](https://github.com/Consequence6/RomhackLocal/commit/cd6b1498ba517684652cdb27d7995745f9cc20f6) — Add Aura Sphere and Calm Mind casino TMs plus early ground pickups
+- [594a488954](https://github.com/Consequence6/RomhackLocal/commit/594a4889546b21c0ec6ae680b2d0399558b873ae) — Release v0.2.4.0: clean up short-lived moves and finish trainer evolution audit
+- [3c89f4aa34](https://github.com/Consequence6/RomhackLocal/commit/3c89f4aa3475c5219655f4c7bdca3b9efb406408) — Release v0.2.4.1: fix Shifting Sands loop and expand Siltseer/Djinolith TMs
+- [ada56f6e2e](https://github.com/Consequence6/RomhackLocal/commit/ada56f6e2e969256a09ec5af289dd19cbb8fcafa) — Release v0.2.4.2: expanded bag and explicit save migration
+- [2630e17027](https://github.com/Consequence6/RomhackLocal/commit/2630e170273ea6d56f41a47386fe1be9ebd2ab37) — Release v0.2.4.3: move-driven Shifting Sands and evolution progression
+- [8b73dfcb8b](https://github.com/Consequence6/RomhackLocal/commit/8b73dfcb8bac2d0b4a9c95dd005ff5bf40b5ab36) — v0.2.3.4 in progress: allow battle weather to override overworld weather
+- [505bdce3ef](https://github.com/Consequence6/RomhackLocal/commit/505bdce3ef172bcedd80fce4ac214a8c669cd864) — Integrate fossil families, supplied sprites and renamed fossil revival
+- [1e590c8a62](https://github.com/Consequence6/RomhackLocal/commit/1e590c8a624bba0269de4eea2ec0b3c97fa87f09) — Verify fossil integration and document current save layout
+- [1e1ad0ec0b](https://github.com/Consequence6/RomhackLocal/commit/1e1ad0ec0baf9ca56c8309a2c670ff5e6b84e40d) — Release v0.2.3.5: Bulliont evolution and post-Flannery geographic pacing
+- [024601644b](https://github.com/Consequence6/RomhackLocal/commit/024601644b88033c08b71ed4dbfc38b5840532c5) — v0.2.3.5: integrate stone evolution methods and evolution-only encounters

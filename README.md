@@ -1,6 +1,6 @@
 # Pokémon Afterlight
 
-Current project version: **v0.2.3.5 — work in progress**. [Current integration notes](docs/releases/v0.2.3.5.md).
+Current project version: **v0.2.3.5**. [Current integration notes](docs/releases/v0.2.3.5.md).
 
 Read [save compatibility](SAVE_COMPATIBILITY.md) before loading an older save. The current branch retains the expanded-bag format introduced in the v0.2.4.2 commit.
 
@@ -59,3 +59,5 @@ If you are looking to [report a bug](CONTRIBUTING.md#Bug-Report), [open a pull r
 [![](https://dcbadge.limes.pink/api/server/6CzjAG6GZk)](https://discord.gg/6CzjAG6GZk)
 
 Our community uses the [ROM Hacking Hideout (RHH) Discord server](https://discord.gg/6CzjAG6GZk) to communicate and organize. Most of our discussions take place there, and we welcome anybody to join us!
+
+[Recovered patch notes](docs/afterlight_patch_notes.md) · [Pokédex website setup](docs/pokedex_website.md)

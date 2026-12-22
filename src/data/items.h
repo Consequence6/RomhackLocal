@@ -3251,7 +3251,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Shell Fossil"),
         .description = COMPOUND_STRING(
-            "An ancient shell with\nsmall roots preserved\ninside the stone."),
+            "An ancient shell\nwith roots trapped\ninside the stone."),
     #if I_KEY_FOSSILS >= GEN_4
         .price = (I_PRICE >= GEN_7) ? 7000: 1000,
         .pocket = POCKET_ITEMS,

@@ -172,3 +172,6 @@
 - [Current Afterlight integration](releases/v0.2.3.4.md)
 
 - [v0.2.3.5 integration](releases/v0.2.3.5.md)
+
+- [Recovered Afterlight patch notes](afterlight_patch_notes.md)
+- [Pokédex website](pokedex_website.md)

@@ -65,3 +65,10 @@ tools/aif2pcm/aif2pcm
 *.smolTM
 __pycache__
 .map_version
+
+# Local integration backups and generated Pokédex site
+/afterlight_*_backup_*/
+patch_backups/
+.afterlight_patch_backups/
+.afterlight_backups/
+_site/

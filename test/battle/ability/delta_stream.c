@@ -146,6 +146,7 @@ SINGLE_BATTLE_TEST("Delta Stream fails if overworld weather is present (Gen9)")
     SetStartingStatus(STARTING_STATUS_WEATHER_SUN);
 
     GIVEN {
+        WITH_CONFIG(B_OVERWORLD_WEATHER_OVERRIDE, GEN_9);
         PLAYER(SPECIES_RAYQUAZA) { Moves(MOVE_DRAGON_ASCENT, MOVE_CELEBRATE); }
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
@@ -155,6 +156,27 @@ SINGLE_BATTLE_TEST("Delta Stream fails if overworld weather is present (Gen9)")
         MESSAGE("But it failed!");
     } THEN {
         EXPECT(gBattleWeather & B_WEATHER_SUN);
+        ResetStartingStatuses();
+    }
+}
+
+
+SINGLE_BATTLE_TEST("Delta Stream replaces overworld weather with Gen8 rules")
+{
+    SetStartingStatus(STARTING_STATUS_WEATHER_SUN);
+
+    GIVEN {
+        WITH_CONFIG(B_OVERWORLD_WEATHER_OVERRIDE, GEN_8);
+        PLAYER(SPECIES_RAYQUAZA) { Moves(MOVE_DRAGON_ASCENT, MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_CELEBRATE, gimmick: GIMMICK_MEGA); }
+    } SCENE {
+        ABILITY_POPUP(player, ABILITY_DELTA_STREAM);
+        NOT MESSAGE("But it failed!");
+    } THEN {
+        EXPECT_EQ(gBattleWeather, B_WEATHER_STRONG_WINDS);
+        EXPECT_EQ(gBattleStruct->overworldWeatherPresent, FALSE);
         ResetStartingStatuses();
     }
 }

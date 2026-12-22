@@ -262,6 +262,7 @@ SINGLE_BATTLE_TEST("Desolate Land fails if overworld weather is present (Gen9)")
     SetStartingStatus(STARTING_STATUS_WEATHER_SUN);
 
     GIVEN {
+        WITH_CONFIG(B_OVERWORLD_WEATHER_OVERRIDE, GEN_9);
         PLAYER(SPECIES_GROUDON) { Item(ITEM_RED_ORB); }
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
@@ -271,6 +272,27 @@ SINGLE_BATTLE_TEST("Desolate Land fails if overworld weather is present (Gen9)")
         MESSAGE("But it failed!");
     } THEN {
         EXPECT(gBattleWeather & B_WEATHER_SUN);
+        ResetStartingStatuses();
+    }
+}
+
+
+SINGLE_BATTLE_TEST("Desolate Land replaces overworld weather with Gen8 rules")
+{
+    SetStartingStatus(STARTING_STATUS_WEATHER_SUN);
+
+    GIVEN {
+        WITH_CONFIG(B_OVERWORLD_WEATHER_OVERRIDE, GEN_8);
+        PLAYER(SPECIES_GROUDON) { Item(ITEM_RED_ORB); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN {}
+    } SCENE {
+        ABILITY_POPUP(player, ABILITY_DESOLATE_LAND);
+        NOT MESSAGE("But it failed!");
+    } THEN {
+        EXPECT_EQ(gBattleWeather, B_WEATHER_SUN_PRIMAL);
+        EXPECT_EQ(gBattleStruct->overworldWeatherPresent, FALSE);
         ResetStartingStatuses();
     }
 }
