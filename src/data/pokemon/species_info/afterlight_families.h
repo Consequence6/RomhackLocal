@@ -13,7 +13,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNiplup, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNiplup, .shinyPalette = gMonShinyPalette_AfterlightNiplup,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNiplup, .shinyPalette = gMonShinyPalette_AfterlightPass_NIPLUP,
         .iconSprite = gMonIcon_AfterlightNiplup, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditNIPLUPLevelUpLearnset, .teachableLearnset = sAfterlightAuditNIPLUPTeachableLearnset,
@@ -35,7 +35,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightShivergeist, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightShivergeist, .shinyPalette = gMonShinyPalette_AfterlightShivergeist,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightShivergeist, .shinyPalette = gMonShinyPalette_AfterlightPass_SHIVERGEIST,
         .iconSprite = gMonIcon_AfterlightShivergeist, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditSHIVERGEISTLevelUpLearnset, .teachableLearnset = sAfterlightAuditSHIVERGEISTTeachableLearnset,
@@ -57,7 +57,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightEmperish, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightEmperish, .shinyPalette = gMonShinyPalette_AfterlightEmperish,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightEmperish, .shinyPalette = gMonShinyPalette_AfterlightPass_EMPERISH,
         .iconSprite = gMonIcon_AfterlightEmperish, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditEMPERISHLevelUpLearnset, .teachableLearnset = sAfterlightAuditEMPERISHTeachableLearnset,
@@ -78,7 +78,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightDunosis, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightDunosis, .shinyPalette = gMonShinyPalette_AfterlightDunosis,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightDunosis, .shinyPalette = gMonShinyPalette_AfterlightPass_DUNOSIS,
         .iconSprite = gMonIcon_AfterlightDunosis, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditDUNOSISLevelUpLearnset, .teachableLearnset = sAfterlightAuditDUNOSISTeachableLearnset,
@@ -100,7 +100,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightSiltseer, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSiltseer, .shinyPalette = gMonShinyPalette_AfterlightSiltseer,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSiltseer, .shinyPalette = gMonShinyPalette_AfterlightPass_SILTSEER,
         .iconSprite = gMonIcon_AfterlightSiltseer, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditSILTSEERLevelUpLearnset, .teachableLearnset = sAfterlightAuditSILTSEERTeachableLearnset,
@@ -122,7 +122,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightDjinolith, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightDjinolith, .shinyPalette = gMonShinyPalette_AfterlightDjinolith,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightDjinolith, .shinyPalette = gMonShinyPalette_AfterlightPass_DJINOLITH,
         .iconSprite = gMonIcon_AfterlightDjinolith, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditDJINOLITHLevelUpLearnset, .teachableLearnset = sAfterlightAuditDJINOLITHTeachableLearnset,
@@ -145,7 +145,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightDjinolithManifest, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightDjinolithManifest, .shinyPalette = gMonShinyPalette_AfterlightDjinolithManifest,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightDjinolithManifest, .shinyPalette = gMonShinyPalette_AfterlightPass_DJINOLITH_MANIFEST,
         .iconSprite = gMonIcon_AfterlightDjinolithManifest, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditDJINOLITHLevelUpLearnset, .teachableLearnset = sAfterlightAuditDJINOLITHTeachableLearnset,
@@ -168,7 +168,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBeldent, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBeldent, .shinyPalette = gMonShinyPalette_AfterlightBeldent,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBeldent, .shinyPalette = gMonShinyPalette_AfterlightPass_BELDENT,
         .iconSprite = gMonIcon_AfterlightBeldent, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditBELDENTLevelUpLearnset, .teachableLearnset = sAfterlightAuditBELDENTTeachableLearnset,
@@ -190,7 +190,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightFerrocity, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightFerrocity, .shinyPalette = gMonShinyPalette_AfterlightFerrocity,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightFerrocity, .shinyPalette = gMonShinyPalette_AfterlightPass_FERROCITY,
         .iconSprite = gMonIcon_AfterlightFerrocity, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditFERROCITYLevelUpLearnset, .teachableLearnset = sAfterlightAuditFERROCITYTeachableLearnset,
@@ -212,7 +212,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightVictorque, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightVictorque, .shinyPalette = gMonShinyPalette_AfterlightVictorque,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightVictorque, .shinyPalette = gMonShinyPalette_AfterlightPass_VICTORQUE,
         .iconSprite = gMonIcon_AfterlightVictorque, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditVICTORQUELevelUpLearnset, .teachableLearnset = sAfterlightAuditVICTORQUETeachableLearnset,
@@ -233,7 +233,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNippent, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNippent, .shinyPalette = gMonShinyPalette_AfterlightNippent,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNippent, .shinyPalette = gMonShinyPalette_AfterlightPass_NIPPENT,
         .iconSprite = gMonIcon_AfterlightNippent, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditNIPPENTLevelUpLearnset, .teachableLearnset = sAfterlightAuditNIPPENTTeachableLearnset,
@@ -255,7 +255,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightRimadder, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightRimadder, .shinyPalette = gMonShinyPalette_AfterlightRimadder,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightRimadder, .shinyPalette = gMonShinyPalette_AfterlightPass_RIMADDER,
         .iconSprite = gMonIcon_AfterlightRimadder, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditRIMADDERLevelUpLearnset, .teachableLearnset = sAfterlightAuditRIMADDERTeachableLearnset,
@@ -277,7 +277,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightCryobra, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightCryobra, .shinyPalette = gMonShinyPalette_AfterlightCryobra,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightCryobra, .shinyPalette = gMonShinyPalette_AfterlightPass_CRYOBRA,
         .iconSprite = gMonIcon_AfterlightCryobra, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditCRYOBRALevelUpLearnset, .teachableLearnset = sAfterlightAuditCRYOBRATeachableLearnset,
@@ -298,7 +298,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightSlushling, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSlushling, .shinyPalette = gMonShinyPalette_AfterlightSlushling,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSlushling, .shinyPalette = gMonShinyPalette_AfterlightPass_SLUSHLING,
         .iconSprite = gMonIcon_AfterlightSlushling, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditSLUSHLINGLevelUpLearnset, .teachableLearnset = sAfterlightAuditSLUSHLINGTeachableLearnset,
@@ -320,7 +320,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightSmogre, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSmogre, .shinyPalette = gMonShinyPalette_AfterlightSmogre,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSmogre, .shinyPalette = gMonShinyPalette_AfterlightPass_SMOGRE,
         .iconSprite = gMonIcon_AfterlightSmogre, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditSMOGRELevelUpLearnset, .teachableLearnset = sAfterlightAuditSMOGRETeachableLearnset,
@@ -341,7 +341,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightCairnlet, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightCairnlet, .shinyPalette = gMonShinyPalette_AfterlightCairnlet,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightCairnlet, .shinyPalette = gMonShinyPalette_AfterlightPass_CAIRNLET,
         .iconSprite = gMonIcon_AfterlightCairnlet, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditCAIRNLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditCAIRNLETTeachableLearnset,
@@ -363,7 +363,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBarrowraith, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBarrowraith, .shinyPalette = gMonShinyPalette_AfterlightBarrowraith,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBarrowraith, .shinyPalette = gMonShinyPalette_AfterlightPass_BARROWRAITH,
         .iconSprite = gMonIcon_AfterlightBarrowraith, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditBARROWRAITHLevelUpLearnset, .teachableLearnset = sAfterlightAuditBARROWRAITHTeachableLearnset,
@@ -384,7 +384,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightPebbool, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPebbool, .shinyPalette = gMonShinyPalette_AfterlightPebbool,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPebbool, .shinyPalette = gMonShinyPalette_AfterlightPass_PEBBOOL,
         .iconSprite = gMonIcon_AfterlightPebbool, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditPEBBOOLLevelUpLearnset, .teachableLearnset = sAfterlightAuditPEBBOOLTeachableLearnset,
@@ -406,7 +406,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightCrysoner, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightCrysoner, .shinyPalette = gMonShinyPalette_AfterlightCrysoner,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightCrysoner, .shinyPalette = gMonShinyPalette_AfterlightPass_CRYSONER,
         .iconSprite = gMonIcon_AfterlightCrysoner, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditCRYSONERLevelUpLearnset, .teachableLearnset = sAfterlightAuditCRYSONERTeachableLearnset,
@@ -428,7 +428,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightThrallethyst, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightThrallethyst, .shinyPalette = gMonShinyPalette_AfterlightThrallethyst,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightThrallethyst, .shinyPalette = gMonShinyPalette_AfterlightPass_THRALLETHYST,
         .iconSprite = gMonIcon_AfterlightThrallethyst, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditTHRALLETHYSTLevelUpLearnset, .teachableLearnset = sAfterlightAuditTHRALLETHYSTTeachableLearnset,
@@ -451,7 +451,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightThrallethystUnbound, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightThrallethystUnbound, .shinyPalette = gMonShinyPalette_AfterlightThrallethystUnbound,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightThrallethystUnbound, .shinyPalette = gMonShinyPalette_AfterlightPass_THRALLETHYST_UNBOUND,
         .iconSprite = gMonIcon_AfterlightThrallethystUnbound, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditTHRALLETHYSTLevelUpLearnset, .teachableLearnset = sAfterlightAuditTHRALLETHYSTTeachableLearnset,
@@ -474,7 +474,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightSilketch, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSilketch, .shinyPalette = gMonShinyPalette_AfterlightSilketch,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSilketch, .shinyPalette = gMonShinyPalette_AfterlightPass_SILKETCH,
         .iconSprite = gMonIcon_AfterlightSilketch, .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditSILKETCHLevelUpLearnset, .teachableLearnset = sAfterlightAuditSILKETCHTeachableLearnset,
@@ -496,7 +496,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightMosaigon, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMosaigon, .shinyPalette = gMonShinyPalette_AfterlightMosaigon,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMosaigon, .shinyPalette = gMonShinyPalette_AfterlightPass_MOSAIGON,
         .iconSprite = gMonIcon_AfterlightMosaigon, .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditMOSAIGONLevelUpLearnset, .teachableLearnset = sAfterlightAuditMOSAIGONTeachableLearnset,
@@ -517,7 +517,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightAurmite, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightAurmite, .shinyPalette = gMonShinyPalette_AfterlightAurmite,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightAurmite, .shinyPalette = gMonShinyPalette_AfterlightPass_AURMITE,
         .iconSprite = gMonIcon_AfterlightAurmite, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditAURMITELevelUpLearnset, .teachableLearnset = sAfterlightAuditAURMITETeachableLearnset,
@@ -539,7 +539,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBulliont, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBulliont, .shinyPalette = gMonShinyPalette_AfterlightBulliont,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBulliont, .shinyPalette = gMonShinyPalette_AfterlightPass_BULLIONT,
         .iconSprite = gMonIcon_AfterlightBulliont, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditBULLIONTLevelUpLearnset, .teachableLearnset = sAfterlightAuditBULLIONTTeachableLearnset,
@@ -561,7 +561,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightHoardoptera, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightHoardoptera, .shinyPalette = gMonShinyPalette_AfterlightHoardoptera,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightHoardoptera, .shinyPalette = gMonShinyPalette_AfterlightPass_HOARDOPTERA,
         .iconSprite = gMonIcon_AfterlightHoardoptera, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditHOARDOPTERALevelUpLearnset, .teachableLearnset = sAfterlightAuditHOARDOPTERATeachableLearnset,
@@ -582,7 +582,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightKindlit, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightKindlit, .shinyPalette = gMonShinyPalette_AfterlightKindlit,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightKindlit, .shinyPalette = gMonShinyPalette_AfterlightPass_KINDLIT,
         .iconSprite = gMonIcon_AfterlightKindlit, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditKINDLITLevelUpLearnset, .teachableLearnset = sAfterlightAuditKINDLITTeachableLearnset,
@@ -604,7 +604,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightCindacotta, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightCindacotta, .shinyPalette = gMonShinyPalette_AfterlightCindacotta,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightCindacotta, .shinyPalette = gMonShinyPalette_AfterlightPass_CINDACOTTA,
         .iconSprite = gMonIcon_AfterlightCindacotta, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditCINDACOTTALevelUpLearnset, .teachableLearnset = sAfterlightAuditCINDACOTTATeachableLearnset,
@@ -625,7 +625,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightRouxie, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightRouxie, .shinyPalette = gMonShinyPalette_AfterlightRouxie,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightRouxie, .shinyPalette = gMonShinyPalette_AfterlightPass_ROUXIE,
         .iconSprite = gMonIcon_AfterlightRouxie, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditROUXIELevelUpLearnset, .teachableLearnset = sAfterlightAuditROUXIETeachableLearnset,
@@ -647,7 +647,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightEtouffaerie, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightEtouffaerie, .shinyPalette = gMonShinyPalette_AfterlightEtouffaerie,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightEtouffaerie, .shinyPalette = gMonShinyPalette_AfterlightPass_ETOUFFAERIE,
         .iconSprite = gMonIcon_AfterlightEtouffaerie, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditETOUFFAERIELevelUpLearnset, .teachableLearnset = sAfterlightAuditETOUFFAERIETeachableLearnset,
@@ -668,7 +668,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightLilip, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightLilip, .shinyPalette = gMonShinyPalette_AfterlightLilip,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightLilip, .shinyPalette = gMonShinyPalette_AfterlightPass_LILIP,
         .iconSprite = gMonIcon_AfterlightLilip, .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditLILIPLevelUpLearnset, .teachableLearnset = sAfterlightAuditLILIPTeachableLearnset,
@@ -690,7 +690,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightReedly, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightReedly, .shinyPalette = gMonShinyPalette_AfterlightReedly,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightReedly, .shinyPalette = gMonShinyPalette_AfterlightPass_REEDLY,
         .iconSprite = gMonIcon_AfterlightReedly, .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditREEDLYLevelUpLearnset, .teachableLearnset = sAfterlightAuditREEDLYTeachableLearnset,
@@ -712,7 +712,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightMarshesty, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMarshesty, .shinyPalette = gMonShinyPalette_AfterlightMarshesty,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMarshesty, .shinyPalette = gMonShinyPalette_AfterlightPass_MARSHESTY,
         .iconSprite = gMonIcon_AfterlightMarshesty, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditMARSHESTYLevelUpLearnset, .teachableLearnset = sAfterlightAuditMARSHESTYTeachableLearnset,
@@ -733,7 +733,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightFlurrb, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightFlurrb, .shinyPalette = gMonShinyPalette_AfterlightFlurrb,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightFlurrb, .shinyPalette = gMonShinyPalette_AfterlightPass_FLURRB,
         .iconSprite = gMonIcon_AfterlightFlurrb, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditFLURRBLevelUpLearnset, .teachableLearnset = sAfterlightAuditFLURRBTeachableLearnset,
@@ -755,7 +755,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightGlobicle, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightGlobicle, .shinyPalette = gMonShinyPalette_AfterlightGlobicle,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightGlobicle, .shinyPalette = gMonShinyPalette_AfterlightPass_GLOBICLE,
         .iconSprite = gMonIcon_AfterlightGlobicle, .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditGLOBICLELevelUpLearnset, .teachableLearnset = sAfterlightAuditGLOBICLETeachableLearnset,
@@ -776,7 +776,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightDivingel, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightDivingel, .shinyPalette = gMonShinyPalette_AfterlightDivingel,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightDivingel, .shinyPalette = gMonShinyPalette_AfterlightPass_DIVINGEL,
         .iconSprite = gMonIcon_AfterlightDivingel, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditDIVINGELLevelUpLearnset, .teachableLearnset = sAfterlightAuditDIVINGELTeachableLearnset,
@@ -798,7 +798,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBathysbell, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBathysbell, .shinyPalette = gMonShinyPalette_AfterlightBathysbell,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBathysbell, .shinyPalette = gMonShinyPalette_AfterlightPass_BATHYSBELL,
         .iconSprite = gMonIcon_AfterlightBathysbell, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditBATHYSBELLLevelUpLearnset, .teachableLearnset = sAfterlightAuditBATHYSBELLTeachableLearnset,
@@ -819,7 +819,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightSimmerian, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSimmerian, .shinyPalette = gMonPalette_AfterlightSimmerian,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSimmerian, .shinyPalette = gMonShinyPalette_AfterlightPass_SIMMERIAN,
         .iconSprite = gMonIcon_AfterlightSimmerian, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewSIMMERIAN, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
@@ -843,7 +843,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightOnsenian, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightOnsenian, .shinyPalette = gMonPalette_AfterlightOnsenian,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightOnsenian, .shinyPalette = gMonShinyPalette_AfterlightPass_ONSENIAN,
         .iconSprite = gMonIcon_AfterlightOnsenian, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewONSENIAN, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
@@ -867,7 +867,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightThermacaque, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightThermacaque, .shinyPalette = gMonPalette_AfterlightThermacaque,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightThermacaque, .shinyPalette = gMonShinyPalette_AfterlightPass_THERMACAQUE,
         .iconSprite = gMonIcon_AfterlightThermacaque, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightNewTHERMACAQUE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
@@ -890,7 +890,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightTusslet, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTusslet, .shinyPalette = gMonShinyPalette_AfterlightTusslet,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTusslet, .shinyPalette = gMonShinyPalette_AfterlightPass_TUSSLET,
         .iconSprite = gMonIcon_AfterlightTusslet, .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditTUSSLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditTUSSLETTeachableLearnset,
@@ -912,7 +912,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBurrumble, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBurrumble, .shinyPalette = gMonShinyPalette_AfterlightBurrumble,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBurrumble, .shinyPalette = gMonShinyPalette_AfterlightPass_BURRUMBLE,
         .iconSprite = gMonIcon_AfterlightBurrumble, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditBURRUMBLELevelUpLearnset, .teachableLearnset = sAfterlightAuditBURRUMBLETeachableLearnset,
@@ -934,7 +934,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightWombrawl, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightWombrawl, .shinyPalette = gMonShinyPalette_AfterlightWombrawl,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightWombrawl, .shinyPalette = gMonShinyPalette_AfterlightPass_WOMBRAWL,
         .iconSprite = gMonIcon_AfterlightWombrawl, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditWOMBRAWLLevelUpLearnset, .teachableLearnset = sAfterlightAuditWOMBRAWLTeachableLearnset,
@@ -955,7 +955,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightPyram, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPyram, .shinyPalette = gMonShinyPalette_AfterlightPyram,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPyram, .shinyPalette = gMonShinyPalette_AfterlightPass_PYRAM,
         .iconSprite = gMonIcon_AfterlightPyram, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditPYRAMLevelUpLearnset, .teachableLearnset = sAfterlightAuditPYRAMTeachableLearnset,
@@ -977,7 +977,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightPyrampere, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPyrampere, .shinyPalette = gMonShinyPalette_AfterlightPyrampere,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPyrampere, .shinyPalette = gMonShinyPalette_AfterlightPass_PYRAMPERE,
         .iconSprite = gMonIcon_AfterlightPyrampere, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditPYRAMPERELevelUpLearnset, .teachableLearnset = sAfterlightAuditPYRAMPERETeachableLearnset,
@@ -998,7 +998,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightMarkling, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMarkling, .shinyPalette = gMonShinyPalette_AfterlightMarkling,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMarkling, .shinyPalette = gMonShinyPalette_AfterlightPass_MARKLING,
         .iconSprite = gMonIcon_AfterlightMarkling, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditMARKLINGLevelUpLearnset, .teachableLearnset = sAfterlightAuditMARKLINGTeachableLearnset,
@@ -1020,7 +1020,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightFoldrake, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightFoldrake, .shinyPalette = gMonShinyPalette_AfterlightFoldrake,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightFoldrake, .shinyPalette = gMonShinyPalette_AfterlightPass_FOLDRAKE,
         .iconSprite = gMonIcon_AfterlightFoldrake, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditFOLDRAKELevelUpLearnset, .teachableLearnset = sAfterlightAuditFOLDRAKETeachableLearnset,
@@ -1042,7 +1042,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightFablewyrm, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightFablewyrm, .shinyPalette = gMonShinyPalette_AfterlightFablewyrm,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightFablewyrm, .shinyPalette = gMonShinyPalette_AfterlightPass_FABLEWYRM,
         .iconSprite = gMonIcon_AfterlightFablewyrm, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditFABLEWYRMLevelUpLearnset, .teachableLearnset = sAfterlightAuditFABLEWYRMTeachableLearnset,
@@ -1063,7 +1063,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightPiflet, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPiflet, .shinyPalette = gMonShinyPalette_AfterlightPiflet,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPiflet, .shinyPalette = gMonShinyPalette_AfterlightPass_PIFLET,
         .iconSprite = gMonIcon_AfterlightPiflet, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditPIFLETLevelUpLearnset, .teachableLearnset = sAfterlightAuditPIFLETTeachableLearnset,
@@ -1085,7 +1085,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightMagpillage, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMagpillage, .shinyPalette = gMonShinyPalette_AfterlightMagpillage,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMagpillage, .shinyPalette = gMonShinyPalette_AfterlightPass_MAGPILLAGE,
         .iconSprite = gMonIcon_AfterlightMagpillage, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditMAGPILLAGELevelUpLearnset, .teachableLearnset = sAfterlightAuditMAGPILLAGETeachableLearnset,
@@ -1106,7 +1106,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightMinnowisp, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMinnowisp, .shinyPalette = gMonShinyPalette_AfterlightMinnowisp,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMinnowisp, .shinyPalette = gMonShinyPalette_AfterlightPass_MINNOWISP,
         .iconSprite = gMonIcon_AfterlightMinnowisp, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditMINNOWISPLevelUpLearnset, .teachableLearnset = sAfterlightAuditMINNOWISPTeachableLearnset,
@@ -1128,7 +1128,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightLantide, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightLantide, .shinyPalette = gMonShinyPalette_AfterlightLantide,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightLantide, .shinyPalette = gMonShinyPalette_AfterlightPass_LANTIDE,
         .iconSprite = gMonIcon_AfterlightLantide, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditLANTIDELevelUpLearnset, .teachableLearnset = sAfterlightAuditLANTIDETeachableLearnset,
@@ -1149,7 +1149,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNibblenny, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNibblenny, .shinyPalette = gMonShinyPalette_AfterlightNibblenny,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNibblenny, .shinyPalette = gMonShinyPalette_AfterlightPass_NIBBLENNY,
         .iconSprite = gMonIcon_AfterlightNibblenny, .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditNIBBLENNYLevelUpLearnset, .teachableLearnset = sAfterlightAuditNIBBLENNYTeachableLearnset,
@@ -1171,7 +1171,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightParroreef, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightParroreef, .shinyPalette = gMonShinyPalette_AfterlightParroreef,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightParroreef, .shinyPalette = gMonShinyPalette_AfterlightPass_PARROREEF,
         .iconSprite = gMonIcon_AfterlightParroreef, .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditPARROREEFLevelUpLearnset, .teachableLearnset = sAfterlightAuditPARROREEFTeachableLearnset,
@@ -1192,7 +1192,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightPumimp, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPumimp, .shinyPalette = gMonShinyPalette_AfterlightPumimp,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPumimp, .shinyPalette = gMonShinyPalette_AfterlightPass_PUMIMP,
         .iconSprite = gMonIcon_AfterlightPumimp, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditPUMIMPLevelUpLearnset, .teachableLearnset = sAfterlightAuditPUMIMPTeachableLearnset,
@@ -1214,7 +1214,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightCaldogre, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightCaldogre, .shinyPalette = gMonShinyPalette_AfterlightCaldogre,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightCaldogre, .shinyPalette = gMonShinyPalette_AfterlightPass_CALDOGRE,
         .iconSprite = gMonIcon_AfterlightCaldogre, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditCALDOGRELevelUpLearnset, .teachableLearnset = sAfterlightAuditCALDOGRETeachableLearnset,
@@ -1235,7 +1235,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightFumidge, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightFumidge, .shinyPalette = gMonShinyPalette_AfterlightFumidge,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightFumidge, .shinyPalette = gMonShinyPalette_AfterlightPass_FUMIDGE,
         .iconSprite = gMonIcon_AfterlightFumidge, .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditFUMIDGELevelUpLearnset, .teachableLearnset = sAfterlightAuditFUMIDGETeachableLearnset,
@@ -1257,7 +1257,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightVentisect, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightVentisect, .shinyPalette = gMonShinyPalette_AfterlightVentisect,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightVentisect, .shinyPalette = gMonShinyPalette_AfterlightPass_VENTISECT,
         .iconSprite = gMonIcon_AfterlightVentisect, .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditVENTISECTLevelUpLearnset, .teachableLearnset = sAfterlightAuditVENTISECTTeachableLearnset,
@@ -1278,7 +1278,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightSootuft, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSootuft, .shinyPalette = gMonShinyPalette_AfterlightSootuft,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSootuft, .shinyPalette = gMonShinyPalette_AfterlightPass_SOOTUFT,
         .iconSprite = gMonIcon_AfterlightSootuft, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditSOOTUFTLevelUpLearnset, .teachableLearnset = sAfterlightAuditSOOTUFTTeachableLearnset,
@@ -1300,7 +1300,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightSmouldust, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSmouldust, .shinyPalette = gMonShinyPalette_AfterlightSmouldust,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightSmouldust, .shinyPalette = gMonShinyPalette_AfterlightPass_SMOULDUST,
         .iconSprite = gMonIcon_AfterlightSmouldust, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditSMOULDUSTLevelUpLearnset, .teachableLearnset = sAfterlightAuditSMOULDUSTTeachableLearnset,
@@ -1321,7 +1321,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightAshoot, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightAshoot, .shinyPalette = gMonShinyPalette_AfterlightAshoot,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightAshoot, .shinyPalette = gMonShinyPalette_AfterlightPass_ASHOOT,
         .iconSprite = gMonIcon_AfterlightAshoot, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditASHOOTLevelUpLearnset, .teachableLearnset = sAfterlightAuditASHOOTTeachableLearnset,
@@ -1343,7 +1343,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightPyrophite, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPyrophite, .shinyPalette = gMonShinyPalette_AfterlightPyrophite,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPyrophite, .shinyPalette = gMonShinyPalette_AfterlightPass_PYROPHITE,
         .iconSprite = gMonIcon_AfterlightPyrophite, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditPYROPHITELevelUpLearnset, .teachableLearnset = sAfterlightAuditPYROPHITETeachableLearnset,
@@ -1365,7 +1365,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightChloraflora, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightChloraflora, .shinyPalette = gMonShinyPalette_AfterlightChloraflora,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightChloraflora, .shinyPalette = gMonShinyPalette_AfterlightPass_CHLORAFLORA,
         .iconSprite = gMonIcon_AfterlightChloraflora, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditCHLORAFLORALevelUpLearnset, .teachableLearnset = sAfterlightAuditCHLORAFLORATeachableLearnset,
@@ -1386,7 +1386,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightPyroette, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPyroette, .shinyPalette = gMonShinyPalette_AfterlightPyroette,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPyroette, .shinyPalette = gMonShinyPalette_AfterlightPass_PYROETTE,
         .iconSprite = gMonIcon_AfterlightPyroette, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditPYROETTELevelUpLearnset, .teachableLearnset = sAfterlightAuditPYROETTETeachableLearnset,
@@ -1407,7 +1407,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightCarbrilliant, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightCarbrilliant, .shinyPalette = gMonShinyPalette_AfterlightCarbrilliant,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightCarbrilliant, .shinyPalette = gMonShinyPalette_AfterlightPass_CARBRILLIANT,
         .iconSprite = gMonIcon_AfterlightCarbrilliant, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditCARBRILLIANTLevelUpLearnset, .teachableLearnset = sAfterlightAuditCARBRILLIANTTeachableLearnset,
@@ -1428,7 +1428,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightTempraform, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTempraform, .shinyPalette = gMonShinyPalette_AfterlightTempraform,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTempraform, .shinyPalette = gMonShinyPalette_AfterlightPass_TEMPRAFORM,
         .iconSprite = gMonIcon_AfterlightTempraform, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditTEMPRAFORMLevelUpLearnset, .teachableLearnset = sAfterlightAuditTEMPRAFORMTeachableLearnset,
@@ -1451,7 +1451,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightTempraformSunny, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTempraformSunny, .shinyPalette = gMonShinyPalette_AfterlightTempraformSunny,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTempraformSunny, .shinyPalette = gMonShinyPalette_AfterlightPass_TEMPRAFORM_SUNNY,
         .iconSprite = gMonIcon_AfterlightTempraformSunny, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditTEMPRAFORMLevelUpLearnset, .teachableLearnset = sAfterlightAuditTEMPRAFORMTeachableLearnset,
@@ -1474,7 +1474,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightTempraformRainy, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTempraformRainy, .shinyPalette = gMonShinyPalette_AfterlightTempraformRainy,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTempraformRainy, .shinyPalette = gMonShinyPalette_AfterlightPass_TEMPRAFORM_RAINY,
         .iconSprite = gMonIcon_AfterlightTempraformRainy, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditTEMPRAFORMLevelUpLearnset, .teachableLearnset = sAfterlightAuditTEMPRAFORMTeachableLearnset,
@@ -1497,7 +1497,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightTempraformSnowy, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTempraformSnowy, .shinyPalette = gMonShinyPalette_AfterlightTempraformSnowy,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTempraformSnowy, .shinyPalette = gMonShinyPalette_AfterlightPass_TEMPRAFORM_SNOWY,
         .iconSprite = gMonIcon_AfterlightTempraformSnowy, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditTEMPRAFORMLevelUpLearnset, .teachableLearnset = sAfterlightAuditTEMPRAFORMTeachableLearnset,
@@ -1520,7 +1520,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightTempraformSandy, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTempraformSandy, .shinyPalette = gMonShinyPalette_AfterlightTempraformSandy,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTempraformSandy, .shinyPalette = gMonShinyPalette_AfterlightPass_TEMPRAFORM_SANDY,
         .iconSprite = gMonIcon_AfterlightTempraformSandy, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditTEMPRAFORMLevelUpLearnset, .teachableLearnset = sAfterlightAuditTEMPRAFORMTeachableLearnset,
@@ -1543,7 +1543,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightTempraformOvergrown, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTempraformOvergrown, .shinyPalette = gMonShinyPalette_AfterlightTempraformOvergrown,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightTempraformOvergrown, .shinyPalette = gMonShinyPalette_AfterlightPass_TEMPRAFORM_OVERGROWN,
         .iconSprite = gMonIcon_AfterlightTempraformOvergrown, .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditTEMPRAFORMLevelUpLearnset, .teachableLearnset = sAfterlightAuditTEMPRAFORMTeachableLearnset,
@@ -1566,7 +1566,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3WRECKQUIEM, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3WRECKQUIEM, .shinyPalette = gMonPalette_AfterlightBatch3WRECKQUIEM,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3WRECKQUIEM, .shinyPalette = gMonShinyPalette_AfterlightPass_WRECKQUIEM,
         .iconSprite = gMonIcon_AfterlightBatch3WRECKQUIEM, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightBatch3WRECKQUIEM, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
@@ -1589,7 +1589,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightPyukumbra, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPyukumbra, .shinyPalette = gMonShinyPalette_AfterlightPyukumbra,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightPyukumbra, .shinyPalette = gMonShinyPalette_AfterlightPass_PYUKUMBRA,
         .iconSprite = gMonIcon_AfterlightPyukumbra, .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditPYUKUMBRALevelUpLearnset, .teachableLearnset = sAfterlightAuditPYUKUMBRATeachableLearnset,
@@ -1610,7 +1610,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightLegionyx, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightLegionyx, .shinyPalette = gMonShinyPalette_AfterlightLegionyx,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightLegionyx, .shinyPalette = gMonShinyPalette_AfterlightPass_LEGIONYX,
         .iconSprite = gMonIcon_AfterlightLegionyx, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditLEGIONYXLevelUpLearnset, .teachableLearnset = sAfterlightAuditLEGIONYXTeachableLearnset,
@@ -1631,7 +1631,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3DRACOVORE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3DRACOVORE, .shinyPalette = gMonPalette_AfterlightBatch3DRACOVORE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3DRACOVORE, .shinyPalette = gMonShinyPalette_AfterlightPass_DRACOVORE,
         .iconSprite = gMonIcon_AfterlightBatch3DRACOVORE, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightBatch3DRACOVORE, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
@@ -1654,7 +1654,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightMajeteor, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMajeteor, .shinyPalette = gMonShinyPalette_AfterlightMajeteor,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMajeteor, .shinyPalette = gMonShinyPalette_AfterlightPass_MAJETEOR,
         .iconSprite = gMonIcon_AfterlightMajeteor, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditMAJETEORLevelUpLearnset, .teachableLearnset = sAfterlightAuditMAJETEORTeachableLearnset,
@@ -1677,7 +1677,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightMajeteorCore, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMajeteorCore, .shinyPalette = gMonShinyPalette_AfterlightMajeteorCore,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMajeteorCore, .shinyPalette = gMonShinyPalette_AfterlightPass_MAJETEOR_CORE,
         .iconSprite = gMonIcon_AfterlightMajeteorCore, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditMAJETEORLevelUpLearnset, .teachableLearnset = sAfterlightAuditMAJETEORTeachableLearnset,
@@ -1700,7 +1700,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightMawlicious, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMawlicious, .shinyPalette = gMonShinyPalette_AfterlightMawlicious,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightMawlicious, .shinyPalette = gMonShinyPalette_AfterlightPass_MAWLICIOUS,
         .iconSprite = gMonIcon_AfterlightMawlicious, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditMAWLICIOUSLevelUpLearnset, .teachableLearnset = sAfterlightAuditMAWLICIOUSTeachableLearnset,
@@ -1721,7 +1721,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3ORTHAUGER, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3ORTHAUGER, .shinyPalette = gMonPalette_AfterlightBatch3ORTHAUGER,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3ORTHAUGER, .shinyPalette = gMonShinyPalette_AfterlightPass_ORTHAUGER,
         .iconSprite = gMonIcon_AfterlightBatch3ORTHAUGER, .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightBatch3ORTHAUGER, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
@@ -1744,7 +1744,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightFloralei, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightFloralei, .shinyPalette = gMonShinyPalette_AfterlightFloralei,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightFloralei, .shinyPalette = gMonShinyPalette_AfterlightPass_FLORALEI,
         .iconSprite = gMonIcon_AfterlightFloralei, .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditFLORALEILevelUpLearnset, .teachableLearnset = sAfterlightAuditFLORALEITeachableLearnset,
@@ -1765,7 +1765,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBellowtorch, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBellowtorch, .shinyPalette = gMonShinyPalette_AfterlightBellowtorch,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBellowtorch, .shinyPalette = gMonShinyPalette_AfterlightPass_BELLOWTORCH,
         .iconSprite = gMonIcon_AfterlightBellowtorch, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditBELLOWTORCHLevelUpLearnset, .teachableLearnset = sAfterlightAuditBELLOWTORCHTeachableLearnset,
@@ -1786,7 +1786,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3SKIMURAI, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3SKIMURAI, .shinyPalette = gMonPalette_AfterlightBatch3SKIMURAI,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3SKIMURAI, .shinyPalette = gMonShinyPalette_AfterlightPass_SKIMURAI,
         .iconSprite = gMonIcon_AfterlightBatch3SKIMURAI, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightBatch3SKIMURAI, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
@@ -1809,7 +1809,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3LUNACLYSM, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3LUNACLYSM, .shinyPalette = gMonPalette_AfterlightBatch3LUNACLYSM,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3LUNACLYSM, .shinyPalette = gMonShinyPalette_AfterlightPass_LUNACLYSM,
         .iconSprite = gMonIcon_AfterlightBatch3LUNACLYSM, .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightBatch3LUNACLYSM, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
@@ -1832,7 +1832,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3CORONOVA, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3CORONOVA, .shinyPalette = gMonPalette_AfterlightBatch3CORONOVA,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3CORONOVA, .shinyPalette = gMonShinyPalette_AfterlightPass_CORONOVA,
         .iconSprite = gMonIcon_AfterlightBatch3CORONOVA, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         OVERWORLD(sPicTable_AfterlightBatch3CORONOVA, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
@@ -1855,7 +1855,7 @@
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightShogundo, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightShogundo, .shinyPalette = gMonShinyPalette_AfterlightShogundo,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightShogundo, .shinyPalette = gMonShinyPalette_AfterlightPass_SHOGUNDO,
         .iconSprite = gMonIcon_AfterlightShogundo, .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
         .levelUpLearnset = sAfterlightAuditSHOGUNDOLevelUpLearnset, .teachableLearnset = sAfterlightAuditSHOGUNDOTeachableLearnset,

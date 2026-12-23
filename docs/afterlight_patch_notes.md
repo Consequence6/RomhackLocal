@@ -196,6 +196,16 @@ Return location, save/reload, relocation, healing and storage
 HP/PP behavior require in-game acceptance testing. Supplied rival/Scope tests and
 Jackpot native harness pass; full ARM build and ROM-native tests remain pending.
 
+## Additional v0.2.5.0 art and text update
+
+- Integrated the supplied 50-species A–C sprite batch, preserving both front
+  frames and mapping names to active assets. Normalized palette indices and
+  transparency for edited PNGs without changing intended visible colors.
+- Added the coordinated battle-shiny palette pass for 245 custom species/forms;
+  normal sprites, stats, abilities, moves and save layout remain unchanged.
+- Shortened Imprint Fossil wording from “bearing” to “with” for the Bag/Shop
+  text-width limit. The version remains v0.2.5.0.
+
 ## Validation and outstanding checks
 
 Patch preflight/repeat checks and host-level source checks do not imply a full

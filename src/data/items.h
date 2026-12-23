@@ -3272,7 +3272,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Imprint Fossil"),
         .description = COMPOUND_STRING(
-            "A flat fossil bearing\nthe imprint of an\nancient Pokémon."),
+            "A flat fossil with\nthe imprint of an\nancient Pokémon."),
     #if I_KEY_FOSSILS >= GEN_4
         .price = (I_PRICE >= GEN_7) ? 7000: 1000,
         .pocket = POCKET_ITEMS,

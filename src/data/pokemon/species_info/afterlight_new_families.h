@@ -12,7 +12,7 @@
         .frontPic = gMonFrontPic_AfterlightNewPOUCHIP, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewPOUCHIP, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPOUCHIP, .shinyPalette = gMonPalette_AfterlightNewPOUCHIP,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPOUCHIP, .shinyPalette = gMonShinyPalette_AfterlightPass_POUCHIP,
         .iconSprite = gMonIcon_AfterlightNewPOUCHIP, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -35,7 +35,7 @@
         .frontPic = gMonFrontPic_AfterlightNewPOSSHELL, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewPOSSHELL, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPOSSHELL, .shinyPalette = gMonPalette_AfterlightNewPOSSHELL,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPOSSHELL, .shinyPalette = gMonShinyPalette_AfterlightPass_POSSHELL,
         .iconSprite = gMonIcon_AfterlightNewPOSSHELL, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -58,7 +58,7 @@
         .frontPic = gMonFrontPic_AfterlightNewMATRIOSSUM, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewMATRIOSSUM, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMATRIOSSUM, .shinyPalette = gMonPalette_AfterlightNewMATRIOSSUM,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMATRIOSSUM, .shinyPalette = gMonShinyPalette_AfterlightPass_MATRIOSSUM,
         .iconSprite = gMonIcon_AfterlightNewMATRIOSSUM, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -80,7 +80,7 @@
         .frontPic = gMonFrontPic_AfterlightNewPIPRAIRIE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewPIPRAIRIE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPIPRAIRIE, .shinyPalette = gMonPalette_AfterlightNewPIPRAIRIE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPIPRAIRIE, .shinyPalette = gMonShinyPalette_AfterlightPass_PIPRAIRIE,
         .iconSprite = gMonIcon_AfterlightNewPIPRAIRIE, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -103,7 +103,7 @@
         .frontPic = gMonFrontPic_AfterlightNewHOLLEROY, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewHOLLEROY, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewHOLLEROY, .shinyPalette = gMonPalette_AfterlightNewHOLLEROY,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewHOLLEROY, .shinyPalette = gMonShinyPalette_AfterlightPass_HOLLEROY,
         .iconSprite = gMonIcon_AfterlightNewHOLLEROY, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -125,7 +125,7 @@
         .frontPic = gMonFrontPic_AfterlightNewMATCHLIT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewMATCHLIT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMATCHLIT, .shinyPalette = gMonPalette_AfterlightNewMATCHLIT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMATCHLIT, .shinyPalette = gMonShinyPalette_AfterlightPass_MATCHLIT,
         .iconSprite = gMonIcon_AfterlightNewMATCHLIT, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -148,7 +148,7 @@
         .frontPic = gMonFrontPic_AfterlightNewFRILLIGNITE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewFRILLIGNITE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewFRILLIGNITE, .shinyPalette = gMonPalette_AfterlightNewFRILLIGNITE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewFRILLIGNITE, .shinyPalette = gMonShinyPalette_AfterlightPass_FRILLIGNITE,
         .iconSprite = gMonIcon_AfterlightNewFRILLIGNITE, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -170,7 +170,7 @@
         .frontPic = gMonFrontPic_AfterlightNewCINDILLO, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewCINDILLO, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCINDILLO, .shinyPalette = gMonPalette_AfterlightNewCINDILLO,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCINDILLO, .shinyPalette = gMonShinyPalette_AfterlightPass_CINDILLO,
         .iconSprite = gMonIcon_AfterlightNewCINDILLO, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -193,7 +193,7 @@
         .frontPic = gMonFrontPic_AfterlightNewPYROSCALE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewPYROSCALE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPYROSCALE, .shinyPalette = gMonPalette_AfterlightNewPYROSCALE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPYROSCALE, .shinyPalette = gMonShinyPalette_AfterlightPass_PYROSCALE,
         .iconSprite = gMonIcon_AfterlightNewPYROSCALE, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -215,7 +215,7 @@
         .frontPic = gMonFrontPic_AfterlightNewDRIPIR, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewDRIPIR, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDRIPIR, .shinyPalette = gMonPalette_AfterlightNewDRIPIR,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDRIPIR, .shinyPalette = gMonShinyPalette_AfterlightPass_DRIPIR,
         .iconSprite = gMonIcon_AfterlightNewDRIPIR, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -238,7 +238,7 @@
         .frontPic = gMonFrontPic_AfterlightNewAQUAPIR, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewAQUAPIR, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewAQUAPIR, .shinyPalette = gMonPalette_AfterlightNewAQUAPIR,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewAQUAPIR, .shinyPalette = gMonShinyPalette_AfterlightPass_AQUAPIR,
         .iconSprite = gMonIcon_AfterlightNewAQUAPIR, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -260,7 +260,7 @@
         .frontPic = gMonFrontPic_AfterlightNewSIPHLET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewSIPHLET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSIPHLET, .shinyPalette = gMonPalette_AfterlightNewSIPHLET,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSIPHLET, .shinyPalette = gMonShinyPalette_AfterlightPass_SIPHLET,
         .iconSprite = gMonIcon_AfterlightNewSIPHLET, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -283,7 +283,7 @@
         .frontPic = gMonFrontPic_AfterlightNewNAUTALISK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewNAUTALISK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewNAUTALISK, .shinyPalette = gMonPalette_AfterlightNewNAUTALISK,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewNAUTALISK, .shinyPalette = gMonShinyPalette_AfterlightPass_NAUTALISK,
         .iconSprite = gMonIcon_AfterlightNewNAUTALISK, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -305,7 +305,7 @@
         .frontPic = gMonFrontPic_AfterlightNewQUILLVOLT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewQUILLVOLT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewQUILLVOLT, .shinyPalette = gMonPalette_AfterlightNewQUILLVOLT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewQUILLVOLT, .shinyPalette = gMonShinyPalette_AfterlightPass_QUILLVOLT,
         .iconSprite = gMonIcon_AfterlightNewQUILLVOLT, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -328,7 +328,7 @@
         .frontPic = gMonFrontPic_AfterlightNewBRISTORM, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewBRISTORM, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBRISTORM, .shinyPalette = gMonPalette_AfterlightNewBRISTORM,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBRISTORM, .shinyPalette = gMonShinyPalette_AfterlightPass_BRISTORM,
         .iconSprite = gMonIcon_AfterlightNewBRISTORM, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -351,7 +351,7 @@
         .frontPic = gMonFrontPic_AfterlightNewQUILLOSSUS, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewQUILLOSSUS, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewQUILLOSSUS, .shinyPalette = gMonPalette_AfterlightNewQUILLOSSUS,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewQUILLOSSUS, .shinyPalette = gMonShinyPalette_AfterlightPass_QUILLOSSUS,
         .iconSprite = gMonIcon_AfterlightNewQUILLOSSUS, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -373,7 +373,7 @@
         .frontPic = gMonFrontPic_AfterlightNewGECKLICK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewGECKLICK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGECKLICK, .shinyPalette = gMonPalette_AfterlightNewGECKLICK,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGECKLICK, .shinyPalette = gMonShinyPalette_AfterlightPass_GECKLICK,
         .iconSprite = gMonIcon_AfterlightNewGECKLICK, .iconPalIndex = 4,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -396,7 +396,7 @@
         .frontPic = gMonFrontPic_AfterlightNewDYNOMODO, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewDYNOMODO, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDYNOMODO, .shinyPalette = gMonPalette_AfterlightNewDYNOMODO,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDYNOMODO, .shinyPalette = gMonShinyPalette_AfterlightPass_DYNOMODO,
         .iconSprite = gMonIcon_AfterlightNewDYNOMODO, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -418,7 +418,7 @@
         .frontPic = gMonFrontPic_AfterlightNewTUMBLEVER, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewTUMBLEVER, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewTUMBLEVER, .shinyPalette = gMonPalette_AfterlightNewTUMBLEVER,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewTUMBLEVER, .shinyPalette = gMonShinyPalette_AfterlightPass_TUMBLEVER,
         .iconSprite = gMonIcon_AfterlightNewTUMBLEVER, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -441,7 +441,7 @@
         .frontPic = gMonFrontPic_AfterlightNewBRAMBUNNY, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewBRAMBUNNY, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBRAMBUNNY, .shinyPalette = gMonPalette_AfterlightNewBRAMBUNNY,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBRAMBUNNY, .shinyPalette = gMonShinyPalette_AfterlightPass_BRAMBUNNY,
         .iconSprite = gMonIcon_AfterlightNewBRAMBUNNY, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -463,7 +463,7 @@
         .frontPic = gMonFrontPic_AfterlightNewSLOVENLEAF, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewSLOVENLEAF, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSLOVENLEAF, .shinyPalette = gMonPalette_AfterlightNewSLOVENLEAF,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSLOVENLEAF, .shinyPalette = gMonShinyPalette_AfterlightPass_SLOVENLEAF,
         .iconSprite = gMonIcon_AfterlightNewSLOVENLEAF, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -486,7 +486,7 @@
         .frontPic = gMonFrontPic_AfterlightNewCANOPOTH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewCANOPOTH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCANOPOTH, .shinyPalette = gMonPalette_AfterlightNewCANOPOTH,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCANOPOTH, .shinyPalette = gMonShinyPalette_AfterlightPass_CANOPOTH,
         .iconSprite = gMonIcon_AfterlightNewCANOPOTH, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -508,7 +508,7 @@
         .frontPic = gMonFrontPic_AfterlightNewGLINTLET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewGLINTLET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGLINTLET, .shinyPalette = gMonPalette_AfterlightNewGLINTLET,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGLINTLET, .shinyPalette = gMonShinyPalette_AfterlightPass_GLINTLET,
         .iconSprite = gMonIcon_AfterlightNewGLINTLET, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -531,7 +531,7 @@
         .frontPic = gMonFrontPic_AfterlightNewRIMEFLECT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewRIMEFLECT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewRIMEFLECT, .shinyPalette = gMonPalette_AfterlightNewRIMEFLECT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewRIMEFLECT, .shinyPalette = gMonShinyPalette_AfterlightPass_RIMEFLECT,
         .iconSprite = gMonIcon_AfterlightNewRIMEFLECT, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -553,7 +553,7 @@
         .frontPic = gMonFrontPic_AfterlightNewSNOWBRICK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewSNOWBRICK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSNOWBRICK, .shinyPalette = gMonPalette_AfterlightNewSNOWBRICK,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSNOWBRICK, .shinyPalette = gMonShinyPalette_AfterlightPass_SNOWBRICK,
         .iconSprite = gMonIcon_AfterlightNewSNOWBRICK, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -576,7 +576,7 @@
         .frontPic = gMonFrontPic_AfterlightNewCITADICE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewCITADICE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCITADICE, .shinyPalette = gMonPalette_AfterlightNewCITADICE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCITADICE, .shinyPalette = gMonShinyPalette_AfterlightPass_CITADICE,
         .iconSprite = gMonIcon_AfterlightNewCITADICE, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -598,7 +598,7 @@
         .frontPic = gMonFrontPic_AfterlightNewHOPGRIP, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewHOPGRIP, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewHOPGRIP, .shinyPalette = gMonPalette_AfterlightNewHOPGRIP,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewHOPGRIP, .shinyPalette = gMonShinyPalette_AfterlightPass_HOPGRIP,
         .iconSprite = gMonIcon_AfterlightNewHOPGRIP, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -621,7 +621,7 @@
         .frontPic = gMonFrontPic_AfterlightNewRATAPULT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewRATAPULT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewRATAPULT, .shinyPalette = gMonPalette_AfterlightNewRATAPULT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewRATAPULT, .shinyPalette = gMonShinyPalette_AfterlightPass_RATAPULT,
         .iconSprite = gMonIcon_AfterlightNewRATAPULT, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -643,7 +643,7 @@
         .frontPic = gMonFrontPic_AfterlightNewPOSENK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewPOSENK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPOSENK, .shinyPalette = gMonPalette_AfterlightNewPOSENK,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPOSENK, .shinyPalette = gMonShinyPalette_AfterlightPass_POSENK,
         .iconSprite = gMonIcon_AfterlightNewPOSENK, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -666,7 +666,7 @@
         .frontPic = gMonFrontPic_AfterlightNewYOGAMINGO, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewYOGAMINGO, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewYOGAMINGO, .shinyPalette = gMonPalette_AfterlightNewYOGAMINGO,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewYOGAMINGO, .shinyPalette = gMonShinyPalette_AfterlightPass_YOGAMINGO,
         .iconSprite = gMonIcon_AfterlightNewYOGAMINGO, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -688,7 +688,7 @@
         .frontPic = gMonFrontPic_AfterlightNewPOISLUG, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewPOISLUG, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPOISLUG, .shinyPalette = gMonPalette_AfterlightNewPOISLUG,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPOISLUG, .shinyPalette = gMonShinyPalette_AfterlightPass_POISLUG,
         .iconSprite = gMonIcon_AfterlightNewPOISLUG, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -711,7 +711,7 @@
         .frontPic = gMonFrontPic_AfterlightNewCHROMATOX, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewCHROMATOX, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCHROMATOX, .shinyPalette = gMonPalette_AfterlightNewCHROMATOX,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCHROMATOX, .shinyPalette = gMonShinyPalette_AfterlightPass_CHROMATOX,
         .iconSprite = gMonIcon_AfterlightNewCHROMATOX, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -733,7 +733,7 @@
         .frontPic = gMonFrontPic_AfterlightNewNIBNOX, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewNIBNOX, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewNIBNOX, .shinyPalette = gMonPalette_AfterlightNewNIBNOX,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewNIBNOX, .shinyPalette = gMonShinyPalette_AfterlightPass_NIBNOX,
         .iconSprite = gMonIcon_AfterlightNewNIBNOX, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -756,7 +756,7 @@
         .frontPic = gMonFrontPic_AfterlightNewVENOSHREW, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewVENOSHREW, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewVENOSHREW, .shinyPalette = gMonPalette_AfterlightNewVENOSHREW,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewVENOSHREW, .shinyPalette = gMonShinyPalette_AfterlightPass_VENOSHREW,
         .iconSprite = gMonIcon_AfterlightNewVENOSHREW, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -778,7 +778,7 @@
         .frontPic = gMonFrontPic_AfterlightNewGRAINAMEL, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewGRAINAMEL, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGRAINAMEL, .shinyPalette = gMonPalette_AfterlightNewGRAINAMEL,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGRAINAMEL, .shinyPalette = gMonShinyPalette_AfterlightPass_GRAINAMEL,
         .iconSprite = gMonIcon_AfterlightNewGRAINAMEL, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -801,7 +801,7 @@
         .frontPic = gMonFrontPic_AfterlightNewSANDGLASSEL, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewSANDGLASSEL, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSANDGLASSEL, .shinyPalette = gMonPalette_AfterlightNewSANDGLASSEL,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSANDGLASSEL, .shinyPalette = gMonShinyPalette_AfterlightPass_SANDGLASSEL,
         .iconSprite = gMonIcon_AfterlightNewSANDGLASSEL, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -823,7 +823,7 @@
         .frontPic = gMonFrontPic_AfterlightNewCLODLET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewCLODLET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCLODLET, .shinyPalette = gMonPalette_AfterlightNewCLODLET,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCLODLET, .shinyPalette = gMonShinyPalette_AfterlightPass_CLODLET,
         .iconSprite = gMonIcon_AfterlightNewCLODLET, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -846,7 +846,7 @@
         .frontPic = gMonFrontPic_AfterlightNewFALLOWARK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewFALLOWARK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewFALLOWARK, .shinyPalette = gMonPalette_AfterlightNewFALLOWARK,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewFALLOWARK, .shinyPalette = gMonShinyPalette_AfterlightPass_FALLOWARK,
         .iconSprite = gMonIcon_AfterlightNewFALLOWARK, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -868,7 +868,7 @@
         .frontPic = gMonFrontPic_AfterlightNewBREEZRAY, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewBREEZRAY, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBREEZRAY, .shinyPalette = gMonPalette_AfterlightNewBREEZRAY,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBREEZRAY, .shinyPalette = gMonShinyPalette_AfterlightPass_BREEZRAY,
         .iconSprite = gMonIcon_AfterlightNewBREEZRAY, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -891,7 +891,7 @@
         .frontPic = gMonFrontPic_AfterlightNewMANTAKITE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewMANTAKITE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMANTAKITE, .shinyPalette = gMonPalette_AfterlightNewMANTAKITE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMANTAKITE, .shinyPalette = gMonShinyPalette_AfterlightPass_MANTAKITE,
         .iconSprite = gMonIcon_AfterlightNewMANTAKITE, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -913,7 +913,7 @@
         .frontPic = gMonFrontPic_AfterlightNewPUFFERIG, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewPUFFERIG, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPUFFERIG, .shinyPalette = gMonPalette_AfterlightNewPUFFERIG,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPUFFERIG, .shinyPalette = gMonShinyPalette_AfterlightPass_PUFFERIG,
         .iconSprite = gMonIcon_AfterlightNewPUFFERIG, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -936,7 +936,7 @@
         .frontPic = gMonFrontPic_AfterlightNewAEROGATE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewAEROGATE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewAEROGATE, .shinyPalette = gMonPalette_AfterlightNewAEROGATE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewAEROGATE, .shinyPalette = gMonShinyPalette_AfterlightPass_AEROGATE,
         .iconSprite = gMonIcon_AfterlightNewAEROGATE, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -958,7 +958,7 @@
         .frontPic = gMonFrontPic_AfterlightNewSTARGLIM, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewSTARGLIM, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSTARGLIM, .shinyPalette = gMonPalette_AfterlightNewSTARGLIM,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSTARGLIM, .shinyPalette = gMonShinyPalette_AfterlightPass_STARGLIM,
         .iconSprite = gMonIcon_AfterlightNewSTARGLIM, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -981,7 +981,7 @@
         .frontPic = gMonFrontPic_AfterlightNewASTERAYE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewASTERAYE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewASTERAYE, .shinyPalette = gMonPalette_AfterlightNewASTERAYE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewASTERAYE, .shinyPalette = gMonShinyPalette_AfterlightPass_ASTERAYE,
         .iconSprite = gMonIcon_AfterlightNewASTERAYE, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1003,7 +1003,7 @@
         .frontPic = gMonFrontPic_AfterlightNewREMEPHANT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewREMEPHANT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewREMEPHANT, .shinyPalette = gMonPalette_AfterlightNewREMEPHANT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewREMEPHANT, .shinyPalette = gMonShinyPalette_AfterlightPass_REMEPHANT,
         .iconSprite = gMonIcon_AfterlightNewREMEPHANT, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1026,7 +1026,7 @@
         .frontPic = gMonFrontPic_AfterlightNewLOXOCALL, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewLOXOCALL, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewLOXOCALL, .shinyPalette = gMonPalette_AfterlightNewLOXOCALL,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewLOXOCALL, .shinyPalette = gMonShinyPalette_AfterlightPass_LOXOCALL,
         .iconSprite = gMonIcon_AfterlightNewLOXOCALL, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1049,7 +1049,7 @@
         .frontPic = gMonFrontPic_AfterlightNewMNEMONARCH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewMNEMONARCH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMNEMONARCH, .shinyPalette = gMonPalette_AfterlightNewMNEMONARCH,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMNEMONARCH, .shinyPalette = gMonShinyPalette_AfterlightPass_MNEMONARCH,
         .iconSprite = gMonIcon_AfterlightNewMNEMONARCH, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1071,7 +1071,7 @@
         .frontPic = gMonFrontPic_AfterlightNewFOLDIDGE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewFOLDIDGE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewFOLDIDGE, .shinyPalette = gMonPalette_AfterlightNewFOLDIDGE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewFOLDIDGE, .shinyPalette = gMonShinyPalette_AfterlightPass_FOLDIDGE,
         .iconSprite = gMonIcon_AfterlightNewFOLDIDGE, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1094,7 +1094,7 @@
         .frontPic = gMonFrontPic_AfterlightNewCREASCYTHE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewCREASCYTHE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCREASCYTHE, .shinyPalette = gMonPalette_AfterlightNewCREASCYTHE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCREASCYTHE, .shinyPalette = gMonShinyPalette_AfterlightPass_CREASCYTHE,
         .iconSprite = gMonIcon_AfterlightNewCREASCYTHE, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1116,7 +1116,7 @@
         .frontPic = gMonFrontPic_AfterlightNewSPOOLIT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewSPOOLIT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSPOOLIT, .shinyPalette = gMonPalette_AfterlightNewSPOOLIT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSPOOLIT, .shinyPalette = gMonShinyPalette_AfterlightPass_SPOOLIT,
         .iconSprite = gMonIcon_AfterlightNewSPOOLIT, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1139,7 +1139,7 @@
         .frontPic = gMonFrontPic_AfterlightNewTAPESTRIX, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewTAPESTRIX, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewTAPESTRIX, .shinyPalette = gMonPalette_AfterlightNewTAPESTRIX,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewTAPESTRIX, .shinyPalette = gMonShinyPalette_AfterlightPass_TAPESTRIX,
         .iconSprite = gMonIcon_AfterlightNewTAPESTRIX, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1161,7 +1161,7 @@
         .frontPic = gMonFrontPic_AfterlightNewCOBBLUB, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewCOBBLUB, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCOBBLUB, .shinyPalette = gMonPalette_AfterlightNewCOBBLUB,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCOBBLUB, .shinyPalette = gMonShinyPalette_AfterlightPass_COBBLUB,
         .iconSprite = gMonIcon_AfterlightNewCOBBLUB, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1184,7 +1184,7 @@
         .frontPic = gMonFrontPic_AfterlightNewBASALTRUM, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewBASALTRUM, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBASALTRUM, .shinyPalette = gMonPalette_AfterlightNewBASALTRUM,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBASALTRUM, .shinyPalette = gMonShinyPalette_AfterlightPass_BASALTRUM,
         .iconSprite = gMonIcon_AfterlightNewBASALTRUM, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1206,7 +1206,7 @@
         .frontPic = gMonFrontPic_AfterlightNewCLINKSTONE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewCLINKSTONE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCLINKSTONE, .shinyPalette = gMonPalette_AfterlightNewCLINKSTONE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCLINKSTONE, .shinyPalette = gMonShinyPalette_AfterlightPass_CLINKSTONE,
         .iconSprite = gMonIcon_AfterlightNewCLINKSTONE, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1229,7 +1229,7 @@
         .frontPic = gMonFrontPic_AfterlightNewMONOLYTH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewMONOLYTH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMONOLYTH, .shinyPalette = gMonPalette_AfterlightNewMONOLYTH,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMONOLYTH, .shinyPalette = gMonShinyPalette_AfterlightPass_MONOLYTH,
         .iconSprite = gMonIcon_AfterlightNewMONOLYTH, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1251,7 +1251,7 @@
         .frontPic = gMonFrontPic_AfterlightNewNAPPARITION, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewNAPPARITION, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewNAPPARITION, .shinyPalette = gMonPalette_AfterlightNewNAPPARITION,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewNAPPARITION, .shinyPalette = gMonShinyPalette_AfterlightPass_NAPPARITION,
         .iconSprite = gMonIcon_AfterlightNewNAPPARITION, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1274,7 +1274,7 @@
         .frontPic = gMonFrontPic_AfterlightNewSLUMBERWIGHT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewSLUMBERWIGHT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSLUMBERWIGHT, .shinyPalette = gMonPalette_AfterlightNewSLUMBERWIGHT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSLUMBERWIGHT, .shinyPalette = gMonShinyPalette_AfterlightPass_SLUMBERWIGHT,
         .iconSprite = gMonIcon_AfterlightNewSLUMBERWIGHT, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1296,7 +1296,7 @@
         .frontPic = gMonFrontPic_AfterlightNewCHIMEFAWN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewCHIMEFAWN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCHIMEFAWN, .shinyPalette = gMonPalette_AfterlightNewCHIMEFAWN,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCHIMEFAWN, .shinyPalette = gMonShinyPalette_AfterlightPass_CHIMEFAWN,
         .iconSprite = gMonIcon_AfterlightNewCHIMEFAWN, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1319,7 +1319,7 @@
         .frontPic = gMonFrontPic_AfterlightNewKNELLHART, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewKNELLHART, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewKNELLHART, .shinyPalette = gMonPalette_AfterlightNewKNELLHART,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewKNELLHART, .shinyPalette = gMonShinyPalette_AfterlightPass_KNELLHART,
         .iconSprite = gMonIcon_AfterlightNewKNELLHART, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1341,7 +1341,7 @@
         .frontPic = gMonFrontPic_AfterlightNewBROODLET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewBROODLET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBROODLET, .shinyPalette = gMonPalette_AfterlightNewBROODLET,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBROODLET, .shinyPalette = gMonShinyPalette_AfterlightPass_BROODLET,
         .iconSprite = gMonIcon_AfterlightNewBROODLET, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1364,7 +1364,7 @@
         .frontPic = gMonFrontPic_AfterlightNewHATCHYDRA, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewHATCHYDRA, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewHATCHYDRA, .shinyPalette = gMonPalette_AfterlightNewHATCHYDRA,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewHATCHYDRA, .shinyPalette = gMonShinyPalette_AfterlightPass_HATCHYDRA,
         .iconSprite = gMonIcon_AfterlightNewHATCHYDRA, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1387,7 +1387,7 @@
         .frontPic = gMonFrontPic_AfterlightNewHYDRANTICS, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewHYDRANTICS, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewHYDRANTICS, .shinyPalette = gMonPalette_AfterlightNewHYDRANTICS,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewHYDRANTICS, .shinyPalette = gMonShinyPalette_AfterlightPass_HYDRANTICS,
         .iconSprite = gMonIcon_AfterlightNewHYDRANTICS, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1409,7 +1409,7 @@
         .frontPic = gMonFrontPic_AfterlightNewPENNANT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewPENNANT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPENNANT, .shinyPalette = gMonPalette_AfterlightNewPENNANT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPENNANT, .shinyPalette = gMonShinyPalette_AfterlightPass_PENNANT,
         .iconSprite = gMonIcon_AfterlightNewPENNANT, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1432,7 +1432,7 @@
         .frontPic = gMonFrontPic_AfterlightNewREGABANNER, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewREGABANNER, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewREGABANNER, .shinyPalette = gMonPalette_AfterlightNewREGABANNER,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewREGABANNER, .shinyPalette = gMonShinyPalette_AfterlightPass_REGABANNER,
         .iconSprite = gMonIcon_AfterlightNewREGABANNER, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1454,7 +1454,7 @@
         .frontPic = gMonFrontPic_AfterlightNewBAITKIT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewBAITKIT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBAITKIT, .shinyPalette = gMonPalette_AfterlightNewBAITKIT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBAITKIT, .shinyPalette = gMonShinyPalette_AfterlightPass_BAITKIT,
         .iconSprite = gMonIcon_AfterlightNewBAITKIT, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1477,7 +1477,7 @@
         .frontPic = gMonFrontPic_AfterlightNewLURKINGER, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewLURKINGER, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewLURKINGER, .shinyPalette = gMonPalette_AfterlightNewLURKINGER,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewLURKINGER, .shinyPalette = gMonShinyPalette_AfterlightPass_LURKINGER,
         .iconSprite = gMonIcon_AfterlightNewLURKINGER, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1499,7 +1499,7 @@
         .frontPic = gMonFrontPic_AfterlightNewMIMASK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewMIMASK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMIMASK, .shinyPalette = gMonPalette_AfterlightNewMIMASK,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMIMASK, .shinyPalette = gMonShinyPalette_AfterlightPass_MIMASK,
         .iconSprite = gMonIcon_AfterlightNewMIMASK, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1522,7 +1522,7 @@
         .frontPic = gMonFrontPic_AfterlightNewMARIONOX, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewMARIONOX, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMARIONOX, .shinyPalette = gMonPalette_AfterlightNewMARIONOX,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMARIONOX, .shinyPalette = gMonShinyPalette_AfterlightPass_MARIONOX,
         .iconSprite = gMonIcon_AfterlightNewMARIONOX, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1545,7 +1545,7 @@
         .frontPic = gMonFrontPic_AfterlightNewPUPPETRICK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewPUPPETRICK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPUPPETRICK, .shinyPalette = gMonPalette_AfterlightNewPUPPETRICK,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPUPPETRICK, .shinyPalette = gMonShinyPalette_AfterlightPass_PUPPETRICK,
         .iconSprite = gMonIcon_AfterlightNewPUPPETRICK, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1567,7 +1567,7 @@
         .frontPic = gMonFrontPic_AfterlightNewFERRULE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewFERRULE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewFERRULE, .shinyPalette = gMonPalette_AfterlightNewFERRULE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewFERRULE, .shinyPalette = gMonShinyPalette_AfterlightPass_FERRULE,
         .iconSprite = gMonIcon_AfterlightNewFERRULE, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1590,7 +1590,7 @@
         .frontPic = gMonFrontPic_AfterlightNewTEMPERION, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewTEMPERION, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewTEMPERION, .shinyPalette = gMonPalette_AfterlightNewTEMPERION,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewTEMPERION, .shinyPalette = gMonShinyPalette_AfterlightPass_TEMPERION,
         .iconSprite = gMonIcon_AfterlightNewTEMPERION, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1612,7 +1612,7 @@
         .frontPic = gMonFrontPic_AfterlightNewCLIPJAW, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewCLIPJAW, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCLIPJAW, .shinyPalette = gMonPalette_AfterlightNewCLIPJAW,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCLIPJAW, .shinyPalette = gMonShinyPalette_AfterlightPass_CLIPJAW,
         .iconSprite = gMonIcon_AfterlightNewCLIPJAW, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1635,7 +1635,7 @@
         .frontPic = gMonFrontPic_AfterlightNewRIVETILE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewRIVETILE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewRIVETILE, .shinyPalette = gMonPalette_AfterlightNewRIVETILE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewRIVETILE, .shinyPalette = gMonShinyPalette_AfterlightPass_RIVETILE,
         .iconSprite = gMonIcon_AfterlightNewRIVETILE, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1657,7 +1657,7 @@
         .frontPic = gMonFrontPic_AfterlightNewWISHAWN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewWISHAWN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewWISHAWN, .shinyPalette = gMonPalette_AfterlightNewWISHAWN,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewWISHAWN, .shinyPalette = gMonShinyPalette_AfterlightPass_WISHAWN,
         .iconSprite = gMonIcon_AfterlightNewWISHAWN, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1680,7 +1680,7 @@
         .frontPic = gMonFrontPic_AfterlightNewWHIMSIWISH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewWHIMSIWISH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewWHIMSIWISH, .shinyPalette = gMonPalette_AfterlightNewWHIMSIWISH,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewWHIMSIWISH, .shinyPalette = gMonShinyPalette_AfterlightPass_WHIMSIWISH,
         .iconSprite = gMonIcon_AfterlightNewWHIMSIWISH, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1703,7 +1703,7 @@
         .frontPic = gMonFrontPic_AfterlightNewSERENHART, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewSERENHART, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSERENHART, .shinyPalette = gMonPalette_AfterlightNewSERENHART,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSERENHART, .shinyPalette = gMonShinyPalette_AfterlightPass_SERENHART,
         .iconSprite = gMonIcon_AfterlightNewSERENHART, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1725,7 +1725,7 @@
         .frontPic = gMonFrontPic_AfterlightNewDUSTBUN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewDUSTBUN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDUSTBUN, .shinyPalette = gMonPalette_AfterlightNewDUSTBUN,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDUSTBUN, .shinyPalette = gMonShinyPalette_AfterlightPass_DUSTBUN,
         .iconSprite = gMonIcon_AfterlightNewDUSTBUN, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1748,7 +1748,7 @@
         .frontPic = gMonFrontPic_AfterlightNewHEARTHARE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewHEARTHARE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewHEARTHARE, .shinyPalette = gMonPalette_AfterlightNewHEARTHARE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewHEARTHARE, .shinyPalette = gMonShinyPalette_AfterlightPass_HEARTHARE,
         .iconSprite = gMonIcon_AfterlightNewHEARTHARE, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1770,7 +1770,7 @@
         .frontPic = gMonFrontPic_AfterlightNewSLEETIP, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewSLEETIP, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSLEETIP, .shinyPalette = gMonPalette_AfterlightNewSLEETIP,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSLEETIP, .shinyPalette = gMonShinyPalette_AfterlightPass_SLEETIP,
         .iconSprite = gMonIcon_AfterlightNewSLEETIP, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1793,7 +1793,7 @@
         .frontPic = gMonFrontPic_AfterlightNewGLACILANCE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewGLACILANCE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGLACILANCE, .shinyPalette = gMonPalette_AfterlightNewGLACILANCE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGLACILANCE, .shinyPalette = gMonShinyPalette_AfterlightPass_GLACILANCE,
         .iconSprite = gMonIcon_AfterlightNewGLACILANCE, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1816,7 +1816,7 @@
         .frontPic = gMonFrontPic_AfterlightNewBOREALISK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewBOREALISK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBOREALISK, .shinyPalette = gMonPalette_AfterlightNewBOREALISK,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBOREALISK, .shinyPalette = gMonShinyPalette_AfterlightPass_BOREALISK,
         .iconSprite = gMonIcon_AfterlightNewBOREALISK, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1838,7 +1838,7 @@
         .frontPic = gMonFrontPic_AfterlightNewCLAY_GRUB, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewCLAY_GRUB, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCLAY_GRUB, .shinyPalette = gMonPalette_AfterlightNewCLAY_GRUB,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCLAY_GRUB, .shinyPalette = gMonShinyPalette_AfterlightPass_CLAY_GRUB,
         .iconSprite = gMonIcon_AfterlightNewCLAY_GRUB, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1861,7 +1861,7 @@
         .frontPic = gMonFrontPic_AfterlightNewKILNSCARAB, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewKILNSCARAB, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewKILNSCARAB, .shinyPalette = gMonPalette_AfterlightNewKILNSCARAB,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewKILNSCARAB, .shinyPalette = gMonShinyPalette_AfterlightPass_KILNSCARAB,
         .iconSprite = gMonIcon_AfterlightNewKILNSCARAB, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1884,7 +1884,7 @@
         .frontPic = gMonFrontPic_AfterlightNewBASTIBEETLE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewBASTIBEETLE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBASTIBEETLE, .shinyPalette = gMonPalette_AfterlightNewBASTIBEETLE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBASTIBEETLE, .shinyPalette = gMonShinyPalette_AfterlightPass_BASTIBEETLE,
         .iconSprite = gMonIcon_AfterlightNewBASTIBEETLE, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1906,7 +1906,7 @@
         .frontPic = gMonFrontPic_AfterlightNewVELVITTLE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewVELVITTLE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewVELVITTLE, .shinyPalette = gMonPalette_AfterlightNewVELVITTLE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewVELVITTLE, .shinyPalette = gMonShinyPalette_AfterlightPass_VELVITTLE,
         .iconSprite = gMonIcon_AfterlightNewVELVITTLE, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1929,7 +1929,7 @@
         .frontPic = gMonFrontPic_AfterlightNewVELVENOM, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewVELVENOM, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewVELVENOM, .shinyPalette = gMonPalette_AfterlightNewVELVENOM,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewVELVENOM, .shinyPalette = gMonShinyPalette_AfterlightPass_VELVENOM,
         .iconSprite = gMonIcon_AfterlightNewVELVENOM, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1951,7 +1951,7 @@
         .frontPic = gMonFrontPic_AfterlightNewWHIFFET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewWHIFFET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewWHIFFET, .shinyPalette = gMonPalette_AfterlightNewWHIFFET,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewWHIFFET, .shinyPalette = gMonShinyPalette_AfterlightPass_WHIFFET,
         .iconSprite = gMonIcon_AfterlightNewWHIFFET, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1974,7 +1974,7 @@
         .frontPic = gMonFrontPic_AfterlightNewTOXIQUE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewTOXIQUE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewTOXIQUE, .shinyPalette = gMonPalette_AfterlightNewTOXIQUE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewTOXIQUE, .shinyPalette = gMonShinyPalette_AfterlightPass_TOXIQUE,
         .iconSprite = gMonIcon_AfterlightNewTOXIQUE, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -1996,7 +1996,7 @@
         .frontPic = gMonFrontPic_AfterlightNewRIMELET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewRIMELET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewRIMELET, .shinyPalette = gMonPalette_AfterlightNewRIMELET,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewRIMELET, .shinyPalette = gMonShinyPalette_AfterlightPass_RIMELET,
         .iconSprite = gMonIcon_AfterlightNewRIMELET, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2019,7 +2019,7 @@
         .frontPic = gMonFrontPic_AfterlightNewLACEARACH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewLACEARACH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewLACEARACH, .shinyPalette = gMonPalette_AfterlightNewLACEARACH,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewLACEARACH, .shinyPalette = gMonShinyPalette_AfterlightPass_LACEARACH,
         .iconSprite = gMonIcon_AfterlightNewLACEARACH, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2041,7 +2041,7 @@
         .frontPic = gMonFrontPic_AfterlightNewCOILKIND, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewCOILKIND, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCOILKIND, .shinyPalette = gMonPalette_AfterlightNewCOILKIND,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCOILKIND, .shinyPalette = gMonShinyPalette_AfterlightPass_COILKIND,
         .iconSprite = gMonIcon_AfterlightNewCOILKIND, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2064,7 +2064,7 @@
         .frontPic = gMonFrontPic_AfterlightNewVOLTFORGE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewVOLTFORGE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewVOLTFORGE, .shinyPalette = gMonPalette_AfterlightNewVOLTFORGE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewVOLTFORGE, .shinyPalette = gMonShinyPalette_AfterlightPass_VOLTFORGE,
         .iconSprite = gMonIcon_AfterlightNewVOLTFORGE, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2086,7 +2086,7 @@
         .frontPic = gMonFrontPic_AfterlightNewHISSPER, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewHISSPER, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewHISSPER, .shinyPalette = gMonPalette_AfterlightNewHISSPER,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewHISSPER, .shinyPalette = gMonShinyPalette_AfterlightPass_HISSPER,
         .iconSprite = gMonIcon_AfterlightNewHISSPER, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2109,7 +2109,7 @@
         .frontPic = gMonFrontPic_AfterlightNewNIGHTWIGHT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewNIGHTWIGHT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewNIGHTWIGHT, .shinyPalette = gMonPalette_AfterlightNewNIGHTWIGHT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewNIGHTWIGHT, .shinyPalette = gMonShinyPalette_AfterlightPass_NIGHTWIGHT,
         .iconSprite = gMonIcon_AfterlightNewNIGHTWIGHT, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2131,7 +2131,7 @@
         .frontPic = gMonFrontPic_AfterlightNewSPRAR, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewSPRAR, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSPRAR, .shinyPalette = gMonPalette_AfterlightNewSPRAR,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSPRAR, .shinyPalette = gMonShinyPalette_AfterlightPass_SPRAR,
         .iconSprite = gMonIcon_AfterlightNewSPRAR, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2154,7 +2154,7 @@
         .frontPic = gMonFrontPic_AfterlightNewBAMBUTSU, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewBAMBUTSU, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBAMBUTSU, .shinyPalette = gMonPalette_AfterlightNewBAMBUTSU,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBAMBUTSU, .shinyPalette = gMonShinyPalette_AfterlightPass_BAMBUTSU,
         .iconSprite = gMonIcon_AfterlightNewBAMBUTSU, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2176,7 +2176,7 @@
         .frontPic = gMonFrontPic_AfterlightNewWICKRIME, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewWICKRIME, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewWICKRIME, .shinyPalette = gMonPalette_AfterlightNewWICKRIME,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewWICKRIME, .shinyPalette = gMonShinyPalette_AfterlightPass_WICKRIME,
         .iconSprite = gMonIcon_AfterlightNewWICKRIME, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2199,7 +2199,7 @@
         .frontPic = gMonFrontPic_AfterlightNewFROSTERN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewFROSTERN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewFROSTERN, .shinyPalette = gMonPalette_AfterlightNewFROSTERN,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewFROSTERN, .shinyPalette = gMonShinyPalette_AfterlightPass_FROSTERN,
         .iconSprite = gMonIcon_AfterlightNewFROSTERN, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2221,7 +2221,7 @@
         .frontPic = gMonFrontPic_AfterlightNewTWIRLACE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewTWIRLACE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewTWIRLACE, .shinyPalette = gMonPalette_AfterlightNewTWIRLACE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewTWIRLACE, .shinyPalette = gMonShinyPalette_AfterlightPass_TWIRLACE,
         .iconSprite = gMonIcon_AfterlightNewTWIRLACE, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2244,7 +2244,7 @@
         .frontPic = gMonFrontPic_AfterlightNewGRANDRIBBON, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewGRANDRIBBON, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGRANDRIBBON, .shinyPalette = gMonPalette_AfterlightNewGRANDRIBBON,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGRANDRIBBON, .shinyPalette = gMonShinyPalette_AfterlightPass_GRANDRIBBON,
         .iconSprite = gMonIcon_AfterlightNewGRANDRIBBON, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2266,7 +2266,7 @@
         .frontPic = gMonFrontPic_AfterlightNewBAGRIT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewBAGRIT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBAGRIT, .shinyPalette = gMonPalette_AfterlightNewBAGRIT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBAGRIT, .shinyPalette = gMonShinyPalette_AfterlightPass_BAGRIT,
         .iconSprite = gMonIcon_AfterlightNewBAGRIT, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2289,7 +2289,7 @@
         .frontPic = gMonFrontPic_AfterlightNewDOJOYAMA, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewDOJOYAMA, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDOJOYAMA, .shinyPalette = gMonPalette_AfterlightNewDOJOYAMA,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDOJOYAMA, .shinyPalette = gMonShinyPalette_AfterlightPass_DOJOYAMA,
         .iconSprite = gMonIcon_AfterlightNewDOJOYAMA, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2311,7 +2311,7 @@
         .frontPic = gMonFrontPic_AfterlightNewDRIZZLET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewDRIZZLET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDRIZZLET, .shinyPalette = gMonPalette_AfterlightNewDRIZZLET,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDRIZZLET, .shinyPalette = gMonShinyPalette_AfterlightPass_DRIZZLET,
         .iconSprite = gMonIcon_AfterlightNewDRIZZLET, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2334,7 +2334,7 @@
         .frontPic = gMonFrontPic_AfterlightNewPARASOLUS, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewPARASOLUS, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPARASOLUS, .shinyPalette = gMonPalette_AfterlightNewPARASOLUS,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPARASOLUS, .shinyPalette = gMonShinyPalette_AfterlightPass_PARASOLUS,
         .iconSprite = gMonIcon_AfterlightNewPARASOLUS, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2359,7 +2359,7 @@
         .frontPic = gMonFrontPic_AfterlightNewSTITCHIT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewSTITCHIT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSTITCHIT, .shinyPalette = gMonPalette_AfterlightNewSTITCHIT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSTITCHIT, .shinyPalette = gMonShinyPalette_AfterlightPass_STITCHIT,
         .iconSprite = gMonIcon_AfterlightNewSTITCHIT, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2383,7 +2383,7 @@
         .frontPic = gMonFrontPic_AfterlightNewFORSAKNIT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewFORSAKNIT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewFORSAKNIT, .shinyPalette = gMonPalette_AfterlightNewFORSAKNIT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewFORSAKNIT, .shinyPalette = gMonShinyPalette_AfterlightPass_FORSAKNIT,
         .iconSprite = gMonIcon_AfterlightNewFORSAKNIT, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2406,7 +2406,7 @@
         .frontPic = gMonFrontPic_AfterlightNewCENSPRIG, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewCENSPRIG, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCENSPRIG, .shinyPalette = gMonPalette_AfterlightNewCENSPRIG,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCENSPRIG, .shinyPalette = gMonShinyPalette_AfterlightPass_CENSPRIG,
         .iconSprite = gMonIcon_AfterlightNewCENSPRIG, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2430,7 +2430,7 @@
         .frontPic = gMonFrontPic_AfterlightNewINCENSAGE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewINCENSAGE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewINCENSAGE, .shinyPalette = gMonPalette_AfterlightNewINCENSAGE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewINCENSAGE, .shinyPalette = gMonShinyPalette_AfterlightPass_INCENSAGE,
         .iconSprite = gMonIcon_AfterlightNewINCENSAGE, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2453,7 +2453,7 @@
         .frontPic = gMonFrontPic_AfterlightNewNEURILIT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewNEURILIT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewNEURILIT, .shinyPalette = gMonPalette_AfterlightNewNEURILIT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewNEURILIT, .shinyPalette = gMonShinyPalette_AfterlightPass_NEURILIT,
         .iconSprite = gMonIcon_AfterlightNewNEURILIT, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2477,7 +2477,7 @@
         .frontPic = gMonFrontPic_AfterlightNewPSYNAPSE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewPSYNAPSE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPSYNAPSE, .shinyPalette = gMonPalette_AfterlightNewPSYNAPSE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewPSYNAPSE, .shinyPalette = gMonShinyPalette_AfterlightPass_PSYNAPSE,
         .iconSprite = gMonIcon_AfterlightNewPSYNAPSE, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2500,7 +2500,7 @@
         .frontPic = gMonFrontPic_AfterlightNewGLOAMBIT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewGLOAMBIT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGLOAMBIT, .shinyPalette = gMonPalette_AfterlightNewGLOAMBIT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGLOAMBIT, .shinyPalette = gMonShinyPalette_AfterlightPass_GLOAMBIT,
         .iconSprite = gMonIcon_AfterlightNewGLOAMBIT, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2524,7 +2524,7 @@
         .frontPic = gMonFrontPic_AfterlightNewUMBRAVOLT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewUMBRAVOLT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewUMBRAVOLT, .shinyPalette = gMonPalette_AfterlightNewUMBRAVOLT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewUMBRAVOLT, .shinyPalette = gMonShinyPalette_AfterlightPass_UMBRAVOLT,
         .iconSprite = gMonIcon_AfterlightNewUMBRAVOLT, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2547,7 +2547,7 @@
         .frontPic = gMonFrontPic_AfterlightNewWHIRLEAF, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewWHIRLEAF, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewWHIRLEAF, .shinyPalette = gMonPalette_AfterlightNewWHIRLEAF,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewWHIRLEAF, .shinyPalette = gMonShinyPalette_AfterlightPass_WHIRLEAF,
         .iconSprite = gMonIcon_AfterlightNewWHIRLEAF, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2571,7 +2571,7 @@
         .frontPic = gMonFrontPic_AfterlightNewGALESYCAM, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewGALESYCAM, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGALESYCAM, .shinyPalette = gMonPalette_AfterlightNewGALESYCAM,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGALESYCAM, .shinyPalette = gMonShinyPalette_AfterlightPass_GALESYCAM,
         .iconSprite = gMonIcon_AfterlightNewGALESYCAM, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2594,7 +2594,7 @@
         .frontPic = gMonFrontPic_AfterlightNewETCHLING, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewETCHLING, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewETCHLING, .shinyPalette = gMonPalette_AfterlightNewETCHLING,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewETCHLING, .shinyPalette = gMonShinyPalette_AfterlightPass_ETCHLING,
         .iconSprite = gMonIcon_AfterlightNewETCHLING, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2618,7 +2618,7 @@
         .frontPic = gMonFrontPic_AfterlightNewGEOGRYPH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewGEOGRYPH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGEOGRYPH, .shinyPalette = gMonPalette_AfterlightNewGEOGRYPH,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGEOGRYPH, .shinyPalette = gMonShinyPalette_AfterlightPass_GEOGRYPH,
         .iconSprite = gMonIcon_AfterlightNewGEOGRYPH, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2641,7 +2641,7 @@
         .frontPic = gMonFrontPic_AfterlightNewVEILID, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewVEILID, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewVEILID, .shinyPalette = gMonPalette_AfterlightNewVEILID,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewVEILID, .shinyPalette = gMonShinyPalette_AfterlightPass_VEILID,
         .iconSprite = gMonIcon_AfterlightNewVEILID, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2665,7 +2665,7 @@
         .frontPic = gMonFrontPic_AfterlightNewMASQUILE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewMASQUILE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMASQUILE, .shinyPalette = gMonPalette_AfterlightNewMASQUILE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMASQUILE, .shinyPalette = gMonShinyPalette_AfterlightPass_MASQUILE,
         .iconSprite = gMonIcon_AfterlightNewMASQUILE, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2688,7 +2688,7 @@
         .frontPic = gMonFrontPic_AfterlightNewSPARKOEY, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewSPARKOEY, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSPARKOEY, .shinyPalette = gMonPalette_AfterlightNewSPARKOEY,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSPARKOEY, .shinyPalette = gMonShinyPalette_AfterlightPass_SPARKOEY,
         .iconSprite = gMonIcon_AfterlightNewSPARKOEY, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2712,7 +2712,7 @@
         .frontPic = gMonFrontPic_AfterlightNewAMPEROO, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewAMPEROO, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewAMPEROO, .shinyPalette = gMonPalette_AfterlightNewAMPEROO,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewAMPEROO, .shinyPalette = gMonShinyPalette_AfterlightPass_AMPEROO,
         .iconSprite = gMonIcon_AfterlightNewAMPEROO, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2736,7 +2736,7 @@
         .frontPic = gMonFrontPic_AfterlightNewKINETRIC, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewKINETRIC, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewKINETRIC, .shinyPalette = gMonPalette_AfterlightNewKINETRIC,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewKINETRIC, .shinyPalette = gMonShinyPalette_AfterlightPass_KINETRIC,
         .iconSprite = gMonIcon_AfterlightNewKINETRIC, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2759,7 +2759,7 @@
         .frontPic = gMonFrontPic_AfterlightNewDUNUZZLE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewDUNUZZLE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDUNUZZLE, .shinyPalette = gMonPalette_AfterlightNewDUNUZZLE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDUNUZZLE, .shinyPalette = gMonShinyPalette_AfterlightPass_DUNUZZLE,
         .iconSprite = gMonIcon_AfterlightNewDUNUZZLE, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2783,7 +2783,7 @@
         .frontPic = gMonFrontPic_AfterlightNewSILICELLE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewSILICELLE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSILICELLE, .shinyPalette = gMonPalette_AfterlightNewSILICELLE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSILICELLE, .shinyPalette = gMonShinyPalette_AfterlightPass_SILICELLE,
         .iconSprite = gMonIcon_AfterlightNewSILICELLE, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2806,7 +2806,7 @@
         .frontPic = gMonFrontPic_AfterlightNewGULDEEP, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewGULDEEP, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGULDEEP, .shinyPalette = gMonPalette_AfterlightNewGULDEEP,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGULDEEP, .shinyPalette = gMonShinyPalette_AfterlightPass_GULDEEP,
         .iconSprite = gMonIcon_AfterlightNewGULDEEP, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2830,7 +2830,7 @@
         .frontPic = gMonFrontPic_AfterlightNewABYSSMAW, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewABYSSMAW, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewABYSSMAW, .shinyPalette = gMonPalette_AfterlightNewABYSSMAW,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewABYSSMAW, .shinyPalette = gMonShinyPalette_AfterlightPass_ABYSSMAW,
         .iconSprite = gMonIcon_AfterlightNewABYSSMAW, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2854,7 +2854,7 @@
         .frontPic = gMonFrontPic_AfterlightNewDREADGULP, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewDREADGULP, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDREADGULP, .shinyPalette = gMonPalette_AfterlightNewDREADGULP,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDREADGULP, .shinyPalette = gMonShinyPalette_AfterlightPass_DREADGULP,
         .iconSprite = gMonIcon_AfterlightNewDREADGULP, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2877,7 +2877,7 @@
         .frontPic = gMonFrontPic_AfterlightNewBRIARKIT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewBRIARKIT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBRIARKIT, .shinyPalette = gMonPalette_AfterlightNewBRIARKIT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewBRIARKIT, .shinyPalette = gMonShinyPalette_AfterlightPass_BRIARKIT,
         .iconSprite = gMonIcon_AfterlightNewBRIARKIT, .iconPalIndex = 4,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2901,7 +2901,7 @@
         .frontPic = gMonFrontPic_AfterlightNewVULPITHORN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewVULPITHORN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewVULPITHORN, .shinyPalette = gMonPalette_AfterlightNewVULPITHORN,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewVULPITHORN, .shinyPalette = gMonShinyPalette_AfterlightPass_VULPITHORN,
         .iconSprite = gMonIcon_AfterlightNewVULPITHORN, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2924,7 +2924,7 @@
         .frontPic = gMonFrontPic_AfterlightNewSHARDLE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewSHARDLE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSHARDLE, .shinyPalette = gMonPalette_AfterlightNewSHARDLE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSHARDLE, .shinyPalette = gMonShinyPalette_AfterlightPass_SHARDLE,
         .iconSprite = gMonIcon_AfterlightNewSHARDLE, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2948,7 +2948,7 @@
         .frontPic = gMonFrontPic_AfterlightNewOBSCIDIAN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewOBSCIDIAN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewOBSCIDIAN, .shinyPalette = gMonPalette_AfterlightNewOBSCIDIAN,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewOBSCIDIAN, .shinyPalette = gMonShinyPalette_AfterlightPass_OBSCIDIAN,
         .iconSprite = gMonIcon_AfterlightNewOBSCIDIAN, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2972,7 +2972,7 @@
         .frontPic = gMonFrontPic_AfterlightNewMIRRORGUE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewMIRRORGUE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMIRRORGUE, .shinyPalette = gMonPalette_AfterlightNewMIRRORGUE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMIRRORGUE, .shinyPalette = gMonShinyPalette_AfterlightPass_MIRRORGUE,
         .iconSprite = gMonIcon_AfterlightNewMIRRORGUE, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -2995,7 +2995,7 @@
         .frontPic = gMonFrontPic_AfterlightNewSULFIZZ, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewSULFIZZ, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSULFIZZ, .shinyPalette = gMonPalette_AfterlightNewSULFIZZ,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSULFIZZ, .shinyPalette = gMonShinyPalette_AfterlightPass_SULFIZZ,
         .iconSprite = gMonIcon_AfterlightNewSULFIZZ, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3019,7 +3019,7 @@
         .frontPic = gMonFrontPic_AfterlightNewSCORCHUNK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewSCORCHUNK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSCORCHUNK, .shinyPalette = gMonPalette_AfterlightNewSCORCHUNK,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSCORCHUNK, .shinyPalette = gMonShinyPalette_AfterlightPass_SCORCHUNK,
         .iconSprite = gMonIcon_AfterlightNewSCORCHUNK, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3042,7 +3042,7 @@
         .frontPic = gMonFrontPic_AfterlightNewDROSPARK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewDROSPARK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDROSPARK, .shinyPalette = gMonPalette_AfterlightNewDROSPARK,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDROSPARK, .shinyPalette = gMonShinyPalette_AfterlightPass_DROSPARK,
         .iconSprite = gMonIcon_AfterlightNewDROSPARK, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3066,7 +3066,7 @@
         .frontPic = gMonFrontPic_AfterlightNewDROSURGE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewDROSURGE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDROSURGE, .shinyPalette = gMonPalette_AfterlightNewDROSURGE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDROSURGE, .shinyPalette = gMonShinyPalette_AfterlightPass_DROSURGE,
         .iconSprite = gMonIcon_AfterlightNewDROSURGE, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3089,7 +3089,7 @@
         .frontPic = gMonFrontPic_AfterlightNewFUNGLOW, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewFUNGLOW, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewFUNGLOW, .shinyPalette = gMonPalette_AfterlightNewFUNGLOW,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewFUNGLOW, .shinyPalette = gMonShinyPalette_AfterlightPass_FUNGLOW,
         .iconSprite = gMonIcon_AfterlightNewFUNGLOW, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3113,7 +3113,7 @@
         .frontPic = gMonFrontPic_AfterlightNewGALVANOX, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewGALVANOX, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGALVANOX, .shinyPalette = gMonPalette_AfterlightNewGALVANOX,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewGALVANOX, .shinyPalette = gMonShinyPalette_AfterlightPass_GALVANOX,
         .iconSprite = gMonIcon_AfterlightNewGALVANOX, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3136,7 +3136,7 @@
         .frontPic = gMonFrontPic_AfterlightNewMIASLET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewMIASLET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMIASLET, .shinyPalette = gMonPalette_AfterlightNewMIASLET,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewMIASLET, .shinyPalette = gMonShinyPalette_AfterlightPass_MIASLET,
         .iconSprite = gMonIcon_AfterlightNewMIASLET, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3160,7 +3160,7 @@
         .frontPic = gMonFrontPic_AfterlightNewDELIRIELLE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewDELIRIELLE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDELIRIELLE, .shinyPalette = gMonPalette_AfterlightNewDELIRIELLE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewDELIRIELLE, .shinyPalette = gMonShinyPalette_AfterlightPass_DELIRIELLE,
         .iconSprite = gMonIcon_AfterlightNewDELIRIELLE, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3183,7 +3183,7 @@
         .frontPic = gMonFrontPic_AfterlightBatch3FRILLARVA, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3FRILLARVA, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3FRILLARVA, .shinyPalette = gMonPalette_AfterlightBatch3FRILLARVA,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3FRILLARVA, .shinyPalette = gMonShinyPalette_AfterlightPass_FRILLARVA,
         .iconSprite = gMonIcon_AfterlightBatch3FRILLARVA, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3207,7 +3207,7 @@
         .frontPic = gMonFrontPic_AfterlightBatch3PLEATUPA, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3PLEATUPA, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3PLEATUPA, .shinyPalette = gMonPalette_AfterlightBatch3PLEATUPA,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3PLEATUPA, .shinyPalette = gMonShinyPalette_AfterlightPass_PLEATUPA,
         .iconSprite = gMonIcon_AfterlightBatch3PLEATUPA, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3231,7 +3231,7 @@
         .frontPic = gMonFrontPic_AfterlightBatch3PARASILK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3PARASILK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3PARASILK, .shinyPalette = gMonPalette_AfterlightBatch3PARASILK,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3PARASILK, .shinyPalette = gMonShinyPalette_AfterlightPass_PARASILK,
         .iconSprite = gMonIcon_AfterlightBatch3PARASILK, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3254,7 +3254,7 @@
         .frontPic = gMonFrontPic_AfterlightBatch3SKIPPLE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3SKIPPLE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3SKIPPLE, .shinyPalette = gMonPalette_AfterlightBatch3SKIPPLE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3SKIPPLE, .shinyPalette = gMonShinyPalette_AfterlightPass_SKIPPLE,
         .iconSprite = gMonIcon_AfterlightBatch3SKIPPLE, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3278,7 +3278,7 @@
         .frontPic = gMonFrontPic_AfterlightBatch3CAIRROC, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3CAIRROC, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3CAIRROC, .shinyPalette = gMonPalette_AfterlightBatch3CAIRROC,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3CAIRROC, .shinyPalette = gMonShinyPalette_AfterlightPass_CAIRROC,
         .iconSprite = gMonIcon_AfterlightBatch3CAIRROC, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3301,7 +3301,7 @@
         .frontPic = gMonFrontPic_AfterlightBatch3FLITFLIT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3FLITFLIT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3FLITFLIT, .shinyPalette = gMonPalette_AfterlightBatch3FLITFLIT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3FLITFLIT, .shinyPalette = gMonShinyPalette_AfterlightPass_FLITFLIT,
         .iconSprite = gMonIcon_AfterlightBatch3FLITFLIT, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3325,7 +3325,7 @@
         .frontPic = gMonFrontPic_AfterlightBatch3CAPOWING, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3CAPOWING, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3CAPOWING, .shinyPalette = gMonPalette_AfterlightBatch3CAPOWING,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3CAPOWING, .shinyPalette = gMonShinyPalette_AfterlightPass_CAPOWING,
         .iconSprite = gMonIcon_AfterlightBatch3CAPOWING, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3348,7 +3348,7 @@
         .frontPic = gMonFrontPic_AfterlightBatch3ZEPPLIT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3ZEPPLIT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3ZEPPLIT, .shinyPalette = gMonPalette_AfterlightBatch3ZEPPLIT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3ZEPPLIT, .shinyPalette = gMonShinyPalette_AfterlightPass_ZEPPLIT,
         .iconSprite = gMonIcon_AfterlightBatch3ZEPPLIT, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3372,7 +3372,7 @@
         .frontPic = gMonFrontPic_AfterlightBatch3FULMIGALE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3FULMIGALE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3FULMIGALE, .shinyPalette = gMonPalette_AfterlightBatch3FULMIGALE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3FULMIGALE, .shinyPalette = gMonShinyPalette_AfterlightPass_FULMIGALE,
         .iconSprite = gMonIcon_AfterlightBatch3FULMIGALE, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3396,7 +3396,7 @@
         .frontPic = gMonFrontPic_AfterlightBatch3STRATOVOLT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3STRATOVOLT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3STRATOVOLT, .shinyPalette = gMonPalette_AfterlightBatch3STRATOVOLT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3STRATOVOLT, .shinyPalette = gMonShinyPalette_AfterlightPass_STRATOVOLT,
         .iconSprite = gMonIcon_AfterlightBatch3STRATOVOLT, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3419,7 +3419,7 @@
         .frontPic = gMonFrontPic_AfterlightBatch3HUSHLET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3HUSHLET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3HUSHLET, .shinyPalette = gMonPalette_AfterlightBatch3HUSHLET,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3HUSHLET, .shinyPalette = gMonShinyPalette_AfterlightPass_HUSHLET,
         .iconSprite = gMonIcon_AfterlightBatch3HUSHLET, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3443,7 +3443,7 @@
         .frontPic = gMonFrontPic_AfterlightBatch3AURORACLE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3AURORACLE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3AURORACLE, .shinyPalette = gMonPalette_AfterlightBatch3AURORACLE,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3AURORACLE, .shinyPalette = gMonShinyPalette_AfterlightPass_AURORACLE,
         .iconSprite = gMonIcon_AfterlightBatch3AURORACLE, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3466,7 +3466,7 @@
         .frontPic = gMonFrontPic_AfterlightBatch3SNEAKAT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3SNEAKAT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3SNEAKAT, .shinyPalette = gMonPalette_AfterlightBatch3SNEAKAT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3SNEAKAT, .shinyPalette = gMonShinyPalette_AfterlightPass_SNEAKAT,
         .iconSprite = gMonIcon_AfterlightBatch3SNEAKAT, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3490,7 +3490,7 @@
         .frontPic = gMonFrontPic_AfterlightBatch3DUNAMBUSH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3DUNAMBUSH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3DUNAMBUSH, .shinyPalette = gMonPalette_AfterlightBatch3DUNAMBUSH,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3DUNAMBUSH, .shinyPalette = gMonShinyPalette_AfterlightPass_DUNAMBUSH,
         .iconSprite = gMonIcon_AfterlightBatch3DUNAMBUSH, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3513,7 +3513,7 @@
         .frontPic = gMonFrontPic_AfterlightBatch3WISPNIP, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3WISPNIP, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3WISPNIP, .shinyPalette = gMonPalette_AfterlightBatch3WISPNIP,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3WISPNIP, .shinyPalette = gMonShinyPalette_AfterlightPass_WISPNIP,
         .iconSprite = gMonIcon_AfterlightBatch3WISPNIP, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3537,7 +3537,7 @@
         .frontPic = gMonFrontPic_AfterlightBatch3GLIMGRIFT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3GLIMGRIFT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3GLIMGRIFT, .shinyPalette = gMonPalette_AfterlightBatch3GLIMGRIFT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3GLIMGRIFT, .shinyPalette = gMonShinyPalette_AfterlightPass_GLIMGRIFT,
         .iconSprite = gMonIcon_AfterlightBatch3GLIMGRIFT, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3561,7 +3561,7 @@
         .frontPic = gMonFrontPic_AfterlightBatch3COVETWISH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightBatch3COVETWISH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3COVETWISH, .shinyPalette = gMonPalette_AfterlightBatch3COVETWISH,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightBatch3COVETWISH, .shinyPalette = gMonShinyPalette_AfterlightPass_COVETWISH,
         .iconSprite = gMonIcon_AfterlightBatch3COVETWISH, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3585,7 +3585,7 @@
         .frontPic = gMonFrontPic_AfterlightNewSPOROCK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewSPOROCK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSPOROCK, .shinyPalette = gMonPalette_AfterlightNewSPOROCK,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewSPOROCK, .shinyPalette = gMonShinyPalette_AfterlightPass_SPOROCK,
         .iconSprite = gMonIcon_AfterlightNewSPOROCK, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3609,7 +3609,7 @@
         .frontPic = gMonFrontPic_AfterlightNewEXEGGNEISS, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewEXEGGNEISS, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewEXEGGNEISS, .shinyPalette = gMonPalette_AfterlightNewEXEGGNEISS,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewEXEGGNEISS, .shinyPalette = gMonShinyPalette_AfterlightPass_EXEGGNEISS,
         .iconSprite = gMonIcon_AfterlightNewEXEGGNEISS, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3632,7 +3632,7 @@
         .frontPic = gMonFrontPic_AfterlightNewRIMEPRINT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewRIMEPRINT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewRIMEPRINT, .shinyPalette = gMonPalette_AfterlightNewRIMEPRINT,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewRIMEPRINT, .shinyPalette = gMonShinyPalette_AfterlightPass_RIMEPRINT,
         .iconSprite = gMonIcon_AfterlightNewRIMEPRINT, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
@@ -3656,7 +3656,7 @@
         .frontPic = gMonFrontPic_AfterlightNewCRYOLITH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 20), ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 1),), .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightNewCRYOLITH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
-        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCRYOLITH, .shinyPalette = gMonPalette_AfterlightNewCRYOLITH,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightNewCRYOLITH, .shinyPalette = gMonShinyPalette_AfterlightPass_CRYOLITH,
         .iconSprite = gMonIcon_AfterlightNewCRYOLITH, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark)
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)

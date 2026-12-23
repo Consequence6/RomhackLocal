@@ -28122,3 +28122,5 @@ const u16 gMonShinyPalette_AfterlightCastformOvergrown[] = INCGFX_U16("graphics/
 const u8 gMonIcon_AfterlightCastformOvergrown[] = INCGFX_U8("graphics/pokemon/afterlight/castform_overgrown/icon.png", ".4bpp");
 
 #include "afterlight_new_pokemon.h"
+
+#include "afterlight_shiny_pass.h"
