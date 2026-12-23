@@ -115,7 +115,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_RIVETILE
-Level: 53
+Level: 54
 Ability: ABILITY_LIGHT_METAL
 EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
@@ -136,7 +136,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
 SPECIES_BOREALISK
-Level: 57
+Level: 56
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
@@ -151,7 +151,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Dreadgulp
-Level: 53
+Level: 54
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
@@ -178,7 +178,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
 SPECIES_BOREALISK
-Level: 57
+Level: 56
 Ability: Ice Body
 EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -194,7 +194,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Magpillage
-Level: 53
+Level: 54
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Jolly
@@ -207,7 +207,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
 SPECIES_DRACOVORE
-Level: 57
+Level: 56
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
@@ -222,7 +222,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Nautalisk
-Level: 53
+Level: 54
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
@@ -235,7 +235,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
 Aquapir
-Level: 57
+Level: 56
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
@@ -250,7 +250,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Parasolus
-Level: 61
+Level: 62
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Careful
@@ -263,7 +263,7 @@ IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Timid
 
 Parroreef
-Level: 65
+Level: 64
 EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Adamant
@@ -278,7 +278,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Puppetrick
-Level: 61
+Level: 62
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Careful
@@ -291,7 +291,7 @@ IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Timid
 
 SPECIES_FROSTERN
-Level: 65
+Level: 64
 Ability: ABILITY_BLAZE
 EVs: 0 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 96 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
@@ -307,7 +307,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Dreadgulp
-Level: 61
+Level: 62
 EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
@@ -320,7 +320,7 @@ IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Modest
 
 Marshesty
-Level: 65
+Level: 64
 EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Modest
@@ -335,7 +335,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_GRANDRIBBON
-Level: 53
+Level: 54
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Jolly
@@ -353,7 +353,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
 SPECIES_TEMPRAFORM
-Level: 57
+Level: 56
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
@@ -391,7 +391,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
 Yogamingo
-Level: 51
+Level: 52
 EVs: 164 HP / 0 Atk / 0 Def / 156 SpA / 0 SpD / 0 Spe
 IVs: 14 HP / 0 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Nature: Modest
@@ -404,7 +404,7 @@ IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
 SPECIES_SLUMBERWIGHT
-Level: 55
+Level: 54
 EVs: 164 HP / 0 Atk / 0 Def / 0 SpA / 156 SpD / 0 Spe
 IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Calm
@@ -476,7 +476,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_VULPITHORN
-Level: 61
+Level: 62
 EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Jolly
@@ -489,7 +489,7 @@ IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Timid
 
 SPECIES_BOREALISK
-Level: 65
+Level: 64
 Ability: Ice Body
 EVs: 96 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
@@ -511,7 +511,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
 
 SPECIES_DRACOVORE
-Level: 58
+Level: 57
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Adamant
@@ -722,7 +722,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Lurkinger
-Level: 53
+Level: 54
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
@@ -735,7 +735,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
 Nautalisk
-Level: 57
+Level: 56
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
@@ -750,7 +750,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_PUPPETRICK
-Level: 53
+Level: 54
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Careful
@@ -769,7 +769,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
 Aquapir
-Level: 57
+Level: 56
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
@@ -784,13 +784,13 @@ Double Battle: No
 AI: Check Bad Move
 
 Lurkinger
-Level: 53
+Level: 54
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
 
 Orthauger
-Level: 57
+Level: 56
 Ability: Earth Eater
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -834,7 +834,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Skimurai
-Level: 53
+Level: 54
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Jolly
@@ -847,7 +847,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Careful
 
 SPECIES_BOREALISK
-Level: 57
+Level: 56
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
@@ -862,7 +862,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Lantide
-Level: 53
+Level: 54
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
@@ -875,7 +875,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
 Dreadgulp
-Level: 57
+Level: 56
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
@@ -967,7 +967,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_CAPOWING
-Level: 53
+Level: 54
 Ability: ABILITY_TECHNICIAN
 EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
@@ -981,7 +981,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
 
 Dojoyama
-Level: 57
+Level: 56
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
@@ -1128,7 +1128,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_COVETWISH
-Level: 53
+Level: 54
 Ability: ABILITY_PRANKSTER
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
@@ -1142,7 +1142,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Calm
 
 SPECIES_FORSAKNIT
-Level: 57
+Level: 56
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
@@ -1222,7 +1222,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Frillignite
-Level: 71
+Level: 72
 EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Nature: Jolly
@@ -1235,7 +1235,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Jolly
 
 SPECIES_RIMEFLECT
-Level: 75
+Level: 74
 EVs: 0 HP / 112 Atk / 0 Def / 112 SpA / 0 SpD / 224 Spe
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Naive
@@ -1408,7 +1408,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_GALVANOX
-Level: 51
+Level: 52
 Ability: Regenerator
 EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
@@ -1422,7 +1422,7 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Modest
 
 SPECIES_WRECKQUIEM
-Level: 55
+Level: 54
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
@@ -2343,7 +2343,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Grandribbon
-Level: 71
+Level: 72
 EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Nature: Jolly
@@ -2363,7 +2363,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Adamant
 
 SPECIES_FORSAKNIT
-Level: 75
+Level: 74
 EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Adamant
@@ -2379,7 +2379,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_PSYNAPSE
-Level: 71
+Level: 72
 EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
 IVs: 20 HP / 0 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Nature: Modest
@@ -2398,7 +2398,7 @@ IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Modest
 
 SPECIES_MASQUILE
-Level: 75
+Level: 74
 Ability: Magic Bounce
 EVs: 224 HP / 0 Atk / 0 Def / 0 SpA / 224 SpD / 0 Spe
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
@@ -2450,7 +2450,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Adamant
 
 SPECIES_DOJOYAMA
-Level: 75
+Level: 74
 Ability: ABILITY_GUTS
 EVs: 224 HP / 224 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
@@ -2467,7 +2467,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Citadice
-Level: 71
+Level: 72
 EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Nature: Impish
@@ -2485,7 +2485,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Adamant
 
 Cryobra @ Sitrus Berry
-Level: 75
+Level: 74
 Ability: Corrosion
 EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
@@ -2502,7 +2502,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Bastibeetle
-Level: 71
+Level: 72
 EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Nature: Impish
@@ -2527,7 +2527,7 @@ IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Timid
 
 Matriossum
-Level: 75
+Level: 74
 EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Impish
@@ -2673,7 +2673,7 @@ IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 Nature: Modest
 
 SPECIES_MATRIOSSUM
-Level: 62
+Level: 61
 EVs: 132 HP / 0 Atk / 124 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 Nature: Impish
@@ -2907,7 +2907,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
 SPECIES_KINETRIC
-Level: 51
+Level: 52
 EVs: 164 HP / 156 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Nature: Adamant
@@ -2934,7 +2934,7 @@ IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
 Rivetile
-Level: 55
+Level: 54
 EVs: 164 HP / 0 Atk / 0 Def / 156 SpA / 0 SpD / 0 Spe
 IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
@@ -2984,7 +2984,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Adamant
 
 Mosaigon
-Level: 75
+Level: 74
 EVs: 0 HP / 0 Atk / 0 Def / 228 SpA / 0 SpD / 220 Spe
 IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Timid
@@ -3035,7 +3035,7 @@ IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Timid
 
 SPECIES_KINETRIC
-Level: 75
+Level: 74
 EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Adamant
@@ -3051,7 +3051,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_PSYNAPSE
-Level: 71
+Level: 72
 EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
 IVs: 20 HP / 0 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Nature: Modest
@@ -3077,7 +3077,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Adamant
 
 SPECIES_HOARDOPTERA
-Level: 75
+Level: 74
 Ability: ABILITY_STRONG_JAW
 EVs: 224 HP / 224 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
@@ -3094,7 +3094,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Dracovore
-Level: 71
+Level: 72
 EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Nature: Adamant
@@ -3113,7 +3113,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Jolly
 
 Thermacaque
-Level: 75
+Level: 74
 EVs: 224 HP / 0 Atk / 112 Def / 0 SpA / 112 SpD / 0 Spe
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Careful
@@ -3129,7 +3129,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Wreckquiem
-Level: 71
+Level: 72
 EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Nature: Adamant
@@ -3158,7 +3158,7 @@ IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Modest
 
 SPECIES_DROSURGE
-Level: 75
+Level: 74
 Ability: Volt Absorb
 EVs: 224 HP / 0 Atk / 0 Def / 224 SpA / 0 SpD / 0 Spe
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
@@ -3369,7 +3369,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_THRALLETHYST
-Level: 51
+Level: 52
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Modest
@@ -3382,7 +3382,7 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
 
 Slumberwight
-Level: 55
+Level: 54
 EVs: 84 HP / 0 Atk / 0 Def / 0 SpA / 76 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Calm
@@ -3397,7 +3397,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Nightwight
-Level: 53
+Level: 54
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
@@ -3410,7 +3410,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
 Magpillage
-Level: 57
+Level: 56
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
@@ -3425,7 +3425,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_MASQUILE
-Level: 53
+Level: 54
 Ability: Magic Bounce
 EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
@@ -3439,7 +3439,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
 SPECIES_PUPPETRICK
-Level: 57
+Level: 56
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Careful
@@ -3916,7 +3916,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Bambutsu
-Level: 51
+Level: 52
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Adamant
@@ -3929,7 +3929,7 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Jolly
 
 SPECIES_WRECKQUIEM
-Level: 55
+Level: 54
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
@@ -4399,14 +4399,14 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_LACEARACH
-Level: 53
+Level: 54
 Ability: ABILITY_SWARM
 EVs: 80 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Adamant
 
 SPECIES_CRYOBRA
-Level: 57
+Level: 56
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
@@ -4803,7 +4803,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
 
 Nautalisk
-Level: 58
+Level: 57
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Timid
@@ -4835,7 +4835,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
 
 Marshesty
-Level: 58
+Level: 57
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Modest
@@ -4877,7 +4877,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
 Parroreef
-Level: 58
+Level: 57
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Adamant
@@ -4898,7 +4898,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
 SPECIES_DRACOVORE
-Level: 58
+Level: 57
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Adamant
@@ -4927,7 +4927,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Modest
 
 Skimurai
-Level: 62
+Level: 61
 EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Jolly
@@ -4952,7 +4952,7 @@ Nature: Careful
 - Recover
 
 Nautalisk
-Level: 62
+Level: 61
 EVs: 0 HP / 0 Atk / 0 Def / 100 SpA / 0 SpD / 92 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Timid
@@ -5082,7 +5082,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Dreadgulp
-Level: 62
+Level: 61
 EVs: 68 HP / 0 Atk / 60 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Impish
@@ -5145,7 +5145,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Parroreef
-Level: 62
+Level: 61
 EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Adamant
@@ -5248,7 +5248,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
 
 Dreadgulp
-Level: 58
+Level: 57
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
@@ -5651,7 +5651,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_BAMBUTSU
-Level: 53
+Level: 54
 Ability: ABILITY_INNER_FOCUS
 EVs: 80 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
@@ -5672,7 +5672,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
 
 Dojoyama
-Level: 57
+Level: 56
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
@@ -5709,7 +5709,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Lurkinger
-Level: 53
+Level: 54
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
@@ -5722,7 +5722,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
 SPECIES_PUPPETRICK
-Level: 57
+Level: 56
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Careful
@@ -5737,7 +5737,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_VULPITHORN
-Level: 53
+Level: 54
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Jolly
@@ -5750,7 +5750,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
 Magpillage
-Level: 57
+Level: 56
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
@@ -6635,13 +6635,13 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_MOSAIGON
-Level: 51
+Level: 52
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
 
 SPECIES_TAPESTRIX
-Level: 55
+Level: 54
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Careful
@@ -6942,7 +6942,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_GLOBICLE
-Level: 53
+Level: 54
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Modest
@@ -6955,7 +6955,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
 
 Coronova
-Level: 57
+Level: 56
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Careful
@@ -7256,7 +7256,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_ASTERAYE
-Level: 53
+Level: 54
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
@@ -7275,7 +7275,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Careful
 
 SPECIES_MNEMONARCH
-Level: 57
+Level: 56
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
@@ -7438,7 +7438,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Aerogate
-Level: 51
+Level: 52
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
@@ -7458,7 +7458,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
 SPECIES_CITADICE
-Level: 55
+Level: 54
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
@@ -7493,7 +7493,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
 
 Basaltrum
-Level: 82
+Level: 81
 EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Impish
@@ -7508,7 +7508,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Monolyth
-Level: 82
+Level: 81
 EVs: 100 HP / 0 Atk / 0 Def / 0 SpA / 92 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Calm
@@ -8633,7 +8633,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_GALVANOX
-Level: 51
+Level: 52
 Ability: Regenerator
 EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
@@ -8660,7 +8660,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
 SPECIES_HOARDOPTERA
-Level: 55
+Level: 54
 Ability: ABILITY_STRONG_JAW
 EVs: 80 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -8845,7 +8845,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_HOARDOPTERA
-Level: 78
+Level: 79
 EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Adamant
@@ -8871,7 +8871,7 @@ Nature: Modest
 - Bubble Beam
 
 SPECIES_ORTHAUGER
-Level: 82
+Level: 81
 Ability: ABILITY_EARTH_EATER
 EVs: 96 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
@@ -8994,13 +8994,13 @@ Double Battle: No
 AI: Check Bad Move
 
 Cindacotta
-Level: 51
+Level: 52
 EVs: 84 HP / 0 Atk / 0 Def / 0 SpA / 76 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Calm
 
 Geogryph
-Level: 55
+Level: 54
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Careful
@@ -9642,7 +9642,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Impish
 
 Ratapult
-Level: 75
+Level: 74
 EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Jolly
@@ -9691,7 +9691,7 @@ IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Modest
 
 Monolyth
-Level: 75
+Level: 74
 EVs: 228 HP / 0 Atk / 0 Def / 0 SpA / 220 SpD / 0 Spe
 IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Calm
@@ -10950,7 +10950,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
 
 Toxique
-Level: 63
+Level: 62
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Careful
@@ -10993,7 +10993,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Voltforge
-Level: 61
+Level: 62
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Careful
@@ -11006,7 +11006,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Careful
 
 Magpillage
-Level: 65
+Level: 64
 EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Jolly
@@ -11034,7 +11034,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Careful
 
 Pyrampere
-Level: 62
+Level: 61
 EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Adamant
@@ -11174,7 +11174,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Careful
 
 SPECIES_MATRIOSSUM
-Level: 62
+Level: 61
 EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
@@ -11202,7 +11202,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Jolly
 
 Mantakite
-Level: 63
+Level: 62
 EVs: 0 HP / 0 Atk / 0 Def / 100 SpA / 0 SpD / 92 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Timid
@@ -11245,7 +11245,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_QUILLOSSUS
-Level: 61
+Level: 62
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Careful
@@ -11258,7 +11258,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Adamant
 
 Holleroy
-Level: 65
+Level: 64
 EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Jolly
@@ -11407,7 +11407,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
 
 SPECIES_PYROETTE
-Level: 73
+Level: 72
 Ability: Overgrow
 EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
@@ -11733,7 +11733,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
 
 Mantakite
-Level: 58
+Level: 57
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Timid
@@ -12114,7 +12114,7 @@ Items: Full Restore
 Double Battle: No
 
 SPECIES_KINETRIC
-Level: 71
+Level: 72
 EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Nature: Adamant
@@ -12127,7 +12127,7 @@ IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Careful
 
 Serenhart
-Level: 75
+Level: 74
 EVs: 228 HP / 0 Atk / 0 Def / 0 SpA / 220 SpD / 0 Spe
 IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Calm
@@ -12670,7 +12670,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Aquapir
-Level: 51
+Level: 52
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Modest
@@ -12683,7 +12683,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
 
 Parroreef
-Level: 55
+Level: 54
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
@@ -13032,7 +13032,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
 Wombrawl
-Level: 58
+Level: 57
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Adamant
@@ -13071,7 +13071,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
 Nautalisk
-Level: 58
+Level: 57
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Timid
@@ -13106,7 +13106,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
 Aquapir
-Level: 58
+Level: 57
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Modest
@@ -13134,7 +13134,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
 Marshesty
-Level: 58
+Level: 57
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Modest
@@ -13172,7 +13172,7 @@ Nature: Careful
 - Recover
 
 Lantide
-Level: 62
+Level: 61
 EVs: 0 HP / 0 Atk / 0 Def / 100 SpA / 0 SpD / 92 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Timid
@@ -13203,7 +13203,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
 
 Nautalisk
-Level: 62
+Level: 61
 EVs: 0 HP / 0 Atk / 0 Def / 100 SpA / 0 SpD / 92 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Timid
@@ -13346,7 +13346,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Jolly
 
 Dreadgulp
-Level: 62
+Level: 61
 EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
@@ -13463,7 +13463,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Dreadgulp
-Level: 61
+Level: 62
 EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
@@ -13476,7 +13476,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Adamant
 
 Nautalisk
-Level: 65
+Level: 64
 EVs: 0 HP / 0 Atk / 0 Def / 100 SpA / 0 SpD / 92 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Timid
@@ -13735,7 +13735,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_MNEMONARCH
-Level: 53
+Level: 54
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Adamant
@@ -13748,7 +13748,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Calm
 
 Coronova
-Level: 57
+Level: 56
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Careful
@@ -14176,7 +14176,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
 
 Ratapult
-Level: 58
+Level: 57
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Jolly
@@ -14591,7 +14591,7 @@ IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 Nature: Jolly
 
 Caldogre
-Level: 58
+Level: 57
 EVs: 164 HP / 0 Atk / 0 Def / 156 SpA / 0 SpD / 0 Spe
 IVs: 17 HP / 0 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 Nature: Modest
@@ -14639,7 +14639,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
 SPECIES_FORSAKNIT @ Sitrus Berry
-Level: 62
+Level: 61
 EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Nature: Adamant
@@ -15941,7 +15941,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Tapestrix
-Level: 71
+Level: 72
 EVs: 224 HP / 0 Atk / 112 Def / 0 SpA / 112 SpD / 0 Spe
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Nature: Careful
@@ -15953,7 +15953,7 @@ IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Naive
 
 Rimeflect
-Level: 75
+Level: 74
 EVs: 0 HP / 0 Atk / 0 Def / 228 SpA / 0 SpD / 220 Spe
 IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Timid
@@ -16201,7 +16201,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Fallowark
-Level: 71
+Level: 72
 EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Nature: Impish
@@ -16214,7 +16214,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Jolly
 
 Pyroette
-Level: 75
+Level: 74
 EVs: 0 HP / 0 Atk / 0 Def / 228 SpA / 0 SpD / 220 Spe
 IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Timid
@@ -16463,7 +16463,7 @@ Double Battle: No
 AI: Basic Trainer
 
 SPECIES_FROSTERN
-Level: 51
+Level: 52
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
@@ -16482,7 +16482,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
 SPECIES_SLUMBERWIGHT
-Level: 55
+Level: 54
 EVs: 84 HP / 0 Atk / 0 Def / 0 SpA / 76 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Calm
@@ -16663,7 +16663,7 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
 SPECIES_CALDOGRE
-Level: 51
+Level: 52
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Modest
@@ -16675,7 +16675,7 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
 
 SPECIES_TEMPERION
-Level: 55
+Level: 54
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
@@ -16849,7 +16849,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Lurkinger
-Level: 61
+Level: 62
 EVs: 0 HP / 0 Atk / 0 Def / 100 SpA / 0 SpD / 92 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Timid
@@ -16868,7 +16868,7 @@ IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Modest
 
 SPECIES_PUPPETRICK
-Level: 65
+Level: 64
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Careful
@@ -16925,7 +16925,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_PUPPETRICK
-Level: 53
+Level: 54
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Careful
@@ -16938,7 +16938,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
 SPECIES_VULPITHORN
-Level: 57
+Level: 56
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
@@ -17129,7 +17129,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
 Lantide
-Level: 62
+Level: 61
 EVs: 0 HP / 0 Atk / 0 Def / 100 SpA / 0 SpD / 92 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Timid
@@ -17164,7 +17164,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Timid
 
 SPECIES_KINETRIC
-Level: 63
+Level: 62
 EVs: 196 HP / 188 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
 Nature: Adamant
@@ -17179,7 +17179,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Skimurai
-Level: 61
+Level: 62
 EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Jolly
@@ -17192,7 +17192,7 @@ IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Modest
 
 Bathysbell
-Level: 65
+Level: 64
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Careful
@@ -17700,7 +17700,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
 SPECIES_QUILLOSSUS
-Level: 58
+Level: 57
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Careful
@@ -17782,7 +17782,7 @@ IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 Nature: Modest
 
 Rivetile
-Level: 62
+Level: 61
 EVs: 132 HP / 0 Atk / 0 Def / 124 SpA / 0 SpD / 0 Spe
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 Nature: Modest
@@ -17882,10 +17882,9 @@ EVs: 164 HP / 0 Atk / 156 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
-Thermacaque
+SPECIES_MIRRORGUE
 Level: 55
-Ability: Thick Fat
-EVs: 160 HP / 0 Atk / 80 Def / 0 SpA / 80 SpD / 0 Spe
+EVs: 160 HP / 0 Atk / 0 Def / 0 SpA / 160 SpD / 0 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Careful
 
@@ -18948,7 +18947,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Wombrawl
-Level: 53
+Level: 54
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Adamant
@@ -18972,7 +18971,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
 Temperion
-Level: 57
+Level: 56
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
@@ -19266,7 +19265,7 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint
 
 SPECIES_VULPITHORN
-Level: 51
+Level: 52
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Jolly
@@ -19279,7 +19278,7 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Adamant
 
 SPECIES_VENOSHREW
-Level: 55
+Level: 54
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
@@ -19294,7 +19293,7 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint
 
 SPECIES_VULPITHORN
-Level: 51
+Level: 52
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Jolly
@@ -19307,7 +19306,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
 
 SPECIES_CHROMATOX
-Level: 55
+Level: 54
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
@@ -20051,7 +20050,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Modest
 
 Aquapir
-Level: 63
+Level: 62
 EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Modest
@@ -20093,7 +20092,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Modest
 
 Bathysbell
-Level: 63
+Level: 62
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Careful
@@ -20128,7 +20127,7 @@ Nature: Careful
 - Recover
 
 Parroreef
-Level: 63
+Level: 62
 EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Adamant
@@ -20144,7 +20143,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
 Canopoth
-Level: 61
+Level: 62
 EVs: 196 HP / 0 Atk / 188 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 Nature: Impish
@@ -20157,7 +20156,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Adamant
 
 SPECIES_GLOBICLE
-Level: 65
+Level: 64
 EVs: 0 HP / 96 Atk / 0 Def / 96 SpA / 0 SpD / 192 Spe
 IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
 Nature: Naive
@@ -20173,7 +20172,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
 Hearthare
-Level: 61
+Level: 62
 EVs: 196 HP / 0 Atk / 0 Def / 188 SpA / 0 SpD / 0 Spe
 IVs: 17 HP / 0 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 Nature: Modest
@@ -20192,7 +20191,7 @@ IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
 Nature: Impish
 
 Basaltrum
-Level: 65
+Level: 64
 EVs: 196 HP / 0 Atk / 188 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
 Nature: Impish
@@ -20220,7 +20219,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Jolly
 
 Dojoyama
-Level: 63
+Level: 62
 EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Adamant
@@ -20235,7 +20234,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_DRACOVORE
-Level: 61
+Level: 62
 EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Adamant
@@ -20247,7 +20246,7 @@ IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Impish
 
 Borealisk
-Level: 65
+Level: 64
 EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Modest
@@ -20276,7 +20275,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Jolly
 
 Mantakite
-Level: 63
+Level: 62
 EVs: 0 HP / 0 Atk / 0 Def / 100 SpA / 0 SpD / 92 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Timid
@@ -20398,7 +20397,7 @@ Nature: Modest
 - Dazzling Gleam
 
 Geogryph
-Level: 58
+Level: 57
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Careful
@@ -20581,7 +20580,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_GLOBICLE
-Level: 62
+Level: 61
 EVs: 0 HP / 32 Atk / 0 Def / 32 SpA / 0 SpD / 64 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Naive
@@ -20639,7 +20638,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
 
 SPECIES_TEMPERION
-Level: 58
+Level: 57
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Modest
@@ -20654,7 +20653,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_KINETRIC
-Level: 62
+Level: 61
 EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Adamant
@@ -20700,7 +20699,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Hydrantics
-Level: 73
+Level: 72
 EVs: 0 HP / 132 Atk / 0 Def / 0 SpA / 0 SpD / 124 Spe
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 Nature: Jolly
@@ -21421,14 +21420,14 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Incensage
-Level: 53
-EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
+SPECIES_BARROWRAITH
+Level: 54
+EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Modest
 
 SPECIES_PYROSCALE
-Level: 57
+Level: 56
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
@@ -21442,14 +21441,14 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_THERMACAQUE
-Level: 53
-EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
+SPECIES_DUNAMBUSH
+Level: 54
+EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Careful
+Nature: Adamant
 
 SPECIES_FROSTERN
-Level: 57
+Level: 56
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
@@ -21464,22 +21463,20 @@ Double Battle: No
 AI: Check Bad Move
 
 Sandglassel
-Level: 53
+Level: 54
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
 
-SPECIES_PYROSCALE
+SPECIES_BASALTRUM
 Level: 54
-Ability: Flame Body
-EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 80 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
 
-SPECIES_FROSTERN
+SPECIES_LURKINGER
 Level: 55
-Ability: Blaze
-EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
@@ -21491,7 +21488,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
 
 SPECIES_FRILLIGNITE
-Level: 57
+Level: 56
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
@@ -21505,9 +21502,10 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Incensage
-Level: 53
-EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
+SPECIES_CORONOVA
+Level: 54
+Ability: ABILITY_SOLAR_FLARE
+EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Modest
 
@@ -21519,7 +21517,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
 
 SPECIES_WOMBRAWL
-Level: 57
+Level: 56
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
@@ -21534,20 +21532,19 @@ Double Battle: No
 AI: Check Bad Move
 
 Cindacotta
-Level: 53
+Level: 54
 EVs: 84 HP / 0 Atk / 0 Def / 0 SpA / 76 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Calm
 
-SPECIES_SCORCHUNK
+SPECIES_NIGHTWIGHT
 Level: 56
-Ability: Corrosion
-EVs: 80 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Adamant
+Nature: Timid
 
 SPECIES_BASTIBEETLE
-Level: 57
+Level: 56
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
@@ -21561,11 +21558,11 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Incensage
-Level: 53
-EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
+SPECIES_MONOLYTH
+Level: 54
+EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Modest
+Nature: Calm
 
 SPECIES_DOJOYAMA
 Level: 56
@@ -21575,7 +21572,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
 
 SPECIES_PYROSCALE
-Level: 57
+Level: 56
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
@@ -21589,18 +21586,17 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Frostern
-Level: 53
-EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
+SPECIES_THRALLETHYST
+Level: 54
+EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Timid
+Nature: Modest
 
-SPECIES_THERMACAQUE
+SPECIES_GEOGRYPH
 Level: 55
-Ability: Thick Fat
-EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 80 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Careful
+Nature: Impish
 
 Orthauger
 Level: 56
@@ -21610,7 +21606,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
 
 SPECIES_SCORCHUNK
-Level: 57
+Level: 56
 Ability: Corrosion
 EVs: 80 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -21626,20 +21622,19 @@ Double Battle: No
 AI: Check Bad Move
 
 Caldogre
-Level: 53
+Level: 54
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Modest
 
-SPECIES_FROSTERN
+SPECIES_PUPPETRICK
 Level: 56
-Ability: Blaze
-EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Timid
+Nature: Careful
 
 Ventisect
-Level: 57
+Level: 56
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
@@ -21654,20 +21649,19 @@ Double Battle: No
 AI: Check Bad Move
 
 Fallowark
-Level: 53
+Level: 54
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
 
-Ventisect
+SPECIES_CAIRROC
 Level: 56
-Ability: White Smoke
-EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 80 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Modest
+Nature: Impish
 
 SPECIES_SCORCHUNK
-Level: 57
+Level: 56
 Ability: Corrosion
 EVs: 80 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
@@ -21683,7 +21677,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Orthauger
-Level: 53
+Level: 54
 EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
@@ -21695,11 +21689,11 @@ EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
 
-SPECIES_FALLOWARK
-Level: 57
-EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
+SPECIES_SLUMBERWIGHT
+Level: 56
+EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Impish
+Nature: Calm
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_11 ===
 Name: GRUNT
@@ -21710,12 +21704,12 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_SCORCHUNK
-Level: 53
-Ability: Corrosion
-EVs: 80 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+SPECIES_CORONOVA
+Level: 54
+Ability: ABILITY_SOLAR_FLARE
+EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Adamant
+Nature: Modest
 
 Cindacotta
 Level: 56
@@ -21724,11 +21718,11 @@ EVs: 84 HP / 0 Atk / 0 Def / 0 SpA / 76 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Calm
 
-SPECIES_FROSTERN
-Level: 57
-EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
+SPECIES_PYRAMPERE
+Level: 56
+EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Timid
+Nature: Jolly
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_12 ===
 Name: GRUNT
@@ -21739,11 +21733,11 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Pyroscale
-Level: 53
-EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
+SPECIES_DUNAMBUSH
+Level: 54
+EVs: 0 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 80 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Impish
+Nature: Adamant
 
 Orthauger
 Level: 55
@@ -21753,7 +21747,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
 
 SPECIES_FRILLIGNITE
-Level: 57
+Level: 56
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
@@ -21767,14 +21761,14 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Incensage
-Level: 53
-EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
+SPECIES_MIRRORGUE
+Level: 54
+EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Modest
+Nature: Careful
 
 SPECIES_VOLTFORGE
-Level: 57
+Level: 56
 EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Careful
@@ -21789,27 +21783,25 @@ Double Battle: No
 AI: Check Bad Move
 
 Frillignite
-Level: 53
+Level: 54
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Jolly
 
-SPECIES_FROSTERN
+SPECIES_BARROWRAITH
 Level: 54
-Ability: ABILITY_BLAZE
-EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Timid
-
-Ventisect
-Level: 56
-Ability: White Smoke
-EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
+SPECIES_BASALTRUM
+Level: 56
+EVs: 80 HP / 0 Atk / 80 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Nature: Impish
+
 SPECIES_SCORCHUNK
-Level: 57
+Level: 56
 EVs: 0 HP / 40 Atk / 0 Def / 40 SpA / 0 SpD / 80 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Naive
@@ -21824,20 +21816,19 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_WOMBRAWL
-Level: 53
+Level: 54
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Adamant
 
-SPECIES_DOJOYAMA
+SPECIES_LURKINGER
 Level: 56
-Ability: Guts
-EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Adamant
+Nature: Timid
 
 SPECIES_SANDGLASSEL
-Level: 57
+Level: 56
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
@@ -21852,23 +21843,23 @@ Double Battle: No
 AI: Check Bad Move
 
 Caldogre
-Level: 53
+Level: 54
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Modest
 
-SPECIES_FRILLIGNITE
+SPECIES_NIGHTWIGHT
 Level: 56
-Ability: Blaze
-EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Jolly
+Nature: Timid
 
-SPECIES_PYROSCALE
-Level: 57
-EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
+SPECIES_CORONOVA
+Level: 56
+Ability: ABILITY_SOLAR_FLARE
+EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Impish
+Nature: Modest
 
 === TRAINER_TABITHA_MAGMA_HIDEOUT ===
 Name: TABITHA
@@ -21897,10 +21888,9 @@ EVs: 164 HP / 0 Atk / 156 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
-Frostern
+SPECIES_NIGHTWIGHT
 Level: 56
-Ability: Blaze
-EVs: 0 HP / 0 Atk / 0 Def / 164 SpA / 0 SpD / 156 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 160 SpA / 0 SpD / 160 Spe
 IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
@@ -22633,7 +22623,7 @@ IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 Nature: Modest
 
 Wombrawl
-Level: 62
+Level: 61
 Ability: Guts
 EVs: 132 HP / 124 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
@@ -22734,7 +22724,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
 SPECIES_BATHYSBELL
-Level: 51
+Level: 52
 EVs: 164 HP / 0 Atk / 156 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Nature: Impish
@@ -22747,7 +22737,7 @@ IVs: 15 HP / 0 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 Nature: Timid
 
 SPECIES_MOSAIGON
-Level: 55
+Level: 54
 EVs: 0 HP / 0 Atk / 0 Def / 164 SpA / 0 SpD / 156 Spe
 IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
@@ -22762,7 +22752,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_DOJOYAMA
-Level: 51
+Level: 52
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Adamant
@@ -22775,7 +22765,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
 
 SPECIES_RATAPULT
-Level: 55
+Level: 54
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Jolly
@@ -22790,7 +22780,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Lacearach
-Level: 51
+Level: 52
 EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Jolly
@@ -22803,7 +22793,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
 
 SPECIES_MOSAIGON
-Level: 55
+Level: 54
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
@@ -22818,7 +22808,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_RIMEFLECT
-Level: 51
+Level: 52
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
@@ -22840,7 +22830,7 @@ Nature: Modest
 - Dazzling Gleam
 
 SPECIES_CHROMATOX
-Level: 55
+Level: 54
 EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
@@ -22855,7 +22845,7 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_RIMEFLECT
-Level: 51
+Level: 52
 EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
@@ -22877,7 +22867,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Impish
 
 SPECIES_FORSAKNIT
-Level: 55
+Level: 54
 EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
@@ -22893,7 +22883,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
 Bambutsu
-Level: 51
+Level: 52
 EVs: 164 HP / 156 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Nature: Adamant
@@ -22905,7 +22895,7 @@ IVs: 15 HP / 0 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 Nature: Modest
 
 SPECIES_LURKINGER
-Level: 55
+Level: 54
 EVs: 0 HP / 0 Atk / 0 Def / 164 SpA / 0 SpD / 156 Spe
 IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid

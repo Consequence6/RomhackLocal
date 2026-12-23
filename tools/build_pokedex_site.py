@@ -178,6 +178,26 @@ for row in doc.xpath('//*[@id="items-table"]//tbody/tr'):
  cells=row.findall('td')
  if cells and 'Training Kit' in ''.join(cells[0].itertext()):clear(cells[1]);cells[1].text='Legacy item retained for save compatibility. Summary editing now requires a purchased Training Station and your own Secret Base.'
 E(doc.get_element_by_id('items-panel'),'p').text='Secret Base upgrades: Mauville Mart Expert M sells Training Station for 15,000 after badge 3; PC for 10,000 after badge 4; Resting Bed for 20,000 after badge 6 and Fly. Place Train Station (Desks), Storage PC (Ornaments), and Resting Bed (Chairs) using the base decoration menu. Existing owners receive furniture when opening that menu; if a category is full, free a slot and reopen it. Interact with placed furniture for services; the original PC manages the base. Bed rest is once per nurse heal. Temporary graphics: small desk, TV, and comfort chair.'
+# Read Lilycove vendor inventories and prices directly from source.
+shop_source=(r/'data/maps/LilycoveCity_DepartmentStore_3F/scripts.inc').read_text()
+item_source=(r/'src/data/items.h').read_text()
+item_definitions={m[1]:m[2] for m in re.finditer(r'\[ITEM_(\w+)\]\s*=\s*\{(.*?)\n    \},',item_source,re.S)}
+for suffix,heading in [('CompetitiveItems','Competitive battle items'),('Berries','Berries')]:
+ stock=re.search(r'LilycoveCity_DepartmentStore_3F_Pokemart_'+suffix+r':\n(.*?)\tpokemartlistend',shop_source,re.S)
+ assert stock, 'Missing Lilycove vendor: '+suffix
+ section=E(doc.get_element_by_id('items-panel'),'section')
+ E(section,'h3').text='Lilycove Department Store 3F: '+heading
+ E(section,'p').text='Global prices also affect other shops and resale values. Consumables are priced per unit; shop discounts may apply.'
+ table=E(section,'table');head=E(E(table,'thead'),'tr')
+ for label in ['Item','Price']:E(head,'th').text=label
+ body=E(table,'tbody')
+ for token in re.findall(r'\.2byte ITEM_(\w+)',stock[1]):
+  definition=item_definitions[token]
+  display=re.search(r'\.name\s*=\s*_\("([^"]+)"\)',definition)
+  price=re.findall(r'\.price\s*=\s*(\d+)\s*,',definition)
+  assert len(price)==1, 'Ambiguous vendor price: '+token
+  row=E(body,'tr');E(row,'td').text=display[1] if display else token.replace('_',' ').title()
+  E(row,'td').text=f'{int(price[0]):,}'
 # Display order and every family-link label follow the same live regional order.
 container=cards[active[0]].getparent()
 assert all(cards[k].getparent() is container for k in active), 'Unexpected card grouping'

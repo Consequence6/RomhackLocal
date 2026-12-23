@@ -1,6 +1,6 @@
 # Pokémon Afterlight
 
-Current project version: **v0.2.5.0**. [Current integration notes](docs/releases/v0.2.5.0.md).
+Current project version: **v0.2.5.1**. [Current integration notes](docs/releases/v0.2.5.1.md).
 
 Read [save compatibility](SAVE_COMPATIBILITY.md) before loading an older save. The current branch retains the expanded-bag format introduced in the v0.2.4.2 commit.
 

@@ -1,6 +1,6 @@
 # Pokémon Afterlight patch notes
 
-Recovered history from v0.1.0.0 through the current v0.2.5.0 integration.
+Recovered history from v0.1.0.0 through the current v0.2.5.1 integration.
 These notes describe implemented changes, not a guarantee that every build
 passed ROM tests. Early work was not consistently versioned. Missing release
 notes are explicitly marked rather than reconstructed as invented releases.
@@ -234,3 +234,27 @@ test repairs are included as records, not assigned invented release versions.
   Saved structures and the version number are unchanged. Furniture delivery,
   ownership and coordinate checks pass a native mocked harness; ARM build and
   in-game placement/menu-return testing remain pending.
+
+## v0.2.5.1
+
+- Diversified Magma Hideout teams with 23 species substitutions, including
+  Coronova on Grunts 4, 11 and 16 with Solar Flare. Replacements retain held
+  items, team sizes and EV budgets, with role-appropriate natures and native
+  level-up moves. Maxie and Tabitha retain their levels.
+- Tightened ordinary trainer level spreads on 132 teams (215 individual levels,
+  net -49 levels). Maximum spread: 5 through level 30, 3 at levels 31–50,
+  and 2 from 51 onward. Five designated six-member teams may span 3 levels.
+  Bosses, rivals, Wally, Winstrates and special trainer classes are exempt.
+- Lilycove Department Store 3F now has separate competitive-item and berry
+  vendors using the existing Pokéfan and woman. Existing counters are retained.
+  Stock includes 70 battle items (including all 18 gems) and 67 standard berries.
+  Battle items cost 10,000–30,000; berries cost 100, 250 or 500.
+- These are global item price changes, affecting other shops and resale values.
+  Consumable held items are priced per unit. Item effects are unchanged.
+- Pages Pokédex reads the new trainer teams and lists both vendors' live stock
+  and prices. Version, CI run name and release documentation are v0.2.5.1.
+
+Validation: both installers apply repeatedly without further changes; all
+855 trainer teams / 2,662 Pokémon pass the evolution-stage audit. All 137 item
+prices and vendor inventories are checked. No save structures were changed.
+Full ARM build, ROM-native tests and in-game shop checks remain pending.
