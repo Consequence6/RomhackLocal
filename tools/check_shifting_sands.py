@@ -20,6 +20,8 @@ def extract(s, signature):
 a=(P/'src/afterlight_abilities.c').read_text();r=(P/'src/battle_move_resolution.c').read_text();t=(P/'src/data/pokemon/form_change_tables.h').read_text()
 start=a.index('if (event == ABILITYEFFECT_ON_SWITCHIN && trigger)');entry=extract(a[start:],'if (ability == ABILITY_SHIFTING_SANDS)')
 table=t[t.index('static const struct FormChange sAfterlightDjinolithFormChangeTable'):];table=table[:table.index('};')+2]
+assert "FORM_CHANGE_BATTLE_SWITCH_IN" not in table, "Djinolith entry rules run again on form refresh and can loop"
+assert "{FORM_CHANGE_BATTLE_SWITCH_OUT, SPECIES_DJINOLITH}" in table, "Djinolith must reset when withdrawn"
 STUB=r'''
 #include <assert.h>
 #include <stdio.h>

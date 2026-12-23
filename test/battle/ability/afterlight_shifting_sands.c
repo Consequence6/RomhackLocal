@@ -67,16 +67,4 @@ SINGLE_BATTLE_TEST("Shifting Sands resets the benched Pokemon without changing w
     }
 }
 
-SINGLE_BATTLE_TEST("Shifting Sands normalizes a stored Manifest form before entry sandstorm")
-{
-    GIVEN {
-        PLAYER(SPECIES_DJINOLITH_MANIFEST) { Ability(ABILITY_SHIFTING_SANDS); }
-        OPPONENT(SPECIES_WOBBUFFET) { Ability(ABILITY_HONEY_GATHER); }
-    } WHEN {
-        TURN { MOVE(player, MOVE_SPLASH); MOVE(opponent, MOVE_SPLASH); }
-    } THEN {
-        EXPECT_EQ(player->species, SPECIES_DJINOLITH);
-        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_SPECIES), SPECIES_DJINOLITH);
-        EXPECT_EQ(gBattleWeather, B_WEATHER_SANDSTORM);
-    }
-}
+
