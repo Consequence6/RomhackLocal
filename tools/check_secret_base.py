@@ -56,3 +56,60 @@ script=(root/'data/scripts/shared_secret_base.inc').read_text();assert 'Afterlig
 nurse=(root/'data/scripts/pkmn_center_nurse.inc').read_text();assert 'clearflag FLAG_AFTERLIGHT_BASE_REST_USED' in nurse
 summary=(root/'src/pokemon_summary_screen.c').read_text();assert 'CheckBagHasItem(ITEM_AFTERLIGHT_TRAINING_KIT, 1)' not in summary
 print('PASS: production base access/warp helpers, own/other bases, outdoor/water restrictions, return coordinates and service/reset guards. Engine services are mocked.')
+
+# Compile the production delivery and placement helpers, including a full-category retry.
+furniture_stub = r'''
+#include <assert.h>
+#include <string.h>
+typedef unsigned char u8; typedef unsigned short u16; typedef unsigned int u32; typedef short s16;
+#define ARRAY_COUNT(a) (sizeof(a) / sizeof((a)[0]))
+#define FLAG_AFTERLIGHT_BASE_TRAINING 1
+#define FLAG_AFTERLIGHT_BASE_PC 2
+#define FLAG_AFTERLIGHT_BASE_BED 4
+#define DECOR_NONE 0
+#define DECOR_AFTERLIGHT_TRAINING 121
+#define DECOR_AFTERLIGHT_PC 122
+#define DECOR_AFTERLIGHT_BED 123
+#define DECOR_MAX_SECRET_BASE 16
+#define MAP_OFFSET 7
+#define VAR_CURRENT_SECRET_BASE 0
+static struct {struct {int secretBaseId; u8 decorations[16], decorationPositions[16];} secretBases[1];} save,*gSaveBlock1Ptr=&save;
+static int flags,isBase,current,full,adds;
+static u8 inventory[256];
+static int FlagGet(int f){return flags&f;}
+static int CurMapIsSecretBase(void){return isBase;}
+static int VarGet(int n){(void)n;return current;}
+static int CheckHasDecoration(int d){return inventory[d];}
+static int DecorationAdd(int d){if(full)return 0;inventory[d]=1;adds++;return 1;}
+'''
+furniture_tail = r'''
+int main(void){
+ AfterlightSyncBaseFurniture();assert(adds==0);
+ flags=7;full=1;AfterlightSyncBaseFurniture();assert(adds==0);
+ full=0;AfterlightSyncBaseFurniture();assert(adds==3);
+ AfterlightSyncBaseFurniture();assert(adds==3);
+ save.secretBases[0].secretBaseId=5;isBase=1;
+ for(int i=0;i<3;i++){
+  save.secretBases[0].decorations[i]=121+i;
+  save.secretBases[0].decorationPositions[i]=((2+i)<<4)|3;
+  assert(AfterlightFurnitureAt(9+i,10)==121+i);
+  assert(AfterlightFurnitureAt(9+i,11)==DECOR_NONE);
+  flags &= ~(1<<i);assert(AfterlightFurnitureAt(9+i,10)==DECOR_NONE);flags |= 1<<i;
+ }
+ assert(AfterlightFurnitureAt(-1,-1)==DECOR_NONE);
+ assert(AfterlightFurnitureAt(100,100)==DECOR_NONE);
+ current=1;assert(AfterlightFurnitureAt(9,10)==DECOR_NONE);
+ current=0;isBase=0;assert(AfterlightFurnitureAt(9,10)==DECOR_NONE);
+ isBase=1;save.secretBases[0].secretBaseId=0;assert(AfterlightFurnitureAt(9,10)==DECOR_NONE);
+ return 0;
+}
+'''
+with tempfile.TemporaryDirectory() as t:
+ p=Path(t);(p/'test.c').write_text(furniture_stub+'\n'.join(function(n) for n in ['AfterlightSyncBaseFurniture','AfterlightFurnitureAt'])+furniture_tail)
+ subprocess.run(['gcc','-std=c11','-Wall','-Wextra','-Werror',str(p/'test.c'),'-o',str(p/'test')],check=True)
+ subprocess.run([str(p/'test')],check=True)
+assert 'goto_if_ge VAR_0x8004, PARTY_SIZE, AfterlightFurnitureTrainEnd' in script
+assert 'callnative AfterlightSyncBaseFurniture' in script
+assert 'gParties[B_TRAINER_PLAYER]' in function('Task_AfterlightFurnitureTraining')
+assert 'gPartiesCount[B_TRAINER_PLAYER]' in function('Task_AfterlightFurnitureTraining')
+print('PASS: production furniture delivery, repeat delivery, full-inventory retry, own-base placement coordinates and purchase gates. Engine services are mocked.')

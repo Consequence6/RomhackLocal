@@ -30,6 +30,7 @@
 #include "safari_zone.h"
 #include "script.h"
 #include "secret_base.h"
+#include "constants/decorations.h"
 #include "sound.h"
 #include "start_menu.h"
 #include "trainer_see.h"
@@ -474,9 +475,19 @@ static const u8 *GetInteractedBackgroundEventScript(struct MapPosition *position
     return bgEvent->bgUnion.script;
 }
 
+extern const u8 AfterlightFurnitureTrainScript[];
+extern const u8 AfterlightFurniturePCScript[];
+extern const u8 AfterlightFurnitureBedScript[];
+
 static const u8 *GetInteractedMetatileScript(struct MapPosition *position, u8 metatileBehavior, enum Direction direction)
 {
     s8 elevation;
+    switch (AfterlightFurnitureAt(position->x, position->y))
+    {
+    case DECOR_AFTERLIGHT_TRAINING: return AfterlightFurnitureTrainScript;
+    case DECOR_AFTERLIGHT_PC: return AfterlightFurniturePCScript;
+    case DECOR_AFTERLIGHT_BED: return AfterlightFurnitureBedScript;
+    }
 
     if (MetatileBehavior_IsPlayerFacingTVScreen(metatileBehavior, direction) == TRUE)
     {

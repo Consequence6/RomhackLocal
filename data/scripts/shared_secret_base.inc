@@ -32,7 +32,7 @@ SecretBase_EventScript_PC::
 	waitmessage
 	waitbuttonpress
 	playse SE_SELECT
-	goto AfterlightBaseServices
+	goto SecretBase_EventScript_PCShowMainMenu
 	end
 
 SecretBase_EventScript_PCShowMainMenu::
@@ -75,6 +75,7 @@ SecretBase_EventScript_PCPackUp::
 	end
 
 SecretBase_EventScript_PCDecorationMenu::
+	callnative AfterlightSyncBaseFurniture
 	special ShowSecretBaseDecorationMenu
 	end
 
@@ -239,3 +240,41 @@ AfterlightBaseRestDone:
 	.string "Your party is rested.$"
 AfterlightBaseStorageText:
 	.string "Access your Pokemon storage?$"
+
+AfterlightFurnitureTrainScript::
+    lockall
+    msgbox AfterlightFurnitureTrainText, MSGBOX_DEFAULT
+    closemessage
+    special ChoosePartyMon
+    waitstate
+    goto_if_ge VAR_0x8004, PARTY_SIZE, AfterlightFurnitureTrainEnd
+    callnative AfterlightOpenFurnitureTraining
+    waitstate
+AfterlightFurnitureTrainEnd:
+    releaseall
+    end
+AfterlightFurniturePCScript::
+    lockall
+    special ShowPokemonStorageSystemPC
+    waitstate
+    releaseall
+    end
+AfterlightFurnitureBedScript::
+    lockall
+    goto_if_set FLAG_AFTERLIGHT_BASE_REST_USED, AfterlightFurnitureBedUsed
+    msgbox AfterlightBaseRestText, MSGBOX_YESNO
+    goto_if_eq VAR_RESULT, NO, AfterlightFurnitureTrainEnd
+    setflag FLAG_AFTERLIGHT_BASE_REST_USED
+    special HealPlayerParty
+    callnative UpdateFollowingPokemon
+    msgbox AfterlightBaseRestDone, MSGBOX_DEFAULT
+    releaseall
+    end
+AfterlightFurnitureBedUsed:
+    msgbox AfterlightFurnitureBedUsedText, MSGBOX_DEFAULT
+    releaseall
+    end
+AfterlightFurnitureTrainText:
+    .string "SELECT: ability or IV/EV.\nSTART: nature (Info page).$"
+AfterlightFurnitureBedUsedText:
+    .string "Heal at a POKEMON CENTER\nto rest here again.$"

@@ -4,6 +4,9 @@
 #include "battle.h"
 #include "battle_setup.h"
 #include "decoration.h"
+#include "decoration_inventory.h"
+#include "pokemon_summary_screen.h"
+#include "party_menu.h"
 #include "event_data.h"
 #include "event_object_movement.h"
 #include "event_scripts.h"
@@ -2122,4 +2125,59 @@ void AfterlightBaseWarp(void)
         SetSecretBaseWarpDestination();
     }
     DoWarp();
+}
+
+// Deliver owned furniture without charging again. Retry if inventory is full.
+void AfterlightSyncBaseFurniture(void)
+{
+    static const u16 flags[] = {FLAG_AFTERLIGHT_BASE_TRAINING, FLAG_AFTERLIGHT_BASE_PC, FLAG_AFTERLIGHT_BASE_BED};
+    static const u8 decors[] = {DECOR_AFTERLIGHT_TRAINING, DECOR_AFTERLIGHT_PC, DECOR_AFTERLIGHT_BED};
+    u32 i;
+    for (i = 0; i < ARRAY_COUNT(flags); i++)
+        if (FlagGet(flags[i]) && !CheckHasDecoration(decors[i]))
+            DecorationAdd(decors[i]);
+}
+
+u8 AfterlightFurnitureAt(s16 x, s16 y)
+{
+    u32 i;
+    if (!CurMapIsSecretBase() || VarGet(VAR_CURRENT_SECRET_BASE) != 0 || !gSaveBlock1Ptr->secretBases[0].secretBaseId)
+        return DECOR_NONE;
+    x -= MAP_OFFSET;
+    y -= MAP_OFFSET;
+    for (i = 0; i < DECOR_MAX_SECRET_BASE; i++)
+    {
+        u8 decor = gSaveBlock1Ptr->secretBases[0].decorations[i];
+        u8 pos = gSaveBlock1Ptr->secretBases[0].decorationPositions[i];
+        if (x == (pos >> 4) && y == (pos & 15))
+        {
+            if (decor == DECOR_AFTERLIGHT_TRAINING && FlagGet(FLAG_AFTERLIGHT_BASE_TRAINING)) return decor;
+            if (decor == DECOR_AFTERLIGHT_PC && FlagGet(FLAG_AFTERLIGHT_BASE_PC)) return decor;
+            if (decor == DECOR_AFTERLIGHT_BED && FlagGet(FLAG_AFTERLIGHT_BASE_BED)) return decor;
+        }
+    }
+    return DECOR_NONE;
+}
+
+static void AfterlightReturnFromTraining(void)
+{
+    gFieldCallback2 = CB2_FadeFromPartyMenu;
+    SetMainCallback2(CB2_ReturnToField);
+}
+
+static void Task_AfterlightFurnitureTraining(u8 taskId)
+{
+    if (!gPaletteFade.active)
+    {
+        DestroyTask(taskId);
+        CleanupOverworldWindowsAndTilemaps();
+        ShowPokemonSummaryScreen(SUMMARY_MODE_NORMAL, gParties[B_TRAINER_PLAYER], gSpecialVar_0x8004,
+                                 gPartiesCount[B_TRAINER_PLAYER] - 1, AfterlightReturnFromTraining);
+    }
+}
+
+void AfterlightOpenFurnitureTraining(void)
+{
+    FadeScreen(FADE_TO_BLACK, 0);
+    CreateTask(Task_AfterlightFurnitureTraining, 10);
 }

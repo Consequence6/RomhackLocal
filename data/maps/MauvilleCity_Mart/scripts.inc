@@ -108,6 +108,7 @@ AfterlightBaseShop:
 	goto_if_eq VAR_RESULT, FALSE, AfterlightBaseShopPoor
 	removemoney 15000
 	setflag FLAG_AFTERLIGHT_BASE_TRAINING
+	callnative AfterlightSyncBaseFurniture
 	msgbox AfterlightBaseShopBought, MSGBOX_DEFAULT
 AfterlightBaseShopNextTRAINING:
 	goto_if_unset FLAG_BADGE04_GET, AfterlightBaseShopDone
@@ -118,6 +119,7 @@ AfterlightBaseShopNextTRAINING:
 	goto_if_eq VAR_RESULT, FALSE, AfterlightBaseShopPoor
 	removemoney 10000
 	setflag FLAG_AFTERLIGHT_BASE_PC
+	callnative AfterlightSyncBaseFurniture
 	msgbox AfterlightBaseShopBought, MSGBOX_DEFAULT
 AfterlightBaseShopNextPC:
 	goto_if_unset FLAG_BADGE06_GET, AfterlightBaseShopDone
@@ -129,6 +131,7 @@ AfterlightBaseShopNextPC:
 	goto_if_eq VAR_RESULT, FALSE, AfterlightBaseShopPoor
 	removemoney 20000
 	setflag FLAG_AFTERLIGHT_BASE_BED
+	callnative AfterlightSyncBaseFurniture
 	msgbox AfterlightBaseShopBought, MSGBOX_DEFAULT
 AfterlightBaseShopNextBED:
 AfterlightBaseShopDone:

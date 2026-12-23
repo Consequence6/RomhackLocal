@@ -183,7 +183,7 @@ the next version. Old commit titles are preserved in the historical index.
   Solar Flare (1.5× Fire move power). Other slots, types and ordinary STAB remain.
 - Experimental Secret Base upgrades: Training Station after badge 3 (15,000),
   PC after badge 4 (10,000), Resting Bed after badge 6 plus Fly (20,000), sold by
-  Mauville Mart's Expert M. Services are accessed at your own base computer.
+  Mauville Mart's Expert M. Services now use placeable furniture (see below).
   Rest is once per nurse heal. Training Kit remains saved but no longer grants editing.
   Own-base summary: Select on Info changes ability; Start on Info cycles stat nature;
   Select on IV/EV pages edits stats. Eligible outdoor Start menus offer Secret Power
@@ -220,3 +220,17 @@ See [the full commit index](afterlight_commit_index.txt). The website also displ
 The index below preserves the available chronology and links to original commit
 messages, including detailed validation notes. Merge commits and upstream-style
 test repairs are included as records, not assigned invented release versions.
+
+## Secret Base furniture update (v0.2.5.0)
+
+- Purchased upgrades are placeable decorations: Train Station under Desks,
+  Storage PC under Ornaments, and Resting Bed under Chairs. Existing owners
+  receive them by opening the base decoration menu. If a category is full,
+  free an inventory slot and reopen the menu to retry delivery without paying.
+- Interact with the placed station to choose a Pokémon and open its summary
+  training controls; the placed PC opens storage and the bed offers one rest
+  per Pokémon Center heal. The original base PC manages decorations and the base.
+- Furniture currently uses small desk, TV and comfort-chair graphics.
+  Saved structures and the version number are unchanged. Furniture delivery,
+  ownership and coordinate checks pass a native mocked harness; ARM build and
+  in-game placement/menu-return testing remain pending.

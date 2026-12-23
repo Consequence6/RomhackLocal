@@ -177,7 +177,7 @@ section=cards['PUPPETRICK'].xpath('.//section[@class="sources-section"]')[0];sec
 for row in doc.xpath('//*[@id="items-table"]//tbody/tr'):
  cells=row.findall('td')
  if cells and 'Training Kit' in ''.join(cells[0].itertext()):clear(cells[1]);cells[1].text='Legacy item retained for save compatibility. Summary editing now requires a purchased Training Station and your own Secret Base.'
-E(doc.get_element_by_id('items-panel'),'p').text='Secret Base upgrades: Mauville Mart Expert M sells Training Station for 15,000 after badge 3; PC for 10,000 after badge 4; Resting Bed for 20,000 after badge 6 and Fly. Access services at your own base computer. Bed rest is once per nurse heal.'
+E(doc.get_element_by_id('items-panel'),'p').text='Secret Base upgrades: Mauville Mart Expert M sells Training Station for 15,000 after badge 3; PC for 10,000 after badge 4; Resting Bed for 20,000 after badge 6 and Fly. Place Train Station (Desks), Storage PC (Ornaments), and Resting Bed (Chairs) using the base decoration menu. Existing owners receive furniture when opening that menu; if a category is full, free a slot and reopen it. Interact with placed furniture for services; the original PC manages the base. Bed rest is once per nurse heal. Temporary graphics: small desk, TV, and comfort chair.'
 # Display order and every family-link label follow the same live regional order.
 container=cards[active[0]].getparent()
 assert all(cards[k].getparent() is container for k in active), 'Unexpected card grouping'

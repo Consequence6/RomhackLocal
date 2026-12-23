@@ -1907,5 +1907,41 @@ const struct Decoration gDecorations[] =
             "or a desk."),
         .tiles = DecorGfx_REGISTEEL_DOLL,
         .icon = {gDecorIcon_RegisteelDoll, gDecorIconPalette_RegisteelDoll},
-    }
+    },
+    [DECOR_AFTERLIGHT_TRAINING] =
+    {
+        .id = DECOR_AFTERLIGHT_TRAINING,
+        .name = _("TRAIN STATION"),
+        .permission = DECORPERM_SOLID_FLOOR,
+        .shape = DECORSHAPE_1x1,
+        .category = DECORCAT_DESK,
+        .price = 0,
+        .description = COMPOUND_STRING("Train your Pokemon."),
+        .tiles = DecorGfx_SMALL_DESK,
+        .icon = {NULL, NULL},
+    },
+    [DECOR_AFTERLIGHT_PC] =
+    {
+        .id = DECOR_AFTERLIGHT_PC,
+        .name = _("STORAGE PC"),
+        .permission = DECORPERM_SOLID_FLOOR,
+        .shape = DECORSHAPE_1x1,
+        .category = DECORCAT_ORNAMENT,
+        .price = 0,
+        .description = COMPOUND_STRING("Access your storage."),
+        .tiles = DecorGfx_TV,
+        .icon = {NULL, NULL},
+    },
+    [DECOR_AFTERLIGHT_BED] =
+    {
+        .id = DECOR_AFTERLIGHT_BED,
+        .name = _("RESTING BED"),
+        .permission = DECORPERM_SOLID_FLOOR,
+        .shape = DECORSHAPE_1x1,
+        .category = DECORCAT_CHAIR,
+        .price = 0,
+        .description = COMPOUND_STRING("Rest once per Center."),
+        .tiles = DecorGfx_COMFORT_CHAIR,
+        .icon = {NULL, NULL},
+    },
 };
