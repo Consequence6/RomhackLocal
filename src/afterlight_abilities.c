@@ -341,14 +341,35 @@ bool32 AfterlightTryInclement(enum BattlerId battler, enum Move move)
     return TRUE;
 }
 
+// Run after removeitem, using the response queue so a consumed stat berry's
+// primary queue and the triggering move's stat changes remain intact.
+bool32 AfterlightTryTreasureHoard(enum BattlerId battler, enum Item item, const u8 *nextInstr)
+{
+    if (item == ITEM_NONE || GetBattlerAbility(battler) != ABILITY_TREASURE_HOARD
+     || !IsBattlerAlive(battler) || AfterlightOpposingAbility(battler, ABILITY_UNNERVE))
+        return FALSE;
+
+    bool32 defense = gBattleMons[battler].statStages[STAT_DEF] < MAX_STAT_STAGE;
+    bool32 spDefense = gBattleMons[battler].statStages[STAT_SPDEF] < MAX_STAT_STAGE;
+    if (!defense && !spDefense)
+        return FALSE;
+
+    ClearOtherStatChangeValues(battler);
+    if (defense)
+        SetStatChange2(battler, STAT_DEF, 1);
+    if (spDefense)
+        SetStatChange2(battler, STAT_SPDEF, 1);
+    gEffectBattler = gBattlerAbility = gBattleScripting.battler = battler;
+    gLastUsedAbility = ABILITY_TREASURE_HOARD;
+    RecordAbilityBattle(battler, ABILITY_TREASURE_HOARD);
+    BattleScriptPush(nextInstr);
+    gBattlescriptCurrInstr = BattleScript_TreasureHoardActivates;
+    return TRUE;
+}
+
 void AfterlightRememberConsumedItem(enum BattlerId battler, enum Item item)
 {
     u32 trainer = GetBattlerTrainer(battler), slot = gBattlerPartyIndexes[battler];
-    if (GetBattlerAbility(battler) == ABILITY_TREASURE_HOARD && item != ITEM_NONE)
-    {
-        AfterlightDirectBoost(battler, STAT_DEF);
-        AfterlightDirectBoost(battler, STAT_SPDEF);
-    }
     if (!gBattleStruct->afterlightPickupUsed[trainer][slot] && GetBattlerAbility(battler) == ABILITY_PICKUP)
     {
         gBattleStruct->afterlightPickupItem[trainer][slot] = item;

@@ -4393,6 +4393,7 @@ static void Cmd_removeitem(void)
     enum BattlerId battler = GetBattlerForBattleScript(cmd->battler);
     enum Item itemId = gBattleMons[battler].item;
     bool32 scriptQueued;
+    bool32 consumedItem = FALSE;
 
     if (gBattleStruct->flungItem == FLUNG_ITEM_REMOVE)
     {
@@ -4412,7 +4413,10 @@ static void Cmd_removeitem(void)
     if (GetMoveEffect(gCurrentMove) != EFFECT_KNOCK_OFF
      && GetMoveEffect(gCurrentMove) != EFFECT_CORROSIVE_GAS
      && gBattleStruct->flungItem != FLUNG_ITEM_REMOVED)
+    {
         AfterlightRememberConsumedItem(battler, itemId);
+        consumedItem = TRUE;
+    }
 
     // Popped Air Balloon cannot be restored by ordinary Recycle.
     // Corroded items cannot be restored either.
@@ -4433,7 +4437,9 @@ static void Cmd_removeitem(void)
     MarkBattlerForControllerExec(battler);
 
     ClearBattlerItemEffectHistory(battler);
-    scriptQueued = TrySymbiosis(battler, itemId, cmd->nextInstr);
+    scriptQueued = consumedItem && AfterlightTryTreasureHoard(battler, itemId, cmd->nextInstr);
+    if (TrySymbiosis(battler, itemId, scriptQueued ? gBattlescriptCurrInstr : cmd->nextInstr))
+        scriptQueued = TRUE;
     if (TryCheekPouch(battler, itemId, scriptQueued ? gBattlescriptCurrInstr : cmd->nextInstr))
         scriptQueued = TRUE;
     if (!scriptQueued)

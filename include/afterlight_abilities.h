@@ -12,6 +12,7 @@ u32 AfterlightModifySpeed(enum BattlerId battler, enum Ability ability, u32 spee
 s32 AfterlightModifyPriority(enum BattlerId battler, enum Ability ability, enum Move move, s32 priority);
 bool32 AfterlightStickyActive(enum BattlerId battler);
 void AfterlightDelaySwitches(void);
+bool32 AfterlightTryTreasureHoard(enum BattlerId battler, enum Item item, const u8 *nextInstr);
 void AfterlightRememberConsumedItem(enum BattlerId battler, enum Item item);
 bool32 AfterlightEndTurnInfestation(enum BattlerId battler);
 bool32 AfterlightFoeStatusReaction(enum BattlerId attacker, enum Move move);
