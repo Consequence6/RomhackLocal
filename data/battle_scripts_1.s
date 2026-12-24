@@ -173,7 +173,7 @@ BattleScript_TarShotMessage::
 BattleScript_TreasureHoardActivates::
 	@ Symbiosis may have announced the donor before returning here.
 	copybyte gBattlerAbility, gEffectBattler
-	copybyte gBattleScripting.battler, gEffectBattler
+	copybyte sBATTLER, gEffectBattler
 	sethword gLastUsedAbility, ABILITY_TREASURE_HOARD
 	call BattleScript_AbilityPopUp
 	trybattlerstatchange BS_SCRIPTING, STAT_CHANGE_SECOND_QUEUE
