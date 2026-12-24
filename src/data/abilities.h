@@ -1806,8 +1806,8 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_ELECTRIC_SURGE] =
     {
-        .name = _("Electric Surge"),
-        .description = COMPOUND_STRING("Makes the field electrified."),
+        .name = _("Storm Bringer"),
+        .description = COMPOUND_STRING("Summons a thunderstorm."),
         .aiRating = 8,
     },
 
@@ -1820,8 +1820,8 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_MISTY_SURGE] =
     {
-        .name = _("Misty Surge"),
-        .description = COMPOUND_STRING("Makes the field misty."),
+        .name = _("Mist Bringer"),
+        .description = COMPOUND_STRING("Summons protective mist."),
         .aiRating = 8,
     },
 

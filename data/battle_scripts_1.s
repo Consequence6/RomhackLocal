@@ -3151,6 +3151,7 @@ BattleScript_WeatherAbilityActivates::
 	jumpifability BS_SCRIPTING, ABILITY_SAND_SPIT, BattleScript_SandSpitActivates
 	printfromtable gAbilityWeatherChangeStringId
 BattleScript_WeatherAbilityActivatesContinue:
+	callnative DrawTerrainTypeBattleBackground
 	jumpifbyte CMP_EQUAL, cMULTISTRING_CHOOSER, B_MSG_STARTED_OVERGROWTH, BattleScript_AfterlightOvergrowthActivate
 	waitstate
 	playanimation_var BS_BATTLER_0, sB_ANIM_ARG1
@@ -3197,6 +3198,7 @@ BattleScript_AfterlightOvergrowthContinues:
 	return
 
 BattleScript_WeatherFaded::
+	callnative DrawTerrainTypeBattleBackground
 	printfromtable gWeatherEndsStringIds
 	waitmessage B_WAIT_TIME_LONG
 	call BattleScript_ActivateWeatherAbilities
@@ -3237,6 +3239,7 @@ BattleScript_OverworldStatusStarts_TryActivations:
 	return
 
 BattleScript_OverworldWeatherStarts::
+	callnative DrawTerrainTypeBattleBackground
 	printfromtable gWeatherStartsStringIds
 	waitmessage B_WAIT_TIME_LONG
 	playanimation_var BS_BATTLER_0, sB_ANIM_ARG1
@@ -3244,6 +3247,7 @@ BattleScript_OverworldWeatherStarts::
 	end3
 
 BattleScript_OverworldSSWeatherStarts::
+	callnative DrawTerrainTypeBattleBackground
 	printfromtable gMoveWeatherChangeStringIds
 	waitmessage B_WAIT_TIME_LONG
 	playanimation_var BS_BATTLER_0, sB_ANIM_ARG1
@@ -4998,6 +5002,14 @@ BattleScript_MoveUsedPsychicTerrainPrevents::
 	waitmessage B_WAIT_TIME_LONG
 	return
 
+BattleScript_OvergrowthHeals::
+	playanimation BS_ATTACKER, B_ANIM_SIMPLE_HEAL
+	printstring STRINGID_OVERGROWTH_HEALS
+	waitmessage B_WAIT_TIME_LONG
+	healthbarupdate BS_ATTACKER
+	datahpupdate BS_ATTACKER, ASSURANCE_DOUBLE
+	return
+
 BattleScript_GrassyTerrainHeals::
 	playanimation BS_ATTACKER, B_ANIM_SIMPLE_HEAL
 	printstring STRINGID_GRASSYTERRAINHEALS
@@ -6003,6 +6015,7 @@ BattleScript_SymbiosisActivates::
 	return
 
 BattleScript_MoveEffectSetWeather::
+	callnative DrawTerrainTypeBattleBackground
 	playanimation 0, B_ANIM_MAX_SET_WEATHER
 	printfromtable gMoveWeatherChangeStringIds
 	waitmessage B_WAIT_TIME_LONG
@@ -6010,6 +6023,7 @@ BattleScript_MoveEffectSetWeather::
 	return
 
 BattleScript_MoveEffectSetTerrain::
+	jumpifhalfword CMP_COMMON_BITS, gBattleWeather, B_WEATHER_MIST | B_WEATHER_THUNDERSTORM, BattleScript_MoveEffectSetWeather
 	printfromtable gTerrainStringIds
 	waitmessage B_WAIT_TIME_LONG
 	playanimation BS_ATTACKER, B_ANIM_RESTORE_BG

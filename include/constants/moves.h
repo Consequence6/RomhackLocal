@@ -1021,4 +1021,8 @@ enum __attribute__((packed)) Move
 #define MOVE_RANDOM_TEACHABLE      (MOVES_COUNT_ALL + 1)
 #define MOVE_UNAVAILABLE 0xFFFF // Used for checks for moves affected by Disable, Mimic, etc.
 
+
+#define MOVE_MISTFALL MOVE_MISTY_TERRAIN
+#define MOVE_THUNDERSTORM MOVE_ELECTRIC_TERRAIN
+
 #endif  // GUARD_CONSTANTS_MOVES_H

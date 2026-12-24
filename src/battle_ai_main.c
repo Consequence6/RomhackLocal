@@ -2019,6 +2019,18 @@ static s32 AI_CheckBadMove(enum BattlerId battlerAtk, enum BattlerId battlerDef,
     case EFFECT_WEATHER:
         switch (GetMoveWeatherType(move))
         {
+        case BATTLE_WEATHER_MIST:
+            if (weather & (B_WEATHER_MIST | B_WEATHER_PRIMAL_ANY))
+                ADJUST_SCORE(-8);
+            break;
+        case BATTLE_WEATHER_THUNDERSTORM:
+            if (weather & (B_WEATHER_THUNDERSTORM | B_WEATHER_PRIMAL_ANY))
+                ADJUST_SCORE(-8);
+            break;
+        case BATTLE_WEATHER_OVERGROWTH:
+            if (weather & (B_WEATHER_OVERGROWTH | B_WEATHER_PRIMAL_ANY))
+                ADJUST_SCORE(-8);
+            break;
         case BATTLE_WEATHER_RAIN:
             if (weather & (B_WEATHER_RAIN | B_WEATHER_PRIMAL_ANY))
                 ADJUST_SCORE(-8);

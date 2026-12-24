@@ -749,4 +749,6 @@ extern const u8 BattleScript_TakeHeart[];
 
 extern const u8 BattleScript_TreasureHoardActivates[];
 
+extern const u8 BattleScript_OvergrowthHeals[];
+
 #endif // GUARD_BATTLE_SCRIPTS_H

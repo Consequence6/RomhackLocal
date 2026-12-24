@@ -15553,11 +15553,9 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
 
     [MOVE_MISTY_TERRAIN] =
     {
-        .name = COMPOUND_STRING("Misty Terrain"),
-        .description = COMPOUND_STRING(
-            "Covers the ground with mist\n"
-            "for 5 turns. Blocks status."),
-        .effect = EFFECT_TERRAIN,
+        .name = COMPOUND_STRING("Mistfall"),
+        .description = COMPOUND_STRING("Mist for 5 turns. Blocks\nstatus; weakens Dragons."),
+        .effect = EFFECT_WEATHER,
         .power = 0,
         .type = TYPE_FAIRY,
         .accuracy = 0,
@@ -15565,11 +15563,10 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .target = TARGET_FIELD,
         .priority = 0,
         .category = DAMAGE_CATEGORY_STATUS,
-        .argument = { .terrainType = B_TERRAIN_MISTY },
+        .argument = { .weatherType = BATTLE_WEATHER_MIST },
         .zMove = { .effect = Z_EFFECT_SPDEF_UP_1 },
         .ignoresProtect = TRUE,
         .mirrorMoveBanned = TRUE,
-        .skyBattleBanned = TRUE,
         .contestEffect = CONTEST_EFFECT_BETTER_WHEN_AUDIENCE_EXCITED, //CONTEST_EFFECT_EXCITES_AUDIENCE_MORE_IF_FIRST
         .contestCategory = CONTEST_CATEGORY_BEAUTY,
         .contestComboStarterId = COMBO_STARTER_MISTY_TERRAIN,
@@ -16176,11 +16173,9 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
 
     [MOVE_ELECTRIC_TERRAIN] =
     {
-        .name = COMPOUND_STRING("Electric Terrain"),
-        .description = COMPOUND_STRING(
-            "Electrifies the ground for\n"
-            "5 turns. Prevents sleep."),
-        .effect = EFFECT_TERRAIN,
+        .name = COMPOUND_STRING("Thunderstorm"),
+        .description = COMPOUND_STRING("Rain and lightning for\n5 turns. Prevents sleep."),
+        .effect = EFFECT_WEATHER,
         .power = 0,
         .type = TYPE_ELECTRIC,
         .accuracy = 0,
@@ -16188,11 +16183,10 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .target = TARGET_FIELD,
         .priority = 0,
         .category = DAMAGE_CATEGORY_STATUS,
-        .argument = { .terrainType = B_TERRAIN_ELECTRIC },
+        .argument = { .weatherType = BATTLE_WEATHER_THUNDERSTORM },
         .zMove = { .effect = Z_EFFECT_SPD_UP_1 },
         .ignoresProtect = TRUE,
         .mirrorMoveBanned = TRUE,
-        .skyBattleBanned = TRUE,
         .contestEffect = CONTEST_EFFECT_BETTER_WHEN_AUDIENCE_EXCITED, //CONTEST_EFFECT_EXCITES_AUDIENCE_MORE_IF_FIRST
         .contestCategory = CONTEST_CATEGORY_SMART,
         .contestComboStarterId = COMBO_STARTER_ELECTRIC_TERRAIN,

@@ -122,9 +122,20 @@ static bool32 HandleEndTurnWeatherDamage(enum BattlerId battler)
     switch (currBattleWeather)
     {
     case BATTLE_WEATHER_OVERGROWTH:
+        if (IS_BATTLER_ANY_TYPE(battler, TYPE_GRASS, TYPE_WATER, TYPE_BUG)
+         && IsBattlerAlive(battler) && !IsBattlerAtMaxHp(battler)
+         && !gBattleMons[battler].volatiles.healBlockTimer)
+        {
+            SetHealAmount(battler, max(1, GetNonDynamaxMaxHP(battler) / 16));
+            BattleScriptCall(BattleScript_OvergrowthHeals);
+            effect = TRUE;
+        }
+        break;
+    case BATTLE_WEATHER_MIST:
     case BATTLE_WEATHER_FOG:
     case BATTLE_WEATHER_STRONG_WINDS:
         break;
+    case BATTLE_WEATHER_THUNDERSTORM:
     case BATTLE_WEATHER_RAIN:
     case BATTLE_WEATHER_RAIN_PRIMAL:
     case BATTLE_WEATHER_RAIN_DOWNPOUR:

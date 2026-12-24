@@ -141,8 +141,8 @@ u32 AfterlightModifySpeed(enum BattlerId battler, enum Ability ability, u32 spee
         speed = speed * 3 / 2;
     if (ability == ABILITY_RAIN_DISH)
         speed = (weather & B_WEATHER_RAIN) ? speed * 3 / 4 : speed * 3 / 2;
-    if (ability != ABILITY_MAGMA_ARMOR && ability != ABILITY_LIMBER && weather & B_WEATHER_OVERGROWTH && !IS_BATTLER_OF_TYPE(battler, TYPE_GRASS))
-        speed = speed * 3 / 4;
+    if (ability != ABILITY_MAGMA_ARMOR && ability != ABILITY_LIMBER && weather & B_WEATHER_OVERGROWTH && !IS_BATTLER_ANY_TYPE(battler, TYPE_GRASS, TYPE_FLYING))
+        speed /= 2;
     return max(1, speed);
 }
 

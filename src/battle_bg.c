@@ -1359,7 +1359,11 @@ bool8 LoadChosenBattleElement(u8 caseId)
 
 void DrawTerrainTypeBattleBackground(void)
 {
-    if (gFieldTimers.terrain != B_TERRAIN_NONE)
+    if (gBattleWeather & B_WEATHER_MIST)
+        LoadMoveBg(gBattleTerrainInfo[B_TERRAIN_MISTY].battleBackground);
+    else if (gBattleWeather & B_WEATHER_OVERGROWTH)
+        LoadMoveBg(gBattleTerrainInfo[B_TERRAIN_GRASSY].battleBackground);
+    else if (gFieldTimers.terrain != B_TERRAIN_NONE)
         LoadMoveBg(gBattleTerrainInfo[gFieldTimers.terrain].battleBackground);
     else
         DrawMainBattleBackground();

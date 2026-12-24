@@ -292,6 +292,28 @@ const struct BattleWeatherInfo gBattleWeatherInfo[BATTLE_WEATHER_COUNT] = {
         .animation = B_ANIM_OVERGROWTH_CONTINUES,
         .type = BATTLE_WEATHER_OVERGROWTH,
     },
+    [BATTLE_WEATHER_MIST] =
+    {
+        .flag = B_WEATHER_MIST,
+        .rock = HOLD_EFFECT_DAMP_ROCK,
+        .abilityStartMessage = B_MSG_STARTED_MIST,
+        .moveStartMessage = B_MSG_STARTED_MIST_MOVE,
+        .endMessage = B_MSG_WEATHER_END_MIST,
+        .continuesMessage = B_MSG_WEATHER_TURN_MIST,
+        .animation = B_ANIM_FOG_CONTINUES,
+        .type = BATTLE_WEATHER_MIST,
+    },
+    [BATTLE_WEATHER_THUNDERSTORM] =
+    {
+        .flag = B_WEATHER_THUNDERSTORM,
+        .rock = HOLD_EFFECT_DAMP_ROCK,
+        .abilityStartMessage = B_MSG_STARTED_THUNDERSTORM,
+        .moveStartMessage = B_MSG_STARTED_THUNDERSTORM_MOVE,
+        .endMessage = B_MSG_WEATHER_END_THUNDERSTORM,
+        .continuesMessage = B_MSG_WEATHER_TURN_THUNDERSTORM,
+        .animation = B_ANIM_RAIN_CONTINUES,
+        .type = BATTLE_WEATHER_RAIN,
+    },
 };
 
 enum BattleWeather GetBattleWeather(u32 weather)
@@ -2108,6 +2130,15 @@ enum WeatherFailure TryChangeBattleWeather(enum BattlerId battler, u32 battleWea
             gBattleStruct->weatherDuration = 5;
     }
 
+    // Replacing weather also removes any legacy Misty/Electric terrain state.
+    if (gFieldTimers.terrain == B_TERRAIN_MISTY || gFieldTimers.terrain == B_TERRAIN_ELECTRIC)
+    {
+        gFieldTimers.terrain = B_TERRAIN_NONE;
+        gFieldTimers.terrainTimer = 0;
+        for (enum BattlerId i = 0; i < gBattlersCount; i++)
+            ResetParadoxTerrainStat(i);
+    }
+
     if (ability != ABILITY_NONE) // Weather started by Ability
     {
         gBattleCommunication[MULTISTRING_CHOOSER] = gBattleWeatherInfo[battleWeatherId].abilityStartMessage;
@@ -2129,6 +2160,9 @@ enum WeatherFailure TryChangeBattleWeather(enum BattlerId battler, u32 battleWea
 
 bool32 TryChangeBattleTerrain(enum BattlerId battler, enum BattleTerrain terrain)
 {
+    if (terrain == B_TERRAIN_MISTY || terrain == B_TERRAIN_ELECTRIC)
+        return TryChangeBattleWeather(battler, terrain == B_TERRAIN_MISTY ? BATTLE_WEATHER_MIST : BATTLE_WEATHER_THUNDERSTORM, ABILITY_NONE) == WEATHER_FAILURE_SUCCESS;
+
     if (terrain == B_TERRAIN_NONE || terrain == gFieldTimers.terrain)
         return FALSE;
 
@@ -2473,6 +2507,19 @@ static u32 GetFirstBattlerOnSide(enum BattleSide side)
 
 static inline bool32 SetStartingFieldTerrain(enum BattleTerrain terrain, u8 *timer, u16 time)
 {
+    if (terrain == B_TERRAIN_MISTY || terrain == B_TERRAIN_ELECTRIC)
+    {
+        u32 weather = terrain == B_TERRAIN_MISTY ? BATTLE_WEATHER_MIST : BATTLE_WEATHER_THUNDERSTORM;
+        gBattleWeather = gBattleWeatherInfo[weather].flag;
+        gBattleStruct->weatherDuration = time;
+        gFieldTimers.terrain = B_TERRAIN_NONE;
+        gFieldTimers.terrainTimer = 0;
+        gBattleCommunication[MULTISTRING_CHOOSER] = gBattleWeatherInfo[weather].moveStartMessage;
+        gBattleScripting.animArg1 = gBattleWeatherInfo[weather].animation;
+        BattleScriptPushCursorAndCallback(BattleScript_OverworldSSWeatherStarts);
+        return TRUE;
+    }
+
     if (gFieldTimers.terrain != terrain)
     {
         gBattleCommunication[MULTISTRING_CHOOSER] = gBattleTerrainInfo[terrain].startMessage;
@@ -2903,36 +2950,20 @@ bool32 TryFieldEffects(enum FieldEffectCases caseId)
             return effect;
         }
         break;
-    case FIELD_EFFECT_OVERWORLD_TERRAIN:   // terrain starting from overworld weather
-        if (B_THUNDERSTORM_TERRAIN == TRUE
-         && gFieldTimers.terrain != B_TERRAIN_ELECTRIC
-         && GetCurrentWeather() == WEATHER_RAIN_THUNDERSTORM)
-        {
-            // overworld weather started rain, so just do electric terrain anim
-            gFieldTimers.terrain = B_TERRAIN_ELECTRIC;
-            gFieldTimers.terrainTimer = 0;
-            gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_TERRAIN_SET_ELECTRIC;
-            BattleScriptPushCursorAndCallback(BattleScript_OverworldTerrain);
-            effect = TRUE;
-        }
-        else if (B_OVERWORLD_FOG >= GEN_8
-              && (GetCurrentWeather() == WEATHER_FOG_HORIZONTAL || GetCurrentWeather() == WEATHER_FOG_DIAGONAL)
-              && gFieldTimers.terrain != B_TERRAIN_MISTY)
-        {
-            gFieldTimers.terrain = B_TERRAIN_MISTY;
-            gFieldTimers.terrainTimer = 0;
-            gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_TERRAIN_SET_MISTY;
-            BattleScriptPushCursorAndCallback(BattleScript_OverworldTerrain);
-            effect = TRUE;
-        }
+    case FIELD_EFFECT_OVERWORLD_TERRAIN:
+        // Fog and thunderstorms are initialized as weather below.
         break;
     case FIELD_EFFECT_OVERWORLD_WEATHER:
         if (!(gBattleTypeFlags & BATTLE_TYPE_RECORDED))
         {
             switch (GetCurrentWeather())
             {
-            case WEATHER_RAIN:
             case WEATHER_RAIN_THUNDERSTORM:
+                gBattleWeather = B_WEATHER_THUNDERSTORM;
+                gBattleScripting.animArg1 = B_ANIM_RAIN_CONTINUES;
+                effect = TRUE;
+                break;
+            case WEATHER_RAIN:
             case WEATHER_DOWNPOUR:
                 if (!(gBattleWeather & B_WEATHER_RAIN))
                 {
@@ -2975,9 +3006,9 @@ bool32 TryFieldEffects(enum FieldEffectCases caseId)
                 break;
             case WEATHER_FOG_DIAGONAL:
             case WEATHER_FOG_HORIZONTAL:
-                if (B_OVERWORLD_FOG == GEN_4 && !(gBattleWeather & B_WEATHER_FOG))
+                if (!(gBattleWeather & B_WEATHER_MIST))
                 {
-                    gBattleWeather = B_WEATHER_FOG;
+                    gBattleWeather = B_WEATHER_MIST;
                     gBattleScripting.animArg1 = B_ANIM_FOG_CONTINUES;
                     effect = TRUE;
                 }
@@ -3386,27 +3417,12 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
                 effect++;
             break;
         case ABILITY_ELECTRIC_SURGE:
-            if (!shouldAbilityTrigger)
-                break;
-            if (TryChangeBattleTerrain(battler, B_TERRAIN_ELECTRIC))
-            {
-                BattleScriptCall(BattleScript_ElectricSurgeActivates);
+            if (shouldAbilityTrigger && TryChangeWeatherWithAbility(battler, BATTLE_WEATHER_THUNDERSTORM, ability))
                 effect++;
-            }
             break;
         case ABILITY_HADRON_ENGINE:
-            if (!shouldAbilityTrigger)
-                break;
-            if (gFieldTimers.terrain == B_TERRAIN_ELECTRIC)
-            {
-                BattleScriptCall(BattleScript_HadronEngineActivatesInTerrain);
+            if (shouldAbilityTrigger && TryChangeWeatherWithAbility(battler, BATTLE_WEATHER_THUNDERSTORM, ability))
                 effect++;
-            }
-            else if (TryChangeBattleTerrain(battler, B_TERRAIN_ELECTRIC))
-            {
-                BattleScriptCall(BattleScript_HadronEngineActivates);
-                effect++;
-            }
             break;
         case ABILITY_GRASSY_SURGE:
             if (!shouldAbilityTrigger)
@@ -3418,13 +3434,8 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
             }
             break;
         case ABILITY_MISTY_SURGE:
-            if (!shouldAbilityTrigger)
-                break;
-            if (TryChangeBattleTerrain(battler, B_TERRAIN_MISTY))
-            {
-                BattleScriptCall(BattleScript_MistySurgeActivates);
+            if (shouldAbilityTrigger && TryChangeWeatherWithAbility(battler, BATTLE_WEATHER_MIST, ability))
                 effect++;
-            }
             break;
         case ABILITY_PSYCHIC_SURGE:
             if (!shouldAbilityTrigger)
@@ -5051,7 +5062,7 @@ bool32 IsPsychicTerrainAffected(enum BattlerId battler, enum Ability ability, en
 
 bool32 IsMistyTerrainAffected(enum BattlerId battler, enum Ability ability, enum HoldEffect holdEffect, enum BattleTerrain currTerrain)
 {
-    return IsBattlerTerrainAffected(battler, ability, holdEffect, B_TERRAIN_MISTY, currTerrain);
+    return (GetWeather() & B_WEATHER_MIST) != 0;
 }
 
 bool32 IsGrassyTerrainAffected(enum BattlerId battler, enum Ability ability, enum HoldEffect holdEffect, enum BattleTerrain currTerrain)
@@ -5061,7 +5072,7 @@ bool32 IsGrassyTerrainAffected(enum BattlerId battler, enum Ability ability, enu
 
 bool32 IsElectricTerrainAffected(enum BattlerId battler, enum Ability ability, enum HoldEffect holdEffect, enum BattleTerrain currTerrain)
 {
-    return IsBattlerTerrainAffected(battler, ability, holdEffect, B_TERRAIN_ELECTRIC, currTerrain);
+    return (GetWeather() & B_WEATHER_THUNDERSTORM) != 0;
 }
 
 bool32 IsAnyTerrainAffected(enum BattlerId battler, enum Ability ability, enum HoldEffect holdEffect, enum BattleTerrain currTerrain)
@@ -6564,9 +6575,9 @@ static inline u32 CalcMoveBasePowerAfterModifiers(struct DamageContext *ctx)
         modifier = uq4_12_multiply(modifier, UQ_4_12(1.5));
     if (IsGrassyTerrainAffected(battlerAtk, ctx->abilities[battlerAtk], ctx->holdEffects[battlerAtk], ctx->terrain) && moveType == TYPE_GRASS)
         modifier = uq4_12_multiply(modifier, (B_TERRAIN_TYPE_BOOST >= GEN_8 ? UQ_4_12(1.3) : UQ_4_12(1.5)));
-    if (IsMistyTerrainAffected(battlerDef, ctx->abilities[battlerDef], ctx->holdEffects[battlerDef], ctx->terrain) && moveType == TYPE_DRAGON)
+    if ((ctx->weather & B_WEATHER_MIST) && moveType == TYPE_DRAGON)
         modifier = uq4_12_multiply(modifier, UQ_4_12(0.5));
-    if (IsElectricTerrainAffected(battlerAtk, ctx->abilities[battlerAtk], ctx->holdEffects[battlerAtk], ctx->terrain) && moveType == TYPE_ELECTRIC)
+    if ((ctx->weather & B_WEATHER_THUNDERSTORM) && moveType == TYPE_ELECTRIC)
         modifier = uq4_12_multiply(modifier, (B_TERRAIN_TYPE_BOOST >= GEN_8 ? UQ_4_12(1.3) : UQ_4_12(1.5)));
     if (IsPsychicTerrainAffected(battlerAtk, ctx->abilities[battlerAtk], ctx->holdEffects[battlerAtk], ctx->terrain) && moveType == TYPE_PSYCHIC)
         modifier = uq4_12_multiply(modifier, (B_TERRAIN_TYPE_BOOST >= GEN_8 ? UQ_4_12(1.3) : UQ_4_12(1.5)));
@@ -7040,7 +7051,7 @@ static inline u32 CalcAttackStat(struct DamageContext *ctx)
             modifier = uq4_12_multiply(modifier, GetParadoxAbilityModifier(battlerAtk, move, STAT_ATK, STAT_SPATK));
         break;
     case ABILITY_QUARK_DRIVE:
-        if (ctx->terrain == B_TERRAIN_ELECTRIC || gBattleMons[battlerAtk].volatiles.boosterEnergyActivated)
+        if ((ctx->weather & B_WEATHER_THUNDERSTORM) || gBattleMons[battlerAtk].volatiles.boosterEnergyActivated)
             modifier = uq4_12_multiply(modifier, GetParadoxAbilityModifier(battlerAtk, move, STAT_ATK, STAT_SPATK));
         break;
     case ABILITY_ORICHALCUM_PULSE:
@@ -7049,7 +7060,7 @@ static inline u32 CalcAttackStat(struct DamageContext *ctx)
            modifier = uq4_12_multiply(modifier, UQ_4_12(1.3333));
         break;
     case ABILITY_HADRON_ENGINE:
-        if (ctx->terrain == B_TERRAIN_ELECTRIC && IsBattleMoveSpecial(move))
+        if ((ctx->weather & B_WEATHER_THUNDERSTORM) && IsBattleMoveSpecial(move))
            modifier = uq4_12_multiply(modifier, UQ_4_12(1.3333));
         break;
     case ABILITY_FIRE_MANE:
@@ -7256,7 +7267,7 @@ static inline u32 CalcDefenseStat(struct DamageContext *ctx)
             modifier = uq4_12_multiply(modifier, GetParadoxAbilityModifier(battlerDef, move, STAT_DEF, STAT_SPDEF));
         break;
     case ABILITY_QUARK_DRIVE:
-        if (ctx->terrain == B_TERRAIN_ELECTRIC || gBattleMons[battlerDef].volatiles.boosterEnergyActivated)
+        if ((ctx->weather & B_WEATHER_THUNDERSTORM) || gBattleMons[battlerDef].volatiles.boosterEnergyActivated)
             modifier = uq4_12_multiply(modifier, GetParadoxAbilityModifier(battlerDef, move, STAT_DEF, STAT_SPDEF));
         break;
     default:
@@ -7381,6 +7392,14 @@ static uq4_12_t GetWeatherDamageModifier(struct DamageContext *ctx)
 {
     if (ctx->abilities[ctx->battlerAtk] == ABILITY_MAGMA_ARMOR || ctx->abilities[ctx->battlerDef] == ABILITY_MAGMA_ARMOR)
         return UQ_4_12(1.0);
+    if (ctx->weather & B_WEATHER_OVERGROWTH)
+    {
+        if (ctx->moveType == TYPE_GRASS)
+            return UQ_4_12(1.3);
+        if (ctx->moveType == TYPE_FLYING)
+            return UQ_4_12(0.7);
+        return UQ_4_12(1.0);
+    }
     u32 attackerWeather = GetAttackerWeather(ctx->holdEffects[ctx->battlerAtk], ctx->abilities[ctx->battlerAtk], ctx->weather);
     if ((attackerWeather | ctx->weather) == B_WEATHER_NONE)
         return UQ_4_12(1.0);// This early exit helps limit AI thinking time
