@@ -121,10 +121,9 @@ EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
 
-SPECIES_PUPPETRICK
+SPECIES_BATHYSBELL
 Level: 54
-Ability: Cursed Body
-EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Careful
 
@@ -156,19 +155,17 @@ EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
 
-SPECIES_PUPPETRICK
+SPECIES_CHROMATOX
 Level: 54
-Ability: Cursed Body
-EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Careful
+Nature: Modest
 
-SPECIES_LURKINGER
+SPECIES_AQUAPIR
 Level: 55
-Ability: Stakeout
-EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Timid
+Nature: Modest
 
 SPECIES_MARSHESTY
 Level: 56
@@ -199,10 +196,9 @@ EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Jolly
 
-Lurkinger
+SPECIES_CRYOBRA
 Level: 55
-Ability: Stakeout
-EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
@@ -227,18 +223,17 @@ EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
 
-Lurkinger
+SPECIES_WRECKQUIEM
 Level: 55
-Ability: Stakeout
-EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
+EVs: 80 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Timid
+Nature: Adamant
 
-Aquapir
+SPECIES_SMOGRE
 Level: 56
-EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 80 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Modest
+Nature: Bold
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_1 ===
 Name: GRUNT
@@ -255,12 +250,11 @@ EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Careful
 
-Lurkinger
+SPECIES_BATHYSBELL
 Level: 64
-Ability: Stakeout
-EVs: 0 HP / 0 Atk / 0 Def / 100 SpA / 0 SpD / 92 Spe
+EVs: 96 HP / 0 Atk / 0 Def / 0 SpA / 96 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Timid
+Nature: Careful
 
 Parroreef
 Level: 64
@@ -283,16 +277,14 @@ EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Careful
 
-Lurkinger
+SPECIES_WRECKQUIEM
 Level: 64
-Ability: Stakeout
-EVs: 0 HP / 0 Atk / 0 Def / 100 SpA / 0 SpD / 92 Spe
+EVs: 96 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Timid
+Nature: Adamant
 
-SPECIES_FROSTERN
+SPECIES_CRYOBRA
 Level: 64
-Ability: ABILITY_BLAZE
 EVs: 0 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 96 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Timid
@@ -312,12 +304,11 @@ EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
 
-SPECIES_BOREALISK
+SPECIES_LANTIDE
 Level: 64
-Ability: Torrent
-EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 96 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Modest
+Nature: Timid
 
 Marshesty
 Level: 64
@@ -481,12 +472,11 @@ EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Jolly
 
-Lurkinger
+SPECIES_GALVANOX
 Level: 64
-Ability: Stakeout
-EVs: 0 HP / 0 Atk / 0 Def / 100 SpA / 0 SpD / 92 Spe
+EVs: 96 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Timid
+Nature: Modest
 
 SPECIES_BOREALISK
 Level: 64
@@ -532,11 +522,11 @@ EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Nature: Hardy
 
-SPECIES_BRIARKIT
+SPECIES_SIPHLET
 Level: 14
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-Nature: Hardy
+Nature: Modest
 
 Baitkit
 Level: 15
@@ -566,12 +556,11 @@ EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Careful
 
-SPECIES_PARROREEF
+SPECIES_UMBRAVOLT
 Level: 47
-Ability: Strong Jaw
-EVs: 68 HP / 60 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 64 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-Nature: Adamant
+Nature: Modest
 
 Lantide
 Level: 48
@@ -601,9 +590,9 @@ EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Modest
 
-SPECIES_VULPITHORN
+SPECIES_MAGPILLAGE
 Level: 48
-EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
+EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Jolly
 
@@ -616,11 +605,11 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_AQUAPIR
+SPECIES_CRYOBRA
 Level: 45
-EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 64 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-Nature: Modest
+Nature: Timid
 
 SPECIES_PUPPETRICK
 Level: 47
@@ -706,11 +695,11 @@ EVs: 52 HP / 0 Atk / 44 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Impish
 
-Incensage
+SPECIES_MARIONOX
 Level: 40
-EVs: 52 HP / 0 Atk / 0 Def / 44 SpA / 0 SpD / 0 Spe
+EVs: 48 HP / 0 Atk / 0 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-Nature: Modest
+Nature: Careful
 
 === TRAINER_GRUNT_MT_PYRE_1 ===
 Name: GRUNT
@@ -727,12 +716,11 @@ EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
 
-SPECIES_MARSHESTY
+SPECIES_LANTIDE
 Level: 55
-Ability: Rain Dish
-EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Modest
+Nature: Timid
 
 Nautalisk
 Level: 56
@@ -761,12 +749,11 @@ EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
 
-SPECIES_MARSHESTY
+SPECIES_WRECKQUIEM
 Level: 56
-Ability: Rain Dish
-EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
+EVs: 80 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Modest
+Nature: Adamant
 
 Aquapir
 Level: 56
@@ -789,12 +776,11 @@ EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
 
-Orthauger
+SPECIES_BATHYSBELL
 Level: 56
-Ability: Earth Eater
-EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Impish
+Nature: Careful
 
 === TRAINER_GRUNT_WEATHER_INST_4 ===
 Name: GRUNT
@@ -846,9 +832,9 @@ EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Careful
 
-SPECIES_BOREALISK
+SPECIES_STRATOVOLT
 Level: 56
-EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
@@ -867,12 +853,11 @@ EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
 
-Lurkinger
+SPECIES_GALVANOX
 Level: 55
-Ability: Stakeout
-EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Timid
+Nature: Modest
 
 Dreadgulp
 Level: 56
@@ -913,7 +898,7 @@ Class: Aqua Admin
 Pic: Aqua Admin M
 Gender: Male
 Music: Aqua
-Items: Super Potion
+Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
@@ -1075,7 +1060,7 @@ Class: Aqua Leader
 Pic: Aqua Leader Archie
 Gender: Male
 Music: Aqua
-Items: Super Potion / Super Potion
+Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
@@ -2234,7 +2219,7 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Full Restore
+Items: Super Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
@@ -2272,7 +2257,7 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Full Restore
+Items: Super Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
@@ -2538,7 +2523,7 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Hyper Potion
+Items: Super Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
@@ -2602,7 +2587,7 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
@@ -2632,7 +2617,7 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
@@ -2796,7 +2781,7 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Cool
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
@@ -2833,7 +2818,7 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Cool
-Items: Full Restore
+Items: Super Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
@@ -2902,7 +2887,7 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Cool
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
@@ -3170,7 +3155,7 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Cool
-Items: Hyper Potion
+Items: Super Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
@@ -3230,7 +3215,7 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Cool
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
@@ -3258,7 +3243,7 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Cool
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
@@ -3540,7 +3525,7 @@ Class: Lady
 Pic: Lady
 Gender: Female
 Music: Female
-Items: Full Restore
+Items: Potion
 Double Battle: No
 AI: Check Bad Move
 
@@ -3597,11 +3582,11 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_PUMIMP
+SPECIES_CAIRNLET
 Level: 33
-EVs: 52 HP / 0 Atk / 0 Def / 44 SpA / 0 SpD / 0 Spe
+EVs: 48 HP / 0 Atk / 48 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-Nature: Modest
+Nature: Bold
 
 SPECIES_COILKIND
 Level: 35
@@ -3635,7 +3620,7 @@ Class: Lady
 Pic: Lady
 Gender: Female
 Music: Female
-Items: Full Restore
+Items: Potion
 Double Battle: No
 AI: Check Bad Move
 
@@ -3733,7 +3718,7 @@ Class: Lady
 Pic: Lady
 Gender: Female
 Music: Female
-Items: Full Restore
+Items: Super Potion
 Double Battle: No
 AI: Check Bad Move
 
@@ -3759,7 +3744,7 @@ Class: Lady
 Pic: Lady
 Gender: Female
 Music: Female
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Check Bad Move
 
@@ -3781,7 +3766,7 @@ Class: Lady
 Pic: Lady
 Gender: Female
 Music: Female
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Check Bad Move
 
@@ -3804,7 +3789,7 @@ Class: Lady
 Pic: Lady
 Gender: Female
 Music: Female
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Check Bad Move
 
@@ -4157,7 +4142,7 @@ Class: Rich Boy
 Pic: Rich Boy
 Gender: Male
 Music: Rich
-Items: Full Restore
+Items: Potion
 Double Battle: No
 AI: Check Bad Move
 
@@ -4240,7 +4225,7 @@ Class: Rich Boy
 Pic: Rich Boy
 Gender: Male
 Music: Rich
-Items: Full Restore
+Items: Super Potion
 Double Battle: No
 AI: Check Bad Move
 
@@ -4262,7 +4247,7 @@ Class: Rich Boy
 Pic: Rich Boy
 Gender: Male
 Music: Rich
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Check Bad Move
 
@@ -4284,7 +4269,7 @@ Class: Rich Boy
 Pic: Rich Boy
 Gender: Male
 Music: Rich
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Check Bad Move
 
@@ -4307,7 +4292,7 @@ Class: Rich Boy
 Pic: Rich Boy
 Gender: Male
 Music: Rich
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Check Bad Move
 
@@ -4427,10 +4412,9 @@ EVs: 32 HP / 32 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Adamant
 
-SPECIES_ONSENIAN
+SPECIES_MARIONOX
 Level: 33
-Ability: Thick Fat
-EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
+EVs: 32 HP / 0 Atk / 0 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Careful
 
@@ -5708,11 +5692,11 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Lurkinger
+SPECIES_UMBRAVOLT
 Level: 54
-EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Timid
+Nature: Modest
 
 SPECIES_NAUTALISK
 Level: 56
@@ -5721,11 +5705,11 @@ EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
-SPECIES_PUPPETRICK
+SPECIES_PARROREEF
 Level: 56
-EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
+EVs: 80 HP / 80 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Careful
+Nature: Adamant
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_8 ===
 Name: GRUNT
@@ -5742,18 +5726,17 @@ EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Jolly
 
-SPECIES_MARSHESTY
+SPECIES_ETOUFFAERIE
 Level: 56
-Ability: Rain Dish
-EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
-Magpillage
+SPECIES_PARASOLUS
 Level: 56
-EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Jolly
+Nature: Modest
 
 === TRAINER_SHAWN ===
 Name: SHAWN
@@ -16432,7 +16415,7 @@ Class: Pkmn Ranger
 Pic: Pokemon Ranger M
 Gender: Male
 Music: Cool
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
@@ -16458,7 +16441,7 @@ Class: Pkmn Ranger
 Pic: Pokemon Ranger M
 Gender: Male
 Music: Cool
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
@@ -16493,7 +16476,7 @@ Class: Pkmn Ranger
 Pic: Pokemon Ranger M
 Gender: Male
 Music: Cool
-Items: Full Restore
+Items: Super Potion
 Double Battle: No
 AI: Basic Trainer
 
@@ -16541,7 +16524,7 @@ Class: Pkmn Ranger
 Pic: Pokemon Ranger M
 Gender: Male
 Music: Cool
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
@@ -16563,7 +16546,7 @@ Class: Pkmn Ranger
 Pic: Pokemon Ranger M
 Gender: Male
 Music: Cool
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
@@ -16585,7 +16568,7 @@ Class: Pkmn Ranger
 Pic: Pokemon Ranger M
 Gender: Male
 Music: Cool
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
@@ -16607,7 +16590,7 @@ Class: Pkmn Ranger
 Pic: Pokemon Ranger M
 Gender: Male
 Music: Cool
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
@@ -16629,7 +16612,7 @@ Class: Pkmn Ranger
 Pic: Pokemon Ranger F
 Gender: Female
 Music: Cool
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
@@ -16658,7 +16641,7 @@ Class: Pkmn Ranger
 Pic: Pokemon Ranger F
 Gender: Female
 Music: Cool
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
@@ -16686,7 +16669,7 @@ Class: Pkmn Ranger
 Pic: Pokemon Ranger F
 Gender: Female
 Music: Cool
-Items: Full Restore
+Items: Super Potion
 Double Battle: No
 AI: Basic Trainer
 
@@ -16726,7 +16709,7 @@ Class: Pkmn Ranger
 Pic: Pokemon Ranger F
 Gender: Female
 Music: Cool
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
@@ -16752,7 +16735,7 @@ Class: Pkmn Ranger
 Pic: Pokemon Ranger F
 Gender: Female
 Music: Cool
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
@@ -16774,7 +16757,7 @@ Class: Pkmn Ranger
 Pic: Pokemon Ranger F
 Gender: Female
 Music: Cool
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
@@ -16796,7 +16779,7 @@ Class: Pkmn Ranger
 Pic: Pokemon Ranger F
 Gender: Female
 Music: Cool
-Items: Full Restore
+Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
@@ -16854,18 +16837,17 @@ EVs: 0 HP / 0 Atk / 0 Def / 100 SpA / 0 SpD / 92 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Timid
 
-SPECIES_VULPITHORN
+SPECIES_DRACOVORE
 Level: 62
-EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
+EVs: 0 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 96 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-Nature: Jolly
+Nature: Adamant
 
-SPECIES_BOREALISK
+SPECIES_SMOGRE
 Level: 64
-Ability: Torrent
-EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
+EVs: 96 HP / 0 Atk / 96 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Modest
+Nature: Bold
 
 SPECIES_PUPPETRICK
 Level: 64
@@ -16930,18 +16912,17 @@ EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Careful
 
-SPECIES_LURKINGER
+SPECIES_NIGHTWIGHT
 Level: 55
-Ability: Stakeout
-EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
-SPECIES_VULPITHORN
+SPECIES_SMOGRE
 Level: 56
-EVs: 0 HP / 84 Atk / 0 Def / 0 SpA / 0 SpD / 76 Spe
+EVs: 80 HP / 0 Atk / 80 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Jolly
+Nature: Bold
 
 === TRAINER_GRUNT_JAGGED_PASS ===
 Name: GRUNT
@@ -16979,11 +16960,11 @@ EVs: 32 HP / 32 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Adamant
 
-Boribble
+SPECIES_MONOLYTH
 Level: 35
-EVs: 36 HP / 0 Atk / 28 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 32 HP / 0 Atk / 0 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
-Nature: Impish
+Nature: Calm
 
 === TRAINER_MARC ===
 Name: MARC
@@ -17223,11 +17204,11 @@ EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Jolly
 
-SPECIES_ONSENIAN
+SPECIES_LURKINGER
 Level: 35
-EVs: 32 HP / 0 Atk / 16 Def / 0 SpA / 16 SpD / 0 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 32 SpA / 0 SpD / 32 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
-Nature: Careful
+Nature: Timid
 
 === TRAINER_CLARENCE ===
 Name: CLARENCE
@@ -17439,12 +17420,11 @@ EVs: 0 HP / 0 Atk / 0 Def / 52 SpA / 0 SpD / 44 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Timid
 
-Frostern
+SPECIES_BARROWRAITH
 Level: 38
-Ability: Blaze
-EVs: 0 HP / 0 Atk / 0 Def / 52 SpA / 0 SpD / 44 Spe
+EVs: 48 HP / 0 Atk / 0 Def / 48 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
-Nature: Timid
+Nature: Modest
 
 Frillignite
 Level: 40
@@ -17467,11 +17447,11 @@ EVs: 52 HP / 0 Atk / 44 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Impish
 
-Incensage
+SPECIES_LURKINGER
 Level: 40
-EVs: 52 HP / 0 Atk / 0 Def / 44 SpA / 0 SpD / 0 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 48 SpA / 0 SpD / 48 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-Nature: Modest
+Nature: Timid
 
 === TRAINER_GRUNT_SPACE_CENTER_5 ===
 Name: GRUNT
@@ -17482,11 +17462,11 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Ventisect
+SPECIES_MARIONOX
 Level: 41
-EVs: 52 HP / 0 Atk / 0 Def / 44 SpA / 0 SpD / 0 Spe
+EVs: 48 HP / 0 Atk / 0 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-Nature: Modest
+Nature: Careful
 
 Caldogre
 Level: 40
@@ -17503,11 +17483,11 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Pyroscale
+SPECIES_OBSCIDIAN
 Level: 41
-EVs: 52 HP / 0 Atk / 44 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 48 HP / 0 Atk / 0 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-Nature: Impish
+Nature: Careful
 
 Orthauger
 Level: 39
@@ -17544,12 +17524,11 @@ EVs: 52 HP / 0 Atk / 0 Def / 0 SpA / 44 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Nature: Calm
 
-Sandglassel
+SPECIES_MONOLYTH
 Level: 39
-Ability: Sand Stream
-EVs: 0 HP / 0 Atk / 0 Def / 52 SpA / 0 SpD / 44 Spe
+EVs: 48 HP / 0 Atk / 0 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-Nature: Timid
+Nature: Calm
 
 Incensage
 Level: 40
@@ -17720,11 +17699,11 @@ EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 Nature: Timid
 
-SPECIES_VULPITHORN
+SPECIES_BATHYSBELL
 Level: 47
-EVs: 0 HP / 68 Atk / 0 Def / 0 SpA / 0 SpD / 60 Spe
+EVs: 64 HP / 0 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-Nature: Jolly
+Nature: Careful
 
 SPECIES_PUPPETRICK
 Level: 48
@@ -17858,7 +17837,7 @@ Class: Magma Leader
 Pic: Magma Leader Maxie
 Gender: Male
 Music: Magma
-Items: Super Potion / Super Potion
+Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
@@ -20827,7 +20806,7 @@ Class: Lady
 Pic: Lady
 Gender: Female
 Music: Female
-Items: Full Restore
+Items: Potion
 Double Battle: No
 AI: Check Bad Move
 
@@ -21682,12 +21661,11 @@ EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Impish
 
-SPECIES_PYROSCALE
+SPECIES_PUPPETRICK
 Level: 55
-Ability: Flame Body
-EVs: 84 HP / 0 Atk / 76 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Impish
+Nature: Careful
 
 SPECIES_SLUMBERWIGHT
 Level: 56
@@ -22958,7 +22936,7 @@ Class: Leader
 Pic: Leader Roxanne
 Gender: Female
 Music: Female
-Items: Full Restore / Full Restore / Full Restore
+Items: Hyper Potion / Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
@@ -23261,7 +23239,7 @@ Class: Leader
 Pic: Leader Brawly
 Gender: Male
 Music: Male
-Items: Full Restore / Full Restore / Full Restore
+Items: Hyper Potion / Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
@@ -23565,7 +23543,7 @@ Class: Leader
 Pic: Leader Wattson
 Gender: Male
 Music: Male
-Items: Full Restore / Full Restore / Full Restore
+Items: Hyper Potion / Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
@@ -23869,7 +23847,7 @@ Class: Leader
 Pic: Leader Flannery
 Gender: Female
 Music: Female
-Items: Full Restore / Full Restore / Full Restore
+Items: Hyper Potion / Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
