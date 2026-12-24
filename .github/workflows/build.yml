@@ -1,4 +1,4 @@
-name: CI
+name: Update Build
 run-name: v0.2.5.3
 
 on:
@@ -203,6 +203,15 @@ jobs:
 
       - name: Check that SUMMARY.md includes markdown doc files
         run: python3 .github/docs_validate/inclusive_summary.py
+
+  pokedex:
+    name: Update Pokédex website
+    if: github.actor != 'allcontributors[bot]' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pokedex-pages.yml
 
   allcontributors:
     if: github.actor == 'allcontributors[bot]'

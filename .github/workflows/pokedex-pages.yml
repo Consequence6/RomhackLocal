@@ -1,19 +1,7 @@
 name: Pokédex website
 run-name: Update Afterlight Pokédex website
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'web/**'
-      - 'tools/build_pokedex_site.py'
-      - 'src/data/**'
-      - 'graphics/pokemon/**'
-      - 'include/constants/pokedex.h'
-      - 'docs/afterlight_patch_notes.md'
-      - 'docs/afterlight_commit_index.txt'
-      - 'VERSION'
-      - '.github/workflows/pokedex-pages.yml'
-  workflow_dispatch:
+  workflow_call:
 permissions:
   contents: read
   pages: write
