@@ -2053,12 +2053,15 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-SPECIES_FORSAKNIT
+SPECIES_BRAMBUNNY
 Level: 38
-Ability: ABILITY_FLUFFY
-EVs: 96 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 0 Spe
+EVs: 0 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 96 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Modest
+Nature: Jolly
+- Quick Attack
+- Seed Bomb
+- U Turn
+- Low Sweep
 
 Toxique
 Level: 39
@@ -2135,12 +2138,11 @@ EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Careful
 
-Holleroy
+SPECIES_FORSAKNIT
 Level: 41
-Ability: Scrappy
-EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
+EVs: 96 HP / 0 Atk / 0 Def / 0 SpA / 96 SpD / 0 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-Nature: Jolly
+Nature: Calm
 
 === TRAINER_BERKE ===
 Name: BERKE
@@ -2699,12 +2701,11 @@ EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Impish
 
-Holleroy
+SPECIES_TEMPRAFORM
 Level: 41
-Ability: Scrappy
-EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
+EVs: 96 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 0 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-Nature: Jolly
+Nature: Modest
 
 === TRAINER_ALEXIA ===
 Name: ALEXIA
@@ -2716,12 +2717,11 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
-Smouldust
+SPECIES_POSSHELL
 Level: 38
-Ability: Overcoat
-EVs: 0 HP / 0 Atk / 0 Def / 100 SpA / 0 SpD / 92 Spe
+EVs: 96 HP / 0 Atk / 96 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Timid
+Nature: Impish
 
 SPECIES_FORSAKNIT
 Level: 40
@@ -2754,12 +2754,15 @@ EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Jolly
 
-Toxique
+SPECIES_RATAPULT
 Level: 39
-Ability: Stench
-EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
+EVs: 0 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 96 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Careful
+Nature: Jolly
+- Quick Attack
+- Drain Punch
+- Bulk Up
+- U Turn
 
 Smouldust
 Level: 40
@@ -3552,12 +3555,11 @@ Items: Full Restore
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_SILICELLE
+SPECIES_NAUTALISK
 Level: 66
-Ability: Solid Rock
-EVs: 96 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 96 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Adamant
+Nature: Timid
 
 Lantide
 Level: 67
@@ -3647,12 +3649,11 @@ Items: Full Restore
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_SILICELLE
+SPECIES_ETOUFFAERIE
 Level: 66
-Ability: Solid Rock
-EVs: 96 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 96 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Adamant
+Nature: Modest
 
 Marshesty
 Level: 67
@@ -3928,12 +3929,11 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_SILICELLE
+SPECIES_THERMACAQUE
 Level: 66
-Ability: Solid Rock
-EVs: 96 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 96 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Adamant
+Nature: Modest
 
 Marshesty
 Level: 67
@@ -3958,10 +3958,9 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Dracovore
+SPECIES_DREADGULP
 Level: 66
-Ability: Strong Jaw
-EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 96 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Adamant
 
@@ -3972,12 +3971,11 @@ EVs: 0 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 96 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Timid
 
-Borealisk
+SPECIES_SKIMURAI
 Level: 68
-Ability: Torrent
-EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
+EVs: 0 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 96 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Modest
+Nature: Jolly
 
 === TRAINER_OLIVIA ===
 Name: OLIVIA
@@ -3988,19 +3986,17 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_MIRRORGUE
+SPECIES_PARROREEF
 Level: 66
-Ability: Magic Bounce
 EVs: 96 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Adamant
 
-SPECIES_SILICELLE
+SPECIES_LANTIDE
 Level: 67
-Ability: Solid Rock
-EVs: 96 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 96 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Adamant
+Nature: Timid
 
 Aquapir
 Level: 68
@@ -4009,12 +4005,11 @@ EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Modest
 
-SPECIES_LACEARACH
+SPECIES_PARASOLUS
 Level: 68
-Ability: ABILITY_SWARM
-EVs: 96 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 96 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Adamant
+Nature: Modest
 
 === TRAINER_TIFFANY ===
 Name: TIFFANY
@@ -4025,12 +4020,11 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_UMBRAVOLT
+SPECIES_SKIMURAI
 Level: 66
-Ability: Volt Absorb
-EVs: 0 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 96 Spe
+EVs: 0 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 96 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Timid
+Nature: Jolly
 
 Parasolus
 Level: 67
@@ -4039,12 +4033,11 @@ EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Careful
 
-Dracovore
+SPECIES_THERMACAQUE
 Level: 68
-Ability: Strong Jaw
-EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 96 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Adamant
+Nature: Modest
 
 === TRAINER_JESSICA_2 ===
 Name: JESSICA
@@ -5670,12 +5663,11 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_BRISTORM
+SPECIES_COILKIND
 Level: 27
-Ability: ABILITY_STATIC
 EVs: 16 HP / 0 Atk / 0 Def / 16 SpA / 0 SpD / 0 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-Nature: Adamant
+Nature: Modest
 
 SPECIES_PYRAM
 Level: 29
@@ -5973,10 +5965,9 @@ EVs: 0 HP / 16 Atk / 0 Def / 16 SpA / 0 SpD / 32 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Naive
 
-SPECIES_VENTISECT
+SPECIES_COILKIND
 Level: 35
-Ability: White Smoke
-EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
+EVs: 32 HP / 0 Atk / 0 Def / 32 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Modest
 
@@ -6001,10 +5992,9 @@ EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Modest
 
-SPECIES_SMOULDUST
+SPECIES_WICKRIME
 Level: 35
-Ability: Overcoat
-EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 32 SpA / 0 SpD / 32 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Timid
 
@@ -6058,11 +6048,11 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Smouldust
+SPECIES_CENSPRIG
 Level: 34
-EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
+EVs: 32 HP / 0 Atk / 0 Def / 32 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-Nature: Timid
+Nature: Modest
 
 SPECIES_VENTISECT
 Level: 35
@@ -6071,11 +6061,11 @@ EVs: 36 HP / 0 Atk / 0 Def / 28 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Modest
 
-SPECIES_PYROETTE
+SPECIES_CHLORAFLORA
 Level: 36
-EVs: 0 HP / 16 Atk / 0 Def / 16 SpA / 0 SpD / 32 Spe
+EVs: 32 HP / 0 Atk / 0 Def / 32 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
-Nature: Naive
+Nature: Modest
 
 === TRAINER_BERNIE_1 ===
 Name: BERNIE
@@ -6837,12 +6827,11 @@ EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Calm
 
-Coronova
+SPECIES_INCENSAGE
 Level: 65
-Ability: Levitate
-EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-Nature: Careful
+Nature: Modest
 
 Asteraye
 Level: 65
@@ -6895,10 +6884,9 @@ EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
-Asteraye
+SPECIES_PSYNAPSE
 Level: 64
-Ability: Illuminate
-EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Timid
 
@@ -7153,12 +7141,11 @@ EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
 
-Asteraye
+SPECIES_MASQUILE
 Level: 64
-Ability: Illuminate
-EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Timid
+Nature: Calm
 
 Globicle
 Level: 65
@@ -7167,11 +7154,11 @@ EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Modest
 
-Coronova
+SPECIES_DJINOLITH
 Level: 65
-EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-Nature: Careful
+Nature: Modest
 
 === TRAINER_SAMANTHA ===
 Name: SAMANTHA
@@ -7182,11 +7169,11 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Mnemonarch
+SPECIES_PSYNAPSE
 Level: 63
-EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Adamant
+Nature: Timid
 
 Globicle
 Level: 64
@@ -7216,12 +7203,11 @@ EVs: 84 HP / 0 Atk / 0 Def / 0 SpA / 76 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Calm
 
-Coronova
+SPECIES_DELIRIELLE
 Level: 64
-Ability: Levitate
-EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Careful
+Nature: Modest
 
 SPECIES_MNEMONARCH
 Level: 65
@@ -9573,12 +9559,11 @@ EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Adamant
 
-SPECIES_BRISTORM
+SPECIES_HISSPER
 Level: 29
-Ability: ABILITY_STATIC
-EVs: 20 HP / 0 Atk / 12 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 16 SpA / 0 SpD / 16 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-Nature: Adamant
+Nature: Timid
 
 === TRAINER_QUINCY ===
 Name: QUINCY
@@ -11647,11 +11632,11 @@ EVs: 0 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 64 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Timid
 
-SPECIES_MANTAKITE
+SPECIES_CAPOWING
 Level: 54
-EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
+EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Timid
+Nature: Jolly
 
 === TRAINER_HUMBERTO ===
 Name: HUMBERTO
@@ -11744,11 +11729,11 @@ EVs: 64 HP / 0 Atk / 32 Def / 0 SpA / 32 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Nature: Careful
 
-Mantakite
+SPECIES_AURORACLE
 Level: 54
-EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
+EVs: 64 HP / 0 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Timid
+Nature: Calm
 
 === TRAINER_COLIN ===
 Name: COLIN
@@ -14414,12 +14399,11 @@ EVs: 0 HP / 36 Atk / 0 Def / 0 SpA / 0 SpD / 28 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Nature: Jolly
 
-SPECIES_SNEAKAT
+SPECIES_PUMIMP
 Level: 35
-Ability: ABILITY_INTIMIDATE
-EVs: 32 HP / 32 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 32 HP / 0 Atk / 0 Def / 32 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
-Nature: Adamant
+Nature: Modest
 
 SPECIES_CALDOGRE
 Level: 36
@@ -14443,17 +14427,15 @@ EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Modest
 
-SPECIES_RIVETILE
+SPECIES_AQUAPIR
 Level: 67
-Ability: ABILITY_LIGHT_METAL
-EVs: 0 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 96 Spe
+EVs: 96 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Timid
+Nature: Modest
 
-Dracovore
+SPECIES_DREADGULP
 Level: 68
-Ability: Strong Jaw
-EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 96 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Adamant
 
@@ -17028,12 +17010,11 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_SPARKOEY
+SPECIES_HOPGRIP
 Level: 17
-Ability: Guts
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-Nature: Hardy
+Nature: Jolly
 
 Bagrit
 Level: 19
@@ -17050,12 +17031,11 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Posenk
+SPECIES_SPRAR
 Level: 17
-Ability: Own Tempo
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-Nature: Hardy
+Nature: Adamant
 
 Tusslet
 Level: 18
@@ -17072,19 +17052,21 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Mnemonarch
+SPECIES_CINDACOTTA
 Level: 63
-Ability: Own Tempo
-EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Adamant
+Nature: Modest
+- Psychic
+- Flamethrower
+- Moonblast
+- Recover
 
-Coronova
+SPECIES_MASQUILE
 Level: 64
-Ability: Levitate
-EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Careful
+Nature: Calm
 
 Asteraye
 Level: 65
@@ -17282,12 +17264,11 @@ EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Adamant
 
-Lunaclysm
+SPECIES_PSYNAPSE
 Level: 64
-Ability: Levitate
-EVs: 84 HP / 0 Atk / 0 Def / 0 SpA / 76 SpD / 0 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Calm
+Nature: Timid
 
 Globicle
 Level: 65
@@ -17305,12 +17286,11 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Mnemonarch
+SPECIES_DELIRIELLE
 Level: 63
-Ability: Own Tempo
-EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Adamant
+Nature: Modest
 
 Coronova
 Level: 64
@@ -17335,12 +17315,11 @@ Music: Rich
 Double Battle: No
 AI: Check Bad Move
 
-Mnemonarch
+SPECIES_MASQUILE
 Level: 63
-Ability: Own Tempo
-EVs: 84 HP / 76 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Adamant
+Nature: Calm
 
 Lunaclysm
 Level: 64
@@ -17349,12 +17328,15 @@ EVs: 84 HP / 0 Atk / 0 Def / 0 SpA / 76 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Calm
 
-Coronova
+SPECIES_MONOLYTH
 Level: 65
-Ability: Levitate
-EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-Nature: Careful
+Nature: Modest
+- Psychic
+- Power Gem
+- Earth Power
+- Trick Room
 
 === TRAINER_NICHOLAS ===
 Name: NICHOLAS
@@ -17371,12 +17353,11 @@ EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
-Lunaclysm
+SPECIES_DELIRIELLE
 Level: 64
-Ability: Levitate
-EVs: 84 HP / 0 Atk / 0 Def / 0 SpA / 76 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-Nature: Calm
+Nature: Modest
 
 Asteraye
 Level: 65
@@ -17385,11 +17366,11 @@ EVs: 0 HP / 0 Atk / 0 Def / 84 SpA / 0 SpD / 76 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Timid
 
-SPECIES_CORONOVA
+SPECIES_PSYNAPSE
 Level: 65
-EVs: 80 HP / 0 Atk / 40 Def / 0 SpA / 40 SpD / 0 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 80 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-Nature: Careful
+Nature: Timid
 
 === TRAINER_GRUNT_SPACE_CENTER_3 ===
 Name: GRUNT
@@ -17545,16 +17526,15 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_LUNACLYSM
+SPECIES_AURORACLE
 Level: 63
-EVs: 84 HP / 0 Atk / 0 Def / 0 SpA / 76 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 0 SpA / 80 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Calm
 
-Globicle
+SPECIES_INCENSAGE
 Level: 64
-Ability: Snow Cloak
-EVs: 84 HP / 0 Atk / 0 Def / 76 SpA / 0 SpD / 0 Spe
+EVs: 80 HP / 0 Atk / 0 Def / 80 SpA / 0 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Modest
 
@@ -18193,19 +18173,17 @@ EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Modest
 
-Dracovore
+SPECIES_NAUTALISK
 Level: 67
-Ability: Strong Jaw
-EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 96 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Adamant
+Nature: Timid
 
-SPECIES_MASQUILE
+SPECIES_MARSHESTY
 Level: 68
-Ability: Magic Bounce
-EVs: 96 HP / 0 Atk / 0 Def / 0 SpA / 96 SpD / 0 Spe
+EVs: 96 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Calm
+Nature: Modest
 
 === TRAINER_CRISSY ===
 Name: CRISSY
@@ -18222,12 +18200,11 @@ EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Jolly
 
-Borealisk
+SPECIES_LANTIDE
 Level: 67
-Ability: Torrent
-EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 96 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
-Nature: Modest
+Nature: Timid
 
 Dracovore
 Level: 68
@@ -19134,12 +19111,11 @@ EVs: 68 HP / 0 Atk / 0 Def / 0 SpA / 60 SpD / 0 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Nature: Calm
 
-Ventisect
+SPECIES_WICKRIME
 Level: 35
-Ability: White Smoke
-EVs: 68 HP / 0 Atk / 0 Def / 60 SpA / 0 SpD / 0 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 64 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-Nature: Modest
+Nature: Timid
 
 SPECIES_PYROPHITE
 Level: 35
@@ -19163,12 +19139,11 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_BRISTORM
+SPECIES_GLOAMBIT
 Level: 27
-Ability: ABILITY_STATIC
-EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 16 SpA / 0 SpD / 16 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-Nature: Adamant
+Nature: Timid
 
 SPECIES_AMPEROO
 Level: 28
@@ -19193,12 +19168,11 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Cindacotta
+SPECIES_CENSPRIG
 Level: 34
-Ability: Flame Body
-EVs: 36 HP / 0 Atk / 0 Def / 0 SpA / 28 SpD / 0 Spe
+EVs: 32 HP / 0 Atk / 0 Def / 32 SpA / 0 SpD / 0 Spe
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-Nature: Calm
+Nature: Modest
 
 SPECIES_SCORCHUNK
 Level: 35
@@ -19206,12 +19180,11 @@ EVs: 0 HP / 16 Atk / 0 Def / 16 SpA / 0 SpD / 32 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Nature: Naive
 
-SPECIES_PYROETTE
+SPECIES_CHLORAFLORA
 Level: 36
-Ability: Overgrow
-EVs: 0 HP / 0 Atk / 0 Def / 36 SpA / 0 SpD / 28 Spe
+EVs: 32 HP / 0 Atk / 0 Def / 32 SpA / 0 SpD / 0 Spe
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
-Nature: Timid
+Nature: Modest
 
 === TRAINER_HIDEO ===
 Name: HIDEO
@@ -19299,19 +19272,17 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_STRATOVOLT
+SPECIES_CAIRROC
 Level: 52
-Ability: ABILITY_VOLT_ABSORB
-EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
+EVs: 64 HP / 0 Atk / 64 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-Nature: Modest
+Nature: Impish
 
-SPECIES_PARASOLUS
+SPECIES_MAGPILLAGE
 Level: 54
-Ability: ABILITY_DRIZZLE
-EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe
+EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Modest
+Nature: Jolly
 
 === TRAINER_ASHLEY ===
 Name: ASHLEY
@@ -25391,11 +25362,11 @@ EVs: 0 HP / 20 Atk / 0 Def / 0 SpA / 0 SpD / 12 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 Nature: Modest
 
-SPECIES_PYRAM
+SPECIES_GECKLICK
 Level: 29
-EVs: 20 HP / 0 Atk / 0 Def / 12 SpA / 0 SpD / 0 Spe
+EVs: 0 HP / 16 Atk / 0 Def / 0 SpA / 0 SpD / 16 Spe
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-Nature: Adamant
+Nature: Jolly
 
 === TRAINER_DARIUS ===
 Name: DARIUS
@@ -25416,12 +25387,11 @@ Nature: Calm
 - Gust
 - Leech Seed
 
-SPECIES_MANTAKITE
+SPECIES_CAPOWING
 Level: 53
-Ability: Wind Power
-EVs: 0 HP / 0 Atk / 0 Def / 68 SpA / 0 SpD / 60 Spe
+EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Nature: Timid
+Nature: Jolly
 
 SPECIES_MAGPILLAGE
 Level: 54
