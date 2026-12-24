@@ -25,6 +25,12 @@ SecretBase_Text_DiscoveredSmallEntrance:
 	.include "data/text/secret_base_trainers.inc"
 
 SecretBase_EventScript_CheckEntrance::
+	lockall
+	closemessage
+	special ShowSecretBasePreview
+	goto_if_eq VAR_RESULT, FALSE, SecretBase_EventScript_CancelOnEntrance
+	waitstate
+	goto_if_eq VAR_RESULT, FALSE, SecretBase_EventScript_CancelOnEntrance
 	special GetSecretBaseTypeInFrontOfPlayer
 	special CheckPlayerHasSecretBase
 	goto_if_eq VAR_RESULT, TRUE, SecretBase_EventScript_AlreadyHasSecretBase

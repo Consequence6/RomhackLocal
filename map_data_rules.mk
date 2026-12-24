@@ -47,3 +47,19 @@ $(INCLUDECONSTS_OUTDIR)/map_event_ids.h: $(MAP_JSONS) $(MAPJSON)
 
 FORCE:
 .PHONY : FORCE
+
+# Empty-room thumbnails for the entrance preview. Keep the checked-in header
+# reproducible, and rebuild it when a room, tileset, palette, or renderer changes.
+SECRET_BASE_PREVIEW_INPUTS := data/layouts/layouts.json \
+    $(wildcard data/layouts/SecretBase_*/map.bin) \
+    data/tilesets/primary/secret_base/tiles.png \
+    data/tilesets/primary/secret_base/metatiles.bin \
+    $(wildcard data/tilesets/primary/secret_base/palettes/*.pal) \
+    data/tilesets/secondary/secret_base/metatiles.bin \
+    $(wildcard data/tilesets/secondary/secret_base/*/tiles.png) \
+    $(wildcard data/tilesets/secondary/secret_base/*/palettes/*.pal)
+
+src/data/secret_base_previews.h: tools/generate_secret_base_previews.py $(SECRET_BASE_PREVIEW_INPUTS)
+	python3 tools/generate_secret_base_previews.py
+
+$(C_BUILDDIR)/secret_base_preview.o $(C_BUILDDIR)/secret_base_preview.d: src/data/secret_base_previews.h

@@ -659,6 +659,14 @@ void SetSecretBaseOwnerGfxId(void)
     VarSet(VAR_OBJ_GFX_ID_F, sSecretBaseOwnerGfxIds[GetSecretBaseOwnerType(VarGet(VAR_CURRENT_SECRET_BASE))]);
 }
 
+// Secret-base IDs encode the layout in the tens digit.
+u8 GetSecretBasePreviewIndex(void)
+{
+    if (sCurSecretBaseId == 0 || sCurSecretBaseId / 10 >= 24)
+        return 0xFF;
+    return sCurSecretBaseId / 10;
+}
+
 void SetCurSecretBaseIdFromPosition(const struct MapPosition *position, const struct MapEvents *events)
 {
     s16 i;

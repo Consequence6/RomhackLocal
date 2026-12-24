@@ -1,6 +1,8 @@
 #ifndef GUARD_SECRET_BASE_H
 #define GUARD_SECRET_BASE_H
 
+u8 GetSecretBasePreviewIndex(void);
+void ShowSecretBasePreview(void);
 void HideSecretBaseDecorationSprites(void);
 void CopyCurSecretBaseOwnerName_StrVar1(void);
 void ClearJapaneseSecretBases(struct SecretBase *bases);

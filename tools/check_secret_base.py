@@ -18,6 +18,9 @@ typedef int bool32;typedef short s16;
 #define FLAG_AFTERLIGHT_BASE_TRAINING 1
 #define FLAG_RECEIVED_SECRET_POWER 2
 #define VAR_CURRENT_SECRET_BASE 0
+#define VAR_INIT_SECRET_BASE 1
+#define VAR_SECRET_BASE_INITIALIZED 2
+#define FLAG_HIDE_SECRET_BASE_TRAINER 4
 #define PLAYER_AVATAR_FLAG_SURFING 1
 #define PLAYER_AVATAR_FLAG_UNDERWATER 2
 #define MAP_TYPE_TOWN 1
@@ -27,11 +30,12 @@ typedef int bool32;typedef short s16;
 #define WARP_ID_NONE -1
 static struct {struct {int secretBaseId;} secretBases[1];struct {int mapGroup,mapNum;} location;} save,*gSaveBlock1Ptr=&save;
 static struct {int mapType;} gMapHeader;
-static int isBase,current,flags,avatar,warp,stored,destination,sCurSecretBaseId,sx,sy;
+static int isBase,current,flags,avatar,warp,stored,destination,sCurSecretBaseId,sx,sy,initBase,baseInitialized;
 static int posx=17,posy=27;
 static int CurMapIsSecretBase(void){return isBase;}
 static int VarGet(int n){(void)n;return current;}
-static void VarSet(int n,int v){(void)n;current=v;}
+static void VarSet(int n,int v){if(n==VAR_CURRENT_SECRET_BASE)current=v;else if(n==VAR_INIT_SECRET_BASE)initBase=v;else if(n==VAR_SECRET_BASE_INITIALIZED)baseInitialized=v;else assert(0);}
+static void FlagSet(int f){flags|=f;}
 static int FlagGet(int f){return flags&f;}
 static int TestPlayerAvatarFlags(int f){return avatar&f;}
 static void PlayerGetDestCoords(s16 *x,s16 *y){*x=posx;*y=posy;}
@@ -42,8 +46,8 @@ static void DoWarp(void){warp++;}
 '''
 tail=r'''
 int main(void){
- save.secretBases[0].secretBaseId=5;flags=3;gMapHeader.mapType=MAP_TYPE_ROUTE;
- assert(AfterlightCanBaseWarp());assert(!AfterlightCanTrainAtBase());AfterlightBaseWarp();assert(stored==1&&destination==2&&sx==10&&sy==20&&warp==1&&sCurSecretBaseId==5);
+ save.secretBases[0].secretBaseId=5;flags=3;baseInitialized=1;gMapHeader.mapType=MAP_TYPE_ROUTE;
+ assert(AfterlightCanBaseWarp());assert(!AfterlightCanTrainAtBase());AfterlightBaseWarp();assert(stored==1&&destination==2&&sx==10&&sy==20&&warp==1&&sCurSecretBaseId==5);assert(initBase==1&&baseInitialized==0&&(flags&FLAG_HIDE_SECRET_BASE_TRAINER));
  isBase=1;assert(AfterlightCanTrainAtBase());AfterlightBaseWarp();assert(destination==1&&warp==2);
  current=1;assert(!AfterlightCanTrainAtBase()&&!AfterlightCanBaseWarp());AfterlightBaseWarp();assert(warp==2);
  current=0;isBase=0;avatar=1;assert(!AfterlightCanBaseWarp());avatar=2;assert(!AfterlightCanBaseWarp());avatar=0;gMapHeader.mapType=0;assert(!AfterlightCanBaseWarp());

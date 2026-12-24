@@ -183,6 +183,9 @@ jobs:
       - name: Check stone evolution methods and wild availability
         run: python3 tools/check_stone_evolutions.py
 
+      - name: Check Secret Base previews and safe cancellation
+        run: python3 tools/check_secret_base_previews.py
+
       - name: Check Secret Base access and warp contracts
         run: python3 tools/check_secret_base.py
 
