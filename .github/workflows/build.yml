@@ -189,6 +189,9 @@ jobs:
       - name: Check Secret Base access and warp contracts
         run: python3 tools/check_secret_base.py
 
+      - name: Check Tate and Liza ability legality
+        run: python3 tools/check_tate_liza_abilities.py
+
       - name: Check trainer evolution stages
         run: python3 tools/check_trainer_evolutions.py
 
