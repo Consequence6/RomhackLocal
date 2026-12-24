@@ -682,23 +682,23 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_DUNAMBUSH
-Level: 41
+Level: 64
 Ability: ABILITY_INTIMIDATE
-EVs: 48 HP / 48 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+EVs: 96 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Adamant
 
 Pyroscale
-Level: 39
+Level: 65
 Ability: Flame Body
-EVs: 52 HP / 0 Atk / 44 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+EVs: 104 HP / 0 Atk / 88 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Impish
 
-SPECIES_MARIONOX
-Level: 40
-EVs: 48 HP / 0 Atk / 0 Def / 0 SpA / 48 SpD / 0 Spe
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_PUPPETRICK
+Level: 66
+EVs: 96 HP / 0 Atk / 0 Def / 0 SpA / 96 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Careful
 
 === TRAINER_GRUNT_MT_PYRE_1 ===
@@ -1534,7 +1534,7 @@ Class: Interviewer
 Pic: Interviewer
 Gender: Male
 Music: Interviewer
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_AMPEROO
@@ -1569,7 +1569,7 @@ Class: Interviewer
 Pic: Interviewer
 Gender: Male
 Music: Interviewer
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 Pyrampere
@@ -1597,7 +1597,7 @@ Class: Interviewer
 Pic: Interviewer
 Gender: Male
 Music: Interviewer
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 Tapestrix
@@ -1629,7 +1629,7 @@ Class: Interviewer
 Pic: Interviewer
 Gender: Male
 Music: Interviewer
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 Ratapult
@@ -1664,7 +1664,7 @@ Class: Interviewer
 Pic: Interviewer
 Gender: Male
 Music: Interviewer
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 Caldogre
@@ -1706,7 +1706,7 @@ Class: Interviewer
 Pic: Interviewer
 Gender: Male
 Music: Interviewer
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 Thrallethyst
@@ -3584,36 +3584,35 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_CAIRNLET
-Level: 33
-EVs: 48 HP / 0 Atk / 48 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+SPECIES_BARROWRAITH
+Level: 64
+EVs: 96 HP / 0 Atk / 96 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Bold
 
-SPECIES_COILKIND
-Level: 35
-EVs: 48 HP / 0 Atk / 24 Def / 0 SpA / 24 SpD / 0 Spe
-IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+SPECIES_VOLTFORGE
+Level: 64
+EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Careful
 
-SPECIES_WICKRIME
-Level: 35
-Ability: Blaze
-EVs: 0 HP / 0 Atk / 0 Def / 52 SpA / 0 SpD / 44 Spe
-IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+SPECIES_FROSTERN
+Level: 65
+EVs: 0 HP / 0 Atk / 0 Def / 104 SpA / 0 SpD / 88 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Timid
 
 SPECIES_FALLOWARK
-Level: 34
+Level: 66
 Ability: Stamina
-EVs: 52 HP / 0 Atk / 44 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+EVs: 104 HP / 0 Atk / 88 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Impish
 
-SPECIES_KILNSCARAB
-Level: 36
-EVs: 52 HP / 0 Atk / 44 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_BASTIBEETLE
+Level: 66
+EVs: 104 HP / 0 Atk / 88 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Impish
 
 === TRAINER_CINDY_2 ===
@@ -8167,7 +8166,7 @@ Pic: Leader Tate And Liza
 Gender: Male
 Music: Female
 Items: Hyper Potion / Hyper Potion / Hyper Potion / Hyper Potion
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_ASTERAYE @ ITEM_WISE_GLASSES
@@ -8598,7 +8597,7 @@ Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_GALVANOX
@@ -8641,7 +8640,7 @@ Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_CRYSONER
@@ -8662,7 +8661,7 @@ Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_GLINTLET
@@ -8684,7 +8683,7 @@ Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_FORSAKNIT
@@ -8705,7 +8704,7 @@ Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 Venoshrew
@@ -8726,7 +8725,7 @@ Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_GLOBICLE
@@ -13864,7 +13863,7 @@ Class: Twins
 Pic: Twins
 Gender: Male
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_SIMMERIAN
@@ -13885,7 +13884,7 @@ Class: Twins
 Pic: Twins
 Gender: Male
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_FERRULE
@@ -13906,7 +13905,7 @@ Class: Twins
 Pic: Twins
 Gender: Male
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 Nippent
@@ -13926,7 +13925,7 @@ Class: Twins
 Pic: Twins
 Gender: Male
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_SANDGLASSEL
@@ -13965,7 +13964,7 @@ Class: Twins
 Pic: Twins
 Gender: Male
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_GLINTLET
@@ -13986,7 +13985,7 @@ Class: Twins
 Pic: Twins
 Gender: Male
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_FERRULE
@@ -14014,7 +14013,7 @@ Class: Twins
 Pic: Twins
 Gender: Male
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 Temperion
@@ -14035,7 +14034,7 @@ Class: Twins
 Pic: Twins
 Gender: Male
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 Rimeflect
@@ -14056,7 +14055,7 @@ Class: Twins
 Pic: Twins
 Gender: Male
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 Bastibeetle
@@ -14806,23 +14805,23 @@ AI: Basic Trainer / Ace Pokemon
 Multi Party: Half
 
 SPECIES_SCORCHUNK
-Level: 53
+Level: 67
 Ability: Corrosion
 EVs: 160 HP / 160 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 Nature: Adamant
 
 Thermacaque
-Level: 55
+Level: 68
 EVs: 160 HP / 0 Atk / 80 Def / 0 SpA / 80 SpD / 0 Spe
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 Nature: Careful
 
 Frillignite @ Sitrus Berry
-Level: 57
+Level: 69
 Ability: Blaze
 EVs: 0 HP / 164 Atk / 0 Def / 0 SpA / 0 SpD / 156 Spe
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 Nature: Jolly
 
 === TRAINER_EDWIN_2 ===
@@ -17381,36 +17380,36 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_ONSENIAN
-Level: 40
-EVs: 48 HP / 0 Atk / 24 Def / 0 SpA / 24 SpD / 0 Spe
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_THERMACAQUE
+Level: 64
+EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Careful
 
 Fallowark
-Level: 38
+Level: 64
 Ability: Stamina
-EVs: 52 HP / 0 Atk / 44 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+EVs: 104 HP / 0 Atk / 88 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Impish
 
 SPECIES_SANDGLASSEL
-Level: 37
+Level: 65
 Ability: Sand Stream
-EVs: 0 HP / 0 Atk / 0 Def / 52 SpA / 0 SpD / 44 Spe
-IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 104 SpA / 0 SpD / 88 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Timid
 
 SPECIES_BARROWRAITH
-Level: 38
-EVs: 48 HP / 0 Atk / 0 Def / 48 SpA / 0 SpD / 0 Spe
-IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+Level: 66
+EVs: 96 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Modest
 
 Frillignite
-Level: 40
-EVs: 0 HP / 52 Atk / 0 Def / 0 SpA / 0 SpD / 44 Spe
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Level: 66
+EVs: 0 HP / 104 Atk / 0 Def / 0 SpA / 0 SpD / 88 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Jolly
 
 === TRAINER_GRUNT_SPACE_CENTER_4 ===
@@ -17423,15 +17422,15 @@ Double Battle: No
 AI: Check Bad Move
 
 Orthauger
-Level: 41
-EVs: 52 HP / 0 Atk / 44 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Level: 65
+EVs: 104 HP / 0 Atk / 88 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Impish
 
 SPECIES_LURKINGER
-Level: 40
-EVs: 0 HP / 0 Atk / 0 Def / 48 SpA / 0 SpD / 48 Spe
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Level: 66
+EVs: 0 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 96 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Timid
 
 === TRAINER_GRUNT_SPACE_CENTER_5 ===
@@ -17443,16 +17442,16 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_MARIONOX
-Level: 41
-EVs: 48 HP / 0 Atk / 0 Def / 0 SpA / 48 SpD / 0 Spe
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_PUPPETRICK
+Level: 65
+EVs: 96 HP / 0 Atk / 0 Def / 0 SpA / 96 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Careful
 
 Caldogre
-Level: 40
-EVs: 52 HP / 0 Atk / 0 Def / 44 SpA / 0 SpD / 0 Spe
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Level: 67
+EVs: 104 HP / 0 Atk / 0 Def / 88 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Modest
 
 === TRAINER_GRUNT_SPACE_CENTER_6 ===
@@ -17464,30 +17463,29 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_OBSCIDIAN
-Level: 41
-EVs: 48 HP / 0 Atk / 0 Def / 0 SpA / 48 SpD / 0 Spe
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_MIRRORGUE
+Level: 65
+EVs: 96 HP / 0 Atk / 0 Def / 0 SpA / 96 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Careful
 
 Orthauger
-Level: 39
+Level: 66
 Ability: Earth Eater
-EVs: 52 HP / 0 Atk / 44 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+EVs: 104 HP / 0 Atk / 88 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Impish
 
-SPECIES_KILNSCARAB
-Level: 39
-Ability: Sturdy
-EVs: 52 HP / 0 Atk / 44 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_BASTIBEETLE
+Level: 66
+EVs: 104 HP / 0 Atk / 88 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Impish
 
 Fallowark
-Level: 40
-EVs: 52 HP / 0 Atk / 44 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Level: 67
+EVs: 104 HP / 0 Atk / 88 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Impish
 
 === TRAINER_GRUNT_SPACE_CENTER_7 ===
@@ -17500,21 +17498,21 @@ Double Battle: No
 AI: Check Bad Move
 
 Cindacotta
-Level: 41
-EVs: 52 HP / 0 Atk / 0 Def / 0 SpA / 44 SpD / 0 Spe
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Level: 66
+EVs: 104 HP / 0 Atk / 0 Def / 0 SpA / 88 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Calm
 
 SPECIES_MONOLYTH
-Level: 39
-EVs: 48 HP / 0 Atk / 0 Def / 0 SpA / 48 SpD / 0 Spe
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Level: 67
+EVs: 96 HP / 0 Atk / 0 Def / 0 SpA / 96 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Calm
 
 Incensage
-Level: 40
-EVs: 52 HP / 0 Atk / 0 Def / 44 SpA / 0 SpD / 0 Spe
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Level: 68
+EVs: 104 HP / 0 Atk / 0 Def / 88 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Modest
 
 === TRAINER_MACEY ===
@@ -18899,7 +18897,7 @@ Class: Young Couple
 Pic: Young Couple
 Gender: Male
 Music: Girl
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 Wombrawl
@@ -18938,7 +18936,7 @@ Class: Young Couple
 Pic: Young Couple
 Gender: Male
 Music: Girl
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 Hydrantics
@@ -18966,7 +18964,7 @@ Class: Young Couple
 Pic: Young Couple
 Gender: Male
 Music: Girl
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_RIMEFLECT
@@ -18987,7 +18985,7 @@ Class: Young Couple
 Pic: Young Couple
 Gender: Male
 Music: Girl
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_GLINTLET
@@ -19008,7 +19006,7 @@ Class: Young Couple
 Pic: Young Couple
 Gender: Male
 Music: Girl
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 Frostern
@@ -19029,7 +19027,7 @@ Class: Young Couple
 Pic: Young Couple
 Gender: Male
 Music: Girl
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_FORSAKNIT
@@ -19050,7 +19048,7 @@ Class: Young Couple
 Pic: Young Couple
 Gender: Male
 Music: Girl
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 Cryobra
@@ -20295,7 +20293,7 @@ Class: Twins
 Pic: Twins
 Gender: Male
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_HOLLEROY
@@ -20323,7 +20321,7 @@ Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 Wombrawl
@@ -20358,7 +20356,7 @@ Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_FERRULE
@@ -20379,7 +20377,7 @@ Class: Young Couple
 Pic: Young Couple
 Gender: Male
 Music: Girl
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_RIVETILE
@@ -20408,7 +20406,7 @@ Class: Old Couple
 Pic: Old Couple
 Gender: Male
 Music: Intense
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer
 
 SPECIES_KINETRIC
@@ -20441,7 +20439,7 @@ Class: Old Couple
 Pic: Old Couple
 Gender: Male
 Music: Intense
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer
 
 Thrallethyst
@@ -20462,7 +20460,7 @@ Class: Old Couple
 Pic: Old Couple
 Gender: Male
 Music: Intense
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer
 
 Hoardoptera
@@ -20483,7 +20481,7 @@ Class: Old Couple
 Pic: Old Couple
 Gender: Male
 Music: Intense
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
 Chromatox
@@ -20504,7 +20502,7 @@ Class: Old Couple
 Pic: Old Couple
 Gender: Male
 Music: Intense
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer
 
 SPECIES_SCORCHUNK
@@ -20526,7 +20524,7 @@ Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
 Music: Swimmer
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_GLOBICLE
@@ -20564,7 +20562,7 @@ Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
 Music: Swimmer
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_WRECKQUIEM
@@ -20599,7 +20597,7 @@ Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
 Music: Swimmer
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_KINETRIC
@@ -20620,7 +20618,7 @@ Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
 Music: Swimmer
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 Puppetrick
@@ -20645,7 +20643,7 @@ Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
 Music: Swimmer
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 Hydrantics
@@ -20666,7 +20664,7 @@ Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
 Music: Swimmer
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_PSYNAPSE
@@ -20687,7 +20685,7 @@ Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
 Music: Swimmer
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 SPECIES_TEMPRAFORM
@@ -21899,28 +21897,22 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 Multi Party: Half
 
 SPECIES_PYROETTE
-Level: 63
+Level: 68
 EVs: 0 HP / 96 Atk / 0 Def / 96 SpA / 0 SpD / 192 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 Nature: Naive
 
-Chloraflora
-Level: 64
-EVs: 0 HP / 0 Atk / 0 Def / 196 SpA / 0 SpD / 188 Spe
-IVs: 19 HP / 0 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
-Nature: Timid
-
 Bastibeetle @ Sitrus Berry
-Level: 65
+Level: 69
 Ability: Sturdy
 EVs: 196 HP / 0 Atk / 188 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
+IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 Nature: Impish
 
 SPECIES_ORTHAUGER
-Level: 64
+Level: 70
 EVs: 196 HP / 0 Atk / 188 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
+IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 Nature: Impish
 
 === TRAINER_PETE ===
@@ -22908,7 +22900,7 @@ Pic: Leader Roxanne
 Gender: Female
 Music: Female
 Items: Hyper Potion / Hyper Potion / Hyper Potion
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_BASALTRUM @ ITEM_SMOOTH_ROCK
@@ -22983,7 +22975,7 @@ Pic: Leader Roxanne
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_CAIRROC @ ITEM_LEFTOVERS
@@ -23059,7 +23051,7 @@ Pic: Leader Roxanne
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_BARROWRAITH @ ITEM_SMOOTH_ROCK
@@ -23135,7 +23127,7 @@ Pic: Leader Roxanne
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_CORONOVA @ ITEM_HARD_STONE
@@ -23211,7 +23203,7 @@ Pic: Leader Brawly
 Gender: Male
 Music: Male
 Items: Hyper Potion / Hyper Potion / Hyper Potion
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_KINETRIC @ ITEM_BLACK_BELT
@@ -23287,7 +23279,7 @@ Pic: Leader Brawly
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_DOJOYAMA @ ITEM_FLAME_ORB
@@ -23363,7 +23355,7 @@ Pic: Leader Brawly
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_WOMBRAWL @ ITEM_FLAME_ORB
@@ -23439,7 +23431,7 @@ Pic: Leader Brawly
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_GRANDRIBBON @ ITEM_BLACK_BELT
@@ -23515,7 +23507,7 @@ Pic: Leader Wattson
 Gender: Male
 Music: Male
 Items: Hyper Potion / Hyper Potion / Hyper Potion
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_QUILLOSSUS @ ITEM_NEVER_MELT_ICE
@@ -23591,7 +23583,7 @@ Pic: Leader Wattson
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_QUILLOSSUS @ ITEM_LEFTOVERS
@@ -23667,7 +23659,7 @@ Pic: Leader Wattson
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_QUILLOSSUS @ ITEM_NEVER_MELT_ICE
@@ -23743,7 +23735,7 @@ Pic: Leader Wattson
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_QUILLOSSUS @ ITEM_LEFTOVERS
@@ -23819,7 +23811,7 @@ Pic: Leader Flannery
 Gender: Female
 Music: Female
 Items: Hyper Potion / Hyper Potion / Hyper Potion
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_CINDACOTTA @ ITEM_HEAT_ROCK
@@ -23895,7 +23887,7 @@ Pic: Leader Flannery
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_CINDACOTTA @ ITEM_HEAT_ROCK
@@ -23971,7 +23963,7 @@ Pic: Leader Flannery
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_CINDACOTTA @ ITEM_HEAT_ROCK
@@ -24047,7 +24039,7 @@ Pic: Leader Flannery
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_CINDACOTTA @ ITEM_HEAT_ROCK
@@ -24123,7 +24115,7 @@ Pic: Leader Norman
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_MATRIOSSUM @ ITEM_SILK_SCARF
@@ -24199,7 +24191,7 @@ Pic: Leader Norman
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_MATRIOSSUM @ ITEM_SILK_SCARF
@@ -24275,7 +24267,7 @@ Pic: Leader Norman
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_MATRIOSSUM @ ITEM_SILK_SCARF
@@ -24351,7 +24343,7 @@ Pic: Leader Norman
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_MATRIOSSUM @ ITEM_SILK_SCARF
@@ -24427,7 +24419,7 @@ Pic: Leader Winona
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_MAGPILLAGE @ ITEM_LEFTOVERS
@@ -24503,7 +24495,7 @@ Pic: Leader Winona
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_PARASILK @ ITEM_LEFTOVERS
@@ -24579,7 +24571,7 @@ Pic: Leader Winona
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_PARASILK @ ITEM_LEFTOVERS
@@ -24655,7 +24647,7 @@ Pic: Leader Winona
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_PARASILK @ ITEM_LEFTOVERS
@@ -24731,7 +24723,7 @@ Pic: Leader Tate And Liza
 Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_MNEMONARCH @ ITEM_ROCKY_HELMET
@@ -24807,7 +24799,7 @@ Pic: Leader Tate And Liza
 Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_ASTERAYE @ ITEM_TWISTED_SPOON
@@ -24883,7 +24875,7 @@ Pic: Leader Tate And Liza
 Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_CORONOVA @ ITEM_HARD_STONE
@@ -24959,7 +24951,7 @@ Pic: Leader Tate And Liza
 Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_ASTERAYE @ ITEM_TWISTED_SPOON
@@ -25035,7 +25027,7 @@ Pic: Leader Juan
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_PARASOLUS @ ITEM_DAMP_ROCK
@@ -25111,7 +25103,7 @@ Pic: Leader Juan
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_PARASOLUS @ ITEM_DAMP_ROCK
@@ -25187,7 +25179,7 @@ Pic: Leader Juan
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_DRACOVORE @ ITEM_MYSTIC_WATER
@@ -25263,7 +25255,7 @@ Pic: Leader Juan
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_PARASOLUS @ ITEM_DAMP_ROCK
