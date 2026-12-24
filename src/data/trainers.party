@@ -245,19 +245,19 @@ Double Battle: No
 AI: Check Bad Move
 
 Parasolus
-Level: 62
+Level: 66
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Careful
 
 SPECIES_BATHYSBELL
-Level: 64
+Level: 67
 EVs: 96 HP / 0 Atk / 0 Def / 0 SpA / 96 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Careful
 
 Parroreef
-Level: 64
+Level: 68
 EVs: 100 HP / 92 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Adamant
@@ -272,19 +272,19 @@ Double Battle: No
 AI: Check Bad Move
 
 Puppetrick
-Level: 62
+Level: 66
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Careful
 
 SPECIES_WRECKQUIEM
-Level: 64
+Level: 67
 EVs: 96 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Adamant
 
 SPECIES_CRYOBRA
-Level: 64
+Level: 68
 EVs: 0 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 96 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Timid
@@ -299,19 +299,19 @@ Double Battle: No
 AI: Check Bad Move
 
 Dreadgulp
-Level: 62
+Level: 66
 EVs: 100 HP / 0 Atk / 92 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Impish
 
 SPECIES_LANTIDE
-Level: 64
+Level: 67
 EVs: 0 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 96 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Timid
 
 Marshesty
-Level: 64
+Level: 68
 EVs: 100 HP / 0 Atk / 0 Def / 92 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Modest
@@ -383,20 +383,20 @@ AI: Basic Trainer / Ace Pokemon
 
 Yogamingo
 Level: 52
-EVs: 164 HP / 0 Atk / 0 Def / 156 SpA / 0 SpD / 0 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
 IVs: 14 HP / 0 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Nature: Modest
 
 SPECIES_RIMEFLECT
 Level: 54
 Ability: Illuminate
-EVs: 0 HP / 0 Atk / 0 Def / 164 SpA / 0 SpD / 156 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 152 SpA / 0 SpD / 148 Spe
 IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
 SPECIES_SLUMBERWIGHT
 Level: 54
-EVs: 164 HP / 0 Atk / 0 Def / 0 SpA / 156 SpD / 0 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 0 SpA / 148 SpD / 0 Spe
 IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Calm
 
@@ -467,19 +467,19 @@ Double Battle: No
 AI: Check Bad Move
 
 SPECIES_VULPITHORN
-Level: 62
+Level: 66
 EVs: 0 HP / 100 Atk / 0 Def / 0 SpA / 0 SpD / 92 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Jolly
 
 SPECIES_GALVANOX
-Level: 64
+Level: 67
 EVs: 96 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Modest
 
 SPECIES_BOREALISK
-Level: 64
+Level: 68
 Ability: Ice Body
 EVs: 96 HP / 0 Atk / 0 Def / 96 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
@@ -1016,40 +1016,40 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
 Borealisk
-Level: 61
+Level: 65
 EVs: 196 HP / 0 Atk / 0 Def / 188 SpA / 0 SpD / 0 Spe
 IVs: 17 HP / 0 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 Nature: Modest
 
 SPECIES_VULPITHORN @ Sitrus Berry
-Level: 62
+Level: 66
 EVs: 0 HP / 196 Atk / 0 Def / 0 SpA / 0 SpD / 188 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Jolly
 
 Aquapir
-Level: 63
+Level: 67
 Ability: Water Absorb
 EVs: 196 HP / 0 Atk / 0 Def / 188 SpA / 0 SpD / 0 Spe
 IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Modest
 
 SPECIES_FROSTERN
-Level: 63
+Level: 67
 Ability: ABILITY_BLAZE
 EVs: 0 HP / 0 Atk / 0 Def / 192 SpA / 0 SpD / 192 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Timid
 
 Pyroscale
-Level: 64
+Level: 68
 Ability: Flame Body
 EVs: 196 HP / 0 Atk / 188 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
 Nature: Impish
 
 Puppetrick
-Level: 65
+Level: 69
 EVs: 192 HP / 0 Atk / 96 Def / 0 SpA / 96 SpD / 0 Spe
 IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
 Nature: Careful
@@ -1065,40 +1065,40 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Marshesty
-Level: 61
+Level: 67
 EVs: 196 HP / 0 Atk / 0 Def / 188 SpA / 0 SpD / 0 Spe
 IVs: 17 HP / 0 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 Nature: Modest
 
 Borealisk
-Level: 62
+Level: 68
 EVs: 196 HP / 0 Atk / 0 Def / 188 SpA / 0 SpD / 0 Spe
 IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Modest
 
 SPECIES_MASQUILE @ Sitrus Berry
-Level: 63
+Level: 69
 Ability: Magic Bounce
 EVs: 192 HP / 0 Atk / 0 Def / 0 SpA / 192 SpD / 0 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Calm
 
 Puppetrick
-Level: 63
+Level: 69
 Ability: Cursed Body
 EVs: 192 HP / 0 Atk / 96 Def / 0 SpA / 96 SpD / 0 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Nature: Careful
 
 Nautalisk
-Level: 64
+Level: 70
 Ability: Torrent
 EVs: 0 HP / 0 Atk / 0 Def / 196 SpA / 0 SpD / 188 Spe
 IVs: 19 HP / 0 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
 Nature: Timid
 
 SPECIES_PSYNAPSE
-Level: 65
+Level: 71
 EVs: 196 HP / 0 Atk / 0 Def / 188 SpA / 0 SpD / 0 Spe
 IVs: 19 HP / 0 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
 Nature: Modest
@@ -1208,21 +1208,21 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Frillignite
 Level: 72
-EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 Creascythe
 Level: 74
 Ability: Sharpness
-EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 SPECIES_RIMEFLECT
 Level: 74
-EVs: 0 HP / 112 Atk / 0 Def / 112 SpA / 0 SpD / 224 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 0 HP / 76 Atk / 0 Def / 76 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Naive
 
 === TRAINER_VIOLET ===
@@ -2331,28 +2331,28 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Grandribbon
 Level: 72
-EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 Sandglassel @ Sitrus Berry
 Level: 72
 Ability: Sand Stream
-EVs: 0 HP / 0 Atk / 0 Def / 228 SpA / 0 SpD / 220 Spe
-IVs: 21 HP / 0 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 152 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
 Hoardoptera
 Level: 74
 Ability: Strong Jaw
-EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 SPECIES_FORSAKNIT
 Level: 74
-EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 === TRAINER_ALBERT ===
@@ -2367,28 +2367,28 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_PSYNAPSE
 Level: 72
-EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
-IVs: 20 HP / 0 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
 
 Smogre @ Sitrus Berry
 Level: 72
 Ability: Ice Body
-EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
 SPECIES_FABLEWYRM
 Level: 74
-EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
-IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
 
 SPECIES_MASQUILE
 Level: 74
 Ability: Magic Bounce
-EVs: 224 HP / 0 Atk / 0 Def / 0 SpA / 224 SpD / 0 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 0 SpA / 148 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Calm
 
 === TRAINER_SAMUEL ===
@@ -2404,43 +2404,43 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 SPECIES_MIRRORGUE
 Level: 71
 Ability: Magic Bounce
-EVs: 224 HP / 224 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 SPECIES_RIVETILE
 Level: 72
 Ability: ABILITY_LIGHT_METAL
-EVs: 0 HP / 0 Atk / 0 Def / 224 SpA / 0 SpD / 224 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 152 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
 SPECIES_DROSURGE @ Sitrus Berry
 Level: 73
 Ability: Volt Absorb
-EVs: 224 HP / 0 Atk / 0 Def / 224 SpA / 0 SpD / 0 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
 
 Pyroscale
 Level: 73
 Ability: Flame Body
-EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
 SPECIES_LACEARACH
 Level: 74
 Ability: ABILITY_SWARM
-EVs: 224 HP / 224 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 SPECIES_DOJOYAMA
 Level: 74
 Ability: ABILITY_GUTS
-EVs: 224 HP / 224 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 === TRAINER_VITO ===
@@ -2455,27 +2455,27 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Citadice
 Level: 72
-EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
 SPECIES_RIMEFLECT
 Level: 72
-EVs: 0 HP / 112 Atk / 0 Def / 112 SpA / 0 SpD / 224 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 0 HP / 76 Atk / 0 Def / 76 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Naive
 
 Velvenom
 Level: 74
-EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 Cryobra @ Sitrus Berry
 Level: 74
 Ability: Corrosion
-EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 === TRAINER_OWEN ===
@@ -2490,33 +2490,33 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Bastibeetle
 Level: 72
-EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
 Pyroscale
 Level: 72
-EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
 SPECIES_PSYNAPSE @ Sitrus Berry
 Level: 73
-EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
-IVs: 21 HP / 0 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
 
 Mosaigon
 Level: 74
 Ability: Compound Eyes
-EVs: 0 HP / 0 Atk / 0 Def / 228 SpA / 0 SpD / 220 Spe
-IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 152 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
 Matriossum
 Level: 74
-EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
 === TRAINER_WILTON_2 ===
@@ -2896,34 +2896,34 @@ AI: Basic Trainer / Ace Pokemon
 
 SPECIES_KINETRIC
 Level: 52
-EVs: 164 HP / 156 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Nature: Adamant
 
 SPECIES_BRAMBUNNY
 Level: 52
 Ability: Overgrow
-EVs: 0 HP / 164 Atk / 0 Def / 0 SpA / 0 SpD / 156 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 Nature: Jolly
 
 SPECIES_BAMBUTSU
 Level: 53
 Ability: Inner Focus
-EVs: 164 HP / 156 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 Nature: Adamant
 
 SPECIES_RIMEFLECT
 Level: 54
 Ability: Illuminate
-EVs: 0 HP / 0 Atk / 0 Def / 164 SpA / 0 SpD / 156 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 152 SpA / 0 SpD / 148 Spe
 IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
 Rivetile
 Level: 54
-EVs: 164 HP / 0 Atk / 0 Def / 156 SpA / 0 SpD / 0 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
 IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
 
@@ -2939,42 +2939,42 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_FORSAKNIT @ Sitrus Berry
 Level: 71
-EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 Fablewyrm
 Level: 72
 Ability: Plot Twist
-EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
-IVs: 21 HP / 0 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
 
 Thermacaque
 Level: 73
 Ability: Thick Fat
-EVs: 224 HP / 0 Atk / 112 Def / 0 SpA / 112 SpD / 0 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 148 HP / 0 Atk / 76 Def / 0 SpA / 76 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Careful
 
 Ventisect
 Level: 73
 Ability: White Smoke
-EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
-IVs: 21 HP / 0 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
 
 Hoardoptera
 Level: 74
 Ability: Strong Jaw
-EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 Mosaigon
 Level: 74
-EVs: 0 HP / 0 Atk / 0 Def / 228 SpA / 0 SpD / 220 Spe
-IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 152 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
 === TRAINER_SHANNON ===
@@ -2990,42 +2990,42 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 Frostern @ Sitrus Berry
 Level: 71
 Ability: Blaze
-EVs: 0 HP / 0 Atk / 0 Def / 228 SpA / 0 SpD / 220 Spe
-IVs: 20 HP / 0 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 152 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
 Wreckquiem
 Level: 72
 Ability: Steelworker
-EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 Frillignite
 Level: 73
 Ability: Blaze
-EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 SPECIES_HYDRANTICS
 Level: 73
 Ability: Strong Jaw
-EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 Rimeflect
 Level: 74
 Ability: Illuminate
-EVs: 0 HP / 0 Atk / 0 Def / 228 SpA / 0 SpD / 220 Spe
-IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 152 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
 SPECIES_KINETRIC
 Level: 74
-EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 === TRAINER_MICHELLE ===
@@ -3040,35 +3040,35 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_PSYNAPSE
 Level: 72
-EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
-IVs: 20 HP / 0 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
 
 Dynomodo
 Level: 72
-EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 Quillossus @ Sitrus Berry
 Level: 73
 Ability: Static
-EVs: 224 HP / 0 Atk / 112 Def / 0 SpA / 112 SpD / 0 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 148 HP / 0 Atk / 76 Def / 0 SpA / 76 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Careful
 
 SPECIES_SILICELLE
 Level: 74
 Ability: Solid Rock
-EVs: 224 HP / 224 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 SPECIES_HOARDOPTERA
 Level: 74
 Ability: ABILITY_STRONG_JAW
-EVs: 224 HP / 224 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 === TRAINER_CAROLINE ===
@@ -3083,27 +3083,27 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Dracovore
 Level: 72
-EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 Geogryph @ Sitrus Berry
 Level: 72
-EVs: 224 HP / 0 Atk / 112 Def / 0 SpA / 112 SpD / 0 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 148 HP / 0 Atk / 76 Def / 0 SpA / 76 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Careful
 
 Creascythe
 Level: 74
 Ability: Sharpness
-EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 Thermacaque
 Level: 74
-EVs: 224 HP / 0 Atk / 112 Def / 0 SpA / 112 SpD / 0 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 148 HP / 0 Atk / 76 Def / 0 SpA / 76 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Careful
 
 === TRAINER_JULIE ===
@@ -3118,20 +3118,20 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Wreckquiem
 Level: 72
-EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 Mnemonarch
 Level: 72
-EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 Hoardoptera @ Sitrus Berry
 Level: 73
-EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 - X Scissor
 - Iron Head
@@ -3141,15 +3141,15 @@ Nature: Adamant
 Hearthare
 Level: 74
 Ability: Fluffy
-EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
-IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
 
 SPECIES_DROSURGE
 Level: 74
 Ability: Volt Absorb
-EVs: 224 HP / 0 Atk / 0 Def / 224 SpA / 0 SpD / 0 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
 
 === TRAINER_BROOKE_2 ===
@@ -7604,42 +7604,42 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 Mugshot: Purple
 
 SPECIES_DUNAMBUSH @ Soft Sand
-Level: 72
+Level: 75
 Ability: ABILITY_INTIMIDATE
 EVs: 252 HP / 252 Atk / 4 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Adamant
 
 Magpillage @ Sharp Beak
-Level: 72
+Level: 75
 Ability: Pickpocket
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 
 SPECIES_COVETWISH @ Leftovers
-Level: 73
+Level: 76
 Ability: ABILITY_PRANKSTER
 EVs: 252 HP / 0 Atk / 129 Def / 0 SpA / 127 SpD / 0 Spe
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Calm
 
 SPECIES_MASQUILE @ Leftovers
-Level: 73
+Level: 76
 Ability: Magic Bounce
 EVs: 252 HP / 1 Atk / 1 Def / 1 SpA / 252 SpD / 1 Spe
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Calm
 
 SPECIES_MIRRORGUE @ Hard Stone
-Level: 74
+Level: 77
 Ability: Magic Bounce
 EVs: 252 HP / 252 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Adamant
 
 SPECIES_VULPITHORN @ Life Orb
-Level: 75
+Level: 78
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
@@ -7656,42 +7656,42 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 Mugshot: Green
 
 Slumberwight @ Leftovers
-Level: 74
+Level: 76
 Ability: Comatose
 EVs: 252 HP / 0 Atk / 4 Def / 0 SpA / 252 SpD / 0 Spe
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Calm
 
 Nightwight @ Magnet
-Level: 74
+Level: 76
 Ability: Infiltrator
 EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 
 Lantide @ Spell Tag
-Level: 75
+Level: 77
 Ability: Infiltrator
 EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 
 SPECIES_KNELLHART @ Spell Tag
-Level: 75
+Level: 77
 Ability: Death Knell
 EVs: 252 HP / 252 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Adamant
 
 Wreckquiem @ Metal Coat
-Level: 76
+Level: 78
 Ability: Steelworker
 EVs: 252 HP / 252 Atk / 0 Def / 0 SpA / 4 SpD / 0 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Adamant
 
 Thrallethyst @ Life Orb
-Level: 77
+Level: 79
 Ability: Unshackled
 EVs: 252 HP / 0 Atk / 0 Def / 252 SpA / 4 SpD / 0 Spe
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -8246,7 +8246,7 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_PARASOLUS @ ITEM_DAMP_ROCK
-Level: 67
+Level: 69
 Ability: ABILITY_DRIZZLE
 EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -8257,7 +8257,7 @@ Nature: Modest
 - Roost
 
 SPECIES_NAUTALISK @ ITEM_WISE_GLASSES
-Level: 68
+Level: 70
 Ability: ABILITY_MEGA_LAUNCHER
 EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -8268,7 +8268,7 @@ Nature: Timid
 - Acid Spray
 
 SPECIES_PARROREEF @ ITEM_SOFT_SAND
-Level: 68
+Level: 70
 Ability: ABILITY_STRONG_JAW
 EVs: 252 HP / 252 Atk / 4 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -8279,7 +8279,7 @@ Nature: Adamant
 - Ice Fang
 
 SPECIES_AQUAPIR @ ITEM_LEFTOVERS
-Level: 69
+Level: 71
 Ability: ABILITY_RAIN_DISH
 EVs: 252 HP / 4 Atk / 0 Def / 252 SpA / 0 SpD / 0 Spe
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -8290,7 +8290,7 @@ Nature: Modest
 - Amnesia
 
 SPECIES_DREADGULP @ ITEM_SITRUS_BERRY
-Level: 70
+Level: 72
 Ability: ABILITY_INTIMIDATE
 EVs: 252 HP / 252 Atk / 4 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -8301,7 +8301,7 @@ Nature: Adamant
 - Aqua Jet
 
 SPECIES_MARSHESTY @ ITEM_LEFTOVERS
-Level: 71
+Level: 73
 Ability: ABILITY_RAIN_DISH
 EVs: 252 HP / 4 Atk / 0 Def / 252 SpA / 0 SpD / 0 Spe
 IVs: 31 HP / 0 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -9215,14 +9215,14 @@ AI: Basic Trainer / Ace Pokemon
 Smogre @ Sitrus Berry
 Level: 55
 Ability: Ice Body
-EVs: 164 HP / 0 Atk / 156 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
 SPECIES_GALVANOX
 Level: 54
 Ability: Regenerator
-EVs: 160 HP / 0 Atk / 0 Def / 0 SpA / 160 SpD / 0 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 0 SpA / 148 SpD / 0 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Calm
 
@@ -9238,14 +9238,14 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 Temperion @ Sitrus Berry
 Level: 62
 Ability: Battle Armor
-EVs: 196 HP / 0 Atk / 188 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
 Monolyth
 Level: 61
-EVs: 196 HP / 0 Atk / 0 Def / 0 SpA / 188 SpD / 0 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 0 SpA / 148 SpD / 0 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Calm
 
 === TRAINER_VICKY ===
@@ -9407,19 +9407,19 @@ AI: Basic Trainer / Ace Pokemon
 
 Cryobra
 Level: 55
-EVs: 0 HP / 164 Atk / 0 Def / 0 SpA / 0 SpD / 156 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 SPECIES_RIMEFLECT @ Sitrus Berry
 Level: 55
-EVs: 0 HP / 80 Atk / 0 Def / 80 SpA / 0 SpD / 160 Spe
+EVs: 0 HP / 76 Atk / 0 Def / 76 SpA / 0 SpD / 148 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Naive
 
 Citadice
 Level: 54
-EVs: 164 HP / 0 Atk / 156 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
@@ -9576,42 +9576,42 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Pyroette
 Level: 71
-EVs: 0 HP / 0 Atk / 0 Def / 228 SpA / 0 SpD / 220 Spe
-IVs: 20 HP / 0 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 152 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
 Dracovore @ Sitrus Berry
 Level: 72
 Ability: Strong Jaw
-EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 Serenhart
 Level: 73
 Ability: Healer
-EVs: 228 HP / 0 Atk / 0 Def / 0 SpA / 220 SpD / 0 Spe
-IVs: 21 HP / 0 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 0 SpA / 148 SpD / 0 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Calm
 
 Citadice
 Level: 73
 Ability: Ice Body
-EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
 Temperion
 Level: 74
 Ability: Battle Armor
-EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
 Ratapult
 Level: 74
-EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 === TRAINER_KATELYNN ===
@@ -9626,41 +9626,41 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 SPECIES_RIMEFLECT
 Level: 71
-EVs: 0 HP / 112 Atk / 0 Def / 112 SpA / 0 SpD / 224 Spe
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 0 HP / 76 Atk / 0 Def / 76 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Naive
 
 Ventisect @ Sitrus Berry
 Level: 72
 Ability: White Smoke
-EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
-IVs: 21 HP / 0 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
 
 Pyroscale
 Level: 73
 Ability: Flame Body
-EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
 Creascythe
 Level: 73
 Ability: Sharpness
-EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 Incensage
 Level: 74
-EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
-IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
 
 Monolyth
 Level: 74
-EVs: 228 HP / 0 Atk / 0 Def / 0 SpA / 220 SpD / 0 Spe
-IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 0 SpA / 148 SpD / 0 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Calm
 
 === TRAINER_JAYLEN ===
@@ -11391,21 +11391,21 @@ AI: Basic Trainer / Ace Pokemon
 
 SPECIES_HATCHYDRA
 Level: 58
-EVs: 0 HP / 164 Atk / 0 Def / 0 SpA / 0 SpD / 156 Spe
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 SPECIES_DRACOVORE @ Sitrus Berry
 Level: 58
 Ability: Water Absorb
-EVs: 164 HP / 156 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 Mosaigon
 Level: 57
-EVs: 0 HP / 0 Atk / 0 Def / 164 SpA / 0 SpD / 156 Spe
-IVs: 17 HP / 0 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 152 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
 === TRAINER_NICOLAS_3 ===
@@ -11419,21 +11419,21 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Dracovore
 Level: 65
-EVs: 196 HP / 188 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 Fablewyrm @ Sitrus Berry
 Level: 65
 Ability: Plot Twist
-EVs: 196 HP / 0 Atk / 0 Def / 188 SpA / 0 SpD / 0 Spe
-IVs: 19 HP / 0 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
 
 SPECIES_HYDRANTICS
 Level: 64
-EVs: 0 HP / 196 Atk / 0 Def / 0 SpA / 0 SpD / 188 Spe
-IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 === TRAINER_NICOLAS_4 ===
@@ -11447,27 +11447,27 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Hydrantics
 Level: 68
-EVs: 0 HP / 196 Atk / 0 Def / 0 SpA / 0 SpD / 188 Spe
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 Dracovore
 Level: 68
-EVs: 196 HP / 188 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 Fablewyrm @ Sitrus Berry
 Level: 68
 Ability: Plot Twist
-EVs: 196 HP / 0 Atk / 0 Def / 188 SpA / 0 SpD / 0 Spe
-IVs: 20 HP / 0 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
 
 Mosaigon
 Level: 67
-EVs: 0 HP / 0 Atk / 0 Def / 196 SpA / 0 SpD / 188 Spe
-IVs: 20 HP / 0 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 152 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
 === TRAINER_NICOLAS_5 ===
@@ -11481,27 +11481,27 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Hydrantics
 Level: 75
-EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 Dracovore
 Level: 75
-EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 Fablewyrm @ Sitrus Berry
 Level: 75
 Ability: Plot Twist
-EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
-IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
 
 Mosaigon
 Level: 74
-EVs: 0 HP / 0 Atk / 0 Def / 228 SpA / 0 SpD / 220 Spe
-IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 152 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
 === TRAINER_AARON ===
@@ -12082,21 +12082,21 @@ Double Battle: No
 
 SPECIES_KINETRIC
 Level: 72
-EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 Puppetrick @ Sitrus Berry
 Level: 73
 Ability: Cursed Body
-EVs: 224 HP / 0 Atk / 112 Def / 0 SpA / 112 SpD / 0 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 148 HP / 0 Atk / 76 Def / 0 SpA / 76 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Careful
 
 Serenhart
 Level: 74
-EVs: 228 HP / 0 Atk / 0 Def / 0 SpA / 220 SpD / 0 Spe
-IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 0 SpA / 148 SpD / 0 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Calm
 
 === TRAINER_JANI ===
@@ -14538,26 +14538,26 @@ AI: Basic Trainer / Ace Pokemon
 
 SPECIES_GLOBICLE
 Level: 55
-EVs: 0 HP / 80 Atk / 0 Def / 80 SpA / 0 SpD / 160 Spe
+EVs: 0 HP / 76 Atk / 0 Def / 76 SpA / 0 SpD / 148 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Naive
 
 SPECIES_THERMACAQUE
 Level: 56
-EVs: 160 HP / 0 Atk / 80 Def / 0 SpA / 80 SpD / 0 Spe
+EVs: 148 HP / 0 Atk / 76 Def / 0 SpA / 76 SpD / 0 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Careful
 
 SPECIES_CRYOBRA
 Level: 57
-EVs: 0 HP / 164 Atk / 0 Def / 0 SpA / 0 SpD / 156 Spe
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 Caldogre
 Level: 57
-EVs: 164 HP / 0 Atk / 0 Def / 156 SpA / 0 SpD / 0 Spe
-IVs: 17 HP / 0 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
 
 === TRAINER_KELVIN ===
@@ -14927,38 +14927,38 @@ Double Battle: No
 AI: Basic Trainer
 
 Rivetile
-Level: 71
+Level: 73
 EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
 IVs: 20 HP / 0 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Nature: Modest
 
 Sandglassel
-Level: 72
+Level: 74
 EVs: 0 HP / 0 Atk / 0 Def / 228 SpA / 0 SpD / 220 Spe
 IVs: 21 HP / 0 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Timid
 
 Bastibeetle
-Level: 73
+Level: 75
 EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Impish
 
 Pyroscale
-Level: 73
+Level: 75
 EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Impish
 
 Frostern
-Level: 74
+Level: 76
 Ability: Blaze
 EVs: 0 HP / 0 Atk / 0 Def / 228 SpA / 0 SpD / 220 Spe
 IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Timid
 
 Fablewyrm @ Sitrus Berry
-Level: 75
+Level: 77
 Ability: Plot Twist
 EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
 IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
@@ -15906,20 +15906,20 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Tapestrix
 Level: 72
-EVs: 224 HP / 0 Atk / 112 Def / 0 SpA / 112 SpD / 0 Spe
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 148 HP / 0 Atk / 76 Def / 0 SpA / 76 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Careful
 
 SPECIES_CITADICE @ Sitrus Berry
 Level: 73
-EVs: 0 HP / 112 Atk / 0 Def / 112 SpA / 0 SpD / 224 Spe
-IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+EVs: 0 HP / 76 Atk / 0 Def / 76 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Naive
 
 Rimeflect
 Level: 74
-EVs: 0 HP / 0 Atk / 0 Def / 228 SpA / 0 SpD / 220 Spe
-IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 152 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
 === TRAINER_ISAAC_2 ===
@@ -16166,21 +16166,21 @@ AI: Basic Trainer / Ace Pokemon / Smart Switching
 
 Fallowark
 Level: 72
-EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
 Lacearach
 Level: 74
 Ability: Swarm
-EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 Pyroette
 Level: 74
-EVs: 0 HP / 0 Atk / 0 Def / 228 SpA / 0 SpD / 220 Spe
-IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 152 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
 === TRAINER_GARRISON ===
@@ -16813,25 +16813,25 @@ Double Battle: No
 AI: Check Bad Move
 
 Lurkinger
-Level: 62
+Level: 66
 EVs: 0 HP / 0 Atk / 0 Def / 100 SpA / 0 SpD / 92 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Timid
 
 SPECIES_DRACOVORE
-Level: 62
+Level: 66
 EVs: 0 HP / 96 Atk / 0 Def / 0 SpA / 0 SpD / 96 Spe
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Nature: Adamant
 
 SPECIES_SMOGRE
-Level: 64
+Level: 67
 EVs: 96 HP / 0 Atk / 96 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Bold
 
 SPECIES_PUPPETRICK
-Level: 64
+Level: 68
 EVs: 96 HP / 0 Atk / 48 Def / 0 SpA / 48 SpD / 0 Spe
 IVs: 11 HP / 11 Atk / 11 Def / 11 SpA / 11 SpD / 11 Spe
 Nature: Careful
@@ -17108,27 +17108,27 @@ AI: Basic Trainer / Ace Pokemon
 
 SPECIES_CRYOBRA
 Level: 60
-EVs: 0 HP / 196 Atk / 0 Def / 0 SpA / 0 SpD / 188 Spe
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 Brambunny
 Level: 61
-EVs: 0 HP / 196 Atk / 0 Def / 0 SpA / 0 SpD / 188 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 SPECIES_FROSTERN
 Level: 62
 Ability: ABILITY_BLAZE
-EVs: 0 HP / 0 Atk / 0 Def / 192 SpA / 0 SpD / 192 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 152 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
 SPECIES_KINETRIC
 Level: 62
-EVs: 196 HP / 188 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 === TRAINER_HARRISON ===
@@ -19344,38 +19344,38 @@ Double Battle: No
 AI: Basic Trainer
 
 Thrallethyst
-Level: 71
+Level: 73
 EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
 IVs: 20 HP / 0 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Nature: Modest
 
 Cryobra
-Level: 72
+Level: 74
 EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Jolly
 
 Hydrantics
-Level: 73
+Level: 75
 EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Jolly
 
 SPECIES_FORSAKNIT
-Level: 73
+Level: 75
 EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Adamant
 
 Mosaigon
-Level: 74
+Level: 76
 Ability: Compound Eyes
 EVs: 0 HP / 0 Atk / 0 Def / 228 SpA / 0 SpD / 220 Spe
 IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Timid
 
 Fablewyrm @ Sitrus Berry
-Level: 75
+Level: 77
 Ability: Plot Twist
 EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
 IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
@@ -20092,21 +20092,21 @@ AI: Basic Trainer / Ace Pokemon
 
 Canopoth
 Level: 62
-EVs: 196 HP / 0 Atk / 188 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
 SPECIES_WRECKQUIEM @ Sitrus Berry
 Level: 63
 Ability: Steelworker
-EVs: 196 HP / 188 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 SPECIES_GLOBICLE
 Level: 64
-EVs: 0 HP / 96 Atk / 0 Def / 96 SpA / 0 SpD / 192 Spe
-IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
+EVs: 0 HP / 76 Atk / 0 Def / 76 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Naive
 
 === TRAINER_RUBEN ===
@@ -20121,27 +20121,27 @@ AI: Basic Trainer / Ace Pokemon
 
 Hearthare
 Level: 62
-EVs: 196 HP / 0 Atk / 0 Def / 188 SpA / 0 SpD / 0 Spe
-IVs: 17 HP / 0 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
 
 Incensage @ Sitrus Berry
 Level: 62
-EVs: 196 HP / 0 Atk / 0 Def / 188 SpA / 0 SpD / 0 Spe
-IVs: 18 HP / 0 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
 
 Smogre
 Level: 64
 Ability: Ice Body
-EVs: 196 HP / 0 Atk / 188 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
+EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
 Basaltrum
 Level: 64
-EVs: 196 HP / 0 Atk / 188 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
+EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
 === TRAINER_KOJI_1 ===
@@ -22666,20 +22666,20 @@ AI: Basic Trainer / Ace Pokemon
 
 SPECIES_BATHYSBELL
 Level: 52
-EVs: 164 HP / 0 Atk / 156 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Nature: Impish
 
 SPECIES_ASTERAYE
 Level: 53
 Ability: Illuminate
-EVs: 0 HP / 0 Atk / 0 Def / 164 SpA / 0 SpD / 156 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 152 SpA / 0 SpD / 148 Spe
 IVs: 15 HP / 0 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 Nature: Timid
 
 SPECIES_MOSAIGON
 Level: 54
-EVs: 0 HP / 0 Atk / 0 Def / 164 SpA / 0 SpD / 156 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 152 SpA / 0 SpD / 148 Spe
 IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
@@ -22825,19 +22825,19 @@ AI: Basic Trainer / Ace Pokemon
 
 Bambutsu
 Level: 52
-EVs: 164 HP / 156 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Nature: Adamant
 
 Hearthare
 Level: 53
-EVs: 164 HP / 0 Atk / 0 Def / 156 SpA / 0 SpD / 0 Spe
+EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
 IVs: 15 HP / 0 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 Nature: Modest
 
 SPECIES_LURKINGER
 Level: 54
-EVs: 0 HP / 0 Atk / 0 Def / 164 SpA / 0 SpD / 156 Spe
+EVs: 0 HP / 0 Atk / 0 Def / 152 SpA / 0 SpD / 148 Spe
 IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Timid
 
@@ -26036,20 +26036,20 @@ AI: Basic Trainer / Ace Pokemon
 
 Wreckquiem
 Level: 55
-EVs: 164 HP / 156 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
 SPECIES_RIMEFLECT
 Level: 55
-EVs: 0 HP / 80 Atk / 0 Def / 80 SpA / 0 SpD / 160 Spe
+EVs: 0 HP / 76 Atk / 0 Def / 76 SpA / 0 SpD / 148 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Naive
 
 SPECIES_HATCHYDRA @ Sitrus Berry
 Level: 55
 Ability: Strong Jaw
-EVs: 0 HP / 164 Atk / 0 Def / 0 SpA / 0 SpD / 156 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
@@ -26065,21 +26065,21 @@ AI: Basic Trainer / Ace Pokemon
 
 SPECIES_VULPITHORN
 Level: 58
-EVs: 0 HP / 164 Atk / 0 Def / 0 SpA / 0 SpD / 156 Spe
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+EVs: 0 HP / 152 Atk / 0 Def / 0 SpA / 0 SpD / 148 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Jolly
 
 Temperion
 Level: 58
-EVs: 164 HP / 0 Atk / 156 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
 Citadice @ Sitrus Berry
 Level: 58
 Ability: Ice Body
-EVs: 164 HP / 0 Atk / 156 Def / 0 SpA / 0 SpD / 0 Spe
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
 === TRAINER_FERNANDO_2 ===

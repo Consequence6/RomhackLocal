@@ -46,7 +46,7 @@ SkyPillar_Top_EventScript_Rayquaza::
 	playmoncry SPECIES_HYDRANTICS, CRY_MODE_ENCOUNTER
 	delay 40
 	waitmoncry
-	setwildbattle SPECIES_HYDRANTICS, 70
+	setwildbattle SPECIES_HYDRANTICS, 80
 	setflag FLAG_SYS_CTRL_OBJ_DELETE
 	special BattleSetup_StartLegendaryBattle
 	clearflag FLAG_SYS_CTRL_OBJ_DELETE

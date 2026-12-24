@@ -311,3 +311,22 @@ structures changed. Full ROM build and in-game testing remain pending.
 Validation: all 855 teams / 2,662 Pokémon pass the evolution-stage audit;
 combined gym and ability installers are repeat-safe. No save fields changed.
 Full ROM build and in-game testing remain pending.
+
+## v0.2.5.2: endgame progression and ordinary trainer stats
+
+- Scripted encounters: Hydrantics at Sky Pillar, Knellhart in Terra Cave and
+  Regabanner in Marine Cave, all level 80. Cries and species variables match.
+- Seafloor grunts 66–68; Shelly 65–69; Archie 67–71; Juan 69–73;
+  Wally Victory Road initial/first rematch 73–77; Sidney 75–78; Phoebe 76–79.
+- All 747 ordinary trainer teams are capped at 300 total EVs per Pokémon
+  and 16 IVs per stat. Over-budget EV spreads scale proportionally in four-point
+  units; lower values and intentional zero IVs remain. Changed 129 EV spreads
+  and 105 IV spreads across 33 teams. All 108 boss/special teams retain their
+  EVs and IVs: leaders/rematches, rivals, Wally, villain leaders/admins, Elite
+  Four, Champion, Frontier heads, protagonist battles and Winstrates.
+- Boss level changes above are intentional. Legacy legendary overworld art,
+  story text, other wild pools and save structures are unchanged. Pages reads
+  trainer stats from source. Version remains v0.2.5.2.
+
+Validation: supplied fixtures, cap/stat-only checks and the full evolution audit
+(855 teams, 2,661 Pokémon) pass. Full ROM build and gameplay testing pending.
