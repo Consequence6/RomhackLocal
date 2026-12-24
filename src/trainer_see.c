@@ -1,4 +1,5 @@
 #include "global.h"
+#include "data.h"
 #include "battle_setup.h"
 #include "event_data.h"
 #include "event_object_movement.h"
@@ -580,9 +581,9 @@ static u8 CheckTrainer(u8 objectEventId)
     if (trainerBattlePtr && !InTrainerHillChallenge() && !InBattlePyramid()) 
     {
         TrainerBattleParameter *temp = (TrainerBattleParameter *)(trainerBattlePtr + 1);
-        if (temp->params.isDoubleBattle)
+        if (temp->params.isDoubleBattle || GetTrainerBattleType(temp->params.opponentA) == TRAINER_BATTLE_TYPE_DOUBLES)
         {
-            if (GetMonsStateToDoubles_2() != PLAYER_HAS_TWO_USABLE_MONS)
+            if (gNoOfApproachingTrainers != 0 || GetMonsStateToDoubles_2() != PLAYER_HAS_TWO_USABLE_MONS)
                 return 0;
 
             numTrainers = 2;
