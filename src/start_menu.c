@@ -108,7 +108,7 @@ static bool8 StartMenuSaveCallback(void);
 static bool8 StartMenuOptionCallback(void);
 static bool8 StartMenuExitCallback(void);
 static bool8 StartMenuBaseWarpCallback(void);
-static const u8 sText_BaseWarp[] = _("Secret Power");
+static const u8 sText_BaseWarp[] = _("BASE");
 static bool8 StartMenuSafariZoneRetireCallback(void);
 static bool8 StartMenuLinkModePlayerNameCallback(void);
 static bool8 StartMenuBattlePyramidRetireCallback(void);

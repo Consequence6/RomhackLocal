@@ -2122,6 +2122,10 @@ void AfterlightBaseWarp(void)
         SetDynamicWarpWithCoords(0, gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum, WARP_ID_NONE, x, y);
         sCurSecretBaseId = gSaveBlock1Ptr->secretBases[0].secretBaseId;
         VarSet(VAR_CURRENT_SECRET_BASE, 0);
+        // Match normal entry: redraw the PC and recreate placed furniture.
+        VarSet(VAR_INIT_SECRET_BASE, 1);
+        VarSet(VAR_SECRET_BASE_INITIALIZED, 0);
+        FlagSet(FLAG_HIDE_SECRET_BASE_TRAINER);
         SetSecretBaseWarpDestination();
     }
     DoWarp();
