@@ -1,5 +1,5 @@
 name: CI
-run-name: v0.2.5.1
+run-name: v0.2.5.2
 
 on:
   workflow_dispatch:
