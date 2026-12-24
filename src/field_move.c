@@ -47,6 +47,11 @@ static bool32 HasBadgeForFieldMove(enum FieldMove fieldMove)
     if (sFieldMoveHMs[fieldMove].item == ITEM_NONE)
         return TRUE;
 
+    // Dive must require the actual HM08 as well as the Mind Badge. A stale
+    // receipt flag from an older save must not unlock underwater progression.
+    if (fieldMove == FIELD_MOVE_DIVE)
+        return CheckBagHasItem(ITEM_HM_DIVE, 1) || CheckPCHasItem(ITEM_HM_DIVE, 1);
+
     return FlagGet(sFieldMoveHMs[fieldMove].receivedFlag)
         || CheckBagHasItem(sFieldMoveHMs[fieldMove].item, 1)
         || CheckPCHasItem(sFieldMoveHMs[fieldMove].item, 1);

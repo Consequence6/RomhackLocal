@@ -4376,6 +4376,9 @@ static void FieldCallback_Dive(void)
 
 bool32 SetUpFieldMove_Dive(void)
 {
+    if (!IsFieldMoveUnlocked(FIELD_MOVE_DIVE))
+        return FALSE;
+
     if (!CheckFollowerNPCFlag(FOLLOWER_NPC_FLAG_CAN_DIVE))
         return FALSE;
 

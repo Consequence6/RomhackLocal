@@ -1230,6 +1230,9 @@ static const struct BgEvent *GetBackgroundEventAtPosition(struct MapHeader *mapH
 
 bool8 TryDoDiveWarp(struct MapPosition *position, u16 metatileBehavior)
 {
+    if (!IsFieldMoveUnlocked(FIELD_MOVE_DIVE))
+        return FALSE;
+
     if (gMapHeader.mapType == MAP_TYPE_UNDERWATER && !MetatileBehavior_IsUnableToEmerge(metatileBehavior))
     {
         if (SetDiveWarpEmerge(position->x - MAP_OFFSET, position->y - MAP_OFFSET))
