@@ -355,7 +355,8 @@ DOUBLE_BATTLE_TEST("Ally Switch does not update leech seed position")
         ASSUME(GetMoveEffect(MOVE_LEECH_SEED) == EFFECT_LEECH_SEED);
         PLAYER(SPECIES_WYNAUT);
         PLAYER(SPECIES_SOLOSIS);
-        OPPONENT(SPECIES_BULBASAUR) { HP(50); MaxHP(100); }
+        // Keep this positioning test independent of Overgrow starting Overgrowth.
+        OPPONENT(SPECIES_BULBASAUR) { Ability(ABILITY_NONE); HP(50); MaxHP(100); }
         OPPONENT(SPECIES_RALTS)  { HP(50); MaxHP(100); }
     } WHEN {
         TURN { MOVE(opponentLeft, MOVE_LEECH_SEED, target: playerLeft); }
