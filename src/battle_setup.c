@@ -1261,11 +1261,6 @@ static void BattleSetup_ConfigureTrainerBattle(TrainerBattleParameter *battlePar
         return;
     }
 
-    if (battleParams->params.isDoubleBattle && !HasEnoughMonsForDoubleBattle2())
-    {
-        PUSH(EventSnippet_NotEnoughMonsForDoubleBattle)
-        return;
-    }
 
     if (battleParams->params.opponentA != 0 && battleParams->params.opponentB != 0)
     {
@@ -1278,6 +1273,13 @@ static void BattleSetup_ConfigureTrainerBattle(TrainerBattleParameter *battlePar
         battleParams->params.opponentA = GetRematchTrainerId(battleParams->params.opponentA);
     }
 #endif //FREE_MATCH_CALL
+
+    if ((battleParams->params.isDoubleBattle || GetTrainerBattleType(battleParams->params.opponentA) == TRAINER_BATTLE_TYPE_DOUBLES)
+        && !HasEnoughMonsForDoubleBattle2())
+    {
+        PUSH(EventSnippet_NotEnoughMonsForDoubleBattle)
+        return;
+    }
     
     PUSH_IF_SET(EventSnippet_PlayTrainerEncounterMusic, battleParams->params.playMusicA)
     PUSH_IF_SET(EventSnippet_SetTrainerFacingDirection, battleParams->params.facePlayer);
@@ -1822,6 +1824,9 @@ const u8 *GetTrainerWonSpeech(void)
 
 static const u8 *GetTrainerCantBattleSpeech(void)
 {
+    static const u8 sNeedTwoMons[] = _("You need two POKéMON able to battle!");
+    if (TRAINER_BATTLE_PARAM.cannotBattleText == NULL)
+        return sNeedTwoMons;
     return ReturnEmptyStringIfNull(TRAINER_BATTLE_PARAM.cannotBattleText);
 }
 
