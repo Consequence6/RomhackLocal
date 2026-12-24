@@ -1,6 +1,6 @@
 # Pokémon Afterlight patch notes
 
-Recovered history from v0.1.0.0 through the current v0.2.5.1 integration.
+Recovered history from v0.1.0.0 through the current v0.2.5.3 integration.
 These notes describe implemented changes, not a guarantee that every build
 passed ROM tests. Early work was not consistently versioned. Missing release
 notes are explicitly marked rather than reconstructed as invented releases.
@@ -312,7 +312,7 @@ Validation: all 855 teams / 2,662 Pokémon pass the evolution-stage audit;
 combined gym and ability installers are repeat-safe. No save fields changed.
 Full ROM build and in-game testing remain pending.
 
-## v0.2.5.2: endgame progression and ordinary trainer stats
+## v0.2.5.3: endgame progression and ordinary trainer stats
 
 - Scripted encounters: Hydrantics at Sky Pillar, Knellhart in Terra Cave and
   Regabanner in Marine Cave, all level 80. Cries and species variables match.
@@ -326,7 +326,7 @@ Full ROM build and in-game testing remain pending.
   Four, Champion, Frontier heads, protagonist battles and Winstrates.
 - Boss level changes above are intentional. Legacy legendary overworld art,
   story text, other wild pools and save structures are unchanged. Pages reads
-  trainer stats from source. Version remains v0.2.5.2.
+  trainer stats from source. Version is v0.2.5.3.
 
 Validation: supplied fixtures, cap/stat-only checks and the full evolution audit
 (855 teams, 2,661 Pokémon) pass. Full ROM build and gameplay testing pending.
