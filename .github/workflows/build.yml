@@ -177,6 +177,9 @@ jobs:
       - name: Check rival starter matchups
         run: python3 tools/check_rival_starters.py
 
+      - name: Check weather redraw native returns
+        run: python3 tools/check_weather_background.py
+
       - name: Check Afterlight weather mechanics
         run: python3 tools/check_afterlight_weather.py
 

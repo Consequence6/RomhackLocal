@@ -1,4 +1,5 @@
 #include "global.h"
+#include "battle_bg.h"
 #include "afterlight_abilities.h"
 #include "battle.h"
 #include "battle_hold_effects.h"
@@ -9103,6 +9104,15 @@ static void Cmd_callnative(void)
 }
 
 // Callnative Funcs
+
+void BS_UpdateWeatherBackground(void)
+{
+    NATIVE_ARGS();
+
+    DrawTerrainTypeBattleBackground();
+    gBattlescriptCurrInstr = cmd->nextInstr;
+}
+
 
 void SaveBattlerTarget(enum BattlerId battler)
 {

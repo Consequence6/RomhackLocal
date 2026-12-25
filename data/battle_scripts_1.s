@@ -3151,9 +3151,9 @@ BattleScript_WeatherAbilityActivates::
 	jumpifability BS_SCRIPTING, ABILITY_SAND_SPIT, BattleScript_SandSpitActivates
 	printfromtable gAbilityWeatherChangeStringId
 BattleScript_WeatherAbilityActivatesContinue:
-	callnative DrawTerrainTypeBattleBackground
-	jumpifbyte CMP_EQUAL, cMULTISTRING_CHOOSER, B_MSG_STARTED_OVERGROWTH, BattleScript_AfterlightOvergrowthActivate
 	waitstate
+	callnative BS_UpdateWeatherBackground
+	jumpifbyte CMP_EQUAL, cMULTISTRING_CHOOSER, B_MSG_STARTED_OVERGROWTH, BattleScript_AfterlightOvergrowthActivate
 	playanimation_var BS_BATTLER_0, sB_ANIM_ARG1
 	call BattleScript_ActivateWeatherAbilities
 	return
@@ -3198,7 +3198,7 @@ BattleScript_AfterlightOvergrowthContinues:
 	return
 
 BattleScript_WeatherFaded::
-	callnative DrawTerrainTypeBattleBackground
+	callnative BS_UpdateWeatherBackground
 	printfromtable gWeatherEndsStringIds
 	waitmessage B_WAIT_TIME_LONG
 	call BattleScript_ActivateWeatherAbilities
@@ -3239,7 +3239,7 @@ BattleScript_OverworldStatusStarts_TryActivations:
 	return
 
 BattleScript_OverworldWeatherStarts::
-	callnative DrawTerrainTypeBattleBackground
+	callnative BS_UpdateWeatherBackground
 	printfromtable gWeatherStartsStringIds
 	waitmessage B_WAIT_TIME_LONG
 	playanimation_var BS_BATTLER_0, sB_ANIM_ARG1
@@ -3247,7 +3247,7 @@ BattleScript_OverworldWeatherStarts::
 	end3
 
 BattleScript_OverworldSSWeatherStarts::
-	callnative DrawTerrainTypeBattleBackground
+	callnative BS_UpdateWeatherBackground
 	printfromtable gMoveWeatherChangeStringIds
 	waitmessage B_WAIT_TIME_LONG
 	playanimation_var BS_BATTLER_0, sB_ANIM_ARG1
@@ -6015,7 +6015,7 @@ BattleScript_SymbiosisActivates::
 	return
 
 BattleScript_MoveEffectSetWeather::
-	callnative DrawTerrainTypeBattleBackground
+	callnative BS_UpdateWeatherBackground
 	playanimation 0, B_ANIM_MAX_SET_WEATHER
 	printfromtable gMoveWeatherChangeStringIds
 	waitmessage B_WAIT_TIME_LONG

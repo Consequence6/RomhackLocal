@@ -1787,7 +1787,8 @@ static void LoadDefaultBg(void)
 {
     if (IsContest())
         LoadContestBgAfterMoveAnim();
-    else if (B_TERRAIN_BG_CHANGE == TRUE && gFieldTimers.terrain != B_TERRAIN_NONE)
+    else if (B_TERRAIN_BG_CHANGE == TRUE
+          && (gFieldTimers.terrain != B_TERRAIN_NONE || (gBattleWeather & (B_WEATHER_MIST | B_WEATHER_OVERGROWTH))))
         DrawTerrainTypeBattleBackground();
     else
         DrawMainBattleBackground();
