@@ -2970,6 +2970,7 @@ static enum CancelerResult CancelerHealthBarUpdate(struct BattleCalcValues *cv)
 
 static bool32 TryMoveDamageUpdate(struct BattleCalcValues *cv)
 {
+    u32 soulDamage = 0;
     if (DoesSubstituteBlockMove(cv->battlerAtk, cv->battlerDef, cv->move) && gBattleMons[cv->battlerDef].volatiles.substituteHP)
     {
         if (gBattleMons[cv->battlerDef].volatiles.substituteHP >= gBattleStruct->moveDamage[cv->battlerDef])
@@ -2983,6 +2984,7 @@ static bool32 TryMoveDamageUpdate(struct BattleCalcValues *cv)
             gBattleStruct->moveDamage[cv->battlerDef] = gBattleMons[cv->battlerDef].volatiles.substituteHP;
             gBattleMons[cv->battlerDef].volatiles.substituteHP = 0;
         }
+        AfterlightLegendHit(cv->battlerAtk, cv->battlerDef, GetBattleMoveType(cv->move), gBattleStruct->moveDamage[cv->battlerDef], TRUE);
         // check substitute fading
         if (gBattleMons[cv->battlerDef].volatiles.substituteHP == 0)
         {
@@ -3036,6 +3038,11 @@ static bool32 TryMoveDamageUpdate(struct BattleCalcValues *cv)
             }
 
             hpLost = hpBefore - gBattleMons[cv->battlerDef].hp;
+            if (!IsBattleMoveStatus(cv->move) && cv->battlerAtk != cv->battlerDef && !IsBattlerAlly(cv->battlerAtk, cv->battlerDef))
+            {
+                AfterlightLegendHit(cv->battlerAtk, cv->battlerDef, GetBattleMoveType(cv->move), hpLost, FALSE);
+                soulDamage = hpLost;
+            }
             if (hpLost != 0)
                 gBattleStruct->innardsOutHpLost[cv->battlerDef] += hpLost;
 
@@ -3068,7 +3075,7 @@ static bool32 TryMoveDamageUpdate(struct BattleCalcValues *cv)
 
     GetBattlerPartyState(cv->battlerDef)->timesGotHit++;
     gSpecialStatuses[cv->battlerDef].damagedByAttack = TRUE;
-    return FALSE;
+    return AfterlightSoulReflect(cv->battlerDef, soulDamage);
 }
 
 static enum CancelerResult CancelerMoveDamageUpdate(struct BattleCalcValues *cv)

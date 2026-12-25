@@ -24,6 +24,18 @@ bool32 AfterlightOpposingAbility(enum BattlerId battler, enum Ability ability)
     return FALSE;
 }
 
+// The lock follows the effective ability, not a saved flag or a party slot.
+bool32 AfterlightMistLocked(void)
+{
+    if (!(gBattleWeather & B_WEATHER_MIST))
+        return FALSE;
+    for (enum BattlerId b = 0; b < gBattlersCount; b++)
+        if (gBattleMons[b].ability == ABILITY_DEEP_INSIGHT
+         && IsBattlerAlive(b) && GetBattlerAbility(b) == ABILITY_DEEP_INSIGHT)
+            return TRUE;
+    return FALSE;
+}
+
 // State belongs to the active battler. Pickup's one use belongs to the party
 // slot, so switching cannot reset it. None of this extends the save format.
 void AfterlightLeave(enum BattlerId battler)
@@ -32,6 +44,8 @@ void AfterlightLeave(enum BattlerId battler)
     gBattleStruct->afterlight[battler].enteredTurn = gBattleTurnCounter;
     for (u32 i = 0; i < gBattlersCount; i++)
     {
+        if (gBattleStruct->afterlight[i].soulTargetPlusOne == battler + 1)
+            gBattleStruct->afterlight[i].soulTargetPlusOne = 0;
         if (gBattleStruct->afterlight[i].telepathyTarget == battler)
             gBattleStruct->afterlight[i].telepathyReady = FALSE;
         if (gBattleStruct->afterlight[i].stickySource == battler)
@@ -55,6 +69,8 @@ void AfterlightBeginMove(enum BattlerId battler, enum Move move)
     s->eventMask = 0;
     gBattleStruct->afterlight[GetOppositeBattler(battler)].eventMask = 0;
     s->currentMove = move;
+    s->legendHit = FALSE;
+    s->legendHitType = TYPE_NONE;
     s->shiftingSandsWeatherPending = FALSE;
     s->repeatDamage = !s->pressureReset && s->hasPreviousMove && s->previousMove == move && s->lastActionTurn + 1 == gBattleTurnCounter;
     if (s->lastActionTurn != gBattleTurnCounter || !s->hasPreviousMove)
@@ -81,6 +97,17 @@ void AfterlightBeginMove(enum BattlerId battler, enum Move move)
 void AfterlightFinishMove(enum BattlerId attacker, enum BattlerId target, enum Move move)
 {
     struct AfterlightAbilityState *s = &gBattleStruct->afterlight[attacker];
+    if (GetBattlerAbility(attacker) == ABILITY_CLOSED_CIRCUIT)
+    {
+        enum Type type = s->legendHitType;
+        if (!s->legendHit || (type != TYPE_WATER && type != TYPE_ELECTRIC) || s->circuitType == type)
+            s->circuitType = TYPE_NONE;
+        else
+            s->circuitType = type;
+    }
+    for (enum BattlerId b = 0; b < gBattlersCount; b++)
+        if (IsBattlerAlive(b) && GetBattlerAbility(b) == ABILITY_USURPERS_CROWN)
+            AfterlightCrownSweep(b);
     s->previousMove = move;
     s->hasPreviousMove = !gBattleStruct->unableToUseMove;
     s->lastActionTurn = gBattleTurnCounter;
@@ -97,7 +124,7 @@ static bool32 AfterlightBelowHalf(enum BattlerId b)
 static void AfterlightDirectBoost(enum BattlerId b, enum Stat stat)
 {
     if (IsBattlerAlive(b) && !AfterlightOpposingAbility(b, ABILITY_UNNERVE))
-        gBattleMons[b].statStages[stat] = min(MAX_STAT_STAGE, gBattleMons[b].statStages[stat] + 1);
+        gBattleMons[b].statStages[stat] = min(MAX_STAT_STAGE, gBattleMons[b].statStages[stat] + AfterlightStealBoost(b, stat, 1));
 }
 
 u32 AfterlightModifyPower(struct DamageContext *ctx, u32 power)
@@ -111,6 +138,7 @@ u32 AfterlightModifyPower(struct DamageContext *ctx, u32 power)
     case ABILITY_TORRENT:
     case ABILITY_TELEPATHY:
     case ABILITY_FLOWER_VEIL:
+    case ABILITY_CLOSED_CIRCUIT:
         break;
     default:
         if (ctx->abilities[ctx->battlerDef] != ABILITY_PRESSURE)
@@ -129,6 +157,10 @@ u32 AfterlightModifyPower(struct DamageContext *ctx, u32 power)
         result = result * 13 / 10;
     if (ctx->abilities[ctx->battlerAtk] == ABILITY_FLOWER_VEIL && MoveHasAdditionalEffect(ctx->move, MOVE_EFFECT_ABSORB))
         result = result * 13 / 10;
+    if (ctx->abilities[ctx->battlerAtk] == ABILITY_CLOSED_CIRCUIT
+     && ((s->circuitType == TYPE_WATER && ctx->moveType == TYPE_ELECTRIC)
+      || (s->circuitType == TYPE_ELECTRIC && ctx->moveType == TYPE_WATER)))
+        result = result * 3 / 2;
     if (ctx->abilities[ctx->battlerDef] == ABILITY_PRESSURE && s->repeatDamage)
         result /= 2;
     // Saturate at the engine's numeric boundary, not a designed streak cap.
@@ -159,6 +191,8 @@ s32 AfterlightModifyPriority(enum BattlerId battler, enum Ability ability, enum 
     if (IsBattlerAlive(foe) && GetBattlerAbility(foe) == ABILITY_OWN_TEMPO && priority > 0)
         priority = 0;
     if (IsBattleMoveStatus(move) && AfterlightStickyActive(battler))
+        priority--;
+    if (!IsBattleMoveStatus(move) && AfterlightOpposingAbility(battler, ABILITY_PERMAFROST))
         priority--;
     return priority;
 }
@@ -198,6 +232,21 @@ static bool32 StatEffect(enum BattlerId owner, enum BattlerId target, enum Stat 
 bool32 AfterlightTryLowGear(enum BattlerId battler, enum Move move)
 {
     enum Ability ability = GetBattlerAbility(battler);
+    if (ability == ABILITY_IRONWOOD_HEART)
+    {
+        struct AfterlightAbilityState *s = &gBattleStruct->afterlight[battler];
+        if (!IsBattlerAlive(battler) || !s->legendHit || (s->eventMask & 4)) return FALSE;
+        s->eventMask |= 4;
+        if (s->legendHitType == TYPE_GRASS || s->legendHitType == TYPE_STEEL)
+        {
+            enum Stat stat = s->legendHitType == TYPE_GRASS ? STAT_DEF : STAT_SPDEF;
+            if (gBattleMons[battler].statStages[stat] >= MAX_STAT_STAGE) return FALSE;
+            gLastUsedAbility = ability;
+            RecordAbilityBattle(battler, ability);
+            return StatEffect(battler, battler, stat, 1);
+        }
+        return FALSE;
+    }
     if ((ability != ABILITY_LOW_GEAR && ability != ABILITY_MAGNETIC_DOMINION)
      || !IsBattlerAlive(battler) || IsBattleMoveStatus(move)
      || gBattleStruct->unableToUseMove || gProtectStructs[battler].chargingTurn
@@ -388,6 +437,20 @@ s32 AfterlightAbilityEffect(enum AbilityEffect event, enum BattlerId battler, en
     bool32 hit = IsBattlerTurnDamaged(def, EXCLUDING_SUBSTITUTES);
     if (event == ABILITYEFFECT_ON_SWITCHIN && trigger)
     {
+        if (ability == ABILITY_USURPERS_CROWN)
+        {
+            AfterlightCrownSweep(battler);
+            return 0;
+        }
+        if (ability == ABILITY_IRONWOOD_HEART || ability == ABILITY_DEEP_INSIGHT || ability == ABILITY_CLOSED_CIRCUIT)
+        {
+            enum BattleWeather weather = ability == ABILITY_IRONWOOD_HEART ? BATTLE_WEATHER_OVERGROWTH
+                : ability == ABILITY_DEEP_INSIGHT ? BATTLE_WEATHER_MIST : BATTLE_WEATHER_THUNDERSTORM;
+            if (TryChangeBattleWeather(battler, weather, ability) != WEATHER_FAILURE_SUCCESS) return 0;
+            gBattlerAbility = gBattleScripting.battler = battler;
+            BattleScriptCall(BattleScript_WeatherAbilityActivates);
+            return 1;
+        }
         if (ability == ABILITY_SHIFTING_SANDS)
         {
             // Form-change callbacks are not a new field entry.
@@ -601,4 +664,68 @@ bool32 AfterlightFoeStatusReaction(enum BattlerId attacker, enum Move move)
             return RandomPercentage(RNG_STATIC,50) ? StatusEffect(owner,attacker,MOVE_EFFECT_PARALYSIS) : FALSE;
     }
     return FALSE;
+}
+
+// A real HP loss establishes a soul bond; substitute damage only counts for move success.
+void AfterlightLegendHit(enum BattlerId attacker, enum BattlerId target, enum Type type, u32 hpLost, bool32 substitute)
+{
+    if (!hpLost || attacker == target || IsBattlerAlly(attacker, target)) return;
+    struct AfterlightAbilityState *s = &gBattleStruct->afterlight[attacker];
+    enum Ability ability = GetBattlerAbility(attacker);
+    if (ability != ABILITY_SOULBOUND && ability != ABILITY_CLOSED_CIRCUIT && ability != ABILITY_IRONWOOD_HEART) return;
+    s->legendHit = TRUE;
+    s->legendHitType = type;
+    if (!substitute && ability == ABILITY_SOULBOUND && !s->soulTargetPlusOne && IsBattlerAlive(target))
+    {
+        s->soulTargetPlusOne = target + 1;
+        RecordAbilityBattle(attacker, ABILITY_SOULBOUND);
+    }
+}
+
+bool32 AfterlightSoulReflect(enum BattlerId owner, u32 hpLost)
+{
+    u32 target = gBattleStruct->afterlight[owner].soulTargetPlusOne;
+    if (!target || hpLost < 3 || GetBattlerAbility(owner) != ABILITY_SOULBOUND) return FALSE;
+    target--;
+    if (!IsBattlerAlive(target)) return FALSE;
+    gBattlerAbility = owner;
+    gBattleScripting.battler = target;
+    gLastUsedAbility = ABILITY_SOULBOUND;
+    RecordAbilityBattle(owner, ABILITY_SOULBOUND);
+    SetPassiveDamageAmount(target, hpLost / 3);
+    BattleScriptCall(BattleScript_AfterlightSoulbound);
+    return TRUE;
+}
+
+// Only stages above neutral are stolen; a boost restoring a negative stage stays.
+u32 AfterlightStealBoost(enum BattlerId target, enum Stat stat, u32 amount)
+{
+    u32 current = gBattleMons[target].statStages[stat];
+    u32 restore = current < DEFAULT_STAT_STAGE ? min(amount, DEFAULT_STAT_STAGE - current) : 0;
+    u32 stolen = min(amount, MAX_STAT_STAGE - current) - restore;
+    if (!stolen) return amount;
+    for (enum BattlerId b = 0; b < gBattlersCount; b++)
+    {
+        if (IsBattlerAlly(b, target) || !IsBattlerAlive(b) || GetBattlerAbility(b) != ABILITY_USURPERS_CROWN) continue;
+        gBattleMons[b].statStages[stat] = min(MAX_STAT_STAGE, gBattleMons[b].statStages[stat] + stolen);
+        RecordAbilityBattle(b, ABILITY_USURPERS_CROWN);
+        return restore;
+    }
+    return amount;
+}
+
+void AfterlightCrownSweep(enum BattlerId owner)
+{
+    for (enum BattlerId b = 0; b < gBattlersCount; b++)
+    {
+        if (IsBattlerAlly(b, owner) || !IsBattlerAlive(b)) continue;
+        for (enum Stat stat = STAT_ATK; stat < NUM_BATTLE_STATS; stat++)
+        {
+            u32 stage = gBattleMons[b].statStages[stat];
+            if (stage <= DEFAULT_STAT_STAGE) continue;
+            gBattleMons[b].statStages[stat] = DEFAULT_STAT_STAGE;
+            gBattleMons[owner].statStages[stat] = min(MAX_STAT_STAGE, gBattleMons[owner].statStages[stat] + stage - DEFAULT_STAT_STAGE);
+            RecordAbilityBattle(owner, ABILITY_USURPERS_CROWN);
+        }
+    }
 }

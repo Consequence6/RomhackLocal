@@ -2600,4 +2600,10 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .aiRating = 9,
         .breakable = TRUE,
     },
+    [ABILITY_PERMAFROST] = { .name = _("Permafrost"), .description = COMPOUND_STRING("Foes' attacks lose one priority."), .aiRating = 9, .breakable = TRUE },
+    [ABILITY_SOULBOUND] = { .name = _("Soulbound"), .description = COMPOUND_STRING("Shares damage with a bound foe."), .aiRating = 9, .breakable = TRUE },
+    [ABILITY_USURPERS_CROWN] = { .name = _("Usurper's Crown"), .description = COMPOUND_STRING("Steals foes' positive stat stages."), .aiRating = 9, .breakable = TRUE },
+    [ABILITY_IRONWOOD_HEART] = { .name = _("Ironwood Heart"), .description = COMPOUND_STRING("Overgrowth; Fire immune; hit boosts."), .aiRating = 9, .breakable = TRUE },
+    [ABILITY_DEEP_INSIGHT] = { .name = _("Deep Insight"), .description = COMPOUND_STRING("Locks Mist; hits the weaker defense."), .aiRating = 9, .breakable = TRUE },
+    [ABILITY_CLOSED_CIRCUIT] = { .name = _("Closed Circuit"), .description = COMPOUND_STRING("Storm; alternating types hit harder."), .aiRating = 9, .breakable = TRUE },
 };

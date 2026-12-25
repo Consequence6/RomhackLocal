@@ -99,6 +99,32 @@ cards={c.xpath('.//details[@class="learnset-dropdown"]')[0].get('data-species'):
 dex=(r/'include/constants/pokedex.h').read_text().split('#define FOREACH_SPECIES_IN_HOENN_DEX_ORDER(F)',1)[1].split('enum HoennDexOrder',1)[0]
 active=re.findall(r'F\((\w+)\)',dex);aliases={'GRAPBEL':'BELDENT','CASTFORM':'CASTFORM_NORMAL','SEDGESKIT':'SURSKIT','BORIBBLE':'ORTHWORM','RIFTJAW':'DRACOVISH','DINGHOUL':'DHELMISE'}
 active=[aliases.get(k,k) for k in active]
+# Reviewed new legendary cards; unknown roster changes still fail below.
+legend_sources = {'ISKAVRA':'Island Cave · Lv. 40', 'VOWARDEN':'Desert Ruins · Lv. 40', 'VAULZHAR':'Ancient Tomb · Lv. 40', 'VERDIGRAND':'Terra Cave · Lv. 70', 'ORUVIAN':'Sky Pillar · Lv. 70', 'THUNDALARA':'Marine Cave · Lv. 70'}
+ability_source=(r/'src/data/abilities.h').read_text()
+for sid,location in legend_sources.items():
+ if sid not in active or sid in cards:continue
+ c=html.fromstring('<details class="mon-card"><summary><span class="dex-number"></span><img alt=""><strong></strong></summary><div><p class="type-line"></p><p class="ability-line"></p><dl class="ability-descriptions"></dl><p class="base-exp-yield"></p><dl class="mobile-stats"></dl><p class="family-links"></p><div class="evolution-methods"></div><section class="sources-section"><p class="availability"></p></section><details class="learnset-dropdown"><summary>Learnset</summary><table><tbody></tbody></table><details class="teachable-dropdown"><summary>Teachable moves</summary><ul></ul></details></details></div></details>')
+ c.set('id','mon-'+sid.lower());c.set('data-name',name(sid));c.set('data-family',sid.lower())
+ c.find('./summary/strong').text=name(sid);c.find('./summary/img').set('alt',name(sid))
+ c.xpath('.//details[@class="learnset-dropdown"]')[0].set('data-species',sid)
+ grid=c.xpath('.//dl[@class="mobile-stats"]')[0]
+ for label in ['HP','Attack','Defense','Sp. Atk','Sp. Def','Speed','BST']:
+  div=E(grid,'div');E(div,'dt').text=label;E(div,'dd').text='—'
+ c.xpath('.//p[@class="availability"]')[0].text=location
+ abilities=re.search(r'\.abilities\s*=\s*\{([^}]+)',blocks[sid])[1]
+ descriptions=c.xpath('.//dl[@class="ability-descriptions"]')[0]
+ for token in re.findall(r'ABILITY_(\w+)',abilities):
+  if token=='NONE':continue
+  entry=re.search(r'\[ABILITY_'+token+r'\]\s*=\s*\{(.*?)\n?\s*\},',ability_source,re.S)
+  display=title(token);description='See the ability reference.'
+  if entry:
+   nm=re.search(r'\.name\s*=\s*_\("([^"\n]+)"',entry[1]);ds=re.search(r'\.description\s*=\s*COMPOUND_STRING\("([^"\n]+)"',entry[1])
+   if nm:display=nm[1]
+   if ds:description=ds[1]
+  c.xpath('.//p[@class="ability-line"]')[0].text=display
+  div=E(descriptions,'div');E(div,'dt').text=display;E(div,'dd').text=description
+ doc.xpath('//details[@class="mon-card"]')[0].getparent().append(c);cards[sid]=c
 assert set(active)==set(cards), 'Snapshot card roster changed: add/remove reviewed cards before publishing'
 move_cells={}
 for row in doc.xpath('//tr[@data-move]'):

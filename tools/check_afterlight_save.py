@@ -11,6 +11,12 @@ ROOT = Path(__file__).resolve().parents[1]
 def main():
     dex = (ROOT / 'include/constants/pokedex.h').read_text()
     operation_enum = re.search(r'enum\s*\{\s*FLAG_GET_SEEN[\s\S]*?\};', dex)[0]
+    # New legend IDs must fit the fixed save storage without moving old fields.
+    national = dex.split('enum NationalDexOrder', 1)[1].split('};', 1)[0]
+    ids = re.findall(r'\bNATIONAL_DEX_\w+\b', national)
+    legends = ['ISKAVRA', 'VOWARDEN', 'VAULZHAR', 'VERDIGRAND', 'ORUVIAN', 'THUNDALARA']
+    legend_ids = [ids.index('NATIONAL_DEX_' + sid) for sid in legends]
+    assert len(set(legend_ids)) == 6
     program = r'''
 #include <stdint.h>
 #include <assert.h>
@@ -38,6 +44,8 @@ static void canaries(const struct Flags *s) {
 }
 int main(void) {
     struct Flags s, copy;
+    const u32 legendIds[] = { LEGEND_IDS };
+    for (u32 i = 0; i < 6; i++) assert(legendIds[i] > 0 && legendIds[i] <= AFTERLIGHT_DEX_FLAG_CAPACITY);
     memset(&s,0xa5,sizeof(s));
     s.seen[0]=1; s.caught[0]=2;
     // Importing a save whose previously-unused bytes contain junk must only
@@ -77,7 +85,7 @@ int main(void) {
     canaries(&copy);
     return 0;
 }
-'''.replace('OPERATION_ENUM', operation_enum)
+'''.replace('OPERATION_ENUM', operation_enum).replace('LEGEND_IDS', ', '.join(map(str, legend_ids)))
     with tempfile.TemporaryDirectory(prefix='afterlight-save-test-') as tmp:
         source = Path(tmp) / 'test.c'
         binary = Path(tmp) / 'test'

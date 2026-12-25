@@ -3,7 +3,13 @@
 #include "battle.h"
 #include "battle_util.h"
 bool32 AfterlightOpposingAbility(enum BattlerId battler, enum Ability ability);
+bool32 AfterlightMistLocked(void);
 void AfterlightLeave(enum BattlerId battler);
+void AfterlightLegendHit(enum BattlerId attacker, enum BattlerId target, enum Type type, u32 hpLost, bool32 substitute);
+bool32 AfterlightSoulReflect(enum BattlerId owner, u32 hpLost);
+u32 AfterlightStealBoost(enum BattlerId target, enum Stat stat, u32 amount);
+void AfterlightCrownSweep(enum BattlerId owner);
+extern const u8 BattleScript_AfterlightSoulbound[];
 void AfterlightBeginMove(enum BattlerId battler, enum Move move);
 void AfterlightFinishMove(enum BattlerId attacker, enum BattlerId target, enum Move move);
 s32 AfterlightAbilityEffect(enum AbilityEffect event, enum BattlerId battler, enum Ability ability, enum Move move, bool32 trigger);

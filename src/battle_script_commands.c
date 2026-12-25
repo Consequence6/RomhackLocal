@@ -4877,6 +4877,8 @@ bool32 CanUseLastResort(enum BattlerId battler)
 
 static void RemoveAllWeather(void)
 {
+    if (AfterlightMistLocked())
+        return;
     gBattleStruct->weatherDuration = 0;
 
     if (gBattleWeather & B_WEATHER_RAIN_PRIMAL)
@@ -4991,7 +4993,7 @@ bool32 TryDefogClear(enum BattlerId battlerAtk, bool32 clear)
             if (DefogClearHazards(i, clear))
                 return TRUE;
         }
-        if (gBattleWeather & B_WEATHER_FOG)
+        if ((gBattleWeather & B_WEATHER_FOG) && !AfterlightMistLocked())
         {
             if (clear)
             {

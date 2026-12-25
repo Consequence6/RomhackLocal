@@ -3665,3 +3665,141 @@
         .levelUpLearnset = sAfterlightNewCRYOLITHLevelUpLearnset, .teachableLearnset = sAfterlightNewCRYOLITHTeachableLearnset,
         .eggMoveLearnset = sNoneEggMoveLearnset,
     },
+
+    [SPECIES_ISKAVRA] = {
+        .baseHP = 110, .baseAttack = 80, .baseDefense = 120, .baseSpAttack = 145, .baseSpDefense = 130, .baseSpeed = 85,
+        .types = MON_TYPES(TYPE_ICE, TYPE_ICE),
+        .catchRate = 3, .expYield = 270, .evYield_SpDefense = 3,
+        .genderRatio = MON_GENDERLESS, .eggCycles = 120, .friendship = 0,
+        .growthRate = GROWTH_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_PERMAFROST, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Iskavra"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_ISKAVRA,
+        .categoryName = _("Stillness"), .height = 24, .weight = 1800,
+        .description = gFallbackPokedexText, .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightLegendISKAVRA, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightLegendISKAVRA, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightLegendISKAVRA, .shinyPalette = gMonShinyPalette_AfterlightLegendISKAVRA,
+        .iconSprite = gMonIcon_AfterlightLegendISKAVRA, .iconPalIndex = 3,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightLegendISKAVRA, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightLegendISKAVRA, gOverworldPalette_AfterlightLegendISKAVRA)
+        .levelUpLearnset = sAfterlightLegendISKAVRALevelUpLearnset, .teachableLearnset = sAfterlightLegendISKAVRATeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+
+    [SPECIES_VOWARDEN] = {
+        .baseHP = 135, .baseAttack = 150, .baseDefense = 125, .baseSpAttack = 70, .baseSpDefense = 135, .baseSpeed = 55,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_GHOST),
+        .catchRate = 3, .expYield = 270, .evYield_HP = 3,
+        .genderRatio = MON_GENDERLESS, .eggCycles = 120, .friendship = 0,
+        .growthRate = GROWTH_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_SOULBOUND, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_PURPLE,
+        .speciesName = _("Vowarden"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_VOWARDEN,
+        .categoryName = _("Sacred Oath"), .height = 28, .weight = 2100,
+        .description = gFallbackPokedexText, .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightLegendVOWARDEN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightLegendVOWARDEN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightLegendVOWARDEN, .shinyPalette = gMonShinyPalette_AfterlightLegendVOWARDEN,
+        .iconSprite = gMonIcon_AfterlightLegendVOWARDEN, .iconPalIndex = 2,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightLegendVOWARDEN, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightLegendVOWARDEN, gOverworldPalette_AfterlightLegendVOWARDEN)
+        .levelUpLearnset = sAfterlightLegendVOWARDENLevelUpLearnset, .teachableLearnset = sAfterlightLegendVOWARDENTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+
+    [SPECIES_VAULZHAR] = {
+        .baseHP = 105, .baseAttack = 160, .baseDefense = 100, .baseSpAttack = 80, .baseSpDefense = 95, .baseSpeed = 130,
+        .types = MON_TYPES(TYPE_DARK, TYPE_FIRE),
+        .catchRate = 3, .expYield = 270, .evYield_Attack = 3,
+        .genderRatio = MON_GENDERLESS, .eggCycles = 120, .friendship = 0,
+        .growthRate = GROWTH_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_USURPERS_CROWN, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("Vaulzhar"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_VAULZHAR,
+        .categoryName = _("Ashen King"), .height = 23, .weight = 2300,
+        .description = gFallbackPokedexText, .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightLegendVAULZHAR, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightLegendVAULZHAR, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightLegendVAULZHAR, .shinyPalette = gMonShinyPalette_AfterlightLegendVAULZHAR,
+        .iconSprite = gMonIcon_AfterlightLegendVAULZHAR, .iconPalIndex = 1,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightLegendVAULZHAR, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightLegendVAULZHAR, gOverworldPalette_AfterlightLegendVAULZHAR)
+        .levelUpLearnset = sAfterlightLegendVAULZHARLevelUpLearnset, .teachableLearnset = sAfterlightLegendVAULZHARTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+
+    [SPECIES_VERDIGRAND] = {
+        .baseHP = 130, .baseAttack = 110, .baseDefense = 160, .baseSpAttack = 90, .baseSpDefense = 140, .baseSpeed = 40,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_STEEL),
+        .catchRate = 3, .expYield = 270, .evYield_Defense = 3,
+        .genderRatio = MON_GENDERLESS, .eggCycles = 120, .friendship = 0,
+        .growthRate = GROWTH_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_IRONWOOD_HEART, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Verdigrand"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_VERDIGRAND,
+        .categoryName = _("Ancient Tree"), .height = 32, .weight = 4800,
+        .description = gFallbackPokedexText, .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightLegendVERDIGRAND, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightLegendVERDIGRAND, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightLegendVERDIGRAND, .shinyPalette = gMonShinyPalette_AfterlightLegendVERDIGRAND,
+        .iconSprite = gMonIcon_AfterlightLegendVERDIGRAND, .iconPalIndex = 4,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightLegendVERDIGRAND, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightLegendVERDIGRAND, gOverworldPalette_AfterlightLegendVERDIGRAND)
+        .levelUpLearnset = sAfterlightLegendVERDIGRANDLevelUpLearnset, .teachableLearnset = sAfterlightLegendVERDIGRANDTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+
+    [SPECIES_ORUVIAN] = {
+        .baseHP = 95, .baseAttack = 70, .baseDefense = 95, .baseSpAttack = 165, .baseSpDefense = 110, .baseSpeed = 135,
+        .types = MON_TYPES(TYPE_PSYCHIC, TYPE_PSYCHIC),
+        .catchRate = 3, .expYield = 270, .evYield_SpAttack = 3,
+        .genderRatio = MON_GENDERLESS, .eggCycles = 120, .friendship = 0,
+        .growthRate = GROWTH_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_DEEP_INSIGHT, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_PURPLE,
+        .speciesName = _("Oruvian"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_ORUVIAN,
+        .categoryName = _("Insight"), .height = 18, .weight = 650,
+        .description = gFallbackPokedexText, .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightLegendORUVIAN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightLegendORUVIAN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightLegendORUVIAN, .shinyPalette = gMonShinyPalette_AfterlightLegendORUVIAN,
+        .iconSprite = gMonIcon_AfterlightLegendORUVIAN, .iconPalIndex = 2,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightLegendORUVIAN, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightLegendORUVIAN, gOverworldPalette_AfterlightLegendORUVIAN)
+        .levelUpLearnset = sAfterlightLegendORUVIANLevelUpLearnset, .teachableLearnset = sAfterlightLegendORUVIANTeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+
+    [SPECIES_THUNDALARA] = {
+        .baseHP = 110, .baseAttack = 95, .baseDefense = 105, .baseSpAttack = 150, .baseSpDefense = 115, .baseSpeed = 95,
+        .types = MON_TYPES(TYPE_WATER, TYPE_ELECTRIC),
+        .catchRate = 3, .expYield = 270, .evYield_SpAttack = 3,
+        .genderRatio = MON_GENDERLESS, .eggCycles = 120, .friendship = 0,
+        .growthRate = GROWTH_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_CLOSED_CIRCUIT, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Thundalara"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_THUNDALARA,
+        .categoryName = _("Ocean Storm"), .height = 35, .weight = 1900,
+        .description = gFallbackPokedexText, .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = gMonFrontPic_AfterlightLegendTHUNDALARA, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AfterlightLegendTHUNDALARA, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_NONE, .palette = gMonPalette_AfterlightLegendTHUNDALARA, .shinyPalette = gMonShinyPalette_AfterlightLegendTHUNDALARA,
+        .iconSprite = gMonIcon_AfterlightLegendTHUNDALARA, .iconPalIndex = 4,
+        FOOTPRINT(QuestionMark)
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL, SHADOW(0, 0, SHADOW_SIZE_M)
+        OVERWORLD(sPicTable_AfterlightLegendTHUNDALARA, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_AfterlightNewDirectional, gOverworldPalette_AfterlightLegendTHUNDALARA, gOverworldPalette_AfterlightLegendTHUNDALARA)
+        .levelUpLearnset = sAfterlightLegendTHUNDALARALevelUpLearnset, .teachableLearnset = sAfterlightLegendTHUNDALARATeachableLearnset,
+        .eggMoveLearnset = sNoneEggMoveLearnset,
+    },

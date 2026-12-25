@@ -22,12 +22,12 @@ typedef uint32_t u32;typedef int32_t s32;typedef int bool32;typedef double uq4_1
 #define FALSE 0
 #define max(a,b) ((a)>(b)?(a):(b))
 #define UQ_4_12(x) (x)
-enum BattlerId {P,O};enum Ability {ABILITY_NONE,ABILITY_MAGMA_ARMOR,ABILITY_LIMBER,ABILITY_EARLY_BIRD,ABILITY_RAIN_DISH,ABILITY_DRY_SKIN,ABILITY_SOLAR_POWER,ABILITY_SAND_STREAM,ABILITY_SAND_VEIL,ABILITY_SAND_FORCE,ABILITY_SAND_RUSH,ABILITY_OVERCOAT,ABILITY_MAGIC_GUARD,ABILITY_ICE_BODY,ABILITY_SNOW_CLOAK};
+enum BattlerId {P,O};enum Ability {ABILITY_NONE,ABILITY_DEEP_INSIGHT,ABILITY_MAGMA_ARMOR,ABILITY_LIMBER,ABILITY_EARLY_BIRD,ABILITY_RAIN_DISH,ABILITY_DRY_SKIN,ABILITY_SOLAR_POWER,ABILITY_SAND_STREAM,ABILITY_SAND_VEIL,ABILITY_SAND_FORCE,ABILITY_SAND_RUSH,ABILITY_OVERCOAT,ABILITY_MAGIC_GUARD,ABILITY_ICE_BODY,ABILITY_SNOW_CLOAK};
 enum {TYPE_NORMAL,TYPE_GRASS,TYPE_WATER,TYPE_BUG,TYPE_FLYING,TYPE_FIRE,TYPE_DRAGON,TYPE_ELECTRIC,TYPE_ROCK,TYPE_GROUND,TYPE_STEEL,TYPE_ICE,TYPE_POISON,TYPE_FIGHTING,TYPE_PSYCHIC,TYPE_DARK,TYPE_FAIRY};
 enum {HOLD_EFFECT_NONE,HOLD_EFFECT_UTILITY_UMBRELLA,HOLD_EFFECT_SAFETY_GOGGLES};
 enum {EFFECT_HYDRO_STEAM,EFFECT_OTHER,STATE_UNDERGROUND,STATE_UNDERWATER,CHECK_ALL,ABILITYEFFECT_ENDTURN,MOVE_NONE,B_SNOW_WARNING,GEN_9,MULTISTRING_CHOOSER,B_MSG_SANDSTORM,B_MSG_HAIL};
 struct DamageContext {int battlerAtk,battlerDef,abilities[2],holdEffects[2],moveType,move;u32 weather;};
-struct {int type1,type2,hp,maxHP;struct {int healBlockTimer,semiInvulnerable,weatherAbilityDone;} volatiles;} gBattleMons[2];
+struct {int type1,type2,hp,maxHP,ability;struct {int healBlockTimer,semiInvulnerable,weatherAbilityDone;} volatiles;} gBattleMons[2];
 struct {struct {int enteredTurn;} afterlight[2];struct {int endTurnBattler,endTurn;} eventState;int passiveHpUpdate[2];int overworldWeatherPresent,weatherDuration;} state,*gBattleStruct=&state;
 static int gBattleTurnCounter,gBattleCommunication[64],ability,weatherEffect=1,heal,scripts,heldItem;static u32 gBattleWeather;
 static const int BattleScript_OvergrowthHeals=1,BattleScript_DamagingWeather=2;
@@ -38,7 +38,7 @@ static int GetBattleWeather(int flags){for(int i=1;i<BATTLE_WEATHER_COUNT;i++)if
 static int IsBattlerPresent(int b){return gBattleMons[b].hp>0;}
 static int IsBattlerAlive(int b){return gBattleMons[b].hp>0;}
 static int HasWeatherEffect(void){return weatherEffect;}
-static int GetBattlerAbility(int b){(void)b;return ability;}
+static int GetBattlerAbility(int b){return gBattleMons[b].ability ? gBattleMons[b].ability : ability;}
 static int IsBattlerAtMaxHp(int b){return gBattleMons[b].hp==gBattleMons[b].maxHP;}
 static int GetNonDynamaxMaxHP(int b){return gBattleMons[b].maxHP;}
 static void SetHealAmount(int b,int n){(void)b;heal=n;}
@@ -62,7 +62,7 @@ enum WeatherFailure {WEATHER_FAILURE_SAME_WEATHER,WEATHER_FAILURE_OVERWORLD,WEAT
 #define B_TERRAIN_MISTY 1
 #define B_TERRAIN_ELECTRIC 2
 static u32 gBattlersCount=2;
-static struct {u32 flag;int rock,abilityStartMessage,moveStartMessage,animation;} gBattleWeatherInfo[BATTLE_WEATHER_COUNT];
+static struct {u32 flag,rock;int abilityStartMessage,moveStartMessage,animation;} gBattleWeatherInfo[BATTLE_WEATHER_COUNT];
 static struct {int terrain,terrainTimer;} gFieldTimers;
 static void ResetParadoxTerrainStat(int b){(void)b;}
 static void ResetParadoxWeatherStat(int b){(void)b;}
@@ -94,10 +94,25 @@ int main(void){
  heldItem=HOLD_EFFECT_UTILITY_UMBRELLA;assert(TryChangeBattleWeather(P,BATTLE_WEATHER_RAIN,ABILITY_NONE)==WEATHER_FAILURE_SUCCESS);assert(state.weatherDuration==8);
  assert(TryChangeBattleWeather(P,BATTLE_WEATHER_SUN,ABILITY_NONE)==WEATHER_FAILURE_SUCCESS);assert(gBattleWeather==B_WEATHER_SUN_NORMAL);
  gBattleWeather=B_WEATHER_RAIN_PRIMAL;assert(TryChangeBattleWeather(P,BATTLE_WEATHER_MIST,ABILITY_NONE)==WEATHER_FAILURE_PRIMAL);
+ gBattleMons[P].hp=1;gBattleMons[P].ability=ABILITY_DEEP_INSIGHT;ability=ABILITY_NONE;
+ state.overworldWeatherPresent=1;gBattleWeather=B_WEATHER_RAIN_PRIMAL;
+ assert(TryChangeBattleWeather(P,BATTLE_WEATHER_MIST,ABILITY_DEEP_INSIGHT)==WEATHER_FAILURE_SUCCESS);
+ assert(gBattleWeather==B_WEATHER_MIST&&!state.overworldWeatherPresent&&AfterlightMistLocked());
+ assert(TryChangeBattleWeather(O,BATTLE_WEATHER_SUN,ABILITY_NONE)==WEATHER_FAILURE_SAME_WEATHER);
+ assert(gBattleWeather==B_WEATHER_MIST);
+ state.weatherDuration=1;TryChangeBattleWeather(P,BATTLE_WEATHER_MIST,ABILITY_DEEP_INSIGHT);assert(state.weatherDuration==8);
+ gBattleMons[P].hp=0;assert(!AfterlightMistLocked());
+ assert(TryChangeBattleWeather(O,BATTLE_WEATHER_RAIN,ABILITY_NONE)==WEATHER_FAILURE_SUCCESS);
+ // Switching to an ordinary living replacement releases the lock without
+ // requiring the weather itself to end first.
+ gBattleWeather=B_WEATHER_MIST;gBattleMons[P].hp=1;gBattleMons[P].ability=ABILITY_NONE;
+ assert(!AfterlightMistLocked());
+ assert(TryChangeBattleWeather(O,BATTLE_WEATHER_SUN,ABILITY_NONE)==WEATHER_FAILURE_SUCCESS);
+ assert(gBattleWeather==B_WEATHER_SUN_NORMAL);
  return 0;}
 '''
 with tempfile.TemporaryDirectory() as folder:
- p=Path(folder);test=p/'check.c';test.write_text(constants+stub+'\n'.join(function(path,name) for path,name in [('src/afterlight_abilities.c','AfterlightModifySpeed'),('src/battle_util.c','GetWeatherDamageModifier'),('src/battle_end_turn.c','HandleEndTurnWeatherDamage'),('src/battle_util.c','TryChangeBattleWeather')])+tail)
+ p=Path(folder);test=p/'check.c';test.write_text(constants+stub+'\n'.join(function(path,name) for path,name in [('src/afterlight_abilities.c','AfterlightMistLocked'),('src/afterlight_abilities.c','AfterlightModifySpeed'),('src/battle_util.c','GetWeatherDamageModifier'),('src/battle_end_turn.c','HandleEndTurnWeatherDamage'),('src/battle_util.c','TryChangeBattleWeather')])+tail)
  subprocess.run(['gcc','-std=c11','-Wall','-Wextra','-Werror',str(test),'-o',str(p/'check')],check=True)
  subprocess.run([str(p/'check')],check=True)
 u=(R/'src/battle_util.c').read_text();assert 'case WEATHER_RAIN_THUNDERSTORM:\n                gBattleWeather = B_WEATHER_THUNDERSTORM;' in u

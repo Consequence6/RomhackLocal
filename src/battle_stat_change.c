@@ -411,6 +411,9 @@ static enum StatChangeResult IncreaseStat(struct BattleCalcValues *cv, struct St
     }
     else if (!st->onlyChecking)
     {
+        st->stage = AfterlightStealBoost(cv->battlerDef, st->stat, st->stage);
+        if (!st->stage)
+            return STAT_CHANGE_DIDNT_WORK;
         u32 stageIncrease = st->stage;
 
         if ((st->stage + gBattleMons[cv->battlerDef].statStages[st->stat]) > MAX_STAT_STAGE)

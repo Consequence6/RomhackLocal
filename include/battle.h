@@ -598,6 +598,8 @@ struct AfterlightAbilityState
     bool8 unfallenBannerPending;
     u8 healerNextSlot;
     bool8 shiftingSandsWeatherPending;
+    u8 soulTargetPlusOne, circuitType, legendHitType;
+    bool8 legendHit;
 };
 
 struct BattleStruct

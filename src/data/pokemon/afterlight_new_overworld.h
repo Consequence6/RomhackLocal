@@ -209,4 +209,10 @@ static const struct SpriteFrameImage sPicTable_AfterlightNewSPOROCK[] = { overwo
 static const struct SpriteFrameImage sPicTable_AfterlightNewEXEGGNEISS[] = { overworld_ascending_frames(gObjectEventPic_AfterlightNewEXEGGNEISS, 4, 4) };
 static const struct SpriteFrameImage sPicTable_AfterlightNewRIMEPRINT[] = { overworld_ascending_frames(gObjectEventPic_AfterlightNewRIMEPRINT, 4, 4) };
 static const struct SpriteFrameImage sPicTable_AfterlightNewCRYOLITH[] = { overworld_ascending_frames(gObjectEventPic_AfterlightNewCRYOLITH, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightLegendORUVIAN[] = { overworld_ascending_frames(gObjectEventPic_AfterlightLegendORUVIAN, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightLegendTHUNDALARA[] = { overworld_ascending_frames(gObjectEventPic_AfterlightLegendTHUNDALARA, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightLegendVERDIGRAND[] = { overworld_ascending_frames(gObjectEventPic_AfterlightLegendVERDIGRAND, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightLegendISKAVRA[] = { overworld_ascending_frames(gObjectEventPic_AfterlightLegendISKAVRA, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightLegendVOWARDEN[] = { overworld_ascending_frames(gObjectEventPic_AfterlightLegendVOWARDEN, 4, 4) };
+static const struct SpriteFrameImage sPicTable_AfterlightLegendVAULZHAR[] = { overworld_ascending_frames(gObjectEventPic_AfterlightLegendVAULZHAR, 4, 4) };
 #endif

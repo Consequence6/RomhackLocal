@@ -4502,7 +4502,8 @@ s32 GetBattleMovePriority(enum BattlerId battler, enum Ability ability, enum Mov
         priority += 3;
     }
 
-    if ((priority > 0 && gBattleMons[GetOppositeBattler(battler)].ability == ABILITY_OWN_TEMPO)
+    if ((!IsBattleMoveStatus(move) && AfterlightOpposingAbility(battler, ABILITY_PERMAFROST))
+     || (priority > 0 && gBattleMons[GetOppositeBattler(battler)].ability == ABILITY_OWN_TEMPO)
      || (IsBattleMoveStatus(move) && gBattleStruct->afterlight[battler].stickyUntil != 0))
         return AfterlightModifyPriority(battler, ability, move, priority);
     return priority;

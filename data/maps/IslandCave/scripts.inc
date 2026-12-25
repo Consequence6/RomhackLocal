@@ -91,10 +91,10 @@ IslandCave_EventScript_Regice::
 	lock
 	faceplayer
 	waitse
-	playmoncry SPECIES_CITADICE, CRY_MODE_ENCOUNTER
+	playmoncry SPECIES_ISKAVRA, CRY_MODE_ENCOUNTER
 	delay 40
 	waitmoncry
-	setwildbattle SPECIES_CITADICE, 40
+	setwildbattle SPECIES_ISKAVRA, 40
 	setflag FLAG_SYS_CTRL_OBJ_DELETE
 	special StartRegiBattle
 	clearflag FLAG_SYS_CTRL_OBJ_DELETE
@@ -112,6 +112,6 @@ IslandCave_EventScript_DefeatedRegice::
 	end
 
 IslandCave_EventScript_RanFromRegice::
-	setvar VAR_0x8004, SPECIES_CITADICE
+	setvar VAR_0x8004, SPECIES_ISKAVRA
 	goto Common_EventScript_LegendaryFlewAway
 	end

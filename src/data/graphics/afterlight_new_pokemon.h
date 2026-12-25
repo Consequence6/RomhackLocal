@@ -1455,3 +1455,58 @@ const u32 gObjectEventPic_AfterlightNewCRYOLITH[] = INCGFX_COMP("graphics/pokemo
 const u16 gOverworldPalette_AfterlightNewCRYOLITH[] = INCGFX_U16("graphics/pokemon/afterlight/cryolith/overworld_normal.pal", ".gbapal");
 #endif
 #endif
+
+const u32 gMonFrontPic_AfterlightLegendORUVIAN[] = INCGFX_U32("graphics/pokemon/afterlight/oruvian/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightLegendORUVIAN[] = INCGFX_U32("graphics/pokemon/afterlight/oruvian/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightLegendORUVIAN[] = INCGFX_U16("graphics/pokemon/afterlight/oruvian/normal.pal", ".gbapal");
+const u16 gMonShinyPalette_AfterlightLegendORUVIAN[] = INCGFX_U16("graphics/pokemon/afterlight/oruvian/shiny.pal", ".gbapal");
+const u8 gMonIcon_AfterlightLegendORUVIAN[] = INCGFX_U8("graphics/pokemon/afterlight/oruvian/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightLegendORUVIAN[] = INCGFX_COMP("graphics/pokemon/afterlight/oruvian/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gOverworldPalette_AfterlightLegendORUVIAN[] = INCGFX_U16("graphics/pokemon/afterlight/oruvian/overworld_normal.pal", ".gbapal");
+#endif
+const u32 gMonFrontPic_AfterlightLegendTHUNDALARA[] = INCGFX_U32("graphics/pokemon/afterlight/thundalara/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightLegendTHUNDALARA[] = INCGFX_U32("graphics/pokemon/afterlight/thundalara/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightLegendTHUNDALARA[] = INCGFX_U16("graphics/pokemon/afterlight/thundalara/normal.pal", ".gbapal");
+const u16 gMonShinyPalette_AfterlightLegendTHUNDALARA[] = INCGFX_U16("graphics/pokemon/afterlight/thundalara/shiny.pal", ".gbapal");
+const u8 gMonIcon_AfterlightLegendTHUNDALARA[] = INCGFX_U8("graphics/pokemon/afterlight/thundalara/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightLegendTHUNDALARA[] = INCGFX_COMP("graphics/pokemon/afterlight/thundalara/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gOverworldPalette_AfterlightLegendTHUNDALARA[] = INCGFX_U16("graphics/pokemon/afterlight/thundalara/overworld_normal.pal", ".gbapal");
+#endif
+const u32 gMonFrontPic_AfterlightLegendVERDIGRAND[] = INCGFX_U32("graphics/pokemon/afterlight/verdigrand/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightLegendVERDIGRAND[] = INCGFX_U32("graphics/pokemon/afterlight/verdigrand/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightLegendVERDIGRAND[] = INCGFX_U16("graphics/pokemon/afterlight/verdigrand/normal.pal", ".gbapal");
+const u16 gMonShinyPalette_AfterlightLegendVERDIGRAND[] = INCGFX_U16("graphics/pokemon/afterlight/verdigrand/shiny.pal", ".gbapal");
+const u8 gMonIcon_AfterlightLegendVERDIGRAND[] = INCGFX_U8("graphics/pokemon/afterlight/verdigrand/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightLegendVERDIGRAND[] = INCGFX_COMP("graphics/pokemon/afterlight/verdigrand/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gOverworldPalette_AfterlightLegendVERDIGRAND[] = INCGFX_U16("graphics/pokemon/afterlight/verdigrand/overworld_normal.pal", ".gbapal");
+#endif
+const u32 gMonFrontPic_AfterlightLegendISKAVRA[] = INCGFX_U32("graphics/pokemon/afterlight/iskavra/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightLegendISKAVRA[] = INCGFX_U32("graphics/pokemon/afterlight/iskavra/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightLegendISKAVRA[] = INCGFX_U16("graphics/pokemon/afterlight/iskavra/normal.pal", ".gbapal");
+const u16 gMonShinyPalette_AfterlightLegendISKAVRA[] = INCGFX_U16("graphics/pokemon/afterlight/iskavra/shiny.pal", ".gbapal");
+const u8 gMonIcon_AfterlightLegendISKAVRA[] = INCGFX_U8("graphics/pokemon/afterlight/iskavra/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightLegendISKAVRA[] = INCGFX_COMP("graphics/pokemon/afterlight/iskavra/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gOverworldPalette_AfterlightLegendISKAVRA[] = INCGFX_U16("graphics/pokemon/afterlight/iskavra/overworld_normal.pal", ".gbapal");
+#endif
+const u32 gMonFrontPic_AfterlightLegendVOWARDEN[] = INCGFX_U32("graphics/pokemon/afterlight/vowarden/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightLegendVOWARDEN[] = INCGFX_U32("graphics/pokemon/afterlight/vowarden/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightLegendVOWARDEN[] = INCGFX_U16("graphics/pokemon/afterlight/vowarden/normal.pal", ".gbapal");
+const u16 gMonShinyPalette_AfterlightLegendVOWARDEN[] = INCGFX_U16("graphics/pokemon/afterlight/vowarden/shiny.pal", ".gbapal");
+const u8 gMonIcon_AfterlightLegendVOWARDEN[] = INCGFX_U8("graphics/pokemon/afterlight/vowarden/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightLegendVOWARDEN[] = INCGFX_COMP("graphics/pokemon/afterlight/vowarden/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gOverworldPalette_AfterlightLegendVOWARDEN[] = INCGFX_U16("graphics/pokemon/afterlight/vowarden/overworld_normal.pal", ".gbapal");
+#endif
+const u32 gMonFrontPic_AfterlightLegendVAULZHAR[] = INCGFX_U32("graphics/pokemon/afterlight/vaulzhar/anim_front.png", ".4bpp.smol");
+const u32 gMonBackPic_AfterlightLegendVAULZHAR[] = INCGFX_U32("graphics/pokemon/afterlight/vaulzhar/back.png", ".4bpp.smol");
+const u16 gMonPalette_AfterlightLegendVAULZHAR[] = INCGFX_U16("graphics/pokemon/afterlight/vaulzhar/normal.pal", ".gbapal");
+const u16 gMonShinyPalette_AfterlightLegendVAULZHAR[] = INCGFX_U16("graphics/pokemon/afterlight/vaulzhar/shiny.pal", ".gbapal");
+const u8 gMonIcon_AfterlightLegendVAULZHAR[] = INCGFX_U8("graphics/pokemon/afterlight/vaulzhar/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_AfterlightLegendVAULZHAR[] = INCGFX_COMP("graphics/pokemon/afterlight/vaulzhar/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gOverworldPalette_AfterlightLegendVAULZHAR[] = INCGFX_U16("graphics/pokemon/afterlight/vaulzhar/overworld_normal.pal", ".gbapal");
+#endif

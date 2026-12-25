@@ -389,7 +389,7 @@ bool32 EndOrContinueWeather(void)
     if (currBattleWeather == BATTLE_WEATHER_NONE)
         return FALSE;
 
-    if (gBattleStruct->weatherDuration > 0 && --gBattleStruct->weatherDuration == 0)
+    if (!AfterlightMistLocked() && gBattleStruct->weatherDuration > 0 && --gBattleStruct->weatherDuration == 0)
     {
         gBattleWeather = B_WEATHER_NONE;
         for (enum BattlerId battler = 0; battler < gBattlersCount; battler++)
@@ -2072,6 +2072,9 @@ bool32 HasNoMonsToSwitch(enum BattlerId battler, u8 partyIdBattlerOn1, u8 partyI
 
 static bool32 TryChangeWeatherWithAbility(enum BattlerId battler, u32 battleWeather, enum Ability ability)
 {
+    // Avoid the same-weather Orichalcum Pulse script for a blocked sun attempt.
+    if (AfterlightMistLocked() && battleWeather != BATTLE_WEATHER_MIST)
+        return FALSE;
     switch (TryChangeBattleWeather(battler, battleWeather, ability))
     {
     case WEATHER_FAILURE_SAME_WEATHER:
@@ -2099,13 +2102,24 @@ static bool32 TryChangeWeatherWithAbility(enum BattlerId battler, u32 battleWeat
 
 enum WeatherFailure TryChangeBattleWeather(enum BattlerId battler, u32 battleWeatherId, enum Ability ability)
 {
+    bool32 deepInsight = ability == ABILITY_DEEP_INSIGHT && battleWeatherId == BATTLE_WEATHER_MIST;
+    if (AfterlightMistLocked() && battleWeatherId != BATTLE_WEATHER_MIST)
+        return WEATHER_FAILURE_SAME_WEATHER;
+
+    if (deepInsight)
+    {
+        // Mist supersedes even overworld and primal weather. Keep a normal
+        // duration in reserve, frozen by EndOrContinueWeather until release.
+        gBattleStruct->overworldWeatherPresent = FALSE;
+        gBattleStruct->weatherDuration = GetBattlerHoldEffect(battler) == gBattleWeatherInfo[BATTLE_WEATHER_MIST].rock ? 8 : 5;
+    }
     if (gBattleWeather & gBattleWeatherInfo[battleWeatherId].flag)
         return WEATHER_FAILURE_SAME_WEATHER;
 
-    if (gBattleStruct->overworldWeatherPresent)
+    if (!deepInsight && gBattleStruct->overworldWeatherPresent)
         return WEATHER_FAILURE_OVERWORLD;
 
-    if (gBattleWeather & B_WEATHER_PRIMAL_ANY
+    if (!deepInsight && gBattleWeather & B_WEATHER_PRIMAL_ANY
           && ability != ABILITY_DESOLATE_LAND
           && ability != ABILITY_PRIMORDIAL_SEA
           && ability != ABILITY_DELTA_STREAM)
@@ -2406,6 +2420,10 @@ bool32 CanAbilityAbsorbMove(struct DamageContext *ctx)
         if (ctx->moveType == TYPE_GRASS)
             battleScript = AbsorbedByStatIncreaseAbility(ctx, STAT_ATK, 1);
         break;
+    case ABILITY_IRONWOOD_HEART:
+        if (ctx->moveType == TYPE_FIRE)
+            battleScript = BattleScript_AbilityProtectedTarget;
+        break;
     case ABILITY_WELL_BAKED_BODY:
         if (ctx->moveType == TYPE_FIRE)
             battleScript = AbsorbedByStatIncreaseAbility(ctx, STAT_DEF, 2);
@@ -2507,6 +2525,8 @@ static u32 GetFirstBattlerOnSide(enum BattleSide side)
 
 static inline bool32 SetStartingFieldTerrain(enum BattleTerrain terrain, u8 *timer, u16 time)
 {
+    if (AfterlightMistLocked() && (terrain == B_TERRAIN_MISTY || terrain == B_TERRAIN_ELECTRIC))
+        return FALSE;
     if (terrain == B_TERRAIN_MISTY || terrain == B_TERRAIN_ELECTRIC)
     {
         u32 weather = terrain == B_TERRAIN_MISTY ? BATTLE_WEATHER_MIST : BATTLE_WEATHER_THUNDERSTORM;
@@ -2636,6 +2656,8 @@ static bool32 SetStartingHazardStatus(enum Hazards hazard, u32 targetSide, u8 la
 
 static bool32 SetStartingWeatherStatus(enum BattleWeather weather, bool32 isPermanent)
 {
+    if (AfterlightMistLocked())
+        return FALSE;
     if (gBattleWeather & gBattleWeatherInfo[weather].flag)
         return FALSE;
 
@@ -2954,6 +2976,8 @@ bool32 TryFieldEffects(enum FieldEffectCases caseId)
         // Fog and thunderstorms are initialized as weather below.
         break;
     case FIELD_EFFECT_OVERWORLD_WEATHER:
+        if (AfterlightMistLocked())
+            break;
         if (!(gBattleTypeFlags & BATTLE_TYPE_RECORDED))
         {
             switch (GetCurrentWeather())
@@ -6843,6 +6867,7 @@ static inline u32 CalcMoveBasePowerAfterModifiers(struct DamageContext *ctx)
         [ABILITY_TORRENT] = TRUE,
         [ABILITY_TELEPATHY] = TRUE,
         [ABILITY_FLOWER_VEIL] = TRUE,
+        [ABILITY_CLOSED_CIRCUIT] = TRUE,
     };
     u32 power = uq4_12_multiply_by_int_half_down(modifier, basePower);
     if (customPower[ctx->abilities[ctx->battlerAtk]] || ctx->abilities[ctx->battlerDef] == ABILITY_PRESSURE)
@@ -7161,7 +7186,7 @@ static bool32 CanEvolve(enum Species species)
     return FALSE;
 }
 
-static inline u32 CalcDefenseStat(struct DamageContext *ctx)
+static inline u32 CalcDefenseStatChoice(struct DamageContext *ctx, s32 choice)
 {
     bool32 usesDefStat;
     u8 defStage;
@@ -7173,7 +7198,7 @@ static inline u32 CalcDefenseStat(struct DamageContext *ctx)
     def = gBattleMons[battlerDef].defense;
     spDef = gBattleMons[battlerDef].spDefense;
 
-    if (moveEffect == EFFECT_PSYSHOCK || IsBattleMovePhysical(move)) // uses defense stat instead of sp.def
+    if (choice == 0 || (choice < 0 && (moveEffect == EFFECT_PSYSHOCK || IsBattleMovePhysical(move)))) // uses defense stat instead of sp.def
     {
         if (gFieldStatuses & STATUS_FIELD_WONDER_ROOM) // the defense stats are swapped
         {
@@ -7345,6 +7370,19 @@ static inline u32 CalcDefenseStat(struct DamageContext *ctx)
     modifier = ApplyDefensiveBadgeBoost(modifier, battlerDef, move);
 
     return uq4_12_multiply_by_int_half_down(modifier, defStat);
+}
+
+static inline u32 CalcDefenseStat(struct DamageContext *ctx)
+{
+    if (!ctx->isSelfInflicted && ctx->abilities[ctx->battlerAtk] == ABILITY_DEEP_INSIGHT)
+    {
+        struct DamageContext preview = *ctx;
+        preview.updateFlags = FALSE;
+        u32 physical = CalcDefenseStatChoice(&preview, 0);
+        u32 special = CalcDefenseStatChoice(&preview, 1);
+        return CalcDefenseStatChoice(ctx, physical <= special ? 0 : 1);
+    }
+    return CalcDefenseStatChoice(ctx, -1);
 }
 
 // base damage formula before adding any modifiers

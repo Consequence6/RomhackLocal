@@ -29,11 +29,11 @@ MarineCave_End_EventScript_Kyogre::
 	applymovement LOCALID_MARINE_CAVE_KYOGRE, MarineCave_End_Movement_KyogreApproach
 	waitmovement 0
 	waitse
-	playmoncry SPECIES_REGABANNER, CRY_MODE_ENCOUNTER
+	playmoncry SPECIES_THUNDALARA, CRY_MODE_ENCOUNTER
 	delay 40
 	waitmoncry
 	setvar VAR_LAST_TALKED, LOCALID_MARINE_CAVE_KYOGRE
-	setwildbattle SPECIES_REGABANNER, 80
+	setwildbattle SPECIES_THUNDALARA, 70
 	setflag FLAG_SYS_CTRL_OBJ_DELETE
 	special BattleSetup_StartLegendaryBattle
 	clearflag FLAG_SYS_CTRL_OBJ_DELETE
@@ -54,7 +54,7 @@ MarineCave_End_EventScript_DefeatedKyogre::
 	end
 
 MarineCave_End_EventScript_RanFromKyogre::
-	setvar VAR_0x8004, SPECIES_REGABANNER
+	setvar VAR_0x8004, SPECIES_THUNDALARA
 	goto Common_EventScript_LegendaryFlewAway
 	end
 

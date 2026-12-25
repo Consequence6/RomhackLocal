@@ -6502,3 +6502,12 @@ BattleScript_BelchFails::
 	printstring STRINGID_BELCHCANTSELECT
 	waitmessage B_WAIT_TIME_LONG
 	goto BattleScript_MoveEnd
+
+BattleScript_AfterlightSoulbound::
+    call BattleScript_AbilityPopUp
+    healthbarupdate BS_SCRIPTING
+    datahpupdate BS_SCRIPTING, ASSURANCE_DOUBLE
+    printstring STRINGID_PKMNWASHURT
+    waitmessage B_WAIT_TIME_LONG
+    tryfaintmon BS_SCRIPTING
+    return

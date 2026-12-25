@@ -58,10 +58,10 @@ DesertRuins_EventScript_Regirock::
 	lock
 	faceplayer
 	waitse
-	playmoncry SPECIES_MIRRORGUE, CRY_MODE_ENCOUNTER
+	playmoncry SPECIES_VOWARDEN, CRY_MODE_ENCOUNTER
 	delay 40
 	waitmoncry
-	setwildbattle SPECIES_MIRRORGUE, 40
+	setwildbattle SPECIES_VOWARDEN, 40
 	setflag FLAG_SYS_CTRL_OBJ_DELETE
 	special StartRegiBattle
 	clearflag FLAG_SYS_CTRL_OBJ_DELETE
@@ -79,7 +79,7 @@ DesertRuins_EventScript_DefeatedRegirock::
 	end
 
 DesertRuins_EventScript_RanFromRegirock::
-	setvar VAR_0x8004, SPECIES_MIRRORGUE
+	setvar VAR_0x8004, SPECIES_VOWARDEN
 	goto Common_EventScript_LegendaryFlewAway
 	end
 

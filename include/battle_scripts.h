@@ -751,4 +751,5 @@ extern const u8 BattleScript_TreasureHoardActivates[];
 
 extern const u8 BattleScript_OvergrowthHeals[];
 
+extern const u8 BattleScript_AfterlightSoulbound[];
 #endif // GUARD_BATTLE_SCRIPTS_H
