@@ -1,6 +1,6 @@
 # Pokémon Afterlight patch notes
 
-Recovered history from v0.1.0.0 through the current v0.2.5.3 integration.
+Recovered history from v0.1.0.0 through the current v0.2.5.4 integration.
 These notes describe implemented changes, not a guarantee that every build
 passed ROM tests. Early work was not consistently versioned. Missing release
 notes are explicitly marked rather than reconstructed as invented releases.
@@ -330,3 +330,20 @@ Full ROM build and in-game testing remain pending.
 
 Validation: supplied fixtures, cap/stat-only checks and the full evolution audit
 (855 teams, 2,661 Pokémon) pass. Full ROM build and gameplay testing pending.
+
+## v0.2.5.4
+
+- Integrated the H–O artwork batch for 45 species: 45 two-frame front sheets,
+  45 backs, 45 party icons and 33 supplied overworld sheets. Matched the
+  archive's annotated Lacearach folder to the active species assets.
+- Included supplied new normal/shiny battle palettes for Lilip and Marshesty;
+  other battle palette files remain unchanged. Normalized 52 PNG index layouts
+  for 4bpp compatibility, preserving transparency, geometry and frame counts.
+  Lilip's back has 11 near-match colors aligned to its shared supplied battle
+  palette (at most 6/255 adjustment per channel); other visible colors are exact.
+- Updated VERSION, CI run name and release links to v0.2.5.4. The Pokédex
+  website refreshes from source on the next manual Update Build run on main.
+
+All 168 PNGs pass indexed-palette, transparency, size and pixel checks, with
+  the documented Lilip palette alignment. Full ROM build and in-game rendering
+  remain pending. Gameplay and save structures are unchanged.
