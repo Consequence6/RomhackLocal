@@ -2378,8 +2378,9 @@ EVs: 152 HP / 0 Atk / 148 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Impish
 
-SPECIES_FABLEWYRM
+SPECIES_ETOUFFAERIE
 Level: 74
+Ability: ABILITY_WATER_ABSORB
 EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
 IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
@@ -2943,9 +2944,9 @@ EVs: 152 HP / 148 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Adamant
 
-Fablewyrm
+SPECIES_COVETWISH
 Level: 72
-Ability: Plot Twist
+Ability: ABILITY_PRANKSTER
 EVs: 152 HP / 0 Atk / 0 Def / 148 SpA / 0 SpD / 0 Spe
 IVs: 16 HP / 0 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Nature: Modest
@@ -14927,38 +14928,38 @@ Double Battle: No
 AI: Basic Trainer
 
 Rivetile
-Level: 73
+Level: 71
 EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
 IVs: 20 HP / 0 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Nature: Modest
 
 Sandglassel
-Level: 74
+Level: 72
 EVs: 0 HP / 0 Atk / 0 Def / 228 SpA / 0 SpD / 220 Spe
 IVs: 21 HP / 0 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Timid
 
 Bastibeetle
-Level: 75
+Level: 73
 EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Impish
 
 Pyroscale
-Level: 75
+Level: 73
 EVs: 228 HP / 0 Atk / 220 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Impish
 
 Frostern
-Level: 76
+Level: 74
 Ability: Blaze
 EVs: 0 HP / 0 Atk / 0 Def / 228 SpA / 0 SpD / 220 Spe
 IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Timid
 
 Fablewyrm @ Sitrus Berry
-Level: 77
+Level: 75
 Ability: Plot Twist
 EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
 IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
@@ -19344,38 +19345,38 @@ Double Battle: No
 AI: Basic Trainer
 
 Thrallethyst
-Level: 73
+Level: 71
 EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
 IVs: 20 HP / 0 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Nature: Modest
 
 Cryobra
-Level: 74
+Level: 72
 EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Jolly
 
 Hydrantics
-Level: 75
+Level: 73
 EVs: 0 HP / 228 Atk / 0 Def / 0 SpA / 0 SpD / 220 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Jolly
 
 SPECIES_FORSAKNIT
-Level: 75
+Level: 73
 EVs: 228 HP / 220 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 Nature: Adamant
 
 Mosaigon
-Level: 76
+Level: 74
 Ability: Compound Eyes
 EVs: 0 HP / 0 Atk / 0 Def / 228 SpA / 0 SpD / 220 Spe
 IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 Nature: Timid
 
 Fablewyrm @ Sitrus Berry
-Level: 77
+Level: 75
 Ability: Plot Twist
 EVs: 228 HP / 0 Atk / 0 Def / 220 SpA / 0 SpD / 0 Spe
 IVs: 22 HP / 0 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe

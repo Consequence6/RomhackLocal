@@ -1,6 +1,6 @@
 # Pokémon Afterlight patch notes
 
-Recovered history from v0.1.0.0 through the current v0.2.5.5 integration.
+Recovered history from v0.1.0.0 through the current v0.2.5.6 integration.
 These notes describe implemented changes, not a guarantee that every build
 passed ROM tests. Early work was not consistently versioned. Missing release
 notes are explicitly marked rather than reconstructed as invented releases.
@@ -386,3 +386,22 @@ script declaration. Full ARM build, ROM-native battles, whole-site build and
 runtime save/reload testing remain pending. These new battle abilities need
 in-game testing, especially Soulbound, stat-stealing edge cases and weather lock
 suppression/restoration.
+
+## v0.2.5.6
+
+- Cryobra learns Dragon Hammer at level 48 and Outrage at level 64;
+  both moves are also included in its teachable list.
+- Wally's initial Victory Road battle and first rematch use levels
+  71/72/73/73/74/75, with Fablewyrm as the level-75 ace.
+  Later rematches are unchanged.
+- Hope's level-72 Fablewyrm becomes Covetwish with Prankster;
+  Albert's level-74 Fablewyrm becomes Étouffaerie with Water Absorb.
+  Their other party attributes and all unlisted trainers are preserved.
+- Updated version and CI run name to v0.2.5.6. Further artwork for this
+  version is planned separately and is not included in this integration.
+  Pages reads the revised learnsets and trainer teams on Update Build.
+
+Validation: repeat application, move levels/order, replacement ability legality
+and the full evolution audit (855 teams / 2,661 Pokémon) pass. Trainer stat
+budgets and unrelated parties are preserved. No save structures changed.
+Full ROM build and in-game testing remain pending.

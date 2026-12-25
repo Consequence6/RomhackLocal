@@ -2571,9 +2571,11 @@ static const struct LevelUpMove sAfterlightAuditCRYOBRALevelUpLearnset[] = {
     LEVEL_UP_MOVE(39, MOVE_BREAKING_SWIPE),
     LEVEL_UP_MOVE(42, MOVE_COIL),
     LEVEL_UP_MOVE(46, MOVE_ICICLE_CRASH),
+    LEVEL_UP_MOVE(48, MOVE_DRAGON_HAMMER),
     LEVEL_UP_MOVE(50, MOVE_JAW_LOCK),
     LEVEL_UP_MOVE(55, MOVE_HAZE),
     LEVEL_UP_MOVE(60, MOVE_GUNK_SHOT),
+    LEVEL_UP_MOVE(64, MOVE_OUTRAGE),
     LEVEL_UP_END
 };
 static const u16 sAfterlightAuditCRYOBRATeachableLearnset[] = {
@@ -2620,6 +2622,8 @@ static const u16 sAfterlightAuditCRYOBRATeachableLearnset[] = {
     MOVE_WRAP,
     MOVE_BREAKING_SWIPE,
     MOVE_JAW_LOCK,
+    MOVE_DRAGON_HAMMER,
+    MOVE_OUTRAGE,
     MOVE_UNAVAILABLE,
 };
 static const struct LevelUpMove sAfterlightAuditSLUSHLINGLevelUpLearnset[] = {
