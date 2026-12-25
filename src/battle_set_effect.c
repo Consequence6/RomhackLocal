@@ -599,8 +599,9 @@ static void HandleSetEffectSecretPower(struct BattleCalcValues *cv, struct SetEf
     if (IsBattlerAlive(cv->battlerAtk))
     {
         // TODO: Refactor in a way so that the addtional effect constants don't exist anymore
-        if (gFieldTimers.terrain != B_TERRAIN_NONE)
-            moveEffect = gBattleTerrainInfo[gFieldTimers.terrain].secretPowerEffect;
+        enum BattleTerrain terrain = GetWeatherFieldTerrain(GetWeather(), gFieldTimers.terrain);
+        if (terrain != B_TERRAIN_NONE)
+            moveEffect = gBattleTerrainInfo[terrain].secretPowerEffect;
         else
             moveEffect = gBattleEnvironmentInfo[gBattleEnvironment].secretPowerEffect;
 

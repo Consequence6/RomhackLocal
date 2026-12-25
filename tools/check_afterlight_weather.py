@@ -27,7 +27,7 @@ enum {TYPE_NORMAL,TYPE_GRASS,TYPE_WATER,TYPE_BUG,TYPE_FLYING,TYPE_FIRE,TYPE_DRAG
 enum {HOLD_EFFECT_NONE,HOLD_EFFECT_UTILITY_UMBRELLA,HOLD_EFFECT_SAFETY_GOGGLES};
 enum {EFFECT_HYDRO_STEAM,EFFECT_OTHER,STATE_UNDERGROUND,STATE_UNDERWATER,CHECK_ALL,ABILITYEFFECT_ENDTURN,MOVE_NONE,B_SNOW_WARNING,GEN_9,MULTISTRING_CHOOSER,B_MSG_SANDSTORM,B_MSG_HAIL};
 struct DamageContext {int battlerAtk,battlerDef,abilities[2],holdEffects[2],moveType,move;u32 weather;};
-struct {int type1,type2,hp,maxHP,ability;struct {int healBlockTimer,semiInvulnerable,weatherAbilityDone;} volatiles;} gBattleMons[2];
+struct {int type1,type2,hp,maxHP,ability;struct {int healBlockTimer,semiInvulnerable,weatherAbilityDone,terrainAbilityDone;} volatiles;} gBattleMons[2];
 struct {struct {int enteredTurn;} afterlight[2];struct {int endTurnBattler,endTurn;} eventState;int passiveHpUpdate[2];int overworldWeatherPresent,weatherDuration;} state,*gBattleStruct=&state;
 static int gBattleTurnCounter,gBattleCommunication[64],ability,weatherEffect=1,heal,scripts,heldItem;static u32 gBattleWeather;
 static const int BattleScript_OvergrowthHeals=1,BattleScript_DamagingWeather=2;

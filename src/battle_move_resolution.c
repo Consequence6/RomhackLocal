@@ -4323,7 +4323,7 @@ static enum MoveEndResult MoveEndMoveBlock(struct BattleCalcValues *cv)
                 u32 chance = GetMoveSecondaryEffectChance(cv->move);
                 bool32 hasSereneGrace = cv->abilities[cv->battlerAtk] == ABILITY_SERENE_GRACE;
                 bool32 hasRainbow = gSideStatuses[GetBattlerSide(cv->battlerAtk)] & SIDE_STATUS_RAINBOW;
-                bool32 hasFlinchEffect = gFieldTimers.terrain == B_TERRAIN_NONE
+                bool32 hasFlinchEffect = GetWeatherFieldTerrain(GetWeather(), gFieldTimers.terrain) == B_TERRAIN_NONE
                                       && gBattleEnvironmentInfo[gBattleEnvironment].secretPowerEffect == MOVE_EFFECT_FLINCH;
 
                 if (hasSereneGrace)
@@ -6005,8 +6005,9 @@ enum Move GetNaturePowerMove(void)
 {
     enum Move move = gBattleEnvironmentInfo[gBattleEnvironment].naturePower;
 
-    if (gFieldTimers.terrain != B_TERRAIN_NONE)
-        move = gBattleTerrainInfo[gFieldTimers.terrain].naturePowerMove;
+    enum BattleTerrain terrain = GetWeatherFieldTerrain(GetWeather(), gFieldTimers.terrain);
+    if (terrain != B_TERRAIN_NONE)
+        move = gBattleTerrainInfo[terrain].naturePowerMove;
     else if (gBattleEnvironmentInfo[gBattleEnvironment].naturePower == MOVE_NONE)
         move = B_NATURE_POWER_MOVES >= GEN_4 ? MOVE_TRI_ATTACK : MOVE_SWIFT;
 

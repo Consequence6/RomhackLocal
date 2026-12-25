@@ -17,7 +17,7 @@ SINGLE_BATTLE_TEST("Quark Drive boosts the highest stat")
     } SCENE {
         ANIMATION(ANIM_TYPE_MOVE, MOVE_ELECTRIC_TERRAIN, player);
         ABILITY_POPUP(player, ABILITY_QUARK_DRIVE);
-        MESSAGE("The Electric Terrain activated Iron Moth's Quark Drive!");
+        MESSAGE("The thunderstorm activated Iron Moth's Quark Drive!");
         MESSAGE("Iron Moth's Sp. Atk was heightened!");
     }
 }
@@ -107,7 +107,7 @@ SINGLE_BATTLE_TEST("Quark Drive retains its boosted stat after Neutralizing Gas 
     }
 }
 
-SINGLE_BATTLE_TEST("Quark Drive ability pop up activates only once during the duration of electric terrain")
+SINGLE_BATTLE_TEST("Quark Drive ability pop up activates only once during the duration of thunderstorm")
 {
     u16 turns;
 
@@ -122,18 +122,18 @@ SINGLE_BATTLE_TEST("Quark Drive ability pop up activates only once during the du
     } SCENE {
         ANIMATION(ANIM_TYPE_MOVE, MOVE_ELECTRIC_TERRAIN, player);
         ABILITY_POPUP(player, ABILITY_QUARK_DRIVE);
-        MESSAGE("The Electric Terrain activated Iron Moth's Quark Drive!");
+        MESSAGE("The thunderstorm activated Iron Moth's Quark Drive!");
         MESSAGE("Iron Moth's Sp. Atk was heightened!");
         NONE_OF {
             for (turns = 0; turns < 4; turns++) {
                 ABILITY_POPUP(player, ABILITY_QUARK_DRIVE);
-                MESSAGE("The Electric Terrain activated Iron Moth's Quark Drive!");
+                MESSAGE("The thunderstorm activated Iron Moth's Quark Drive!");
                 MESSAGE("Iron Moth's Sp. Atk was heightened!");
             }
         }
         ANIMATION(ANIM_TYPE_MOVE, MOVE_ELECTRIC_TERRAIN, player);
         ABILITY_POPUP(player, ABILITY_QUARK_DRIVE);
-        MESSAGE("The Electric Terrain activated Iron Moth's Quark Drive!");
+        MESSAGE("The thunderstorm activated Iron Moth's Quark Drive!");
         MESSAGE("Iron Moth's Sp. Atk was heightened!");
     }
 }
@@ -149,12 +149,12 @@ SINGLE_BATTLE_TEST("Quark Drive activates on switch-in")
     } SCENE {
         ABILITY_POPUP(opponent, ABILITY_ELECTRIC_SURGE);
         ABILITY_POPUP(player, ABILITY_QUARK_DRIVE);
-        MESSAGE("The Electric Terrain activated Iron Moth's Quark Drive!");
+        MESSAGE("The thunderstorm activated Iron Moth's Quark Drive!");
         MESSAGE("Iron Moth's Sp. Atk was heightened!");
     }
 }
 
-SINGLE_BATTLE_TEST("Quark Drive activates on Electric Terrain even if not grounded")
+SINGLE_BATTLE_TEST("Quark Drive activates on Thunderstorm even if not grounded")
 {
     GIVEN {
         ASSUME(GetSpeciesType(SPECIES_IRON_JUGULIS, 0) == TYPE_FLYING || GetSpeciesType(SPECIES_IRON_JUGULIS, 1) == TYPE_FLYING);
@@ -213,12 +213,12 @@ SINGLE_BATTLE_TEST("Quark Drive uses Wonder Room swapped defenses when choosing 
         ANIMATION(ANIM_TYPE_MOVE, MOVE_WONDER_ROOM, player);
         ANIMATION(ANIM_TYPE_MOVE, MOVE_ELECTRIC_TERRAIN, opponent);
         ABILITY_POPUP(player, ABILITY_QUARK_DRIVE);
-        MESSAGE("The Electric Terrain activated Iron Leaves's Quark Drive!");
+        MESSAGE("The thunderstorm activated Iron Leaves's Quark Drive!");
         MESSAGE("Iron Leaves's Sp. Def was heightened!");
     }
 }
 
-SINGLE_BATTLE_TEST("Quark Drive activates in Electric Terrain before Booster Energy")
+SINGLE_BATTLE_TEST("Quark Drive activates in Thunderstorm before Booster Energy")
 {
     GIVEN {
         PLAYER(SPECIES_WOBBUFFET);

@@ -318,4 +318,7 @@ bool32 IsVictoryCatchGuaranteed(void);
 bool32 IsBattlerInvolvedInSkyDrop(enum BattlerId battler);
 bool32 IsAsleepOrComatose(enum BattlerId battler, enum Ability ability);
 
+// Weather equivalents for effects formerly associated with Electric/Misty Terrain.
+enum BattleTerrain GetWeatherFieldTerrain(u32 weather, enum BattleTerrain terrain);
+
 #endif // GUARD_BATTLE_UTIL_H

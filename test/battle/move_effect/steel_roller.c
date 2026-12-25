@@ -15,11 +15,11 @@ SINGLE_BATTLE_TEST("Steel Roller removes Terrain even if user faints during atta
         PLAYER(SPECIES_WOBBUFFET);
         OPPONENT(SPECIES_WOBBUFFET) { Item(ITEM_LIFE_ORB); HP(1); }
     } WHEN {
-        TURN { MOVE(player, MOVE_ELECTRIC_TERRAIN); MOVE(opponent, MOVE_STEEL_ROLLER); }
+        TURN { MOVE(player, MOVE_GRASSY_TERRAIN); MOVE(opponent, MOVE_STEEL_ROLLER); }
     } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_ELECTRIC_TERRAIN, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_GRASSY_TERRAIN, player);
         ANIMATION(ANIM_TYPE_MOVE, MOVE_STEEL_ROLLER, opponent);
-        MESSAGE("The electricity disappeared from the battlefield.");
+        MESSAGE("The grass disappeared from the battlefield.");
     }
 }
 
@@ -30,12 +30,12 @@ SINGLE_BATTLE_TEST("Steel Roller removes Terrain if user is switched out due to 
         OPPONENT(SPECIES_WOBBUFFET);
         OPPONENT(SPECIES_WYNAUT);
     } WHEN {
-        TURN { MOVE(player, MOVE_ELECTRIC_TERRAIN); MOVE(opponent, MOVE_STEEL_ROLLER); }
+        TURN { MOVE(player, MOVE_GRASSY_TERRAIN); MOVE(opponent, MOVE_STEEL_ROLLER); }
     } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_ELECTRIC_TERRAIN, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_GRASSY_TERRAIN, player);
         ANIMATION(ANIM_TYPE_MOVE, MOVE_STEEL_ROLLER, opponent);
         ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_HELD_ITEM_EFFECT, player);
-        MESSAGE("The electricity disappeared from the battlefield.");
+        MESSAGE("The grass disappeared from the battlefield.");
     }
 }
 
@@ -57,7 +57,7 @@ AI_SINGLE_BATTLE_TEST("Steel Roller wont be chosen by AI if there is no terrain 
 {
     enum Move move;
 
-    PARAMETRIZE { move = MOVE_ELECTRIC_TERRAIN; }
+    PARAMETRIZE { move = MOVE_GRASSY_TERRAIN; }
     PARAMETRIZE { move = MOVE_NONE; }
 
     GIVEN {
@@ -65,8 +65,8 @@ AI_SINGLE_BATTLE_TEST("Steel Roller wont be chosen by AI if there is no terrain 
         PLAYER(SPECIES_WOBBUFFET);
         OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_STEEL_ROLLER, MOVE_ICE_SHARD); }
     } WHEN {
-        if (move == MOVE_ELECTRIC_TERRAIN) {
-            TURN { MOVE(player, MOVE_ELECTRIC_TERRAIN); EXPECT_MOVE(opponent, MOVE_ICE_SHARD); }
+        if (move == MOVE_GRASSY_TERRAIN) {
+            TURN { MOVE(player, MOVE_GRASSY_TERRAIN); EXPECT_MOVE(opponent, MOVE_ICE_SHARD); }
             TURN { EXPECT_MOVE(opponent, MOVE_STEEL_ROLLER); }
         } else {
             TURN { EXPECT_MOVE(opponent, MOVE_ICE_SHARD); }

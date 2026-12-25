@@ -4688,6 +4688,9 @@ BattleScript_ActivateWeatherAbilities:
 	sortbattlers
 BattleScript_ActivateWeatherAbilities_Loop:
 	copyarraywithindex gBattlerTarget, gBattlersBySpeed, gBattlerAttacker, 1
+	tryterrainseed BS_TARGET, BattleScript_ActivateWeatherAbility
+	removeitem BS_TARGET
+BattleScript_ActivateWeatherAbility:
 	activateweatherchangeabilities BS_TARGET
 	addbyte gBattlerAttacker, 1
 	jumpifbytenotequal gBattlerAttacker, gBattlersCount, BattleScript_ActivateWeatherAbilities_Loop

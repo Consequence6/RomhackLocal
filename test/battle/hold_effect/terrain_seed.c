@@ -14,7 +14,7 @@ ASSUMPTIONS
 
 }
 
-SINGLE_BATTLE_TEST("Electric Seed raises the holder's Defense on Electric Terrain")
+SINGLE_BATTLE_TEST("Electric Seed raises the holder's Defense on Thunderstorm")
 {
     enum Ability ability;
     enum Item item;
@@ -78,7 +78,7 @@ SINGLE_BATTLE_TEST("Grassy Seed raises the holder's Defense on Grassy Terrain")
     }
 }
 
-SINGLE_BATTLE_TEST("Misty Seed raises the holder's Sp. Defense on Misty Terrain")
+SINGLE_BATTLE_TEST("Misty Seed raises the holder's Sp. Defense on Mist")
 {
     enum Ability ability;
     enum Item item;
@@ -165,7 +165,7 @@ SINGLE_BATTLE_TEST("Seeds get consumed in Terrain even if holder is not affected
     }
 }
 
-SINGLE_BATTLE_TEST("Electric Seed is consumed on Electric Terrain before other abilities change the terrain")
+SINGLE_BATTLE_TEST("Electric Seed is consumed on Thunderstorm before other abilities change the terrain")
 {
     GIVEN {
         PLAYER(SPECIES_TAPU_BULU) { Ability(ABILITY_GRASSY_SURGE); Item(ITEM_ELECTRIC_SEED); Speed(5); }
@@ -182,22 +182,22 @@ SINGLE_BATTLE_TEST("Electric Seed is consumed on Electric Terrain before other a
     }
 }
 
-SINGLE_BATTLE_TEST("Electric Seed doesn't activate on existing Electric Terrain before user's ability changes the terrain")
+SINGLE_BATTLE_TEST("Electric Seed doesn't activate on existing Thunderstorm before user's ability replaces the weather")
 {
     GIVEN {
         PLAYER(SPECIES_WOBBUFFET);
-        PLAYER(SPECIES_TAPU_BULU) { Ability(ABILITY_GRASSY_SURGE); Item(ITEM_ELECTRIC_SEED); }
+        PLAYER(SPECIES_TORKOAL) { Ability(ABILITY_DROUGHT); Item(ITEM_ELECTRIC_SEED); }
         OPPONENT(SPECIES_TAPU_KOKO) { Ability(ABILITY_ELECTRIC_SURGE); }
     } WHEN {
         TURN { SWITCH(player, 1); }
     } SCENE {
         ABILITY_POPUP(opponent, ABILITY_ELECTRIC_SURGE);
         SWITCH_OUT_MESSAGE("Wobbuffet");
-        SEND_IN_MESSAGE("Tapu Bulu");
+        SEND_IN_MESSAGE("Torkoal");
         NONE_OF {
             ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_STATS_CHANGE, player);
-            MESSAGE("The Electric Seed boosted Tapu Bulu's Defense!");
+            MESSAGE("The Electric Seed boosted Torkoal's Defense!");
         }
-        ABILITY_POPUP(player, ABILITY_GRASSY_SURGE);
+        ABILITY_POPUP(player, ABILITY_DROUGHT);
     }
 }

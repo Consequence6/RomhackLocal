@@ -396,6 +396,7 @@ bool32 EndOrContinueWeather(void)
         {
             gBattleMons[battler].volatiles.weatherAbilityDone = FALSE;
             ResetParadoxWeatherStat(battler);
+            gBattleMons[battler].volatiles.terrainAbilityDone = FALSE;
         }
         gBattleCommunication[MULTISTRING_CHOOSER] = gBattleWeatherInfo[currBattleWeather].endMessage;
         BattleScriptCall(BattleScript_WeatherFaded);
@@ -2167,6 +2168,7 @@ enum WeatherFailure TryChangeBattleWeather(enum BattlerId battler, u32 battleWea
     {
         gBattleMons[i].volatiles.weatherAbilityDone = FALSE;
         ResetParadoxWeatherStat(i);
+        gBattleMons[i].volatiles.terrainAbilityDone = FALSE;
     }
 
     return WEATHER_FAILURE_SUCCESS;
@@ -2296,7 +2298,13 @@ static void ForewarnChooseMove(enum BattlerId battler)
 
 bool32 ChangeTypeBasedOnTerrain(enum BattlerId battler)
 {
-    enum Type battlerType = gBattleTerrainInfo[gFieldTimers.terrain].type;
+    enum BattleTerrain terrain = GetWeatherFieldTerrain(GetWeather(), gFieldTimers.terrain);
+    if (terrain == B_TERRAIN_NONE)
+    {
+        RESTORE_BATTLER_TYPE(battler);
+        return FALSE;
+    }
+    enum Type battlerType = gBattleTerrainInfo[terrain].type;
 
     SET_BATTLER_TYPE(battler, battlerType);
     PREPARE_TYPE_BUFFER(gBattleTextBuff1, battlerType);
@@ -3445,7 +3453,14 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
                 effect++;
             break;
         case ABILITY_HADRON_ENGINE:
-            if (shouldAbilityTrigger && TryChangeWeatherWithAbility(battler, BATTLE_WEATHER_THUNDERSTORM, ability))
+            if (!shouldAbilityTrigger)
+                break;
+            if (GetWeather() & B_WEATHER_THUNDERSTORM)
+            {
+                BattleScriptCall(BattleScript_HadronEngineActivatesInTerrain);
+                effect++;
+            }
+            else if (TryChangeWeatherWithAbility(battler, BATTLE_WEATHER_THUNDERSTORM, ability))
                 effect++;
             break;
         case ABILITY_GRASSY_SURGE:
@@ -4851,6 +4866,30 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
             }
             break;
         }
+        case ABILITY_QUARK_DRIVE:
+            if (!gBattleMons[battler].volatiles.weatherAbilityDone
+             && (GetWeather() & B_WEATHER_THUNDERSTORM)
+             && !gBattleMons[battler].volatiles.transformed
+             && !gBattleMons[battler].volatiles.boosterEnergyActivated)
+            {
+                gBattleMons[battler].volatiles.weatherAbilityDone = TRUE;
+                gBattleMons[battler].volatiles.paradoxBoostedStat = GetParadoxHighestStatId(battler);
+                PREPARE_STAT_BUFFER(gBattleTextBuff1, gBattleMons[battler].volatiles.paradoxBoostedStat);
+                gBattlerAbility = gBattleScripting.battler = battler;
+                BattleScriptCall(BattleScript_QuarkDriveActivates);
+                effect++;
+            }
+            break;
+        case ABILITY_MIMICRY:
+            if (!gBattleMons[battler].volatiles.terrainAbilityDone && ChangeTypeBasedOnTerrain(battler))
+            {
+                gBattleMons[battler].volatiles.terrainAbilityDone = TRUE;
+                ChangeTypeBasedOnTerrain(battler);
+                gBattlerAbility = gBattleScripting.battler = battler;
+                BattleScriptCall(BattleScript_MimicryActivates);
+                effect++;
+            }
+            break;
         case ABILITY_PROTOSYNTHESIS:
             if (!gBattleMons[battler].volatiles.weatherAbilityDone
              && (GetWeather() & B_WEATHER_SUN)
@@ -4880,20 +4919,6 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
                 ChangeTypeBasedOnTerrain(battler);
                 gBattlerAbility = gBattleScripting.battler = battler;
                 BattleScriptCall(BattleScript_MimicryActivates);
-                effect++;
-            }
-            break;
-        case ABILITY_QUARK_DRIVE:
-            if (!gBattleMons[battler].volatiles.terrainAbilityDone
-             && gFieldTimers.terrain == B_TERRAIN_ELECTRIC
-             && !gBattleMons[battler].volatiles.transformed
-             && !gBattleMons[battler].volatiles.boosterEnergyActivated)
-            {
-                gBattleMons[battler].volatiles.terrainAbilityDone = TRUE;
-                gBattleMons[battler].volatiles.paradoxBoostedStat = GetParadoxHighestStatId(battler);
-                PREPARE_STAT_BUFFER(gBattleTextBuff1, gBattleMons[battler].volatiles.paradoxBoostedStat);
-                gBattlerAbility = gBattleScripting.battler = battler;
-                BattleScriptCall(BattleScript_QuarkDriveActivates);
                 effect++;
             }
             break;
@@ -5099,8 +5124,19 @@ bool32 IsElectricTerrainAffected(enum BattlerId battler, enum Ability ability, e
     return (GetWeather() & B_WEATHER_THUNDERSTORM) != 0;
 }
 
+enum BattleTerrain GetWeatherFieldTerrain(u32 weather, enum BattleTerrain terrain)
+{
+    if (weather & B_WEATHER_THUNDERSTORM)
+        return B_TERRAIN_ELECTRIC;
+    if (weather & B_WEATHER_MIST)
+        return B_TERRAIN_MISTY;
+    return terrain;
+}
+
 bool32 IsAnyTerrainAffected(enum BattlerId battler, enum Ability ability, enum HoldEffect holdEffect, enum BattleTerrain currTerrain)
 {
+    if (GetWeather() & (B_WEATHER_THUNDERSTORM | B_WEATHER_MIST))
+        return TRUE;
     if (currTerrain == B_TERRAIN_NONE)
         return FALSE;
     if (IsSemiInvulnerable(battler, CHECK_ALL))
@@ -5111,6 +5147,10 @@ bool32 IsAnyTerrainAffected(enum BattlerId battler, enum Ability ability, enum H
 
 bool32 IsBattlerTerrainAffected(enum BattlerId battler, enum Ability ability, enum HoldEffect holdEffect, enum BattleTerrain terrain, enum BattleTerrain currTerrain)
 {
+    if (terrain == B_TERRAIN_ELECTRIC)
+        return (GetWeather() & B_WEATHER_THUNDERSTORM) != 0;
+    if (terrain == B_TERRAIN_MISTY)
+        return (GetWeather() & B_WEATHER_MIST) != 0;
     if (currTerrain != terrain)
         return FALSE;
     if (IsSemiInvulnerable(battler, CHECK_ALL))
@@ -5237,16 +5277,15 @@ enum Stat GetParadoxHighestStatId(enum BattlerId battler)
 
 static void ResetParadoxWeatherStat(enum BattlerId battler)
 {
-    if (gBattleMons[battler].ability == ABILITY_PROTOSYNTHESIS
+    if ((gBattleMons[battler].ability == ABILITY_PROTOSYNTHESIS || gBattleMons[battler].ability == ABILITY_QUARK_DRIVE)
      && !gBattleMons[battler].volatiles.boosterEnergyActivated)
         gBattleMons[battler].volatiles.paradoxBoostedStat = 0;
 }
 
 static void ResetParadoxTerrainStat(enum BattlerId battler)
 {
-    if (gBattleMons[battler].ability == ABILITY_QUARK_DRIVE
-     && !gBattleMons[battler].volatiles.boosterEnergyActivated)
-        gBattleMons[battler].volatiles.paradoxBoostedStat = 0;
+    // Quark Drive now belongs to weather; terrain changes must retain its chosen stat.
+    (void)battler;
 }
 
 enum Stat GetParadoxBoostedStatId(enum BattlerId battler)
@@ -6190,7 +6229,10 @@ static inline u32 CalcTerrainBoostedPower(struct DamageContext *ctx, u32 basePow
 {
     bool32 isTerrainAffected = FALSE;
 
-    if (GetMoveTerrainBoost_GroundCheck(ctx->move) == GROUND_CHECK_USER)
+    enum BattleTerrain requested = GetMoveTerrainBoost_Terrain(ctx->move);
+    if (requested == B_TERRAIN_ELECTRIC || requested == B_TERRAIN_MISTY)
+        isTerrainAffected = GetWeatherFieldTerrain(ctx->weather, B_TERRAIN_NONE) == requested;
+    else if (GetMoveTerrainBoost_GroundCheck(ctx->move) == GROUND_CHECK_USER)
         isTerrainAffected = IsBattlerTerrainAffected(ctx->battlerAtk, ctx->abilities[ctx->battlerAtk], ctx->holdEffects[ctx->battlerAtk], GetMoveTerrainBoost_Terrain(ctx->move), ctx->terrain);
     else if (GetMoveTerrainBoost_GroundCheck(ctx->move) == GROUND_CHECK_TARGET)
         isTerrainAffected = IsBattlerTerrainAffected(ctx->battlerDef, ctx->abilities[ctx->battlerDef], ctx->holdEffects[ctx->battlerDef], GetMoveTerrainBoost_Terrain(ctx->move), ctx->terrain);
@@ -6602,7 +6644,7 @@ static inline u32 CalcMoveBasePowerAfterModifiers(struct DamageContext *ctx)
     if ((ctx->weather & B_WEATHER_MIST) && moveType == TYPE_DRAGON)
         modifier = uq4_12_multiply(modifier, UQ_4_12(0.5));
     if ((ctx->weather & B_WEATHER_THUNDERSTORM) && moveType == TYPE_ELECTRIC)
-        modifier = uq4_12_multiply(modifier, (B_TERRAIN_TYPE_BOOST >= GEN_8 ? UQ_4_12(1.3) : UQ_4_12(1.5)));
+        modifier = uq4_12_multiply(modifier, UQ_4_12(1.3));
     if (IsPsychicTerrainAffected(battlerAtk, ctx->abilities[battlerAtk], ctx->holdEffects[battlerAtk], ctx->terrain) && moveType == TYPE_PSYCHIC)
         modifier = uq4_12_multiply(modifier, (B_TERRAIN_TYPE_BOOST >= GEN_8 ? UQ_4_12(1.3) : UQ_4_12(1.5)));
     if (IsFieldMudSportAffected(ctx->moveType))

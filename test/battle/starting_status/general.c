@@ -46,10 +46,10 @@ SINGLE_BATTLE_TEST("SetStartingStatus messages work as intended")
         switch (status)
         {
         case STARTING_STATUS_ELECTRIC_TERRAIN_TEMPORARY:
-            MESSAGE("An electric current is running across the battlefield!");
+            MESSAGE("A thunderstorm began!");
             break;
         case STARTING_STATUS_MISTY_TERRAIN_TEMPORARY:
-            MESSAGE("Mist swirls around the battlefield!");
+            MESSAGE("A protective mist rolled in!");
             break;
         case STARTING_STATUS_GRASSY_TERRAIN_TEMPORARY:
             MESSAGE("The battlefield is covered with grass!");
@@ -185,7 +185,7 @@ SINGLE_BATTLE_TEST("SetStartingStatus messages work as intended")
         switch (status)
         {
         case STARTING_STATUS_ELECTRIC_TERRAIN_TEMPORARY:
-            MESSAGE("The electricity disappeared from the battlefield.");
+            MESSAGE("The thunderstorm cleared.");
             break;
         case STARTING_STATUS_TRICK_ROOM_TEMPORARY:
             MESSAGE("The twisted dimensions returned to normal!");

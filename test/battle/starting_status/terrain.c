@@ -36,24 +36,28 @@ SINGLE_BATTLE_TEST("SetStartingStatus starts a chosen terrain at the beginning o
             MESSAGE("The battlefield seems weird!");
             break;
         case STARTING_STATUS_MISTY_TERRAIN:
-            MESSAGE("Mist swirls around the battlefield!");
+            MESSAGE("A protective mist rolled in!");
             break;
         case STARTING_STATUS_ELECTRIC_TERRAIN:
-            MESSAGE("An electric current is running across the battlefield!");
+            MESSAGE("A thunderstorm began!");
             break;
         }
-        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_RESTORE_BG);
+        if (terrain == STARTING_STATUS_MISTY_TERRAIN)
+            ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_FOG_CONTINUES);
+        else if (terrain == STARTING_STATUS_ELECTRIC_TERRAIN || terrain == STARTING_STATUS_ELECTRIC_TERRAIN_TEMPORARY)
+            ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_RAIN_CONTINUES);
+        else
+            ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_RESTORE_BG);
         if (terrain != STARTING_STATUS_ELECTRIC_TERRAIN_TEMPORARY) {
             NONE_OF {
                 ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_RESTORE_BG);
                 MESSAGE("The weirdness disappeared from the battlefield!");
-                MESSAGE("The electricity disappeared from the battlefield.");
-                MESSAGE("The mist disappeared from the battlefield.");
+                MESSAGE("The thunderstorm cleared.");
+                MESSAGE("The protective mist lifted.");
                 MESSAGE("The grass disappeared from the battlefield.");
             }
         } else {
-            MESSAGE("The electricity disappeared from the battlefield.");
-            ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_RESTORE_BG);
+            MESSAGE("The thunderstorm cleared.");
         }
     } THEN {
         ResetStartingStatuses();
@@ -82,9 +86,9 @@ SINGLE_BATTLE_TEST("Terrain started after the one which started the battle lasts
         TURN {}
         TURN {}
     } SCENE {
-        // Electric Terrain at battle's start
-        MESSAGE("An electric current is running across the battlefield!");
-        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_RESTORE_BG);
+        // Thunderstorm at battle's start
+        MESSAGE("A thunderstorm began!");
+        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_RAIN_CONTINUES);
         // Player uses Grassy Terrain
         if (viaMove) {
             MESSAGE("Tapu Bulu used Grassy Terrain!");

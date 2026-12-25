@@ -6,7 +6,7 @@ ASSUMPTIONS
     ASSUME(gItemsInfo[ITEM_BOOSTER_ENERGY].holdEffect == HOLD_EFFECT_BOOSTER_ENERGY);
 }
 
-SINGLE_BATTLE_TEST("Booster Energy will activate Quark Drive after Electric Terrain ends")
+SINGLE_BATTLE_TEST("Booster Energy will activate Quark Drive after Thunderstorm ends")
 {
     GIVEN {
         PLAYER(SPECIES_IRON_MOTH) { Attack(100); Defense(100); Speed(100); SpAttack(110); SpDefense(100); Ability(ABILITY_QUARK_DRIVE); Item(ITEM_BOOSTER_ENERGY); }
@@ -25,9 +25,9 @@ SINGLE_BATTLE_TEST("Booster Energy will activate Quark Drive after Electric Terr
             MESSAGE("Iron Moth's Sp. Atk was heightened!");
         }
         ABILITY_POPUP(player, ABILITY_QUARK_DRIVE);
-        MESSAGE("The Electric Terrain activated Iron Moth's Quark Drive!");
+        MESSAGE("The thunderstorm activated Iron Moth's Quark Drive!");
         MESSAGE("Iron Moth's Sp. Atk was heightened!");
-        MESSAGE("The electricity disappeared from the battlefield.");
+        MESSAGE("The thunderstorm cleared.");
         ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_HELD_ITEM_EFFECT, player);
         ABILITY_POPUP(player, ABILITY_QUARK_DRIVE);
         MESSAGE("Iron Moth used its Booster Energy to activate Quark Drive!");

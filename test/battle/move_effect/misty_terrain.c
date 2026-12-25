@@ -1,7 +1,7 @@
 #include "global.h"
 #include "test/battle.h"
 
-SINGLE_BATTLE_TEST("Misty Terrain protects grounded battlers from non-volatile status conditions")
+SINGLE_BATTLE_TEST("Mist protects all battlers from non-volatile status conditions")
 {
     GIVEN {
         PLAYER(SPECIES_WOBBUFFET);
@@ -14,12 +14,12 @@ SINGLE_BATTLE_TEST("Misty Terrain protects grounded battlers from non-volatile s
         MESSAGE("The opposing Claydol used Toxic!");
         MESSAGE("Wobbuffet surrounds itself with a protective mist!");
         NOT { STATUS_ICON(opponent, badPoison: TRUE); }
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_TOXIC, player);
-        STATUS_ICON(opponent, badPoison: TRUE);
+        NOT ANIMATION(ANIM_TYPE_MOVE, MOVE_TOXIC, player);
+        NOT STATUS_ICON(opponent, badPoison: TRUE);
     }
 }
 
-SINGLE_BATTLE_TEST("Misty Terrain does not increase the power of Fairy-type moves", s16 damage)
+SINGLE_BATTLE_TEST("Mist does not increase the power of Fairy-type moves", s16 damage)
 {
     bool32 terrain;
     PARAMETRIZE { terrain = FALSE; }
@@ -43,7 +43,7 @@ SINGLE_BATTLE_TEST("Misty Terrain does not increase the power of Fairy-type move
     }
 }
 
-SINGLE_BATTLE_TEST("Misty Terrain decreases power of Dragon-type moves by 50 percent", s16 damage)
+SINGLE_BATTLE_TEST("Mist decreases power of Dragon-type moves by 50 percent", s16 damage)
 {
     bool32 terrain;
     PARAMETRIZE { terrain = FALSE; }
@@ -67,7 +67,7 @@ SINGLE_BATTLE_TEST("Misty Terrain decreases power of Dragon-type moves by 50 per
     }
 }
 
-SINGLE_BATTLE_TEST("Misty Terrain uses the defender's ability when checking if it is grounded", s16 damage)
+SINGLE_BATTLE_TEST("Mist ignores grounding when reducing Dragon-type damage", s16 damage)
 {
     bool32 terrain;
     PARAMETRIZE { terrain = FALSE; }
@@ -91,7 +91,7 @@ SINGLE_BATTLE_TEST("Misty Terrain uses the defender's ability when checking if i
     }
 }
 
-SINGLE_BATTLE_TEST("Misty Terrain lasts for 5 turns")
+SINGLE_BATTLE_TEST("Mist lasts for 5 turns")
 {
     GIVEN {
         PLAYER(SPECIES_WOBBUFFET);
@@ -105,7 +105,7 @@ SINGLE_BATTLE_TEST("Misty Terrain lasts for 5 turns")
     } SCENE {
         MESSAGE("The opposing Wobbuffet used Celebrate!");
         ANIMATION(ANIM_TYPE_MOVE, MOVE_MISTY_TERRAIN, player);
-        MESSAGE("Mist swirled around the battlefield!");
+        MESSAGE("A protective mist rolled in!");
 
         MESSAGE("Wobbuffet used Celebrate!");
         MESSAGE("The opposing Wobbuffet used Celebrate!");
@@ -116,11 +116,11 @@ SINGLE_BATTLE_TEST("Misty Terrain lasts for 5 turns")
         MESSAGE("Wobbuffet used Celebrate!");
         MESSAGE("The opposing Wobbuffet used Celebrate!");
 
-        MESSAGE("The mist disappeared from the battlefield.");
+        MESSAGE("The protective mist lifted.");
     }
 }
 
-SINGLE_BATTLE_TEST("Misty Terrain will fail if there is one already on the field")
+SINGLE_BATTLE_TEST("Mist will fail if there is one already on the field")
 {
     GIVEN {
         PLAYER(SPECIES_WOBBUFFET);
@@ -133,7 +133,7 @@ SINGLE_BATTLE_TEST("Misty Terrain will fail if there is one already on the field
     }
 }
 
-SINGLE_BATTLE_TEST("Misty Terrain does not decrease the power of Dragon-type moves against flying targets", s16 damage)
+SINGLE_BATTLE_TEST("Mist reduces Dragon-type damage equally for flying and grounded targets", s16 damage)
 {
     enum Ability ability;
     PARAMETRIZE { ability = ABILITY_HEATPROOF; }
@@ -148,6 +148,6 @@ SINGLE_BATTLE_TEST("Misty Terrain does not decrease the power of Dragon-type mov
         MESSAGE("The opposing Wobbuffet used Dragon Claw!");
         HP_BAR(player, captureDamage: &results[i].damage);
     } FINALLY {
-        EXPECT_MUL_EQ(results[0].damage, Q_4_12(2.0), results[1].damage);
+        EXPECT_EQ(results[0].damage, results[1].damage);
     }
 }

@@ -8,11 +8,11 @@ ASSUMPTIONS
     ASSUME(GetMoveSecondaryEffectChance(MOVE_SECRET_POWER) == 30);
 }
 
-SINGLE_BATTLE_TEST("Secret Power inflicts paralysis in Electric Terrain")
+SINGLE_BATTLE_TEST("Secret Power inflicts paralysis in Thunderstorm")
 {
     GIVEN {
-        ASSUME(GetMoveEffect(MOVE_ELECTRIC_TERRAIN) == EFFECT_TERRAIN);
-        ASSUME(GetMoveTerrainType(MOVE_ELECTRIC_TERRAIN) == B_TERRAIN_ELECTRIC);
+        ASSUME(GetMoveEffect(MOVE_ELECTRIC_TERRAIN) == EFFECT_WEATHER);
+        ASSUME(GetMoveWeatherType(MOVE_ELECTRIC_TERRAIN) == BATTLE_WEATHER_THUNDERSTORM);
         PLAYER(SPECIES_WOBBUFFET);
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
@@ -58,11 +58,11 @@ SINGLE_BATTLE_TEST("Secret Power lowers Speed in Psychic Terrain")
     }
 }
 
-SINGLE_BATTLE_TEST("Secret Power lowers Sp. Atk in Misty Terrain")
+SINGLE_BATTLE_TEST("Secret Power lowers Sp. Atk in Mist")
 {
     GIVEN {
-        ASSUME(GetMoveEffect(MOVE_MISTY_TERRAIN) == EFFECT_TERRAIN);
-        ASSUME(GetMoveTerrainType(MOVE_MISTY_TERRAIN) == B_TERRAIN_MISTY);
+        ASSUME(GetMoveEffect(MOVE_MISTY_TERRAIN) == EFFECT_WEATHER);
+        ASSUME(GetMoveWeatherType(MOVE_MISTY_TERRAIN) == BATTLE_WEATHER_MIST);
         PLAYER(SPECIES_WOBBUFFET);
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
@@ -80,8 +80,8 @@ SINGLE_BATTLE_TEST("Serene Grace doubles Secret Power's secondary effect chance"
 {
     PASSES_RANDOMLY(60, 100, RNG_SECONDARY_EFFECT);
     GIVEN {
-        ASSUME(GetMoveEffect(MOVE_ELECTRIC_TERRAIN) == EFFECT_TERRAIN);
-        ASSUME(GetMoveTerrainType(MOVE_ELECTRIC_TERRAIN) == B_TERRAIN_ELECTRIC);
+        ASSUME(GetMoveEffect(MOVE_ELECTRIC_TERRAIN) == EFFECT_WEATHER);
+        ASSUME(GetMoveWeatherType(MOVE_ELECTRIC_TERRAIN) == BATTLE_WEATHER_THUNDERSTORM);
         PLAYER(SPECIES_TOGEPI) { Ability(ABILITY_SERENE_GRACE); Speed(4); }
         OPPONENT(SPECIES_WOBBUFFET) { Speed(8); }
     } WHEN {
@@ -95,8 +95,8 @@ DOUBLE_BATTLE_TEST("Rainbow doubles Secret Power's secondary effect chance")
 {
     PASSES_RANDOMLY(60, 100, RNG_SECONDARY_EFFECT);
     GIVEN {
-        ASSUME(GetMoveEffect(MOVE_ELECTRIC_TERRAIN) == EFFECT_TERRAIN);
-        ASSUME(GetMoveTerrainType(MOVE_ELECTRIC_TERRAIN) == B_TERRAIN_ELECTRIC);
+        ASSUME(GetMoveEffect(MOVE_ELECTRIC_TERRAIN) == EFFECT_WEATHER);
+        ASSUME(GetMoveWeatherType(MOVE_ELECTRIC_TERRAIN) == BATTLE_WEATHER_THUNDERSTORM);
         PLAYER(SPECIES_WOBBUFFET) { Speed(5); }
         PLAYER(SPECIES_WYNAUT) { Speed(4); }
         OPPONENT(SPECIES_WOBBUFFET) { Speed(8); }
@@ -115,8 +115,8 @@ DOUBLE_BATTLE_TEST("Rainbow and Serene Grace stack for Secret Power's non-flinch
 {
     PASSES_RANDOMLY(100, 100, RNG_SECONDARY_EFFECT);
     GIVEN {
-        ASSUME(GetMoveEffect(MOVE_ELECTRIC_TERRAIN) == EFFECT_TERRAIN);
-        ASSUME(GetMoveTerrainType(MOVE_ELECTRIC_TERRAIN) == B_TERRAIN_ELECTRIC);
+        ASSUME(GetMoveEffect(MOVE_ELECTRIC_TERRAIN) == EFFECT_WEATHER);
+        ASSUME(GetMoveWeatherType(MOVE_ELECTRIC_TERRAIN) == BATTLE_WEATHER_THUNDERSTORM);
         PLAYER(SPECIES_TOGEPI) { Ability(ABILITY_SERENE_GRACE); Speed(5); }
         PLAYER(SPECIES_WOBBUFFET) { Speed(4); }
         OPPONENT(SPECIES_WOBBUFFET) { Speed(8); }
@@ -153,8 +153,8 @@ DOUBLE_BATTLE_TEST("Rainbow and Serene Grace do not stack for Secret Power's fli
 SINGLE_BATTLE_TEST("Secret Power does not inflict its secondary effect if the user faints")
 {
     GIVEN {
-        ASSUME(GetMoveEffect(MOVE_ELECTRIC_TERRAIN) == EFFECT_TERRAIN);
-        ASSUME(GetMoveTerrainType(MOVE_ELECTRIC_TERRAIN) == B_TERRAIN_ELECTRIC);
+        ASSUME(GetMoveEffect(MOVE_ELECTRIC_TERRAIN) == EFFECT_WEATHER);
+        ASSUME(GetMoveWeatherType(MOVE_ELECTRIC_TERRAIN) == BATTLE_WEATHER_THUNDERSTORM);
         ASSUME(GetMoveCategory(MOVE_SECRET_POWER) == DAMAGE_CATEGORY_PHYSICAL);
         ASSUME(gItemsInfo[ITEM_JABOCA_BERRY].holdEffect == HOLD_EFFECT_JABOCA_BERRY);
         PLAYER(SPECIES_WOBBUFFET) { HP(1); }

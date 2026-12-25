@@ -9,14 +9,10 @@ ASSUMPTIONS
 SINGLE_BATTLE_TEST("Steel Roller clears terrain while Ice Spinner preserves it")
 {
     enum Move terrain, move;
-    PARAMETRIZE { terrain = MOVE_ELECTRIC_TERRAIN; move = MOVE_ICE_SPINNER; }
     PARAMETRIZE { terrain = MOVE_PSYCHIC_TERRAIN; move = MOVE_ICE_SPINNER; }
     PARAMETRIZE { terrain = MOVE_GRASSY_TERRAIN; move = MOVE_ICE_SPINNER; }
-    PARAMETRIZE { terrain = MOVE_MISTY_TERRAIN; move = MOVE_ICE_SPINNER; }
-    PARAMETRIZE { terrain = MOVE_ELECTRIC_TERRAIN; move = MOVE_STEEL_ROLLER; }
     PARAMETRIZE { terrain = MOVE_PSYCHIC_TERRAIN; move = MOVE_STEEL_ROLLER; }
     PARAMETRIZE { terrain = MOVE_GRASSY_TERRAIN; move = MOVE_STEEL_ROLLER; }
-    PARAMETRIZE { terrain = MOVE_MISTY_TERRAIN; move = MOVE_STEEL_ROLLER; }
     GIVEN {
         PLAYER(SPECIES_WOBBUFFET) { Speed(10); }
         OPPONENT(SPECIES_WOBBUFFET) { Speed(20); }
@@ -40,56 +36,56 @@ SINGLE_BATTLE_TEST("Only Steel Roller cancels terrain's timer immediately")
 SINGLE_BATTLE_TEST("Ice Spinner fails to remove terrain if user faints during attack execution (Gen9)")
 {
     GIVEN {
-        ASSUME(GetMoveEffect(MOVE_ELECTRIC_TERRAIN) == EFFECT_TERRAIN);
-        ASSUME(GetMoveTerrainType(MOVE_ELECTRIC_TERRAIN) == B_TERRAIN_ELECTRIC);
+        ASSUME(GetMoveEffect(MOVE_GRASSY_TERRAIN) == EFFECT_TERRAIN);
+        ASSUME(GetMoveTerrainType(MOVE_GRASSY_TERRAIN) == B_TERRAIN_GRASSY);
         ASSUME(gItemsInfo[ITEM_LIFE_ORB].holdEffect == HOLD_EFFECT_LIFE_ORB);
         WITH_CONFIG(B_FAINT_MOVE_EFFECT_TIMING, GEN_9);
         PLAYER(SPECIES_WOBBUFFET);
         OPPONENT(SPECIES_WOBBUFFET) { Item(ITEM_LIFE_ORB); HP(1); }
     } WHEN {
-        TURN { MOVE(player, MOVE_ELECTRIC_TERRAIN); MOVE(opponent, MOVE_ICE_SPINNER); }
+        TURN { MOVE(player, MOVE_GRASSY_TERRAIN); MOVE(opponent, MOVE_ICE_SPINNER); }
     } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_ELECTRIC_TERRAIN, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_GRASSY_TERRAIN, player);
         ANIMATION(ANIM_TYPE_MOVE, MOVE_ICE_SPINNER, opponent);
-        NOT MESSAGE("The electricity disappeared from the battlefield.");
+        NOT MESSAGE("The grass disappeared from the battlefield.");
     }
 }
 
 SINGLE_BATTLE_TEST("Ice Spinner preserves terrain if user faints during attack execution (Champions)")
 {
     GIVEN {
-        ASSUME(GetMoveEffect(MOVE_ELECTRIC_TERRAIN) == EFFECT_TERRAIN);
-        ASSUME(GetMoveTerrainType(MOVE_ELECTRIC_TERRAIN) == B_TERRAIN_ELECTRIC);
+        ASSUME(GetMoveEffect(MOVE_GRASSY_TERRAIN) == EFFECT_TERRAIN);
+        ASSUME(GetMoveTerrainType(MOVE_GRASSY_TERRAIN) == B_TERRAIN_GRASSY);
         ASSUME(MoveMakesContact(MOVE_ICE_SPINNER));
         WITH_CONFIG(B_FAINT_MOVE_EFFECT_TIMING, GEN_CHAMPIONS);
         PLAYER(SPECIES_SHARPEDO) { Ability(ABILITY_ROUGH_SKIN); }
         OPPONENT(SPECIES_WOBBUFFET) { HP(1); }
     } WHEN {
-        TURN { MOVE(player, MOVE_ELECTRIC_TERRAIN); MOVE(opponent, MOVE_ICE_SPINNER); }
+        TURN { MOVE(player, MOVE_GRASSY_TERRAIN); MOVE(opponent, MOVE_ICE_SPINNER); }
     } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_ELECTRIC_TERRAIN, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_GRASSY_TERRAIN, player);
         ANIMATION(ANIM_TYPE_MOVE, MOVE_ICE_SPINNER, opponent);
-        NOT MESSAGE("The electricity disappeared from the battlefield.");
+        NOT MESSAGE("The grass disappeared from the battlefield.");
     }
 }
 
 SINGLE_BATTLE_TEST("Ice Spinner will not remove terrain if user is switched out due to Red Card")
 {
     GIVEN {
-        ASSUME(GetMoveEffect(MOVE_ELECTRIC_TERRAIN) == EFFECT_TERRAIN);
-        ASSUME(GetMoveTerrainType(MOVE_ELECTRIC_TERRAIN) == B_TERRAIN_ELECTRIC);
+        ASSUME(GetMoveEffect(MOVE_GRASSY_TERRAIN) == EFFECT_TERRAIN);
+        ASSUME(GetMoveTerrainType(MOVE_GRASSY_TERRAIN) == B_TERRAIN_GRASSY);
         ASSUME(gItemsInfo[ITEM_RED_CARD].holdEffect == HOLD_EFFECT_RED_CARD);
         WITH_CONFIG(B_FAINT_MOVE_EFFECT_TIMING, GEN_9);
         PLAYER(SPECIES_WOBBUFFET) { Item(ITEM_RED_CARD); }
         OPPONENT(SPECIES_WOBBUFFET);
         OPPONENT(SPECIES_WYNAUT);
     } WHEN {
-        TURN { MOVE(player, MOVE_ELECTRIC_TERRAIN); MOVE(opponent, MOVE_ICE_SPINNER); }
+        TURN { MOVE(player, MOVE_GRASSY_TERRAIN); MOVE(opponent, MOVE_ICE_SPINNER); }
     } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_ELECTRIC_TERRAIN, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_GRASSY_TERRAIN, player);
         ANIMATION(ANIM_TYPE_MOVE, MOVE_ICE_SPINNER, opponent);
         ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_HELD_ITEM_EFFECT, player);
-        NOT MESSAGE("The electricity disappeared from the battlefield.");
+        NOT MESSAGE("The grass disappeared from the battlefield.");
     }
 }
 
@@ -104,7 +100,7 @@ SINGLE_BATTLE_TEST("Ice Spinner doesn't fail if there is no terrain on the field
         ANIMATION(ANIM_TYPE_MOVE, MOVE_ICE_SPINNER, player);
         NONE_OF {
             MESSAGE("But it failed!");
-            MESSAGE("Mist swirled around the battlefield!");
+            MESSAGE("A protective mist rolled in!");
         }
     }
 }

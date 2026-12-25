@@ -59,7 +59,7 @@ enum ItemEffect TryBoosterEnergy(enum BattlerId battler, enum Ability ability)
         return ITEM_NO_EFFECT;
 
     if (((ability == ABILITY_PROTOSYNTHESIS) && !(GetWeather() & B_WEATHER_SUN))
-     || ((ability == ABILITY_QUARK_DRIVE) && gFieldTimers.terrain != B_TERRAIN_ELECTRIC))
+     || ((ability == ABILITY_QUARK_DRIVE) && !(GetWeather() & B_WEATHER_THUNDERSTORM)))
     {
         gBattleMons[battler].volatiles.paradoxBoostedStat = GetParadoxHighestStatId(battler);
         PREPARE_STAT_BUFFER(gBattleTextBuff1, gBattleMons[battler].volatiles.paradoxBoostedStat);
@@ -89,8 +89,9 @@ static enum ItemEffect TryRoomService(enum BattlerId battler)
 
 static enum ItemEffect TryTerrainSeeds(enum BattlerId battler, enum Item item)
 {
-    struct TerrainInfo battleTerrain = gBattleTerrainInfo[gFieldTimers.terrain];
-    if (gFieldTimers.terrain != B_TERRAIN_NONE
+    enum BattleTerrain terrain = GetWeatherFieldTerrain(GetWeather(), gFieldTimers.terrain);
+    struct TerrainInfo battleTerrain = gBattleTerrainInfo[terrain];
+    if (terrain != B_TERRAIN_NONE
      && GetItemHoldEffectParam(item) == battleTerrain.seedHoldEffect
      && CompareStat(battler, battleTerrain.seedStat, MAX_STAT_STAGE, CMP_LESS_THAN, GetBattlerAbility(battler)))
     {

@@ -1,4 +1,5 @@
 #include "global.h"
+#include "battle_util.h"
 #include "battle_z_move.h"
 #include "malloc.h"
 #include "battle.h"
@@ -341,17 +342,16 @@ static enum FieldEffectOutcome BenefitsFromElectricTerrain(enum BattlerId battle
     if (HasBattlerTerrainBoostMove(battler, B_TERRAIN_ELECTRIC))
         return FIELD_EFFECT_POSITIVE;
 
-    if ((HasMoveWithEffect(GetBattlerLeftFoe(battler), EFFECT_REST) && AI_IsBattlerGrounded(GetBattlerLeftFoe(battler)))
-     || (HasMoveWithEffect(GetBattlerRightFoe(battler), EFFECT_REST) && AI_IsBattlerGrounded(GetBattlerRightFoe(battler))))
+    if (HasMoveWithEffect(GetBattlerLeftFoe(battler), EFFECT_REST)
+     || HasMoveWithEffect(GetBattlerRightFoe(battler), EFFECT_REST))
         return FIELD_EFFECT_POSITIVE;
 
-    bool32 grounded = AI_IsBattlerGrounded(battler);
-    if (grounded && HasBattlerSideMoveWithAdditionalEffect(GetBattlerLeftFoe(battler), MOVE_EFFECT_SLEEP))
+    if (HasBattlerSideMoveWithAdditionalEffect(GetBattlerLeftFoe(battler), MOVE_EFFECT_SLEEP))
         return FIELD_EFFECT_POSITIVE;
 
-    if (grounded && ((gBattleMons[battler].status1 & STATUS1_SLEEP)
-    || gBattleMons[battler].volatiles.yawn
-    || HasDamagingMoveOfType(battler, TYPE_ELECTRIC)))
+    if ((gBattleMons[battler].status1 & STATUS1_SLEEP)
+     || gBattleMons[battler].volatiles.yawn
+     || HasDamagingMoveOfType(battler, TYPE_ELECTRIC))
         return FIELD_EFFECT_POSITIVE;
 
     if (HasBattlerTerrainBoostMove(GetBattlerLeftFoe(battler), B_TERRAIN_ELECTRIC)
@@ -399,25 +399,21 @@ static enum FieldEffectOutcome BenefitsFromMistyTerrain(enum BattlerId battler)
      || HasBattlerTerrainBoostMove(GetPartnerBattler(battler), B_TERRAIN_MISTY))
         return FIELD_EFFECT_POSITIVE;
 
-    bool32 grounded = AI_IsBattlerGrounded(battler);
-    bool32 allyGrounded = FALSE;
-    if (HasPartner(battler))
-        allyGrounded = AI_IsBattlerGrounded(GetPartnerBattler(battler));
 
-    if ((HasMoveWithEffect(GetBattlerLeftFoe(battler), EFFECT_REST) && AI_IsBattlerGrounded(GetBattlerLeftFoe(battler)))
-     || (HasMoveWithEffect(GetBattlerRightFoe(battler), EFFECT_REST) && AI_IsBattlerGrounded(GetBattlerRightFoe(battler))))
+    if (HasMoveWithEffect(GetBattlerLeftFoe(battler), EFFECT_REST)
+     || HasMoveWithEffect(GetBattlerRightFoe(battler), EFFECT_REST))
         return FIELD_EFFECT_POSITIVE;
 
-    // harass dragons
-    if ((grounded || allyGrounded)
-     && (HasDamagingMoveOfType(GetBattlerLeftFoe(battler), TYPE_DRAGON) || HasDamagingMoveOfType(GetBattlerRightFoe(battler), TYPE_DRAGON)))
+    // Reduce incoming Dragon-type damage, including against airborne allies.
+    if (HasDamagingMoveOfType(GetBattlerLeftFoe(battler), TYPE_DRAGON)
+     || HasDamagingMoveOfType(GetBattlerRightFoe(battler), TYPE_DRAGON))
         return FIELD_EFFECT_POSITIVE;
 
-    if ((grounded || allyGrounded)
-     && (HasNonVolatileMoveEffect(GetBattlerLeftFoe(battler), MOVE_EFFECT_SLEEP) || HasNonVolatileMoveEffect(GetBattlerRightFoe(battler), MOVE_EFFECT_SLEEP)))
+    if (HasNonVolatileMoveEffect(GetBattlerLeftFoe(battler), MOVE_EFFECT_SLEEP)
+     || HasNonVolatileMoveEffect(GetBattlerRightFoe(battler), MOVE_EFFECT_SLEEP))
         return FIELD_EFFECT_POSITIVE;
 
-    if (grounded && (gBattleMons[battler].status1 & STATUS1_SLEEP || gBattleMons[battler].volatiles.yawn))
+    if ((gBattleMons[battler].status1 & STATUS1_SLEEP) || gBattleMons[battler].volatiles.yawn)
         return FIELD_EFFECT_POSITIVE;
 
     return FIELD_EFFECT_NEUTRAL;
@@ -532,6 +528,28 @@ s32 CalcWeatherScore(enum BattlerId battlerAtk, enum BattlerId battlerDef, enum 
 
     switch (GetMoveWeatherType(move))
     {
+    case BATTLE_WEATHER_THUNDERSTORM:
+    case BATTLE_WEATHER_MIST:
+    {
+        u32 flag = GetMoveWeatherType(move) == BATTLE_WEATHER_THUNDERSTORM ? B_WEATHER_THUNDERSTORM : B_WEATHER_MIST;
+        enum BattleTerrain field = GetWeatherFieldTerrain(flag, B_TERRAIN_NONE);
+        if (!(AI_GetWeather() & (flag | B_WEATHER_PRIMAL_ANY)))
+        {
+            if (ShouldSetTerrain(battlerAtk, field))
+                score += GOOD_EFFECT;
+            if (HasBattlerSideMoveWithEffect(battlerAtk, EFFECT_TERRAIN_PULSE)
+             || HasBattlerTerrainBoostMove(battlerAtk, field)
+             || (HasPartner(battlerAtk) && HasBattlerTerrainBoostMove(GetPartnerBattler(battlerAtk), field)))
+                score += GOOD_EFFECT;
+            if (field == B_TERRAIN_ELECTRIC
+             && (HasDamagingMoveOfType(battlerAtk, TYPE_ELECTRIC)
+              || (HasPartner(battlerAtk) && HasDamagingMoveOfType(GetPartnerBattler(battlerAtk), TYPE_ELECTRIC))))
+                score += GOOD_EFFECT;
+            if (aiData->holdEffects[battlerAtk] == HOLD_EFFECT_DAMP_ROCK)
+                score += WEAK_EFFECT;
+        }
+        break;
+    }
     case BATTLE_WEATHER_RAIN:
         if (ShouldSetWeather(battlerAtk, B_WEATHER_RAIN))
         {

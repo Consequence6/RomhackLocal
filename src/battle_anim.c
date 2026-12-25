@@ -437,8 +437,9 @@ void LaunchBattleAnimation(u32 animType, u32 animId)
 
         if (sBattleAnimScriptPtr == gBattleAnimMove_SecretPower)
         {
-            if (gFieldTimers.terrain != B_TERRAIN_NONE)
-                sBattleAnimScriptPtr = gBattleTerrainInfo[gFieldTimers.terrain].secretPowerAnimation;
+            enum BattleTerrain terrain = GetWeatherFieldTerrain(GetWeather(), gFieldTimers.terrain);
+            if (terrain != B_TERRAIN_NONE)
+                sBattleAnimScriptPtr = gBattleTerrainInfo[terrain].secretPowerAnimation;
             else
                 sBattleAnimScriptPtr = gBattleEnvironmentInfo[gBattleEnvironment].secretPowerAnimation;
         }

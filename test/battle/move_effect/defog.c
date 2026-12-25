@@ -458,12 +458,8 @@ SINGLE_BATTLE_TEST("Defog removes terrain (Gen 8+)")
     u32 config;
 
     PARAMETRIZE { move = MOVE_PSYCHIC_TERRAIN;  config = GEN_7; }
-    PARAMETRIZE { move = MOVE_ELECTRIC_TERRAIN; config = GEN_7; }
-    PARAMETRIZE { move = MOVE_MISTY_TERRAIN;    config = GEN_7; }
     PARAMETRIZE { move = MOVE_GRASSY_TERRAIN;   config = GEN_7; }
     PARAMETRIZE { move = MOVE_PSYCHIC_TERRAIN;  config = GEN_8; }
-    PARAMETRIZE { move = MOVE_ELECTRIC_TERRAIN; config = GEN_8; }
-    PARAMETRIZE { move = MOVE_MISTY_TERRAIN;    config = GEN_8; }
     PARAMETRIZE { move = MOVE_GRASSY_TERRAIN;   config = GEN_8; }
     GIVEN {
         WITH_CONFIG(B_DEFOG_EFFECT_CLEARING, config);
@@ -478,11 +474,11 @@ SINGLE_BATTLE_TEST("Defog removes terrain (Gen 8+)")
             if (move == MOVE_PSYCHIC_TERRAIN) {
                 MESSAGE("The weirdness disappeared from the battlefield!");
             }
-            else if (move == MOVE_ELECTRIC_TERRAIN) {
-                MESSAGE("The electricity disappeared from the battlefield.");
+            else if (move == MOVE_GRASSY_TERRAIN) {
+                MESSAGE("The grass disappeared from the battlefield.");
             }
-            else if (move == MOVE_MISTY_TERRAIN) {
-                MESSAGE("The mist disappeared from the battlefield.");
+            else if (move == MOVE_PSYCHIC_TERRAIN) {
+                MESSAGE("The weirdness disappeared from the battlefield!");
             }
             else if (move == MOVE_GRASSY_TERRAIN) {
                 MESSAGE("The grass disappeared from the battlefield.");
@@ -491,8 +487,8 @@ SINGLE_BATTLE_TEST("Defog removes terrain (Gen 8+)")
         } else {
             NONE_OF {
                 MESSAGE("The weirdness disappeared from the battlefield!");
-                MESSAGE("The electricity disappeared from the battlefield.");
-                MESSAGE("The mist disappeared from the battlefield.");
+                MESSAGE("The grass disappeared from the battlefield.");
+                MESSAGE("The weirdness disappeared from the battlefield!");
                 MESSAGE("The grass disappeared from the battlefield.");
                 ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_RESTORE_BG, player);
             }

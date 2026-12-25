@@ -66,16 +66,16 @@ SINGLE_BATTLE_TEST("Rest fails if the user is protected by Shields Down")
     }
 }
 
-SINGLE_BATTLE_TEST("Rest fails if the user is protected by Electric/Misty Terrain")
+SINGLE_BATTLE_TEST("Rest fails if the user is protected by Thunderstorm or Mist")
 {
     enum Move move;
     PARAMETRIZE { move = MOVE_ELECTRIC_TERRAIN; }
     PARAMETRIZE { move = MOVE_MISTY_TERRAIN; }
     GIVEN {
-        ASSUME(GetMoveEffect(move) == EFFECT_TERRAIN);
+        ASSUME(GetMoveEffect(move) == EFFECT_WEATHER);
 
-        ASSUME(GetMoveTerrainType(MOVE_ELECTRIC_TERRAIN) == B_TERRAIN_ELECTRIC);
-        ASSUME(GetMoveTerrainType(MOVE_MISTY_TERRAIN) == B_TERRAIN_MISTY);
+        ASSUME(GetMoveWeatherType(MOVE_ELECTRIC_TERRAIN) == BATTLE_WEATHER_THUNDERSTORM);
+        ASSUME(GetMoveWeatherType(MOVE_MISTY_TERRAIN) == BATTLE_WEATHER_MIST);
 
         ASSUME(GetSpeciesType(SPECIES_WYNAUT, 0) != TYPE_FLYING && GetSpeciesType(SPECIES_WYNAUT, 1) != TYPE_FLYING);
         PLAYER(SPECIES_WYNAUT) { HP(1); }

@@ -1,7 +1,7 @@
 #include "global.h"
 #include "test/battle.h"
 
-SINGLE_BATTLE_TEST("Electric Terrain protects grounded battlers from falling asleep")
+SINGLE_BATTLE_TEST("Thunderstorm protects all battlers from falling asleep")
 {
     GIVEN {
         PLAYER(SPECIES_WOBBUFFET);
@@ -10,16 +10,16 @@ SINGLE_BATTLE_TEST("Electric Terrain protects grounded battlers from falling asl
         TURN { MOVE(player, MOVE_ELECTRIC_TERRAIN); MOVE(opponent, MOVE_SPORE); }
         TURN { MOVE(player, MOVE_SPORE); }
     } SCENE {
-        MESSAGE("Wobbuffet used Electric Terrain!");
+        MESSAGE("Wobbuffet used Thunderstorm!");
         MESSAGE("The opposing Claydol used Spore!");
-        MESSAGE("Wobbuffet surrounds itself with electrified terrain!");
+        MESSAGE("Wobbuffet is protected from sleep by the thunderstorm!");
         MESSAGE("Wobbuffet used Spore!");
-        MESSAGE("The opposing Claydol fell asleep!");
-        STATUS_ICON(opponent, sleep: TRUE);
+        MESSAGE("The opposing Claydol is protected from sleep by the thunderstorm!");
+        NOT STATUS_ICON(opponent, sleep: TRUE);
     }
 }
 
-SINGLE_BATTLE_TEST("Electric Terrain increases power of Electric-type moves by 30/50 percent", s16 damage)
+SINGLE_BATTLE_TEST("Thunderstorm increases power of Electric-type moves by 30 percent", s16 damage)
 {
     bool32 terrain;
     PARAMETRIZE { terrain = FALSE; }
@@ -35,14 +35,11 @@ SINGLE_BATTLE_TEST("Electric Terrain increases power of Electric-type moves by 3
         MESSAGE("Wobbuffet used Thunder Shock!");
         HP_BAR(opponent, captureDamage: &results[i].damage);
     } FINALLY {
-        if (B_TERRAIN_TYPE_BOOST >= GEN_8)
-            EXPECT_MUL_EQ(results[0].damage, Q_4_12(1.3), results[1].damage);
-        else
-            EXPECT_MUL_EQ(results[0].damage, Q_4_12(1.5), results[1].damage);
+        EXPECT_MUL_EQ(results[0].damage, Q_4_12(1.3), results[1].damage);
     }
 }
 
-SINGLE_BATTLE_TEST("Electric Terrain lasts for 5 turns")
+SINGLE_BATTLE_TEST("Thunderstorm lasts for 5 turns")
 {
     GIVEN {
         PLAYER(SPECIES_WOBBUFFET);
@@ -56,7 +53,7 @@ SINGLE_BATTLE_TEST("Electric Terrain lasts for 5 turns")
     } SCENE {
         MESSAGE("The opposing Wobbuffet used Celebrate!");
         ANIMATION(ANIM_TYPE_MOVE, MOVE_ELECTRIC_TERRAIN, player);
-        MESSAGE("An electric current ran across the battlefield!");
+        MESSAGE("A thunderstorm began!");
 
         MESSAGE("Wobbuffet used Celebrate!");
         MESSAGE("The opposing Wobbuffet used Celebrate!");
@@ -67,6 +64,6 @@ SINGLE_BATTLE_TEST("Electric Terrain lasts for 5 turns")
         MESSAGE("Wobbuffet used Celebrate!");
         MESSAGE("The opposing Wobbuffet used Celebrate!");
 
-        MESSAGE("The electricity disappeared from the battlefield.");
+        MESSAGE("The thunderstorm cleared.");
     }
 }

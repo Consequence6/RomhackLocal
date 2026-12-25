@@ -1,7 +1,7 @@
 #include "global.h"
 #include "test/battle.h"
 
-SINGLE_BATTLE_TEST("Hadron Engine creates Electric Terrain when entering the battle")
+SINGLE_BATTLE_TEST("Hadron Engine creates Thunderstorm when entering the battle")
 {
     GIVEN {
         PLAYER(SPECIES_MIRAIDON) { Ability(ABILITY_HADRON_ENGINE); }
@@ -10,11 +10,11 @@ SINGLE_BATTLE_TEST("Hadron Engine creates Electric Terrain when entering the bat
         TURN {}
     } SCENE {
         ABILITY_POPUP(player, ABILITY_HADRON_ENGINE);
-        MESSAGE("Miraidon turned the ground into Electric Terrain, energizing its futuristic engine!");
+        MESSAGE("A thunderstorm began!");
     }
 }
 
-SINGLE_BATTLE_TEST("Hadron Engine activates when entering battle on Electric Terrain")
+SINGLE_BATTLE_TEST("Hadron Engine activates when entering battle on Thunderstorm")
 {
     GIVEN {
         PLAYER(SPECIES_WOBBUFFET);
@@ -25,11 +25,11 @@ SINGLE_BATTLE_TEST("Hadron Engine activates when entering battle on Electric Ter
     } SCENE {
         ABILITY_POPUP(opponent, ABILITY_ELECTRIC_SURGE);
         ABILITY_POPUP(player, ABILITY_HADRON_ENGINE);
-        MESSAGE("Miraidon used the Electric Terrain to energize its futuristic engine!");
+        MESSAGE("Miraidon used the thunderstorm to energize its futuristic engine!");
     }
 }
 
-SINGLE_BATTLE_TEST("Hadron Engine announces Electric Terrain before triggering Quark Drive")
+SINGLE_BATTLE_TEST("Hadron Engine announces Thunderstorm before triggering Quark Drive")
 {
     GIVEN {
         PLAYER(SPECIES_MIRAIDON) { Ability(ABILITY_HADRON_ENGINE); }
@@ -38,14 +38,14 @@ SINGLE_BATTLE_TEST("Hadron Engine announces Electric Terrain before triggering Q
         TURN {}
     } SCENE {
         ABILITY_POPUP(player, ABILITY_HADRON_ENGINE);
-        MESSAGE("Miraidon turned the ground into Electric Terrain, energizing its futuristic engine!");
+        MESSAGE("A thunderstorm began!");
         ABILITY_POPUP(opponent, ABILITY_QUARK_DRIVE);
-        MESSAGE("The Electric Terrain activated the opposing Iron Bundle's Quark Drive!");
+        MESSAGE("The thunderstorm activated the opposing Iron Bundle's Quark Drive!");
         MESSAGE("The opposing Iron Bundle's Sp. Atk was heightened!");
     }
 }
 
-SINGLE_BATTLE_TEST("Hadron Engine boosts the Pokemon's Special Attack on Electric Terrain even if not grounded", s16 damage)
+SINGLE_BATTLE_TEST("Hadron Engine boosts the Pokemon's Special Attack on Thunderstorm even if not grounded", s16 damage)
 {
     bool32 overrideTerrain, airBalloon;
 
@@ -56,18 +56,18 @@ SINGLE_BATTLE_TEST("Hadron Engine boosts the Pokemon's Special Attack on Electri
 
     GIVEN {
         ASSUME(gItemsInfo[ITEM_AIR_BALLOON].holdEffect == HOLD_EFFECT_AIR_BALLOON);
-        ASSUME(GetMoveEffect(MOVE_GRASSY_TERRAIN) == EFFECT_TERRAIN);
-        ASSUME(GetMoveTerrainType(MOVE_GRASSY_TERRAIN) == B_TERRAIN_GRASSY);
+        ASSUME(GetMoveEffect(MOVE_SUNNY_DAY) == EFFECT_WEATHER);
+        ASSUME(GetMoveWeatherType(MOVE_SUNNY_DAY) == BATTLE_WEATHER_SUN);
         ASSUME(GetMoveCategory(MOVE_POWER_GEM) == DAMAGE_CATEGORY_SPECIAL);
         PLAYER(SPECIES_MIRAIDON) { Ability(ABILITY_HADRON_ENGINE); Item(airBalloon ? ITEM_AIR_BALLOON : ITEM_NONE); }
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
         if (overrideTerrain)
-            TURN { MOVE(opponent, MOVE_GRASSY_TERRAIN); }
+            TURN { MOVE(opponent, MOVE_SUNNY_DAY); }
         TURN { MOVE(player, MOVE_POWER_GEM); }
     } SCENE {
         if (overrideTerrain)
-            ANIMATION(ANIM_TYPE_MOVE, MOVE_GRASSY_TERRAIN, opponent);
+            ANIMATION(ANIM_TYPE_MOVE, MOVE_SUNNY_DAY, opponent);
         ANIMATION(ANIM_TYPE_MOVE, MOVE_POWER_GEM, player);
         HP_BAR(opponent, captureDamage: &results[i].damage);
     } FINALLY {

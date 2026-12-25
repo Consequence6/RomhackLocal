@@ -7,13 +7,13 @@ DOUBLE_BATTLE_TEST("Teraform Zero clears weather and terrain upon activation")
         PLAYER(SPECIES_TERAPAGOS_TERASTAL);
         PLAYER(SPECIES_WOBBUFFET);
         OPPONENT(SPECIES_KYOGRE) { Ability(ABILITY_DRIZZLE); }
-        OPPONENT(SPECIES_TAPU_KOKO) { Ability(ABILITY_ELECTRIC_SURGE); }
+        OPPONENT(SPECIES_TAPU_LELE) { Ability(ABILITY_PSYCHIC_SURGE); }
     } WHEN {
         TURN { MOVE(playerLeft, MOVE_CELEBRATE, gimmick: GIMMICK_TERA); }
     } SCENE {
         ABILITY_POPUP(playerLeft, ABILITY_TERAFORM_ZERO);
         MESSAGE("The rain stopped.");
-        MESSAGE("The electricity disappeared from the battlefield.");
+        MESSAGE("The weirdness disappeared from the battlefield!");
     }
 }
 
@@ -24,14 +24,14 @@ DOUBLE_BATTLE_TEST("Teraform Zero can be supressed")
         PLAYER(SPECIES_WOBBUFFET);
         PLAYER(SPECIES_WEEZING) { Ability(ABILITY_NEUTRALIZING_GAS); }
         OPPONENT(SPECIES_KYOGRE) { Ability(ABILITY_DRIZZLE); }
-        OPPONENT(SPECIES_TAPU_KOKO) { Ability(ABILITY_ELECTRIC_SURGE); }
+        OPPONENT(SPECIES_TAPU_LELE) { Ability(ABILITY_PSYCHIC_SURGE); }
     } WHEN {
         TURN { SWITCH(playerRight, 2); MOVE(playerLeft, MOVE_CELEBRATE, gimmick: GIMMICK_TERA); }
     } SCENE {
         ABILITY_POPUP(playerRight, ABILITY_NEUTRALIZING_GAS);
         NONE_OF {
             MESSAGE("The rain stopped.");
-            MESSAGE("The electricity disappeared from the battlefield.");
+            MESSAGE("The weirdness disappeared from the battlefield!");
         }
     }
 }
@@ -90,7 +90,7 @@ DOUBLE_BATTLE_TEST("Teraform Zero shouldn't cause Neutralizing Gas to show it's 
         PLAYER(SPECIES_ABSOL) { Ability(ABILITY_PRESSURE); }
         PLAYER(SPECIES_WEEZING) { Ability(ABILITY_NEUTRALIZING_GAS); }
         OPPONENT(SPECIES_KYOGRE) { Ability(ABILITY_DRIZZLE); }
-        OPPONENT(SPECIES_TAPU_KOKO) { Ability(ABILITY_ELECTRIC_SURGE); }
+        OPPONENT(SPECIES_TAPU_LELE) { Ability(ABILITY_PSYCHIC_SURGE); }
     } WHEN {
         TURN {  SWITCH(playerRight, 2); MOVE(playerLeft, MOVE_CELEBRATE, gimmick: GIMMICK_TERA); }
     } SCENE {

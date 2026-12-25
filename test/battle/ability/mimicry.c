@@ -47,7 +47,8 @@ SINGLE_BATTLE_TEST("Mimicry restores the battler's types when terrain is removed
 
     for (j = 0; j < ARRAY_COUNT(terrainData); j++)
     {
-        PARAMETRIZE { removeTerrainMove = MOVE_STEEL_ROLLER; terrainMove = terrainData[j][0]; }
+        if (GetMoveEffect(terrainData[j][0]) == EFFECT_TERRAIN)
+            PARAMETRIZE { removeTerrainMove = MOVE_STEEL_ROLLER; terrainMove = terrainData[j][0]; }
     }
 
     GIVEN {
@@ -60,10 +61,10 @@ SINGLE_BATTLE_TEST("Mimicry restores the battler's types when terrain is removed
     } SCENE {
         switch (terrainMove)
         {
-        case MOVE_ELECTRIC_TERRAIN: MESSAGE("The electricity disappeared from the battlefield."); break;
+        case MOVE_ELECTRIC_TERRAIN: MESSAGE("The thunderstorm cleared."); break;
         case MOVE_PSYCHIC_TERRAIN:  MESSAGE("The weirdness disappeared from the battlefield!"); break;
         case MOVE_GRASSY_TERRAIN:   MESSAGE("The grass disappeared from the battlefield."); break;
-        case MOVE_MISTY_TERRAIN:    MESSAGE("The mist disappeared from the battlefield."); break;
+        case MOVE_MISTY_TERRAIN:    MESSAGE("The protective mist lifted."); break;
         default: break;
         }
     } THEN {
@@ -82,11 +83,11 @@ DOUBLE_BATTLE_TEST("Mimicry can trigger multiple times in a turn")
     } WHEN {
         TURN { MOVE(opponentRight, MOVE_ELECTRIC_TERRAIN); MOVE(opponentLeft, MOVE_MISTY_TERRAIN); }
     } SCENE {
-        MESSAGE("The opposing Bagon used Electric Terrain!");
+        MESSAGE("The opposing Bagon used Thunderstorm!");
         ABILITY_POPUP(playerLeft, ABILITY_MIMICRY);
         MESSAGE("Stunfisk's type changed to Electric!");
         // igglybuff
-        MESSAGE("The opposing Igglybuff used Misty Terrain!");
+        MESSAGE("The opposing Igglybuff used Mistfall!");
         ABILITY_POPUP(playerLeft, ABILITY_MIMICRY);
         MESSAGE("Stunfisk's type changed to Fairy!");
     } THEN {
@@ -130,5 +131,5 @@ SINGLE_BATTLE_TEST("Ice Spinner preserves Mimicry's terrain type")
 {
     GIVEN { PLAYER(SPECIES_WOBBUFFET); OPPONENT(SPECIES_STUNFISK_GALAR) { Ability(ABILITY_MIMICRY); } }
     WHEN { TURN { MOVE(opponent, MOVE_ELECTRIC_TERRAIN); } TURN { MOVE(player, MOVE_ICE_SPINNER); } }
-    THEN { EXPECT_EQ(opponent->types[0], TYPE_ELECTRIC); EXPECT_EQ(gFieldTimers.terrain, B_TERRAIN_ELECTRIC); }
+    THEN { EXPECT_EQ(opponent->types[0], TYPE_ELECTRIC); EXPECT_EQ(gBattleWeather, B_WEATHER_THUNDERSTORM); EXPECT_EQ(gFieldTimers.terrain, B_TERRAIN_NONE); }
 }

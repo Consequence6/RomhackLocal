@@ -53,7 +53,7 @@ DOUBLE_BATTLE_TEST("Terrain Boost: Expanding Force hits both foes in Psychic Ter
     }
 }
 
-SINGLE_BATTLE_TEST("Terrain Boost: Rising Voltage doubles in power if target is grounded")
+SINGLE_BATTLE_TEST("Terrain Boost: Rising Voltage gains its Thunderstorm boost against grounded and airborne targets")
 {
     s16 damage[3];
 
@@ -61,7 +61,7 @@ SINGLE_BATTLE_TEST("Terrain Boost: Rising Voltage doubles in power if target is 
         ASSUME(GetMoveEffect(MOVE_RISING_VOLTAGE) == EFFECT_TERRAIN_BOOST);
         ASSUME(GetMoveTerrainBoost_Percent(MOVE_RISING_VOLTAGE) == 100);
         ASSUME(GetMoveTerrainBoost_GroundCheck(MOVE_RISING_VOLTAGE) == GROUND_CHECK_TARGET);
-        PLAYER(SPECIES_PIDGEY); // User flying type so there is no 30% electric terrain boost
+        PLAYER(SPECIES_PIDGEY); // Weather boosts also apply to Flying types.
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
         TURN { MOVE(player, MOVE_RISING_VOLTAGE); MOVE(opponent, MOVE_ELECTRIC_TERRAIN); }
@@ -79,12 +79,12 @@ SINGLE_BATTLE_TEST("Terrain Boost: Rising Voltage doubles in power if target is 
         ANIMATION(ANIM_TYPE_MOVE, MOVE_RISING_VOLTAGE, player);
         HP_BAR(opponent, captureDamage: &damage[2]);
     } THEN {
-        EXPECT_MUL_EQ(damage[0], UQ_4_12(2.0), damage[1]);
-        EXPECT_EQ(damage[0], damage[2]);
+        EXPECT_MUL_EQ(damage[0], UQ_4_12(2.6), damage[1]);
+        EXPECT_EQ(damage[1], damage[2]);
     }
 }
 
-SINGLE_BATTLE_TEST("Terrain Boost: Misty Explosion increases in power by 50% when affected by Misty Terrain")
+SINGLE_BATTLE_TEST("Terrain Boost: Misty Explosion increases in power by 50% when affected by Mist")
 {
     s16 damage[3];
 
@@ -115,7 +115,7 @@ SINGLE_BATTLE_TEST("Terrain Boost: Misty Explosion increases in power by 50% whe
         HP_BAR(opponent, captureDamage: &damage[2]);
     } THEN {
         EXPECT_MUL_EQ(damage[0], UQ_4_12(1.5), damage[1]);
-        EXPECT_EQ(damage[0], damage[2]);
+        EXPECT_EQ(damage[1], damage[2]);
     }
 }
 

@@ -1891,6 +1891,7 @@ u32 AI_GetSwitchinWeather(enum BattlerId battler)
     case ABILITY_MISTY_SURGE:
         return B_WEATHER_MIST;
     case ABILITY_ELECTRIC_SURGE:
+    case ABILITY_HADRON_ENGINE:
         return B_WEATHER_THUNDERSTORM;
     case ABILITY_OVERGROW:
         return B_WEATHER_OVERGROWTH;
@@ -1918,9 +1919,6 @@ u32 AI_GetSwitchinTerrain(enum BattlerId battler)
     // Switchin will introduce new terrain
     switch (gAiLogicData->abilities[battler])
     {
-    case ABILITY_HADRON_ENGINE:
-        newTerrain = B_TERRAIN_ELECTRIC;
-        break;
     case ABILITY_GRASSY_SURGE:
         newTerrain = B_TERRAIN_GRASSY;
         break;

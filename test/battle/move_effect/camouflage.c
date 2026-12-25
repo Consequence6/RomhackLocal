@@ -42,7 +42,7 @@ SINGLE_BATTLE_TEST("Camouflage changes the type of the user to Grass if Grassy T
     }
 }
 
-SINGLE_BATTLE_TEST("Camouflage changes the type of the user to Electric if Electric Terrain is active")
+SINGLE_BATTLE_TEST("Camouflage changes the type of the user to Electric if Thunderstorm is active")
 {
     GIVEN {
         PLAYER(SPECIES_EKANS) { Speed(1); }
@@ -76,7 +76,7 @@ SINGLE_BATTLE_TEST("Camouflage changes the type of the user to Psychic if Psychi
     }
 }
 
-SINGLE_BATTLE_TEST("Camouflage changes the type of the user to Fairy if Misty Terrain is active")
+SINGLE_BATTLE_TEST("Camouflage changes the type of the user to Fairy if Mist is active")
 {
     GIVEN {
         PLAYER(SPECIES_EKANS) { Speed(1); }

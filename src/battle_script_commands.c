@@ -7797,7 +7797,9 @@ static void Cmd_tryrecycleitem(void)
 
 bool32 CanCamouflage(enum BattlerId battler)
 {
-    if (IS_BATTLER_OF_TYPE(battler, gBattleEnvironmentInfo[gBattleEnvironment].camouflageType))
+    enum BattleTerrain terrain = GetWeatherFieldTerrain(GetWeather(), gFieldTimers.terrain);
+    enum Type type = terrain == B_TERRAIN_NONE ? gBattleEnvironmentInfo[gBattleEnvironment].camouflageType : gBattleTerrainInfo[terrain].type;
+    if (IS_BATTLER_OF_TYPE(battler, type))
         return FALSE;
     return TRUE;
 }
@@ -7808,8 +7810,9 @@ static void Cmd_settypetoenvironment(void)
 
     u8 environmentType;
 
-    if (gFieldTimers.terrain != B_TERRAIN_NONE)
-        environmentType = gBattleTerrainInfo[gFieldTimers.terrain].type;
+    enum BattleTerrain terrain = GetWeatherFieldTerrain(GetWeather(), gFieldTimers.terrain);
+    if (terrain != B_TERRAIN_NONE)
+        environmentType = gBattleTerrainInfo[terrain].type;
     else
         environmentType = gBattleEnvironmentInfo[gBattleEnvironment].camouflageType;
 
@@ -10450,7 +10453,7 @@ void BS_TryBoosterEnergy(void)
 
         enum Ability ability = GetBattlerAbility(battler);
         if (!(ability == ABILITY_PROTOSYNTHESIS && cmd->onFieldStatus != ON_TERRAIN)
-         && !(ability == ABILITY_QUARK_DRIVE && cmd->onFieldStatus != ON_WEATHER))
+         && !(ability == ABILITY_QUARK_DRIVE && cmd->onFieldStatus != ON_TERRAIN))
             continue;
 
         if (ItemBattleEffects(battler, 0, holdEffect, IsOnEffectActivation))
