@@ -74,15 +74,14 @@ void ShowSecretBasePreview(void)
 
     memcpy(sSavedPreviewPalette, &gPlttBufferUnfaded[BG_PLTT_ID(PREVIEW_PALETTE)], sizeof(sSavedPreviewPalette));
     LoadPalette(sSecretBasePreviewPalettes[index], BG_PLTT_ID(PREVIEW_PALETTE), sizeof(sSavedPreviewPalette));
-    CopyToWindowPixelBuffer(imageWindow, sSecretBasePreviewTiles[index], sizeof(sSecretBasePreviewTiles[index]), 0);
-    PutWindowTilemap(imageWindow);
+    // Drawing the standard frame also fills the window: do it before its contents.
     SetStandardWindowBorderStyle(imageWindow, FALSE);
+    CopyToWindowPixelBuffer(imageWindow, sSecretBasePreviewTiles[index], sizeof(sSecretBasePreviewTiles[index]), 0);
     CopyWindowToVram(imageWindow, COPYWIN_FULL);
 
+    SetStandardWindowBorderStyle(controlsWindow, FALSE);
     FillWindowPixelBuffer(controlsWindow, 0x11);
     AddTextPrinterParameterized3(controlsWindow, FONT_SMALL, 8, 1, sPreviewTextColors, TEXT_SKIP_DRAW, sText_PreviewControls);
-    PutWindowTilemap(controlsWindow);
-    SetStandardWindowBorderStyle(controlsWindow, FALSE);
     CopyWindowToVram(controlsWindow, COPYWIN_FULL);
     ScheduleBgCopyTilemapToVram(0);
 
@@ -91,3 +90,4 @@ void ShowSecretBasePreview(void)
     gTasks[taskId].data[2] = controlsWindow;
     gSpecialVar_Result = TRUE;
 }
+

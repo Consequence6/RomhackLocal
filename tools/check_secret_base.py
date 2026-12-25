@@ -26,11 +26,12 @@ typedef int bool32;typedef short s16;
 #define MAP_TYPE_TOWN 1
 #define MAP_TYPE_CITY 2
 #define MAP_TYPE_ROUTE 3
+#define MAP_TYPE_UNDERGROUND 4
 #define MAP_OFFSET 7
 #define WARP_ID_NONE -1
 static struct {struct {int secretBaseId;} secretBases[1];struct {int mapGroup,mapNum;} location;} save,*gSaveBlock1Ptr=&save;
 static struct {int mapType;} gMapHeader;
-static int isBase,current,flags,avatar,warp,stored,destination,sCurSecretBaseId,sx,sy,initBase,baseInitialized;
+static int isBase,current,flags,avatar,warp,stored,destination,sCurSecretBaseId,sx,sy,initBase,baseInitialized,storedGroup,storedMap;
 static int posx=17,posy=27;
 static int CurMapIsSecretBase(void){return isBase;}
 static int VarGet(int n){(void)n;return current;}
@@ -40,7 +41,7 @@ static int FlagGet(int f){return flags&f;}
 static int TestPlayerAvatarFlags(int f){return avatar&f;}
 static void PlayerGetDestCoords(s16 *x,s16 *y){*x=posx;*y=posy;}
 static void SetWarpDestinationToDynamicWarp(int n){(void)n;destination=1;}
-static void SetDynamicWarpWithCoords(int n,int a,int b,int w,int x,int y){(void)n;(void)a;(void)b;(void)w;stored++;sx=x;sy=y;}
+static void SetDynamicWarpWithCoords(int n,int a,int b,int w,int x,int y){assert(n==0&&w==WARP_ID_NONE);storedGroup=a;storedMap=b;stored++;sx=x;sy=y;}
 static void SetSecretBaseWarpDestination(void){destination=2;}
 static void DoWarp(void){warp++;}
 '''
@@ -50,6 +51,9 @@ int main(void){
  assert(AfterlightCanBaseWarp());assert(!AfterlightCanTrainAtBase());AfterlightBaseWarp();assert(stored==1&&destination==2&&sx==10&&sy==20&&warp==1&&sCurSecretBaseId==5);assert(initBase==1&&baseInitialized==0&&(flags&FLAG_HIDE_SECRET_BASE_TRAINER));
  isBase=1;assert(AfterlightCanTrainAtBase());AfterlightBaseWarp();assert(destination==1&&warp==2);
  current=1;assert(!AfterlightCanTrainAtBase()&&!AfterlightCanBaseWarp());AfterlightBaseWarp();assert(warp==2);
+ current=0;isBase=0;gMapHeader.mapType=MAP_TYPE_UNDERGROUND;save.location.mapGroup=24;save.location.mapNum=5;
+ assert(AfterlightCanBaseWarp());AfterlightBaseWarp();assert(stored==2&&destination==2&&storedGroup==24&&storedMap==5&&sx==10&&sy==20&&warp==3);
+ isBase=1;AfterlightBaseWarp();assert(destination==1&&warp==4);
  current=0;isBase=0;avatar=1;assert(!AfterlightCanBaseWarp());avatar=2;assert(!AfterlightCanBaseWarp());avatar=0;gMapHeader.mapType=0;assert(!AfterlightCanBaseWarp());
  gMapHeader.mapType=MAP_TYPE_TOWN;posx=0;assert(!AfterlightCanBaseWarp());posx=200;assert(!AfterlightCanBaseWarp());posx=17;flags=0;assert(!AfterlightCanBaseWarp());flags=3;save.secretBases[0].secretBaseId=0;assert(!AfterlightCanBaseWarp());return 0;}
 '''
@@ -59,7 +63,7 @@ with tempfile.TemporaryDirectory() as t:
 script=(root/'data/scripts/shared_secret_base.inc').read_text();assert 'AfterlightBaseServices:\n\tgoto_if_ne VAR_CURRENT_SECRET_BASE, 0, SecretBase_EventScript_PCShowMainMenu' in script
 nurse=(root/'data/scripts/pkmn_center_nurse.inc').read_text();assert 'clearflag FLAG_AFTERLIGHT_BASE_REST_USED' in nurse
 summary=(root/'src/pokemon_summary_screen.c').read_text();assert 'CheckBagHasItem(ITEM_AFTERLIGHT_TRAINING_KIT, 1)' not in summary
-print('PASS: production base access/warp helpers, own/other bases, outdoor/water restrictions, return coordinates and service/reset guards. Engine services are mocked.')
+print('PASS: production base access/warp helpers, own/other bases, outdoor/cave access, water restrictions, cave return map/coordinates and service/reset guards. Engine services are mocked.')
 
 # Compile the production delivery and placement helpers, including a full-category retry.
 furniture_stub = r'''
@@ -117,3 +121,4 @@ assert 'callnative AfterlightSyncBaseFurniture' in script
 assert 'gParties[B_TRAINER_PLAYER]' in function('Task_AfterlightFurnitureTraining')
 assert 'gPartiesCount[B_TRAINER_PLAYER]' in function('Task_AfterlightFurnitureTraining')
 print('PASS: production furniture delivery, repeat delivery, full-inventory retry, own-base placement coordinates and purchase gates. Engine services are mocked.')
+

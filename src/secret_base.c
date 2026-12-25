@@ -2110,7 +2110,7 @@ bool32 AfterlightCanBaseWarp(void)
     if (x < 0 || y < 0 || x > 127 || y > 127)
         return FALSE;
     return gMapHeader.mapType == MAP_TYPE_TOWN || gMapHeader.mapType == MAP_TYPE_CITY
-        || gMapHeader.mapType == MAP_TYPE_ROUTE;
+        || gMapHeader.mapType == MAP_TYPE_ROUTE || gMapHeader.mapType == MAP_TYPE_UNDERGROUND;
 }
 
 void AfterlightBaseWarp(void)
@@ -2193,3 +2193,4 @@ void AfterlightOpenFurnitureTraining(void)
     FadeScreen(FADE_TO_BLACK, 0);
     CreateTask(Task_AfterlightFurnitureTraining, 10);
 }
+
