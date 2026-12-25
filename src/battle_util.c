@@ -4489,7 +4489,11 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
 
         if (gBattleStruct->unableToUseMove
          || !IsBattlerTurnDamaged(gBattlerTarget, EXCLUDING_SUBSTITUTES)
-         || !TryBattleFormChange(gBattlerTarget, FORM_CHANGE_BATTLE_HIT_BY_MOVE_CATEGORY, ability))
+         || !(TryBattleFormChange(gBattlerTarget, FORM_CHANGE_BATTLE_HIT_BY_MOVE_CATEGORY, ability)
+           // Reuse Unshackled's HP table here so its new stats apply before the next action.
+           || (ability == ABILITY_UNSHACKLED
+            && IsBattlerAlive(gBattlerTarget)
+            && TryBattleFormChange(gBattlerTarget, FORM_CHANGE_BATTLE_HP_PERCENT_TURN_END, ability))))
             break;
 
         gBattleScripting.abilityPopupOverwrite = ability;
@@ -11419,3 +11423,4 @@ bool32 IsAsleepOrComatose(enum BattlerId battler, enum Ability ability)
 {
     return (gBattleMons[battler].status1 & STATUS1_SLEEP) || ability == ABILITY_COMATOSE;
 }
+
