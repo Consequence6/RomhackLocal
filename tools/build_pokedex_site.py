@@ -8,6 +8,7 @@ Unknown regional species fail the build so additions cannot silently disappear.
 """
 from pathlib import Path
 from lxml import html,etree
+from pokedex_sprites import install_front_sprites
 import argparse,gzip,re,json,collections,copy,base64,hashlib,os,shutil
 parser=argparse.ArgumentParser();parser.add_argument('--output',default='_site');args=parser.parse_args()
 r=Path(__file__).resolve().parents[1];out=Path(args.output).resolve()
@@ -252,6 +253,7 @@ for node in doc.xpath('//p[contains(@class,"preview-note")]'):
  if node is not banner and ('source 505' in (node.text or '') or ((node.text or '').startswith('v0.2.') and 'source' in (node.text or '').lower())):node.getparent().remove(node)
 # Keep the offline artifact self-contained, then externalize deduplicated image data
 # so Pages can cache sprites/maps separately without reducing quality or animation.
+install_front_sprites(doc)
 (out/'Afterlight-Pokedex.html').write_text('<!DOCTYPE html>\n'+html.tostring(doc,encoding='unicode',method='html'))
 assets=out/'assets';assets.mkdir(exist_ok=True)
 for image in doc.xpath('//img[starts-with(@src,"data:image/")]'):
@@ -271,3 +273,4 @@ for line in notes.splitlines():
  else:lines.append(escaped+'\n')
 (out/'patch-notes.html').write_text('<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Afterlight patch notes</title><style>body{font:16px/1.5 system-ui;max-width:900px;margin:30px auto;padding:0 16px}pre{white-space:pre-wrap;font:inherit}</style><a href="./">Pokédex</a><main style="white-space:pre-wrap">'+''.join(lines)+'</main>')
 print('Built',len(cards),'species,',len(list(assets.iterdir())),'cached images:',out)
+
