@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the Pages Pokédex from a curated presentation snapshot plus live source.
 
-Requires lxml. Stats, evolutions, learnsets, trainer teams, wild data and species
+Requires lxml. Stats, EV yields, evolutions, learnsets, trainer teams, wild data and species
 front art are refreshed from source. Curated map art and scripted item/shop
 locations are retained from the snapshot; review those when scripts change.
 Unknown regional species fail the build so additions cannot silently disappear.
@@ -157,6 +157,20 @@ for num,k in enumerate(active,1):
  xp=re.search(r'\.expYield\s*=\s*(\d+)',b)
  if xp:
   for node in c.xpath('.//p[@class="base-exp-yield"]'):node.text='Base EXP yield: '+xp[1]
+ # EVs awarded when this species is defeated (omitted fields default to zero).
+ ev_labels=[('HP','HP'),('Attack','Atk'),('Defense','Def'),('SpAttack','Sp. Atk'),('SpDefense','Sp. Def'),('Speed','Speed')]
+ ev_yields=[]
+ for field,label in ev_labels:
+  match=re.search(r'\.evYield_'+field+r'\s*=\s*(\d+)\b',b)
+  value=int(match[1]) if match else 0
+  if value:ev_yields.append(f'{value} {label}')
+ ev_nodes=c.xpath('./div/p[@class="ev-yield"]')
+ ev_node=ev_nodes[0] if ev_nodes else html.Element('p',{'class':'ev-yield'})
+ ev_node.text='EV yield: '+(', '.join(ev_yields) if ev_yields else 'None')
+ if not ev_nodes:
+  xp_nodes=c.xpath('./div/p[@class="base-exp-yield"]')
+  if xp_nodes:xp_nodes[0].addnext(ev_node)
+  else:c.find('div').insert(0,ev_node)
  typ=re.search(r'\.types\s*=\s*MON_TYPES\(([^)]+)',b)
  if typ:
   types=[title(x) for x in re.findall(r'TYPE_(\w+)',typ[1])];c.set('data-types','/'.join(types));c.xpath('.//p[@class="type-line"]')[0].text=' / '.join(types)
