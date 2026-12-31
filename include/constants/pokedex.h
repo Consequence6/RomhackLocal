@@ -1576,8 +1576,8 @@ enum NationalDexOrder
     F(VOWARDEN) \
     F(VAULZHAR) \
     F(VERDIGRAND) \
-    F(ORUVIAN) \
-    F(THUNDALARA)
+    F(THUNDALARA) \
+    F(ORUVIAN)
 
 enum HoennDexOrder
 {
@@ -1797,7 +1797,7 @@ enum KantoDexOrder
 };
 
 #define KANTO_DEX_COUNT (KANTO_DEX_MEW + 1)
-#define HOENN_DEX_COUNT (HOENN_DEX_THUNDALARA + 1)
+#define HOENN_DEX_COUNT (HOENN_DEX_ORUVIAN + 1)
 
 #define REGIONAL_DEX_COUNT (IS_FRLG ? KANTO_DEX_COUNT : HOENN_DEX_COUNT)
 

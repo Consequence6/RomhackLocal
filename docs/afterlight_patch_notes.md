@@ -454,3 +454,14 @@ are unchanged.
 - These address the seven failures reported by run 51732187562. No test is
   disabled or newly marked known-failing. Full GBA test rerun remains pending;
   no workflow was started automatically.
+
+## Regional legendary order correction
+
+- Thundalara is regional #241 and Oruvian is #242. Updated the regional
+  count sentinel to the new final entry so neither card nor game entry is lost.
+  National/species IDs, save flags, encounters, abilities and stats are unchanged.
+- Confirmed Six Legends, Deep Insight weather lock and revised endgame
+  encounters are already integrated. Preserve the later level-75 Wally hotfix.
+  Website ordering follows this same source on the next Update Build run.
+
+Native enum/order/count checks pass. Version remains v0.2.5.6.
