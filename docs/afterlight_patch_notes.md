@@ -1,6 +1,6 @@
 # Pokémon Afterlight patch notes
 
-Recovered history from v0.1.0.0 through the current v0.2.5.6 integration.
+Recovered history from v0.1.0.0 through the current v0.2.5.7 integration.
 These notes describe implemented changes, not a guarantee that every build
 passed ROM tests. Early work was not consistently versioned. Missing release
 notes are explicitly marked rather than reconstructed as invented releases.
@@ -418,3 +418,22 @@ Full ROM build and in-game testing remain pending.
   shiny palettes, gameplay and save structures remain unchanged.
 - Version remains v0.2.5.6. Run Update Build on main to build the ROM and
   refresh Pages art. Image checks passed; full ROM rendering remains untested.
+
+## v0.2.5.7
+
+- Integrated the final four artwork sets: Aquapir, Borealisk, Cairroc and
+  Capowing. The archive's cairoc folder maps to Cairroc's active batch-3 assets.
+- Replaced all four animated fronts, backs, party icons and overworld sheets.
+  Assembled supplied directional poses with mirrored right-facing views.
+- Normalized transparency and indices for 4bpp sprites without resizing or
+  removing animation frames. Battle pixel colors and masks are preserved;
+  party icons map to their registered shared icon palettes.
+- Updated normal/overworld palettes where supplied and rebased the three
+  changed shiny palettes to the revised normal-color layouts. Aquapir's
+  existing normal/shiny battle palettes remain unchanged.
+- Updated version, CI run name and release links to v0.2.5.7. Pages refreshes
+  artwork on the next manual Update Build run on main.
+
+All 16 output PNGs pass palette-index, transparency, geometry and frame checks.
+Full ROM build and in-game rendering remain pending. Gameplay and save layouts
+are unchanged.
