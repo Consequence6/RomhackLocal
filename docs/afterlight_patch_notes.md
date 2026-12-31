@@ -1,6 +1,6 @@
 # Pokémon Afterlight patch notes
 
-Recovered history from v0.1.0.0 through the current v0.2.5.7 integration.
+Recovered history from v0.1.0.0 through the current v0.2.5.6 integration.
 These notes describe implemented changes, not a guarantee that every build
 passed ROM tests. Early work was not consistently versioned. Missing release
 notes are explicitly marked rather than reconstructed as invented releases.
@@ -419,7 +419,7 @@ Full ROM build and in-game testing remain pending.
 - Version remains v0.2.5.6. Run Update Build on main to build the ROM and
   refresh Pages art. Image checks passed; full ROM rendering remains untested.
 
-## v0.2.5.7
+## Final four artwork update (v0.2.5.6)
 
 - Integrated the final four artwork sets: Aquapir, Borealisk, Cairroc and
   Capowing. The archive's cairoc folder maps to Cairroc's active batch-3 assets.
@@ -431,9 +431,26 @@ Full ROM build and in-game testing remain pending.
 - Updated normal/overworld palettes where supplied and rebased the three
   changed shiny palettes to the revised normal-color layouts. Aquapir's
   existing normal/shiny battle palettes remain unchanged.
-- Updated version, CI run name and release links to v0.2.5.7. Pages refreshes
+- Updated version, CI run name and release links to v0.2.5.6. Pages refreshes
   artwork on the next manual Update Build run on main.
 
 All 16 output PNGs pass palette-index, transparency, geometry and frame checks.
 Full ROM build and in-game rendering remain pending. Gameplay and save layouts
 are unchanged.
+
+## CI regression fixes
+
+- Reclassified the final four artwork update under v0.2.5.6; removed the
+  mistaken v0.2.5.7 release entry. All artwork remains included.
+- Added individual Pokédex descriptions for all six new legendary species.
+- Aerilate's Terrain Pulse immunity regression now uses retained Psychic
+  Terrain and a Dark-type target, isolating terrain typing from weather.
+- Steel Roller animation fixtures now set actual Grassy Terrain rather than
+  Thunderstorm. Max Lightning checks Thunderstorm sleep protection and weather.
+- Booster Energy's non-weather terrain fixture uses Grassy/Psychic Surge and
+  checks item consumption. Mist uses a grouped NONE_OF assertion for absent
+  poison animation/status. Mega ordering fixtures use explicit non-damaging
+  moves, neutral starting abilities, distinct speeds and final form assertions.
+- These address the seven failures reported by run 51732187562. No test is
+  disabled or newly marked known-failing. Full GBA test rerun remains pending;
+  no workflow was started automatically.

@@ -262,8 +262,8 @@ static void DoublesWhen(enum Move move, struct BattlePokemon *attacker, struct B
         TURN { MOVE(attacker, MOVE_HAIL); }
     }
     else if (effect == EFFECT_STEEL_ROLLER)
-    { // Needs a terrain
-        TURN { MOVE(attacker, MOVE_ELECTRIC_TERRAIN); }
+    { // Needs actual terrain; Electric Terrain now summons Thunderstorm.
+        TURN { MOVE(attacker, MOVE_GRASSY_TERRAIN); }
     }
     else if (gMovesInfo[move].effect == EFFECT_WEATHER_BALL && variation > 0)
     {
@@ -490,8 +490,8 @@ static void WhenSingles(enum Move move, struct BattlePokemon *attacker, struct B
         TURN { MOVE(attacker, MOVE_HAIL); }
     }
     else if (effect == EFFECT_STEEL_ROLLER)
-    { // Needs a terrain
-        TURN { MOVE(attacker, MOVE_ELECTRIC_TERRAIN); }
+    { // Needs actual terrain; Electric Terrain now summons Thunderstorm.
+        TURN { MOVE(attacker, MOVE_GRASSY_TERRAIN); }
     }
     else if (gMovesInfo[move].effect == EFFECT_WEATHER_BALL && variation > 0)
     {

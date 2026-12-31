@@ -13,9 +13,10 @@ SINGLE_BATTLE_TEST("Mist protects all battlers from non-volatile status conditio
         ANIMATION(ANIM_TYPE_MOVE, MOVE_MISTY_TERRAIN, player);
         MESSAGE("The opposing Claydol used Toxic!");
         MESSAGE("Wobbuffet surrounds itself with a protective mist!");
-        NOT { STATUS_ICON(opponent, badPoison: TRUE); }
-        NOT ANIMATION(ANIM_TYPE_MOVE, MOVE_TOXIC, player);
-        NOT STATUS_ICON(opponent, badPoison: TRUE);
+        NONE_OF {
+            ANIMATION(ANIM_TYPE_MOVE, MOVE_TOXIC, player);
+            STATUS_ICON(opponent, badPoison: TRUE);
+        }
     }
 }
 

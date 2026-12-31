@@ -249,17 +249,17 @@ SINGLE_BATTLE_TEST("Aerilate doesn't affect Terrain Pulse's type")
         ASSUME(GetMoveEffect(MOVE_TERRAIN_PULSE) == EFFECT_TERRAIN_PULSE);
         ASSUME(GetMoveType(MOVE_TERRAIN_PULSE) == TYPE_NORMAL);
         ASSUME(GetMoveEffect(MOVE_SKILL_SWAP) == EFFECT_SKILL_SWAP);
-        ASSUME(GetSpeciesType(SPECIES_SANDSHREW, 0) == TYPE_GROUND || GetSpeciesType(SPECIES_SANDSHREW, 1) == TYPE_GROUND);
+        ASSUME(GetSpeciesType(SPECIES_POOCHYENA, 0) == TYPE_DARK || GetSpeciesType(SPECIES_POOCHYENA, 1) == TYPE_DARK);
         PLAYER(SPECIES_WOBBUFFET);
         OPPONENT(SPECIES_SALAMENCE) { Item(ITEM_SALAMENCITE); Moves(MOVE_SKILL_SWAP); }
-        OPPONENT(SPECIES_SANDSHREW);
+        OPPONENT(SPECIES_POOCHYENA);
     } WHEN {
-        TURN { MOVE(opponent, MOVE_SKILL_SWAP, gimmick: GIMMICK_MEGA, target: player); MOVE(player, MOVE_ELECTRIC_TERRAIN); }
+        TURN { MOVE(opponent, MOVE_SKILL_SWAP, gimmick: GIMMICK_MEGA, target: player); MOVE(player, MOVE_PSYCHIC_TERRAIN); }
         TURN { SWITCH(opponent, 1); MOVE(player, MOVE_TERRAIN_PULSE); }
     } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_ELECTRIC_TERRAIN, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_PSYCHIC_TERRAIN, player);
         NOT { ANIMATION(ANIM_TYPE_MOVE, MOVE_TERRAIN_PULSE, player); }
-        MESSAGE("It doesn't affect the opposing Sandshrew…");
+        MESSAGE("It doesn't affect the opposing Poochyena…");
     }
 }
 

@@ -269,19 +269,21 @@ DOUBLE_BATTLE_TEST("Booster Energy triggers correctly for all battlers if multip
     }
 }
 
-DOUBLE_BATTLE_TEST("Booster Energy activates on any terrain")
+DOUBLE_BATTLE_TEST("Booster Energy activates on non-Thunderstorm terrain")
 {
     GIVEN {
         PLAYER(SPECIES_IRON_MOTH) { Speed(110); Ability(ABILITY_QUARK_DRIVE); Item(ITEM_BOOSTER_ENERGY); }
         PLAYER(SPECIES_WOBBUFFET) { Speed(80); }
         OPPONENT(SPECIES_TAPU_BULU) { Speed(100); Ability(ABILITY_GRASSY_SURGE); }
-        OPPONENT(SPECIES_TAPU_KOKO) { Speed(10); Ability(ABILITY_ELECTRIC_SURGE); }
+        OPPONENT(SPECIES_TAPU_LELE) { Speed(10); Ability(ABILITY_PSYCHIC_SURGE); }
     } WHEN {
         TURN {}
     } SCENE {
         ABILITY_POPUP(opponentLeft, ABILITY_GRASSY_SURGE);
         ABILITY_POPUP(playerLeft, ABILITY_QUARK_DRIVE);
-        ABILITY_POPUP(opponentRight, ABILITY_ELECTRIC_SURGE);
+        ABILITY_POPUP(opponentRight, ABILITY_PSYCHIC_SURGE);
+    } THEN {
+        EXPECT_EQ(playerLeft->item, ITEM_NONE);
     }
 }
 

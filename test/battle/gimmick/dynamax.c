@@ -887,7 +887,7 @@ SINGLE_BATTLE_TEST("Dynamax: Max Mindstorm sets up Psychic Terrain")
     }
 }
 
-SINGLE_BATTLE_TEST("Dynamax: Max Lightning sets up Electric Terrain")
+SINGLE_BATTLE_TEST("Dynamax: Max Lightning sets up Thunderstorm")
 {
     GIVEN {
         ASSUME(MoveHasAdditionalEffect(MOVE_MAX_LIGHTNING, MOVE_EFFECT_ELECTRIC_TERRAIN));
@@ -898,7 +898,10 @@ SINGLE_BATTLE_TEST("Dynamax: Max Lightning sets up Electric Terrain")
     } SCENE {
         MESSAGE("Wobbuffet used Max Lightning!");
         MESSAGE("The opposing Wobbuffet used Spore!");
-        MESSAGE("Wobbuffet surrounds itself with electrified terrain!");
+        MESSAGE("Wobbuffet is protected from sleep by the thunderstorm!");
+    } THEN {
+        EXPECT(gBattleWeather & B_WEATHER_THUNDERSTORM);
+        EXPECT_EQ(player->status1 & STATUS1_SLEEP, 0);
     }
 }
 

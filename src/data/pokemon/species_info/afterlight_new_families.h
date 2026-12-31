@@ -3675,7 +3675,11 @@
         .abilities = { ABILITY_PERMAFROST, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_BLUE,
         .speciesName = _("Iskavra"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_ISKAVRA,
         .categoryName = _("Stillness"), .height = 24, .weight = 1800,
-        .description = gFallbackPokedexText, .pokemonScale = 256, .trainerScale = 256,
+        .description = COMPOUND_STRING(
+            "It walks across silent glaciers.\n"
+            "Its presence slows a foe's strike\n"
+            "as if the air itself has frozen.\n"
+            "Old ice bears traces of its steps."), .pokemonScale = 256, .trainerScale = 256,
         .frontPic = gMonFrontPic_AfterlightLegendISKAVRA, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightLegendISKAVRA, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
@@ -3698,7 +3702,11 @@
         .abilities = { ABILITY_SOULBOUND, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_PURPLE,
         .speciesName = _("Vowarden"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_VOWARDEN,
         .categoryName = _("Sacred Oath"), .height = 28, .weight = 2100,
-        .description = gFallbackPokedexText, .pokemonScale = 256, .trainerScale = 256,
+        .description = COMPOUND_STRING(
+            "It guards oaths left unfinished.\n"
+            "A pale flame binds its spirit\n"
+            "to those who challenge its vow.\n"
+            "It shares the pain of battle."), .pokemonScale = 256, .trainerScale = 256,
         .frontPic = gMonFrontPic_AfterlightLegendVOWARDEN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightLegendVOWARDEN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
@@ -3721,7 +3729,11 @@
         .abilities = { ABILITY_USURPERS_CROWN, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_RED,
         .speciesName = _("Vaulzhar"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_VAULZHAR,
         .categoryName = _("Ashen King"), .height = 23, .weight = 2300,
-        .description = gFallbackPokedexText, .pokemonScale = 256, .trainerScale = 256,
+        .description = COMPOUND_STRING(
+            "Its broken crown burns at night.\n"
+            "It takes the strength of rivals\n"
+            "and wears each victory like gold.\n"
+            "No throne can hold it for long."), .pokemonScale = 256, .trainerScale = 256,
         .frontPic = gMonFrontPic_AfterlightLegendVAULZHAR, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightLegendVAULZHAR, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
@@ -3744,7 +3756,11 @@
         .abilities = { ABILITY_IRONWOOD_HEART, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_GREEN,
         .speciesName = _("Verdigrand"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_VERDIGRAND,
         .categoryName = _("Ancient Tree"), .height = 32, .weight = 4800,
-        .description = gFallbackPokedexText, .pokemonScale = 256, .trainerScale = 256,
+        .description = COMPOUND_STRING(
+            "Its roots remember ancient forests.\n"
+            "Steel-hard bark shelters new life.\n"
+            "Fire fades against its old trunk.\n"
+            "Dense growth follows its footsteps."), .pokemonScale = 256, .trainerScale = 256,
         .frontPic = gMonFrontPic_AfterlightLegendVERDIGRAND, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightLegendVERDIGRAND, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
@@ -3767,7 +3783,11 @@
         .abilities = { ABILITY_DEEP_INSIGHT, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_PURPLE,
         .speciesName = _("Oruvian"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_ORUVIAN,
         .categoryName = _("Insight"), .height = 18, .weight = 650,
-        .description = gFallbackPokedexText, .pokemonScale = 256, .trainerScale = 256,
+        .description = COMPOUND_STRING(
+            "Its gaze pierces a veil of mist.\n"
+            "It sees the weakest point in\n"
+            "every defense before a foe moves.\n"
+            "Clouds gather where it awakens."), .pokemonScale = 256, .trainerScale = 256,
         .frontPic = gMonFrontPic_AfterlightLegendORUVIAN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightLegendORUVIAN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
@@ -3790,7 +3810,11 @@
         .abilities = { ABILITY_CLOSED_CIRCUIT, ABILITY_NONE, ABILITY_NONE }, .bodyColor = BODY_COLOR_BLUE,
         .speciesName = _("Thundalara"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_THUNDALARA,
         .categoryName = _("Ocean Storm"), .height = 35, .weight = 1900,
-        .description = gFallbackPokedexText, .pokemonScale = 256, .trainerScale = 256,
+        .description = COMPOUND_STRING(
+            "Its call rolls across the ocean.\n"
+            "Lightning leaps between its fins\n"
+            "as storm clouds darken the waves.\n"
+            "Its wake glows long after sunset."), .pokemonScale = 256, .trainerScale = 256,
         .frontPic = gMonFrontPic_AfterlightLegendTHUNDALARA, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_TwoFramePlaceHolder, .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_AfterlightLegendTHUNDALARA, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0,
