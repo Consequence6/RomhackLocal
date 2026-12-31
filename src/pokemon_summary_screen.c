@@ -332,6 +332,7 @@ void ExtractMonSkillIvData(struct Pokemon *mon, struct PokeSummary *sum);
 void ExtractMonSkillEvData(struct Pokemon *mon, struct PokeSummary *sum);
 static void PrintTextOnWindow(u8 windowId, const u8 *string, u8 x, u8 y, u8 lineSpacing, u8 colorId);
 static void PrintTextOnWindowWithFont(u8 windowId, const u8 *string, u8 x, u8 y, u8 lineSpacing, u8 colorId, u32 fontId);
+static void PrintTextOnWindowToFit(u8 windowId, const u8 *string, u8 x, u8 y, u8 lineSpacing, u8 colorId);
 static const u8 *GetLetterGrade(u32 stat);
 static u8 AddWindowFromTemplateList(const struct WindowTemplate *template, u8 templateId);
 static u8 IncrementSkillsStatsMode(u8 mode);
@@ -1948,19 +1949,42 @@ static void ShowMonSkillsInfo(u8 taskId, s16 mode)
     gTasks[taskId].func = Task_HandleInput;
 }
 
-// A selects the next stat; left/right change by one, L/R by ten; B exits.
+// IV increases unlock in tiers; natural IVs above the current cap are preserved.
+static u32 AfterlightGetIvTrainingCap(void)
+{
+    if (FlagGet(FLAG_BADGE05_GET))
+        return MAX_PER_STAT_IVS;
+    if (FlagGet(FLAG_BADGE04_GET))
+        return 21;
+    return 11;
+}
+
+// A selects the next stat; left/L reduce by one/ten; B exits.
+// Right/R increase IVs only, within the current training cap.
 static void Task_AfterlightEditStats(u8 taskId)
 {
     static const u8 *const names[] = {
         COMPOUND_STRING("HP"), COMPOUND_STRING("ATK"), COMPOUND_STRING("DEF"),
         COMPOUND_STRING("SPEED"), COMPOUND_STRING("SP.ATK"), COMPOUND_STRING("SP.DEF")
     };
+    static const u8 *const namesEv[] = {
+        COMPOUND_STRING("HP DOWN"), COMPOUND_STRING("ATK DOWN"), COMPOUND_STRING("DEF DOWN"),
+        COMPOUND_STRING("SPD DOWN"), COMPOUND_STRING("SpA DOWN"), COMPOUND_STRING("SpD DOWN")
+    };
     s16 *stat = &gTasks[taskId].data[0];
     struct Pokemon *mon = &sMonSummaryScreen->monList.mons[sMonSummaryScreen->curMonIndex];
     bool32 iv = sMonSummaryScreen->skillsPageMode == SUMMARY_SKILLS_MODE_IVS;
     s32 delta = 0;
+    if (!iv)
+    {
+        FillWindowPixelBuffer(PSS_LABEL_WINDOW_POKEMON_SKILLS_TITLE, PIXEL_FILL(0));
+        PrintTextOnWindowToFit(PSS_LABEL_WINDOW_POKEMON_SKILLS_TITLE, COMPOUND_STRING("EV REDUCTION ONLY"), 0, 1, 0, 1);
+        PutWindowTilemap(PSS_LABEL_WINDOW_POKEMON_SKILLS_TITLE);
+    }
     if (JOY_NEW(B_BUTTON))
     {
+        FillWindowPixelBuffer(PSS_LABEL_WINDOW_POKEMON_SKILLS_TITLE, PIXEL_FILL(0));
+        PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_SKILLS_TITLE, gText_PkmnSkills, 2, 1, 0, 1);
         ShowMonSkillsInfo(taskId, sMonSummaryScreen->skillsPageMode);
         return;
     }
@@ -1970,11 +1994,18 @@ static void Task_AfterlightEditStats(u8 taskId)
     if (JOY_NEW(DPAD_RIGHT)) delta = 1;
     if (JOY_NEW(L_BUTTON)) delta = -10;
     if (JOY_NEW(R_BUTTON)) delta = 10;
+    // EV gains must come from training or EV-increasing items.
+    if (!iv && delta > 0)
+        delta = 0;
     if (delta != 0)
     {
         s32 field = (iv ? MON_DATA_HP_IV : MON_DATA_HP_EV) + *stat;
         s32 old = GetMonData(mon, field);
-        s32 limit = iv ? MAX_PER_STAT_IVS : MAX_PER_STAT_EVS;
+        s32 limit = iv ? AfterlightGetIvTrainingCap() : MAX_PER_STAT_EVS;
+        // Reaching the editor must never lower a naturally high IV on an
+        // attempted increase. Decreases remain available at every tier.
+        if (iv && old > limit)
+            limit = old;
         if (!iv)
         {
             s32 other = 0;
@@ -1988,21 +2019,27 @@ static void Task_AfterlightEditStats(u8 taskId)
         s32 next = old + delta;
         if (next < 0) next = 0;
         if (next > limit) next = limit;
-        u8 value = next;
-        SetMonData(mon, field, &value);
-        if (iv)
+        if (next != old)
         {
-            u8 zero = 0;
-            SetMonData(mon, MON_DATA_HYPER_TRAINED_HP + *stat, &zero);
+            u8 value = next;
+            SetMonData(mon, field, &value);
+            if (iv)
+            {
+                u8 zero = 0;
+                SetMonData(mon, MON_DATA_HYPER_TRAINED_HP + *stat, &zero);
+            }
+            CalculateMonStats(mon);
+            CopyMonToSummaryStruct(&sMonSummaryScreen->currentMon);
+            ShowMonSkillsInfo(taskId, sMonSummaryScreen->skillsPageMode);
+            gTasks[taskId].func = Task_AfterlightEditStats;
         }
-        CalculateMonStats(mon);
-        CopyMonToSummaryStruct(&sMonSummaryScreen->currentMon);
-        ShowMonSkillsInfo(taskId, sMonSummaryScreen->skillsPageMode);
-        gTasks[taskId].func = Task_AfterlightEditStats;
     }
     FillWindowPixelBuffer(PSS_LABEL_WINDOW_PROMPT_UTILITY, PIXEL_FILL(0));
     PutWindowTilemap(PSS_LABEL_WINDOW_PROMPT_UTILITY);
-    PrintTextOnWindow(PSS_LABEL_WINDOW_PROMPT_UTILITY, names[*stat], 0, 1, 0, 0);
+    if (!iv)
+        PrintTextOnWindow(PSS_LABEL_WINDOW_PROMPT_UTILITY, namesEv[*stat], 0, 1, 0, 0);
+    else
+        PrintTextOnWindow(PSS_LABEL_WINDOW_PROMPT_UTILITY, names[*stat], 0, 1, 0, 0);
 }
 
 void ExtractMonSkillStatsData(struct Pokemon *mon, struct PokeSummary *sum)

@@ -49,13 +49,6 @@ LilycoveCity_DepartmentStore_3F_Pokemart_Vitamins:
 	.2byte ITEM_GENIUS_FEATHER
 	.2byte ITEM_CLEVER_FEATHER
 	.2byte ITEM_SWIFT_FEATHER
-	.2byte ITEM_POMEG_BERRY
-	.2byte ITEM_KELPSY_BERRY
-	.2byte ITEM_QUALOT_BERRY
-	.2byte ITEM_HONDEW_BERRY
-	.2byte ITEM_GREPA_BERRY
-	.2byte ITEM_TAMATO_BERRY
-	.2byte ITEM_FRESH_START_MOCHI
 	.2byte ITEM_MACHO_BRACE
 	.2byte ITEM_POWER_WEIGHT
 	.2byte ITEM_POWER_BRACER
@@ -133,8 +126,10 @@ LilycoveCity_DepartmentStore_3F_EventScript_Woman::
 LilycoveCity_DepartmentStore_3F_Text_ItemsBestForTougheningPokemon:
 	.string "The left counter stocks gear,\n"
 	.string "nature mints, and ability items.\p"
-	.string "The TRAINING KIT lets you edit IVs\n"
-	.string "and EVs on the summary screen.$"
+	.string "At your base, train IVs up to 11.\n"
+	.string "Four badges: 21. Five badges: 31.\p"
+	.string "EV editing only reduces EVs.\n"
+	.string "Raise EVs with training or items.$"
 
 LilycoveCity_DepartmentStore_3F_Text_WantMoreEndurance:
 	.string "I want my POKéMON to have more\n"
@@ -244,12 +239,6 @@ LilycoveCity_DepartmentStore_3F_Pokemart_Berries:
 	.2byte ITEM_DURIN_BERRY
 	.2byte ITEM_BELUE_BERRY
 	.2byte ITEM_LEPPA_BERRY
-	.2byte ITEM_POMEG_BERRY
-	.2byte ITEM_KELPSY_BERRY
-	.2byte ITEM_QUALOT_BERRY
-	.2byte ITEM_HONDEW_BERRY
-	.2byte ITEM_GREPA_BERRY
-	.2byte ITEM_TAMATO_BERRY
 	.2byte ITEM_LUM_BERRY
 	.2byte ITEM_SITRUS_BERRY
 	.2byte ITEM_FIGY_BERRY

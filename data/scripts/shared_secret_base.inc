@@ -275,6 +275,8 @@ AfterlightFurnitureBedUsed:
     releaseall
     end
 AfterlightFurnitureTrainText:
-    .string "SELECT: ability or IV/EV.\nSTART: nature (Info page).$"
+    .string "SELECT: ability or IV/EV.\nSTART: nature (Info page).\p"
+    .string "IV training caps: 11 at first,\n21 with 4 badges, 31 with 5.\p"
+    .string "EV editing only reduces EVs.\nTrain or use items to raise EVs.$"
 AfterlightFurnitureBedUsedText:
     .string "Heal at a POKEMON CENTER\nto rest here again.$"

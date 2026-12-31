@@ -14045,7 +14045,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Training Kit"),
         .price = 5000,
-        .description = COMPOUND_STRING("Edit IVs and EVs\nfrom the Pokemon\nsummary screen."),
+        .description = COMPOUND_STRING("Train IVs and\nreduce EVs at your\nbase training area."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,

@@ -1,6 +1,6 @@
 # Pokémon Afterlight patch notes
 
-Recovered history from v0.1.0.0 through the current v0.2.5.6 integration.
+Recovered history from v0.1.0.0 through the current v0.2.5.6b integration.
 These notes describe implemented changes, not a guarantee that every build
 passed ROM tests. Early work was not consistently versioned. Missing release
 notes are explicitly marked rather than reconstructed as invented releases.
@@ -465,3 +465,28 @@ are unchanged.
   Website ordering follows this same source on the next Update Build run.
 
 Native enum/order/count checks pass. Version remains v0.2.5.6.
+
+## v0.2.5.6b
+
+- EV editing now only reduces EVs: Left lowers by 1 and L by 10; Right/R
+  cannot increase them. A persistent EV REDUCTION ONLY title and DOWN prompts
+  explain the restriction. Battle, vitamin, feather and other normal EV gains
+  still work. Existing base purchase/access requirements remain.
+- IV training caps are absolute values: 11 initially, 21 with badge four and
+  31 with badge five. Naturally higher IVs and their Hyper Training flags are
+  preserved on blocked increases. IV reductions remain available. No payment
+  is added and existing trained values are not rolled back.
+- Removed six EV-reducing berries and Fresh-Start Mochi from 14 shop scripts
+  (125 stock entries), including Lilycove's training and berry counters.
+  Bottle Caps were not stocked there. Wild berry sources and existing inventory
+  remain; ordinary EV training gear, mints and ability items remain sold.
+- Updated base/shop/item guidance and website training instructions. The
+  Cryobra Dragon Hammer (48) / Outrage (64) patch was already integrated.
+- Version, CI run name and release links are v0.2.5.6b. Pages refreshes training
+  guidance and live Lilycove inventories on the next manual Update Build.
+
+Validation: provided native regression functions exactly match production;
+41,040 editor cases pass with AddressSanitizer/UndefinedBehaviorSanitizer.
+Targeted stock is absent from all 14 patched scripts. Cryobra repeat check
+reports already applied. No save layout changes. Full ROM build and visual
+editor testing remain pending.
