@@ -104,16 +104,36 @@ active=[aliases.get(k,k) for k in active]
 # Reviewed new legendary cards; unknown roster changes still fail below.
 legend_sources = {'ISKAVRA':'Island Cave · Lv. 40', 'VOWARDEN':'Desert Ruins · Lv. 40', 'VAULZHAR':'Ancient Tomb · Lv. 40', 'VERDIGRAND':'Terra Cave · Lv. 70', 'ORUVIAN':'Sky Pillar · Lv. 70', 'THUNDALARA':'Marine Cave · Lv. 70'}
 ability_source=(r/'src/data/abilities.h').read_text()
+legend_card_template = '''<details class="mon-card">
+<summary><span class="dex-number"></span><img alt=""><strong></strong></summary>
+<div class="mon-content">
+<p class="type-line"></p><p class="ability-line"></p><dl class="ability-descriptions"></dl>
+<dl class="mobile-stats"></dl><p class="base-exp-yield"></p>
+<section class="evolution-section"><h3>Evolution line</h3><p class="family-links"></p><div class="evolution-methods">Does not evolve.</div></section>
+<section class="sources-section"><h3>Where to obtain</h3><p class="availability">Direct sources listed below</p></section>
+<details class="learnset-dropdown"><summary>Learnset</summary>
+<p class="learnset-note">Level 1 moves can be recovered with Move Relearn. Evolution moves are learned when evolving.</p>
+<div class="learnset-scroll"><table class="learnset-table"><thead><tr><th scope="col">Level</th><th scope="col">Move</th><th scope="col">Type / category</th></tr></thead><tbody></tbody></table></div>
+<details class="teachable-dropdown"><summary>Teachable moves</summary>
+<p class="learnset-note">TM and tutor compatibility. Availability depends on the TMs and tutors found in game.</p>
+<ul class="teachable-list"></ul></details></details>
+</div></details>'''
 for sid,location in legend_sources.items():
  if sid not in active or sid in cards:continue
- c=html.fromstring('<details class="mon-card"><summary><span class="dex-number"></span><img alt=""><strong></strong></summary><div><p class="type-line"></p><p class="ability-line"></p><dl class="ability-descriptions"></dl><p class="base-exp-yield"></p><dl class="mobile-stats"></dl><p class="family-links"></p><div class="evolution-methods"></div><section class="sources-section"><p class="availability"></p></section><details class="learnset-dropdown"><summary>Learnset</summary><table><tbody></tbody></table><details class="teachable-dropdown"><summary>Teachable moves</summary><ul></ul></details></details></div></details>')
+ c=html.fromstring(legend_card_template)
  c.set('id','mon-'+sid.lower());c.set('data-name',name(sid));c.set('data-family',sid.lower())
  c.find('./summary/strong').text=name(sid);c.find('./summary/img').set('alt',name(sid))
  c.xpath('.//details[@class="learnset-dropdown"]')[0].set('data-species',sid)
  grid=c.xpath('.//dl[@class="mobile-stats"]')[0]
- for label in ['HP','Attack','Defense','Sp. Atk','Sp. Def','Speed','BST']:
-  div=E(grid,'div');E(div,'dt').text=label;E(div,'dd').text='—'
- c.xpath('.//p[@class="availability"]')[0].text=location
+ for label in ['HP','Atk','Def','SpA','SpD','Spe','BST']:
+  div=E(grid,'div',{'class':'stat-chip'});E(div,'dt').text=label;E(div,'dd').text='—'
+ family=c.xpath('.//p[@class="family-links"]')[0]
+ E(family,'a',href='#'+c.get('id')).text=name(sid)
+ sources_section=c.xpath('.//section[@class="sources-section"]')[0]
+ for method in ['Other sources','Old Rod','Good Rod','Super Rod']:
+  group=E(sources_section,'details',{'class':'source-group','data-source-method':method})
+  E(group,'summary').text=('Non-fishing sources' if method=='Other sources' else method)+(' (1)' if method=='Other sources' else ' (0)')
+  E(E(group,'ul'),'li').text=location if method=='Other sources' else 'No direct sources listed.'
  abilities=re.search(r'\.abilities\s*=\s*\{([^}]+)',blocks[sid])[1]
  descriptions=c.xpath('.//dl[@class="ability-descriptions"]')[0]
  for token in re.findall(r'ABILITY_(\w+)',abilities):
@@ -154,7 +174,11 @@ for num,k in enumerate(active,1):
  if all(stats):
   values=[int(x[1]) for x in stats]
   for grid in c.xpath('./div/dl[@class="mobile-stats"]'):
-   for div,val in zip(grid.findall('div'),values+[sum(values)]):div.find('dd').text=str(val)
+   for div,val in zip(grid.findall('div'),values+[sum(values)]):
+    div.find('dd').text=str(val)
+    if k in legend_sources:
+     div.set('class','stat-chip')
+     div.set('style','' if div.findtext('dt')=='BST' else f'background:hsl({max(0,min(120,int((val-30)*1.1+0.5)))} 66% 87%);color:#182b36')
  xp=re.search(r'\.expYield\s*=\s*(\d+)',b)
  if xp:
   for node in c.xpath('.//p[@class="base-exp-yield"]'):node.text='Base EXP yield: '+xp[1]
@@ -174,7 +198,7 @@ for num,k in enumerate(active,1):
   else:c.find('div').insert(0,ev_node)
  typ=re.search(r'\.types\s*=\s*MON_TYPES\(([^)]+)',b)
  if typ:
-  types=[title(x) for x in re.findall(r'TYPE_(\w+)',typ[1])];c.set('data-types','/'.join(types));c.xpath('.//p[@class="type-line"]')[0].text=' / '.join(types)
+  types=list(dict.fromkeys(title(x) for x in re.findall(r'TYPE_(\w+)',typ[1])));c.set('data-types','/'.join(types));c.xpath('.//p[@class="type-line"]')[0].text=' / '.join(types)
  for div in c.xpath('.//*[@class="evolution-methods"]/div'):
   for label,method in methods:
    if div.text==label:div.find('small').text=method
@@ -289,5 +313,6 @@ for line in notes.splitlines():
  else:lines.append(escaped+'\n')
 (out/'patch-notes.html').write_text('<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Afterlight patch notes</title><style>body{font:16px/1.5 system-ui;max-width:900px;margin:30px auto;padding:0 16px}pre{white-space:pre-wrap;font:inherit}</style><a href="./">Pokédex</a><main style="white-space:pre-wrap">'+''.join(lines)+'</main>')
 print('Built',len(cards),'species,',len(list(assets.iterdir())),'cached images:',out)
+
 
 
