@@ -24,21 +24,7 @@ SPRITE_STYLE = """
   transform: translateY(0);
   animation: none !important;
 }
-@keyframes afterlight-front-frames {
-  from { transform: translateY(0); }
-  to { transform: translateY(-100%); }
-}
-@media (prefers-reduced-motion: no-preference) {
-  .mon-card[open] > summary .afterlight-front-sprite[data-animated] > img,
-  .mon-card > summary:focus-visible .afterlight-front-sprite[data-animated] > img {
-    animation: afterlight-front-frames 1.2s steps(var(--sprite-frames)) infinite !important;
-  }
-}
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .mon-card:hover > summary .afterlight-front-sprite[data-animated] > img {
-    animation: afterlight-front-frames 1.2s steps(var(--sprite-frames)) infinite !important;
-  }
-}
+
 """
 
 
@@ -69,6 +55,7 @@ def install_front_sprites(doc):
                 if width and height >= width and height % width == 0:
                     frames = height // width
         frame.set('style', f'--sprite-frames: {frames}')
+        frame.set('data-sprite-frames', str(frames))
         if frames > 1:
             frame.set('data-animated', '')
         else:
@@ -79,3 +66,4 @@ def install_front_sprites(doc):
             etree.SubElement(summary, 'span', {'class': 'card-action', 'aria-hidden': 'true'}).text = 'Details'
     style = etree.SubElement(doc.find('head'), 'style', {'id': 'afterlight-front-sprites'})
     style.text = SPRITE_STYLE
+
