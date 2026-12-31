@@ -183,3 +183,4 @@
 - [Afterlight v0.2.5.5](releases/v0.2.5.5.md)
 - [Afterlight v0.2.5.6](releases/v0.2.5.6.md)
 - [Afterlight v0.2.5.6b](releases/v0.2.5.6b.md)
+- [Afterlight v0.2.5.6c](releases/v0.2.5.6c.md)

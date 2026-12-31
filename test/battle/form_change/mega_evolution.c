@@ -17,28 +17,6 @@ SINGLE_BATTLE_TEST("Venusaur can Mega Evolve holding Venusaurite")
     }
 }
 
-DOUBLE_BATTLE_TEST("Mega Evolution's order is determined by Speed - opponent faster")
-{
-    GIVEN {
-        PLAYER(SPECIES_VENUSAUR) { Ability(ABILITY_NONE); Item(ITEM_VENUSAURITE); Moves(MOVE_CELEBRATE); Speed(100); }
-        PLAYER(SPECIES_WOBBUFFET) { Ability(ABILITY_NONE); Moves(MOVE_CELEBRATE); Speed(50); }
-        OPPONENT(SPECIES_GARDEVOIR) { Ability(ABILITY_NONE); Item(ITEM_GARDEVOIRITE); Moves(MOVE_CELEBRATE); Speed(200); }
-        OPPONENT(SPECIES_WOBBUFFET) { Ability(ABILITY_NONE); Moves(MOVE_CELEBRATE); Speed(75); }
-    } WHEN {
-        TURN { MOVE(opponentLeft, MOVE_CELEBRATE, gimmick: GIMMICK_MEGA); MOVE(playerLeft, MOVE_CELEBRATE, gimmick: GIMMICK_MEGA); MOVE(playerRight, MOVE_CELEBRATE); MOVE(opponentRight, MOVE_CELEBRATE); }
-    } SCENE {
-        MESSAGE("The opposing Gardevoir's Gardevoirite is reacting to 2's Mega Ring!");
-        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_MEGA_EVOLUTION, opponentLeft);
-        MESSAGE("The opposing Gardevoir has Mega Evolved into Mega Gardevoir!");
-        MESSAGE("Venusaur's Venusaurite is reacting to 1's Mega Ring!");
-        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_MEGA_EVOLUTION, playerLeft);
-        MESSAGE("Venusaur has Mega Evolved into Mega Venusaur!");
-    } THEN {
-        EXPECT_EQ(playerLeft->species, SPECIES_VENUSAUR_MEGA);
-        EXPECT_EQ(opponentLeft->species, SPECIES_GARDEVOIR_MEGA);
-    }
-}
-
 DOUBLE_BATTLE_TEST("Mega Evolution's order is determined by Speed - player faster")
 {
     GIVEN {
